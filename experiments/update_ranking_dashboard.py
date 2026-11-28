@@ -189,6 +189,37 @@ def main():
         old_heading='## 单种子全量对照' if sweep_file.exists() else '## 当前判断'
         position=head.index(old_heading)
         head[position:position]=section
+    followup_file=args.dashboard.parent/'ranking-dashboard/candidate-followups/summary.json'
+    if followup_file.exists():
+        followup=json.loads(followup_file.read_text(encoding='utf-8'))
+        weighted='column_norm_gate'
+        plain='gate_only'
+        section=['## 候选二至四的配对验证', '',
+            '候选一暂缓。固定原训练的候选二排名对照使用 512 维四任务和 5 个数据种子。候选三与四的初测下表聚焦 XOR 和 Ring，均为 Top-k 真实特征恢复率。', '',
+            '| 训练 C | 只按 Gate 排 | 按 A × Gate 排 | 提升百分点 | 按种子胜／平／负 |',
+            '| ---: | ---: | ---: | ---: | ---: |']
+        for c,comparison in followup['gate_readout']['by_penalty'].items():
+            raw=comparison['raw']
+            p=raw['pair']
+            delta=('+' if p['mean']>0 else '')+percent(p['mean'])
+            section += [f'| {c} | {percent(raw["macro"][plain])}% | {percent(raw["macro"][weighted])}% | {delta} | {p["wins"]}/{p["ties"]}/{p["losses"]} |']
+        section += ['', '以上两种排名分别从同一个模型读取，没有重新训练。若把 A × Gate 放进训练的 ADMM 一致性项，需看证据中的独立对照。', '',
+            '| 512维多种子任务 | 原模型 A × Gate | 共享 Gate 续训 | 逐样本 Gate 续训 | 逐样本删除损失排名 |',
+            '| --- | ---: | ---: | ---: | ---: |']
+        for task,label in (('xor','XOR'),('ring','Ring')):
+            data=followup['gate_replication']['by_task'][task]
+            values=[data['legacy_start'],data['shared']['effective'],data['per_sample']['effective'],data['per_sample']['deletion']]
+            section += ['| '+' | '.join([label,*(percent(v)+'%' for v in values)])+' |']
+        fits={(row['mode'],row['factor'],row['task']):row['recall'] for row in followup['lassonet_fits'] if row['dimension']==512}
+        native=followup['baselines']['512']['lassonet']
+        section += ['', '| 候选四，512维旧种子 | XOR | Ring |', '| --- | ---: | ---: |',
+            f'| 原生 LassoNet 路径 | {percent(native["xor"])}% | {percent(native["ring"])}% |']
+        for mode,factor,label in (('l1','0.5','ADMM-L1'),('pqi','0.75','ADMM-PQI')):
+            section += [f'| {label} | {percent(fits[mode,factor,"xor"])}% | {percent(fits[mode,factor,"ring"])}% |']
+        section += ['', '原生路径用于参照。ADMM 使用稠密模型标定的固定强度及终点稀疏副本排名。表中两条 ADMM 线取稀疏度较接近的设置。可行导出件通过层级检查，训练终点仍有一致性残差。', '',
+            '各折证据、128 维结果、最终阈值、稀疏度与复跑入口见 [候选二至四配对证据](ranking-dashboard/candidate-followups/README.md)。', '']
+        position=next(i for i,line in enumerate(head) if line.startswith('## '))
+        head[position:position]=section
     priority=['public_512_defaults_rho200','effective_gate_oct9_reference','raw_snapshot_column_norm',
               'gate_only','column_norm_gate','raw_snapshot_taylor_first','taylor_second',
               'raw_snapshot_taylor_fisher','column_norm_taylor_first','column_norm_taylor_second',
