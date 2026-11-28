@@ -60,6 +60,7 @@ The original research workspace keeps retained research under `research/legacy-m
 - 单项更新：[Workspace f020aa5](https://github.com/DreamSoul-AI/workspace/tree/f020aa5b6965766f7308fa31b0836e478c9da914)。采用加粗只包文字、所有标点放在外面的统一写法，移除未采用的本机配置默认目录及专门忽略项；配置位置和相应保护沿用项目约定，保留其他规则及原整版基线。
 - 单项更新：[Workspace a9da11e](https://github.com/DreamSoul-AI/workspace/tree/a9da11e30412aa3ec52a88cf76150da129b5063b)。文档按用途和目标读者组织正文，补齐独立阅读所需的背景与依据；保留原整版采用基线及项目约定。
 - 本轮适用更新：[Workspace 84f9696](https://github.com/DreamSoul-AI/workspace/tree/84f969679eb06b7d742ee7b384c13e371df9d425)。核对并合并当前适用的共用规则，补充新对话项目选择和按场景理解输入的约定，保留项目专有内容、个人配置、现有布局及原整版采用基线。
+- 2026年11月29日适用增量：[Workspace 0539f70](https://github.com/DreamSoul-AI/workspace/tree/0539f70a3298fdbde255b9bcb5c9f61cd46cf961)。采用关联资料工作区轻读入口与主任务、临时实验分区约定。正式来源 [8ff6eef](https://github.com/DreamSoul-AI/workspace/tree/8ff6eefc7ac1aaa3306eab0e3c18451e04ee5f72) 随后更新采用记录和教程入口，适用模板内容一致。保留项目专有约定和原整版采用基线。
 
 ## 候选一代码与排名初测，2026年11月27日
 
@@ -96,4 +97,7 @@ The original research workspace keeps retained research under `research/legacy-m
 用户明确要求在训练 z 步去掉右侧分母的 A。512维继续用同一组 Aq 左输入和原训练配方，将 C/(ρA) 与 C/ρ 配对重训。最终两组用相同的软阈值公式读出，结果与此前只改最终读出的实验分开记录。
 
 后续用户要求固定原训练并用独立数据种子比较排名。使用数据种子1–5及128、256、512、1024维，每折只训练一个原方法模型，复用既有评分与 soft 读出。按数据种子汇总 Gate、一阶、纯二阶和一阶加二阶的配对差值。旧512维种子0仅用于复现核验。看板汇总，逐折证据见 [多种子对照](docs/ranking-dashboard/seed-sweep/README.md)。
-- 2026年11月29日适用增量：[Workspace 0539f70](https://github.com/DreamSoul-AI/workspace/tree/0539f70a3298fdbde255b9bcb5c9f61cd46cf961)。采用关联资料工作区轻读入口与主任务/临时实验分区短句；核对正式来源的其余适用变化，本仓未维护的共用规范继续沿已有入口读取，未新增规范副本或覆盖项目约定。保留原整版基线、个人配置、业务布局及既有排除。
+
+## 候选二至四的排名验证，2026年11月29日
+
+用户确认候选一暂缓，要求对比不乘与乘第一层列范数的 gate 排名，并启动候选三、四。已在固定原模型上完成两档训练强度的多种子配对读出，另外检验了有效幅度一致性坐标。候选三完成 128／512 维初测和 512 维五种子续训。候选四完成相同骨干的组 L1 与组 L1/L2 短程 ADMM 初测，层级副本和导出权重可行，原始训练参数仍有一致性残差。后续需先与原生 LassoNet 对齐 L1 路径。见 [候选二至四对照](docs/ranking-dashboard/candidate-followups/README.md)。实验仍限特征排名。

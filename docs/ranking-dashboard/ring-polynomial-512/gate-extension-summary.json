@@ -1,0 +1,1106 @@
+{
+  "dimension": 512,
+  "data_seed": 0,
+  "results": {
+    "xor": {
+      "linear": {
+        "recall": {
+          "gate": 0.16666666666666666,
+          "effective": 0.0
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "support": [
+              143,
+              195
+            ],
+            "case_sha256": "60018dc68a833d30b47f51e9aef7dc941581f1ff577d5463708d29e145c2d4fb",
+            "reference_sha256": "2a769f706890424bf3402a8c013366a20754d220924747ec2996b15193b7e113",
+            "checkpoint_sha256": "2429be3073a95575f6c7967608f4ee2da83227c8db0a88097eaa6c954fad268d",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  383,
+                  195
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "effective": {
+                "selected": [
+                  165,
+                  147
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 1,
+            "support": [
+              209,
+              245
+            ],
+            "case_sha256": "a2aa81854431d6f04ed1aa80d6afd270fcb67e49ec3c5c0e4c7c1843f47b385e",
+            "reference_sha256": "2f69cb3f559b6f5130807771ea9b110085cf01ec94443b56dee6efb9c54436fa",
+            "checkpoint_sha256": "111bbdf7239ec1a86d50d0a90e8d976ec973bf262eef678d55fe5becca471324",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  209,
+                  113
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "effective": {
+                "selected": [
+                  113,
+                  263
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 2,
+            "support": [
+              110,
+              399
+            ],
+            "case_sha256": "2e572312d8e65db0e5577420aa37b64237a1c4c1e62bb00eaac4176f99158e1c",
+            "reference_sha256": "7b7fd6101a3581b8a1168b40a729df68140f1c4affd4754ba993493266029bab",
+            "checkpoint_sha256": "47911599c06638892e35d9508d645636f988f1ea6ae46a04fc0adb176638b340",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  163,
+                  140
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  3,
+                  140
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 3,
+            "support": [
+              305,
+              356
+            ],
+            "case_sha256": "c954e0b09654b0e5e0376c2221bde858a1166db580307fd657f4d34fca3461c4",
+            "reference_sha256": "3a968012408bb560b54a87ca032ef925d82577aac3dad6d634b38b2d77ce5d0b",
+            "checkpoint_sha256": "173f1fca7c10792be3d422130e525727bac1eea2207bb59f27c5b732877a5d8d",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  349,
+                  181
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  349,
+                  331
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 4,
+            "support": [
+              96,
+              436
+            ],
+            "case_sha256": "a5479c1e0bac6b5d49c8557532cceeb1d9f4fcfe949e59c10d3b448db8d29144",
+            "reference_sha256": "aa0b7ff7bc18fb970bc1fa8e2abeddc7dc2df982bc49383a5de9d37f2fe396ec",
+            "checkpoint_sha256": "d5b562cc07775109ff0808f074c8670a895e4fc045baf270c8ff4d9d37b02261",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  101,
+                  389
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  389,
+                  101
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 5,
+            "support": [
+              20,
+              183
+            ],
+            "case_sha256": "1c1b387b74caa6ff851c1fd99174cb04afb861246b3902bdc4cacc9228454659",
+            "reference_sha256": "9d7fad9e2b3d6258b31604b12516117e87ca982d60deba8336e07d69c16053ea",
+            "checkpoint_sha256": "0e8045f8c8dc8f450aa64269db184c25469b70b74ad16659b3e6cafa0abe4a78",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  395,
+                  67
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  67,
+                  411
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          }
+        ]
+      },
+      "square": {
+        "recall": {
+          "gate": 0.0,
+          "effective": 0.0
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "support": [
+              143,
+              195
+            ],
+            "case_sha256": "60018dc68a833d30b47f51e9aef7dc941581f1ff577d5463708d29e145c2d4fb",
+            "reference_sha256": "2a769f706890424bf3402a8c013366a20754d220924747ec2996b15193b7e113",
+            "checkpoint_sha256": "2a769f706890424bf3402a8c013366a20754d220924747ec2996b15193b7e113",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  274,
+                  245
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  274,
+                  104
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 1,
+            "support": [
+              209,
+              245
+            ],
+            "case_sha256": "a2aa81854431d6f04ed1aa80d6afd270fcb67e49ec3c5c0e4c7c1843f47b385e",
+            "reference_sha256": "2f69cb3f559b6f5130807771ea9b110085cf01ec94443b56dee6efb9c54436fa",
+            "checkpoint_sha256": "2f69cb3f559b6f5130807771ea9b110085cf01ec94443b56dee6efb9c54436fa",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  445,
+                  463
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  349,
+                  128
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 2,
+            "support": [
+              110,
+              399
+            ],
+            "case_sha256": "2e572312d8e65db0e5577420aa37b64237a1c4c1e62bb00eaac4176f99158e1c",
+            "reference_sha256": "7b7fd6101a3581b8a1168b40a729df68140f1c4affd4754ba993493266029bab",
+            "checkpoint_sha256": "7b7fd6101a3581b8a1168b40a729df68140f1c4affd4754ba993493266029bab",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  224,
+                  181
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  238,
+                  414
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 3,
+            "support": [
+              305,
+              356
+            ],
+            "case_sha256": "c954e0b09654b0e5e0376c2221bde858a1166db580307fd657f4d34fca3461c4",
+            "reference_sha256": "3a968012408bb560b54a87ca032ef925d82577aac3dad6d634b38b2d77ce5d0b",
+            "checkpoint_sha256": "3a968012408bb560b54a87ca032ef925d82577aac3dad6d634b38b2d77ce5d0b",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  434,
+                  125
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  434,
+                  16
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 4,
+            "support": [
+              96,
+              436
+            ],
+            "case_sha256": "a5479c1e0bac6b5d49c8557532cceeb1d9f4fcfe949e59c10d3b448db8d29144",
+            "reference_sha256": "aa0b7ff7bc18fb970bc1fa8e2abeddc7dc2df982bc49383a5de9d37f2fe396ec",
+            "checkpoint_sha256": "aa0b7ff7bc18fb970bc1fa8e2abeddc7dc2df982bc49383a5de9d37f2fe396ec",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  212,
+                  234
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  212,
+                  183
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 5,
+            "support": [
+              20,
+              183
+            ],
+            "case_sha256": "1c1b387b74caa6ff851c1fd99174cb04afb861246b3902bdc4cacc9228454659",
+            "reference_sha256": "9d7fad9e2b3d6258b31604b12516117e87ca982d60deba8336e07d69c16053ea",
+            "checkpoint_sha256": "9d7fad9e2b3d6258b31604b12516117e87ca982d60deba8336e07d69c16053ea",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  69,
+                  409
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  331,
+                  409
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          }
+        ]
+      },
+      "cross": {
+        "recall": {
+          "gate": 0.0,
+          "effective": 0.0,
+          "parent_share": 0.0,
+          "parent_max": 0.0,
+          "parent_l2": 0.0,
+          "deletion_rms": 0.0
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "support": [
+              143,
+              195
+            ],
+            "case_sha256": "60018dc68a833d30b47f51e9aef7dc941581f1ff577d5463708d29e145c2d4fb",
+            "reference_sha256": "2a769f706890424bf3402a8c013366a20754d220924747ec2996b15193b7e113",
+            "checkpoint_sha256": "c51bf4f88e40c55092e1b8c5e8a4c278903f4ddb664adc1d142801b4d25bf642",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  274,
+                  329
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  274,
+                  233
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_share": {
+                "selected": [
+                  274,
+                  201
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_max": {
+                "selected": [
+                  274,
+                  233
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_l2": {
+                "selected": [
+                  274,
+                  201
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "deletion_rms": {
+                "selected": [
+                  274,
+                  201
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 1,
+            "support": [
+              209,
+              245
+            ],
+            "case_sha256": "a2aa81854431d6f04ed1aa80d6afd270fcb67e49ec3c5c0e4c7c1843f47b385e",
+            "reference_sha256": "2f69cb3f559b6f5130807771ea9b110085cf01ec94443b56dee6efb9c54436fa",
+            "checkpoint_sha256": "730065a266dcbf7478bcd2fe058d4709727e84db8117caf8aaf3f2bea45e69f5",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  215,
+                  385
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  349,
+                  113
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_share": {
+                "selected": [
+                  113,
+                  349
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_max": {
+                "selected": [
+                  349,
+                  128
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_l2": {
+                "selected": [
+                  113,
+                  349
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "deletion_rms": {
+                "selected": [
+                  113,
+                  349
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 2,
+            "support": [
+              110,
+              399
+            ],
+            "case_sha256": "2e572312d8e65db0e5577420aa37b64237a1c4c1e62bb00eaac4176f99158e1c",
+            "reference_sha256": "7b7fd6101a3581b8a1168b40a729df68140f1c4affd4754ba993493266029bab",
+            "checkpoint_sha256": "86d4d17a7e68fb1fe8645a9aa7acc98d425dd598bfda5020cead49c8d36de1d3",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  137,
+                  349
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  238,
+                  332
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_share": {
+                "selected": [
+                  238,
+                  332
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_max": {
+                "selected": [
+                  238,
+                  140
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_l2": {
+                "selected": [
+                  238,
+                  332
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "deletion_rms": {
+                "selected": [
+                  238,
+                  332
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 3,
+            "support": [
+              305,
+              356
+            ],
+            "case_sha256": "c954e0b09654b0e5e0376c2221bde858a1166db580307fd657f4d34fca3461c4",
+            "reference_sha256": "3a968012408bb560b54a87ca032ef925d82577aac3dad6d634b38b2d77ce5d0b",
+            "checkpoint_sha256": "4936562d801f86fbdc6876c467fd5afc654d1b31b29a687a6621382471d3ff95",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  331,
+                  81
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  12,
+                  16
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_share": {
+                "selected": [
+                  12,
+                  331
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_max": {
+                "selected": [
+                  16,
+                  125
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_l2": {
+                "selected": [
+                  12,
+                  16
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "deletion_rms": {
+                "selected": [
+                  12,
+                  140
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 4,
+            "support": [
+              96,
+              436
+            ],
+            "case_sha256": "a5479c1e0bac6b5d49c8557532cceeb1d9f4fcfe949e59c10d3b448db8d29144",
+            "reference_sha256": "aa0b7ff7bc18fb970bc1fa8e2abeddc7dc2df982bc49383a5de9d37f2fe396ec",
+            "checkpoint_sha256": "125b060be91c90291d8303c9d29e8aef7d50bb78ca9b84a733284d135753d318",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  241,
+                  101
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  241,
+                  183
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_share": {
+                "selected": [
+                  241,
+                  101
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_max": {
+                "selected": [
+                  241,
+                  101
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_l2": {
+                "selected": [
+                  241,
+                  183
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "deletion_rms": {
+                "selected": [
+                  241,
+                  183
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          },
+          {
+            "fold": 5,
+            "support": [
+              20,
+              183
+            ],
+            "case_sha256": "1c1b387b74caa6ff851c1fd99174cb04afb861246b3902bdc4cacc9228454659",
+            "reference_sha256": "9d7fad9e2b3d6258b31604b12516117e87ca982d60deba8336e07d69c16053ea",
+            "checkpoint_sha256": "6705db7812ca217c06a4d53f193c9563fffbdfbb008acee7bae3a9035d61f437",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  331,
+                  243
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "effective": {
+                "selected": [
+                  331,
+                  411
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_share": {
+                "selected": [
+                  331,
+                  411
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_max": {
+                "selected": [
+                  409,
+                  331
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_l2": {
+                "selected": [
+                  331,
+                  411
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "deletion_rms": {
+                "selected": [
+                  331,
+                  411
+                ],
+                "retained": 512,
+                "recall": 0.0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ring": {
+      "cross": {
+        "recall": {
+          "gate": 0.75,
+          "effective": 0.9166666666666666,
+          "parent_share": 0.3333333333333333,
+          "parent_max": 1.0,
+          "parent_l2": 0.75,
+          "deletion_rms": 0.6666666666666666
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "support": [
+              143,
+              195
+            ],
+            "case_sha256": "9125987de2b3a8858b307a3a6fcbcadf25714f8d15b191e194da6d23e57a81d7",
+            "reference_sha256": "61526faa564c4a36a676d4fbcc522a989bfa129bb1c64ade9347f55c120acfd3",
+            "checkpoint_sha256": "3c9328586099f94c8d609289f274068157d316599c06610c0a87646608a1fd23",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  143,
+                  202
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "effective": {
+                "selected": [
+                  143,
+                  195
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_share": {
+                "selected": [
+                  202,
+                  143
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "parent_max": {
+                "selected": [
+                  143,
+                  195
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_l2": {
+                "selected": [
+                  143,
+                  202
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "deletion_rms": {
+                "selected": [
+                  143,
+                  202
+                ],
+                "retained": 512,
+                "recall": 0.5
+              }
+            }
+          },
+          {
+            "fold": 1,
+            "support": [
+              209,
+              245
+            ],
+            "case_sha256": "52ac03c8a20c2df7a46f0e3f2cdb41f312614d4776899bf362ef1e4a1712a65a",
+            "reference_sha256": "1e16da434883154154cdcc3eb7ba59d05005552cc3c7b64b646a9e8b526d6de3",
+            "checkpoint_sha256": "a9a5aa6fda9a345b76494001e2dd8b6b17b219127b3a7c6e09a6c6e551d20435",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  245,
+                  20
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "effective": {
+                "selected": [
+                  245,
+                  209
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_share": {
+                "selected": [
+                  245,
+                  136
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "parent_max": {
+                "selected": [
+                  245,
+                  209
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_l2": {
+                "selected": [
+                  245,
+                  274
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "deletion_rms": {
+                "selected": [
+                  245,
+                  274
+                ],
+                "retained": 512,
+                "recall": 0.5
+              }
+            }
+          },
+          {
+            "fold": 2,
+            "support": [
+              110,
+              399
+            ],
+            "case_sha256": "f98f019eb0ad3c423255d64c9965386f478ccd626642010d689e498cdaa7cb31",
+            "reference_sha256": "53a4bc5bda84d20420a40e0928d34e811c7f6c8405a6c6c95600fc75131a8c01",
+            "checkpoint_sha256": "3e3427850fcc6b7415c762708ad86768d89848624d0735d0645d11994a07225e",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  238,
+                  110
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "effective": {
+                "selected": [
+                  110,
+                  299
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "parent_share": {
+                "selected": [
+                  233,
+                  97
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_max": {
+                "selected": [
+                  110,
+                  399
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_l2": {
+                "selected": [
+                  110,
+                  233
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "deletion_rms": {
+                "selected": [
+                  110,
+                  233
+                ],
+                "retained": 512,
+                "recall": 0.5
+              }
+            }
+          },
+          {
+            "fold": 3,
+            "support": [
+              305,
+              356
+            ],
+            "case_sha256": "94b126d0fdde1db551ae7c8355597876f06e6e2f0bbf2db5bd14abec7f505fb8",
+            "reference_sha256": "96a77a2205dd1816e6c01bca8c99f9b9a9cb35681f5bc14d50e1b8488bc215f9",
+            "checkpoint_sha256": "c5e4b531dae7e70e8e28f39614e5e3d6dd9948e6753e5a648577edf46c125771",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  305,
+                  356
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "effective": {
+                "selected": [
+                  305,
+                  356
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_share": {
+                "selected": [
+                  305,
+                  473
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "parent_max": {
+                "selected": [
+                  356,
+                  305
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_l2": {
+                "selected": [
+                  305,
+                  356
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "deletion_rms": {
+                "selected": [
+                  305,
+                  356
+                ],
+                "retained": 512,
+                "recall": 1.0
+              }
+            }
+          },
+          {
+            "fold": 4,
+            "support": [
+              96,
+              436
+            ],
+            "case_sha256": "204622b5f7ae68aed3779d824614ab69dbf3fe8a4f97337e5897e196fe4cb5b4",
+            "reference_sha256": "4edfc866199897a9cf94ab8997c47868cebd448a2c48e401df621d2ab64663eb",
+            "checkpoint_sha256": "fdf2700348aab16854623354066e89ac36f4350e5d3b2ca082c67d9c459ddfe7",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  436,
+                  96
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "effective": {
+                "selected": [
+                  436,
+                  96
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_share": {
+                "selected": [
+                  233,
+                  231
+                ],
+                "retained": 512,
+                "recall": 0.0
+              },
+              "parent_max": {
+                "selected": [
+                  436,
+                  96
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_l2": {
+                "selected": [
+                  436,
+                  96
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "deletion_rms": {
+                "selected": [
+                  436,
+                  231
+                ],
+                "retained": 512,
+                "recall": 0.5
+              }
+            }
+          },
+          {
+            "fold": 5,
+            "support": [
+              20,
+              183
+            ],
+            "case_sha256": "103df915d0a18074d4bce21692c02938ee96b4b07f478e76513a28a83cdbb2f4",
+            "reference_sha256": "94cf74ba7e474608a7f444a066a2533ac925eabd604e3d2440bde4dd7d38e3c4",
+            "checkpoint_sha256": "a875d2eae30979898ce2f204e7b86a946e95fd6785460242e22ccb4919c5d674",
+            "rankings": {
+              "gate": {
+                "selected": [
+                  20,
+                  183
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "effective": {
+                "selected": [
+                  20,
+                  183
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_share": {
+                "selected": [
+                  265,
+                  20
+                ],
+                "retained": 512,
+                "recall": 0.5
+              },
+              "parent_max": {
+                "selected": [
+                  183,
+                  20
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "parent_l2": {
+                "selected": [
+                  20,
+                  183
+                ],
+                "retained": 512,
+                "recall": 1.0
+              },
+              "deletion_rms": {
+                "selected": [
+                  183,
+                  20
+                ],
+                "retained": 512,
+                "recall": 1.0
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

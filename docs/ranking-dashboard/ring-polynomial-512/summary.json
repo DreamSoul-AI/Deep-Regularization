@@ -1,0 +1,134 @@
+{
+  "task": "ring",
+  "dimension": 512,
+  "data_seed": 0,
+  "squared_radius_labels_exact": true,
+  "train_correlation_ranks": [
+    {
+      "fold": 0,
+      "linear": [
+        315,
+        438
+      ],
+      "square": [
+        1,
+        2
+      ]
+    },
+    {
+      "fold": 1,
+      "linear": [
+        432,
+        451
+      ],
+      "square": [
+        2,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "linear": [
+        451,
+        467
+      ],
+      "square": [
+        1,
+        2
+      ]
+    },
+    {
+      "fold": 3,
+      "linear": [
+        494,
+        346
+      ],
+      "square": [
+        2,
+        1
+      ]
+    },
+    {
+      "fold": 4,
+      "linear": [
+        496,
+        465
+      ],
+      "square": [
+        2,
+        1
+      ]
+    },
+    {
+      "fold": 5,
+      "linear": [
+        487,
+        406
+      ],
+      "square": [
+        2,
+        1
+      ]
+    }
+  ],
+  "saved_linear_baselines": {
+    "rf": 1.0,
+    "lassonet": 0.0
+  },
+  "results": [
+    {
+      "method": "gate",
+      "basis": "linear",
+      "readout": "gate",
+      "folds": 6,
+      "recall": 0.0,
+      "ap": 0.011979077745791248,
+      "fully_recovered": 0
+    },
+    {
+      "method": "gate",
+      "basis": "linear",
+      "readout": "effective",
+      "folds": 6,
+      "recall": 0.0,
+      "ap": 0.006915096264612025,
+      "fully_recovered": 0
+    },
+    {
+      "method": "gate",
+      "basis": "square",
+      "readout": "gate",
+      "folds": 6,
+      "recall": 0.75,
+      "ap": 0.9166666666666666,
+      "fully_recovered": 3
+    },
+    {
+      "method": "gate",
+      "basis": "square",
+      "readout": "effective",
+      "folds": 6,
+      "recall": 1.0,
+      "ap": 1.0,
+      "fully_recovered": 6
+    },
+    {
+      "method": "lassonet",
+      "basis": "linear",
+      "readout": "path",
+      "folds": 6,
+      "recall": 0.0,
+      "ap": 0.005778896241834273,
+      "fully_recovered": 0
+    },
+    {
+      "method": "lassonet",
+      "basis": "square",
+      "readout": "path",
+      "folds": 6,
+      "recall": 1.0,
+      "ap": 1.0,
+      "fully_recovered": 6
+    }
+  ]
+}
