@@ -220,6 +220,29 @@ def main():
             '各折证据、128 维结果、最终阈值、稀疏度与复跑入口见 [候选二至四配对证据](ranking-dashboard/candidate-followups/README.md)。', '']
         position=next(i for i,line in enumerate(head) if line.startswith('## '))
         head[position:position]=section
+    ring_file=args.dashboard.parent/'ranking-dashboard/ring-polynomial-512/summary.json'
+    if ring_file.exists():
+        ring=json.loads(ring_file.read_text(encoding='utf-8'))
+        recall={(row['method'],row['basis'],row['readout']):row['recall'] for row in ring['results']}
+        section=['## 512维 Ring 的平方特征对照', '',
+            '同一个数据种子、同一批六折，按原始特征算 Top-2。平方设置只增加每个原始特征的中心化平方项。', '',
+            '| 方法与排名 | 只用原始项 | 原始项加平方项 |', '| --- | ---: | ---: |']
+        for method,mode,label in (('gate','gate','原始 Gate 直排'),('gate','effective','A × Gate 排名'),('lassonet','path','原生 LassoNet 路径')):
+            section += [f'| {label} | {percent(recall[method,"linear",mode])}% | {percent(recall[method,"square",mode])}% |']
+        rf=percent(ring['saved_linear_baselines']['rf'])
+        section += ['', f'同批 Random Forest 使用原始列，恢复率 {rf}%。Gate 沿用 10 月有效 Gate 的比值近端训练，直排和乘 A 都是训练后的读出。LassoNet 保留原生路径，把线性和平方两项的最高退出强度归回同一原始特征。', '']
+        extension_file=ring_file.with_name('gate-extension-summary.json')
+        if extension_file.exists():
+            extension=json.loads(extension_file.read_text(encoding='utf-8'))['results']
+            xor=[percent(extension['xor'][basis]['recall']['effective']) for basis in ('linear','square','cross')]
+            cross=extension['ring']['cross']['recall']
+            section += [
+                f'同一有效 Gate 配方下，512维 XOR 用原始项、加平方、加平方和交叉项时，按 A × Gate 排名依次为 {xor[0]}%、{xor[1]}%、{xor[2]}%。Ring 加交叉项后，组内最大值为 {percent(cross["parent_max"])}%，交叉项平分求和为 {percent(cross["parent_share"])}%。',
+                '',
+            ]
+        section += ['[配置与逐折证据](ranking-dashboard/ring-polynomial-512/README.md)', '']
+        position=next(i for i,line in enumerate(head) if line.startswith('## '))
+        head[position:position]=section
     priority=['public_512_defaults_rho200','effective_gate_oct9_reference','raw_snapshot_column_norm',
               'gate_only','column_norm_gate','raw_snapshot_taylor_first','taylor_second',
               'raw_snapshot_taylor_fisher','column_norm_taylor_first','column_norm_taylor_second',
