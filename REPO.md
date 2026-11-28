@@ -96,3 +96,4 @@ The original research workspace keeps retained research under `research/legacy-m
 用户明确要求在训练 z 步去掉右侧分母的 A。512维继续用同一组 Aq 左输入和原训练配方，将 C/(ρA) 与 C/ρ 配对重训。最终两组用相同的软阈值公式读出，结果与此前只改最终读出的实验分开记录。
 
 后续用户要求固定原训练并用独立数据种子比较排名。使用数据种子1–5及128、256、512、1024维，每折只训练一个原方法模型，复用既有评分与 soft 读出。按数据种子汇总 Gate、一阶、纯二阶和一阶加二阶的配对差值。旧512维种子0仅用于复现核验。看板汇总，逐折证据见 [多种子对照](docs/ranking-dashboard/seed-sweep/README.md)。
+- 2026年11月29日适用增量：[Workspace 0539f70](https://github.com/DreamSoul-AI/workspace/tree/0539f70a3298fdbde255b9bcb5c9f61cd46cf961)。采用关联资料工作区轻读入口与主任务/临时实验分区短句；核对正式来源的其余适用变化，本仓未维护的共用规范继续沿已有入口读取，未新增规范副本或覆盖项目约定。保留原整版基线、个人配置、业务布局及既有排除。
