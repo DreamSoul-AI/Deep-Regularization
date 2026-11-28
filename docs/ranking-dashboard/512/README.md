@@ -14,6 +14,6 @@
 - `rho-reference-comparison.json`：ρ50与ρ200的Top-k集合、分数向量差异，避免把相同恢复率误当成重复实验
 - 全批模型读出、Localized Lasso各次线性方程残差和Attention有效batch等最终核验另存 `model-verification.json`
 
-标准库核验：`python experiments/verify_baseline_evidence.py docs/ranking-dashboard/512`。
+标准库核验：`python -m studies.feature_ranking.verify_baseline_evidence docs/ranking-dashboard/512`。
 
-刷新当前结果：`python experiments/update_ranking_dashboard.py`。模型、完整日志、旧失败试跑、原始环境和数据仅留在本机 `.tmp/`，不把大型训练原件加入Git。
+刷新当前结果：`python -m studies.feature_ranking.update_ranking_dashboard`。模型、完整日志、旧失败试跑、原始环境和数据仅留在本机 `.tmp/`，不把大型训练原件加入Git。

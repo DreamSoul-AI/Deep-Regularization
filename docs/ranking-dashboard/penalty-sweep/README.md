@@ -28,16 +28,16 @@ LassoNet `feature_importances_` 记录的是特征首次退出路径的 λ。原
 
 先在训练折关闭特征稀疏正则，得到稠密模型。固定其参数和初始化时的阈值尺度，计算每个特征在一次 prox 中刚好归零的临界正则，再用临界值的分位点覆盖从轻度到重度的稀疏区间。正则候选只依赖训练折，真实特征标签用于后续评分。进入实际训练后，记录保留特征数随正则强度的变化，再据此调整扫描范围。
 
-原 ADMM 的训练左输入是 `v = gate + dual`，初始 dual 为零。忽略数值保护时，直接反算得到 `C*_j = rho (A_j + eps) |v_j|`。当前代码把阈值限制在 `0.5/rho`，所以 `rho |v_j| > 0.5` 的特征在这个固定状态下一次 prox 无法归零。`A`、`rho` 和 gate 还会随训练更新，因此临界值用于定范围，最终强度需按实际训练的稀疏度核验。 [训练 prox](../../../src/feature_selection.py#L197)
+原 ADMM 的训练左输入是 `v = gate + dual`，初始 dual 为零。忽略数值保护时，直接反算得到 `C*_j = rho (A_j + eps) |v_j|`。当前代码把阈值限制在 `0.5/rho`，所以 `rho |v_j| > 0.5` 的特征在这个固定状态下一次 prox 无法归零。`A`、`rho` 和 gate 还会随训练更新，因此临界值用于定范围，最终强度需按实际训练的稀疏度核验。 [训练 prox](../../../src/deep_regularization/feature_selection.py#L197)
 
 LassoNet 0.0.22 的 `lambda_start="auto"` 已有类似逻辑。它先做 λ=0 的稠密训练，用分组 prox 探测开始产生零系数的位置，换算优化器步长后从更小的 λ 出发。下一轮优先核对 `auto` 和原固定起点的路径覆盖，再看其他方法如何确定正则扫描上下界。
 
 ## 复跑入口
 
 ```powershell
-python experiments/train_ranking_penalty_sweep.py --penalty 0.025 --seed 1 --output .tmp/ranking-penalty-sweep/0.025-1
-python experiments/ranking_penalty_rf_reference.py --seed 1 --output .tmp/ranking-penalty-sweep/rf-1
-python experiments/ranking_lassonet_path.py --seed 1 --task ring --fold 0 --device cpu --output .tmp/ranking-penalty-sweep/lassonet-native-cpu-pilot
-python experiments/summarize_ranking_penalty_sweep.py --runs .tmp/ranking-penalty-sweep --reference .tmp/ranking-seed-sweep --output docs/ranking-dashboard/penalty-sweep
-python experiments/update_ranking_dashboard.py
+python -m studies.feature_ranking.train_ranking_penalty_sweep --penalty 0.025 --seed 1 --output .tmp/ranking-penalty-sweep/0.025-1
+python -m studies.feature_ranking.ranking_penalty_rf_reference --seed 1 --output .tmp/ranking-penalty-sweep/rf-1
+python -m studies.feature_ranking.ranking_lassonet_path --seed 1 --task ring --fold 0 --device cpu --output .tmp/ranking-penalty-sweep/lassonet-native-cpu-pilot
+python -m studies.feature_ranking.summarize_ranking_penalty_sweep --runs .tmp/ranking-penalty-sweep --reference .tmp/ranking-seed-sweep --output docs/ranking-dashboard/penalty-sweep
+python -m studies.feature_ranking.update_ranking_dashboard
 ```

@@ -2,7 +2,7 @@ import unittest
 import torch
 import numpy as np
 
-from src.lassoflexnet import (FlexConfig,LassoFlexNet,PiecewiseLinearEncoding,
+from src.deep_regularization.lassoflexnet import (FlexConfig,LassoFlexNet,PiecewiseLinearEncoding,
                              printed_algorithm2,sequential_prox)
 
 

@@ -9,4 +9,4 @@
 - `checkpoint-verification.json`：12个新模型重载和1440次原生近端认证结果
 - `comparison-provenance.json`：现有两个方法的记录来源及整体文件哈希，明确本轮只新增参照方法
 
-标准库核验：`python experiments/verify_baseline_evidence.py "docs/研究记录 Research Record/20261128-effective-gate-512"`。该证据包不包含模型及完整数据；本地重载命令见比较记录。
+标准库核验：`python -m studies.feature_ranking.verify_baseline_evidence "docs/研究记录 Research Record/20261128-effective-gate-512"`。该证据包不包含模型及完整数据；本地重载命令见比较记录。

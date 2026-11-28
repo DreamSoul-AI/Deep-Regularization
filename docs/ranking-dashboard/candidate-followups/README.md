@@ -61,12 +61,12 @@ Ring 的逐样本幅度较共享续训为 2 胜、3 平、0 负，较原模型�
 以下从仓库根目录运行。`.tmp/candidate-234-ranking/` 存原始日志和检查点。历史缓存与新缓存各自保留。
 
 ```powershell
-python experiments/compare_gate_readout.py --seed-sweep .tmp/ranking-seed-sweep --penalty-sweep .tmp/ranking-penalty-sweep --output .tmp/candidate-234-ranking/gate-readout
-python experiments/ranking_candidate_gates.py --case-dir .tmp/all-baselines-512-20261128/cases --task ring --mode per_sample --warm-start-legacy --local-deletion --output .tmp/candidate-234-ranking/warm-start/per_sample/512
-python experiments/prepare_gate_replication_cases.py --penalty-sweep .tmp/ranking-penalty-sweep --output .tmp/candidate-234-ranking/replication-cases
-python experiments/ranking_candidate_lassonet.py --case-dir .tmp/all-baselines-512-20261128/cases --task xor --mode pqi --anchor-multiplier 0.75 --output .tmp/candidate-234-ranking/anchor-0.75/pqi/512
-python experiments/verify_candidate_followups.py --runs .tmp/candidate-234-ranking --cases-128 .tmp/ranking-taylor-fisher/reproduction-128-v2 --cases-512 .tmp/all-baselines-512-20261128/cases --penalty-sweep .tmp/ranking-penalty-sweep --output docs/ranking-dashboard/candidate-followups
-python experiments/update_ranking_dashboard.py
+python -m studies.feature_ranking.compare_gate_readout --seed-sweep .tmp/ranking-seed-sweep --penalty-sweep .tmp/ranking-penalty-sweep --output .tmp/candidate-234-ranking/gate-readout
+python -m studies.feature_ranking.ranking_candidate_gates --case-dir .tmp/all-baselines-512-20261128/cases --task ring --mode per_sample --warm-start-legacy --local-deletion --output .tmp/candidate-234-ranking/warm-start/per_sample/512
+python -m studies.feature_ranking.prepare_gate_replication_cases --penalty-sweep .tmp/ranking-penalty-sweep --output .tmp/candidate-234-ranking/replication-cases
+python -m studies.feature_ranking.ranking_candidate_lassonet --case-dir .tmp/all-baselines-512-20261128/cases --task xor --mode pqi --anchor-multiplier 0.75 --output .tmp/candidate-234-ranking/anchor-0.75/pqi/512
+python -m studies.feature_ranking.verify_candidate_followups --runs .tmp/candidate-234-ranking --cases-128 .tmp/ranking-taylor-fisher/reproduction-128-v2 --cases-512 .tmp/all-baselines-512-20261128/cases --penalty-sweep .tmp/ranking-penalty-sweep --output docs/ranking-dashboard/candidate-followups
+python -m studies.feature_ranking.update_ranking_dashboard
 ```
 
 全量复跑时，原始种子 0 的 gate 输出目录依次使用 `<mode>/<维数>` 和 `warm-start/<mode>/<维数>`，在两任务都运行所有 6 折。新增种子按 `replication/<数据种子>/<mode>` 输出，输入用 `replication-cases/<数据种子>`。L1 倍率 1 的初测写到 `l1/<维数>`，其他强度写到 `anchor-<倍率>/<mode>/<维数>`。其余单折探测的倍率可从 [汇总数据](summary.json) 的 `anchor_scout` 表读取，较低档和最强两档只跑第 0 折。旧试验按对应的配置与源码哈希核对，不把不同设置续写进同一检查点目录。

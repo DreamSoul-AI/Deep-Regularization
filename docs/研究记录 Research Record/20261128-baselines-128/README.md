@@ -16,17 +16,17 @@
 不依赖 PyTorch、NumPy 或 GPU 的指标校验：
 
 ```powershell
-python experiments/verify_baseline_evidence.py "docs/研究记录 Research Record/20261128-baselines-128"
+python -m studies.feature_ranking.verify_baseline_evidence "docs/研究记录 Research Record/20261128-baselines-128"
 ```
 
 它核验 score→指标→汇总的一致性，不证明每个训练实现正确。Checkpoint、完整训练日志、失败的早期数值门限检查和中断试跑留在本地 `.tmp/all-baselines-20261128/`；数据与原方案 checkpoint 位于 `.tmp/ranking-taylor-fisher/reproduction-128-v2/`，没有把大文件上传仓库。
 
-完整运行需先按 [固定来源准备脚本](../../../experiments/prepare_baseline_sources.py) 建立独立来源目录，并按 [依赖清单](../../../experiments/requirements-baselines.txt) 准备环境。CAE 使用另一个安装 concrete-autoencoder 与 tf-keras 的解释器。
+完整运行需先按 [固定来源准备脚本](../../../studies/feature_ranking/prepare_baseline_sources.py) 建立独立来源目录，并按 [依赖清单](../../../studies/feature_ranking/requirements-baselines.txt) 准备环境。CAE 使用另一个安装 concrete-autoencoder 与 tf-keras 的解释器。
 
 ```powershell
-python experiments/prepare_baseline_sources.py --output .tmp/baseline-sources
-python experiments/run_baselines.py --assets .tmp/baseline-sources --cases .tmp/ranking-taylor-fisher/reproduction-128-v2 --output .tmp/baseline-repeat --cae-python .tmp/cae-env/Scripts/python.exe --device cuda
-python experiments/summarize_baselines.py --results .tmp/baseline-repeat --cases .tmp/ranking-taylor-fisher/reproduction-128-v2 --ours .tmp/ranking-taylor-fisher/reproduction-128-v2/results.jsonl --output .tmp/baseline-repeat-summary
+python -m studies.feature_ranking.prepare_baseline_sources --output .tmp/baseline-sources
+python -m studies.feature_ranking.run_baselines --assets .tmp/baseline-sources --cases .tmp/ranking-taylor-fisher/reproduction-128-v2 --output .tmp/baseline-repeat --cae-python .tmp/cae-env/Scripts/python.exe --device cuda
+python -m studies.feature_ranking.summarize_baselines --results .tmp/baseline-repeat --cases .tmp/ranking-taylor-fisher/reproduction-128-v2 --ours .tmp/ranking-taylor-fisher/reproduction-128-v2/results.jsonl --output .tmp/baseline-repeat-summary
 ```
 
 来源准备目标须为空目录。运行入口默认CPU，只有明确指定 `--device cuda` 时才让 LassoNet/Attention Maps 使用GPU；不自动安装系统工具。保留没有取得源码或依赖不满足的状态，因此完整队列遇到这些项目会返回非零状态，并不代表成功方法的结果失效。

@@ -6,4 +6,4 @@
 
 `summary.json` 保存16种读出在四个任务上的平均。`verified_results.jsonl` 保存384个配对结果。`manifest.json` 包含运行参数、文件哈希、已有模型身份核验、无软阈值更新核验、统一 gate 读出均值，以及相同八种读出在原列范数方案的24个训练模型上的对照。完整结果入口是 [实验看板](<../../实验看板 Deep Regularization.md>)。
 
-指标核验用 `python experiments/verify_baseline_evidence.py docs/ranking-dashboard/threshold-ablation-512`。复跑入口是 `experiments/ranking_threshold_ablation.py`。训练原件留在原实验的 `.tmp/` 目录。
+指标核验用 `python -m studies.feature_ranking.verify_baseline_evidence docs/ranking-dashboard/threshold-ablation-512`。复跑入口是 `studies/feature_ranking/ranking_threshold_ablation.py`。训练原件留在原实验的 `.tmp/` 目录。

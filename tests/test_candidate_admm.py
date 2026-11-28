@@ -3,9 +3,9 @@ import unittest
 
 import torch
 
-from src.feature_scores import classification_loss
-from src.global_gate_admm import GateADMMConfig, GateADMMModel, fit_gate_admm, global_ratio_step, local_deletion_losses
-from src.hierarchical_admm import HierarchyADMMConfig, fit_hierarchy_admm, hierarchy_violation, project_hierarchy
+from src.deep_regularization.feature_scores import classification_loss
+from src.deep_regularization.global_gate_admm import GateADMMConfig, GateADMMModel, fit_gate_admm, global_ratio_step, local_deletion_losses
+from src.deep_regularization.hierarchical_admm import HierarchyADMMConfig, fit_hierarchy_admm, hierarchy_violation, project_hierarchy
 
 
 class CandidateADMMTests(unittest.TestCase):

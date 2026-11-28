@@ -1,8 +1,8 @@
 import unittest
 import torch
 import numpy as np
-from src.effective_gate import EffectiveGateMLP,load_retained_prox
-from src.feature_scores import gate_score_moments
+from src.deep_regularization.effective_gate import EffectiveGateMLP,load_retained_prox
+from src.deep_regularization.feature_scores import gate_score_moments
 
 
 class EffectiveGateTests(unittest.TestCase):

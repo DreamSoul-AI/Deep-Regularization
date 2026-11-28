@@ -16,9 +16,16 @@
 python docs/research/20260920-xor-ring-thread/verify_bundle.py
 ```
 
-## Repository maintenance
+## 目录与入口
 
-See [repository conventions](REPO.md) and the [engineering document index](docs/README.md) for maintenance.
+| 路径 | 内容 |
+| --- | --- |
+| [`src/deep_regularization/`](src/deep_regularization/) | 模型、训练、正则化和特征评分 |
+| [`studies/feature_ranking/`](studies/feature_ranking/README.md) | 排序实验、baseline、复算和核验命令 |
+| [`tests/`](tests/) | 运行 `python -m unittest discover -s tests` |
+| [`docs/`](docs/README.md) | 实验看板、研究计划和历史证据 |
+
+协作从 [AGENTS.md](AGENTS.md) 进入，项目专用规则和历史路径见 [REPO.md](REPO.md)。
 
 ## Deep Regularization 研究计划
 

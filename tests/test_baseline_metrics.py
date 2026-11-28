@@ -2,8 +2,8 @@ import unittest
 import torch
 import numpy as np
 
-from experiments.baseline_suite import metrics
-from experiments.verify_baseline_evidence import score_metrics
+from studies.feature_ranking.baseline_suite import metrics
+from studies.feature_ranking.verify_baseline_evidence import score_metrics
 
 
 class BaselineMetricTests(unittest.TestCase):

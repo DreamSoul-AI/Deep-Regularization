@@ -123,10 +123,10 @@ E2E-FS 的原50轮 wrapper 预算只有约500次训练更新，低于其 soft-ma
 
 数据文件 SHA-256、来源提交、适配补丁、实际软件版本、逐折分数、原始失败与核验结果随证据包保存。旧的不同数据运行和中断 CPU 试跑单独留档，不进入完整表。
 
-准备环境时先沿用项目现有 PyTorch，再在项目临时目录创建隔离环境。通用增补依赖见 [requirements-baselines.txt](../../experiments/requirements-baselines.txt)，CAE 按该文件说明单建环境。源码准备使用 [prepare_baseline_sources.py](../../experiments/prepare_baseline_sources.py)，目标须为空目录，按固定提交提取/下载并记录 hash。
+准备环境时先沿用项目现有 PyTorch，再在项目临时目录创建隔离环境。通用增补依赖见 [requirements-baselines.txt](../../studies/feature_ranking/requirements-baselines.txt)，CAE 按该文件说明单建环境。源码准备使用 [prepare_baseline_sources.py](../../studies/feature_ranking/prepare_baseline_sources.py)，目标须为空目录，按固定提交提取/下载并记录 hash。
 
-完整队列入口为 [run_baselines.py](../../experiments/run_baselines.py)，逐方法入口为 [baseline_suite.py](../../experiments/baseline_suite.py)、[baseline_supplement.py](../../experiments/baseline_supplement.py)、[baseline_neural.py](../../experiments/baseline_neural.py)、[baseline_localized.py](../../experiments/baseline_localized.py)。支持逐方法、逐折区间恢复；并行 worker 使用各自输出目录，成功记录按 method/task/fold 去重，失败重试保留。
+完整队列入口为 [run_baselines.py](../../studies/feature_ranking/run_baselines.py)，逐方法入口为 [baseline_suite.py](../../studies/feature_ranking/baseline_suite.py)、[baseline_supplement.py](../../studies/feature_ranking/baseline_supplement.py)、[baseline_neural.py](../../studies/feature_ranking/baseline_neural.py)、[baseline_localized.py](../../studies/feature_ranking/baseline_localized.py)。支持逐方法、逐折区间恢复；并行 worker 使用各自输出目录，成功记录按 method/task/fold 去重，失败重试保留。
 
-[summarize_baselines.py](../../experiments/summarize_baselines.py) 从每折128个分数重新计算 Recall@k、AP、AUROC 和 Top-k，拒绝有冲突的成功重试，不把失败算成零分或把未完成任务做成完整 Macro。它还记录常量 score 情况。此次线性代数适配与原有 score/原始训练一致性测试均已通过。
+[summarize_baselines.py](../../studies/feature_ranking/summarize_baselines.py) 从每折128个分数重新计算 Recall@k、AP、AUROC 和 Top-k，拒绝有冲突的成功重试，不把失败算成零分或把未完成任务做成完整 Macro。它还记录常量 score 情况。此次线性代数适配与原有 score/原始训练一致性测试均已通过。
 
 本轮只更新现有实验分支与 PR。下游任务、其他候选和默认算法没有因此获得结论。

@@ -317,6 +317,6 @@ Attention Maps的512维物理batch512曾占用约26GB内存，已保留停止记
 
 所有方法复用相同保存的数据/划分/支持真值。六折训练集重叠且来自一个生成实例，不能冒充多个独立数据生成种子。不同结构与预算是方法间比较，不能作为只换评分的消融。真实相关坐标不参与训练或选正则参数；评价使用真值k，FSNet、CAE和E2E-FS等原生预算选择器也预先给定相同k。128维和512维并非只追加噪声列的嵌套数据，跨维数差异不能全部归因于新增噪声。
 
-[当前分数读出证据](ranking-dashboard/score-readout/README.md)、[512维旧读出与外部baseline](ranking-dashboard/512/summary.json)、[数据身份](ranking-dashboard/512/cases.json)。刷新看板用 `python experiments/update_ranking_dashboard.py`。
+[当前分数读出证据](ranking-dashboard/score-readout/README.md)、[512维旧读出与外部baseline](ranking-dashboard/512/summary.json)、[数据身份](ranking-dashboard/512/cases.json)。刷新看板用 `python -m studies.feature_ranking.update_ranking_dashboard`。
 
 128维原始汇总见 [既有证据](<研究记录 Research Record/20261128-baseline-repairs/128/table.md>)，不与512维成绩合并。方法推导与旧运行细节从 [研究计划](<研究计划 Research Plan Deep Regularization.md>) 查阅。

@@ -13,7 +13,7 @@
 
 平方版直排在六折中三折找回两个、三折找回一个真实特征。乘 A 后六折都找齐两个。此处 A 使用线性与平方两组对应权重共同的列范数。旧板上的 Random Forest 使用原始 512 列，本批为 100.00%。这套有效 Gate 的线性控制沿用了 10 月参照训练，原先的 adaptive thresholding 线是另外一套协议。
 
-Ring 的标签由两列到中心的平方距离是否落在一段区间决定。本次从保存的两列原始数据重算，完整吻合标签。六个训练折分别计算每列与标签的绝对 Pearson 相关，两个真特征用原始项时排在第 315–496 名，平方后每折都排前二。这个诊断与模型排名分开计算。历史 Legacy-poly2 还包含两两交叉项，只用其已有的 128 维结果作历史参照。 [数据生成器](../../../src/feature_selection_data.py#L31) · [历史版本核对](../../research/20260920-xor-ring-thread/MEETING_REPORT.md)
+Ring 的标签由两列到中心的平方距离是否落在一段区间决定。本次从保存的两列原始数据重算，完整吻合标签。六个训练折分别计算每列与标签的绝对 Pearson 相关，两个真特征用原始项时排在第 315–496 名，平方后每折都排前二。这个诊断与模型排名分开计算。历史 Legacy-poly2 还包含两两交叉项，只用其已有的 128 维结果作历史参照。 [数据生成器](../../../src/deep_regularization/feature_selection_data.py#L31) · [历史版本核对](../../research/20260920-xor-ring-thread/MEETING_REPORT.md)
 
 ## LassoNet 配对协议
 
@@ -45,10 +45,10 @@ XOR 另补了六折纯原始输入的对照，使用相同的有效 Gate 训练�
 
 [实验看板](<../../实验看板 Deep Regularization.md>) · [结果汇总](summary.json) · [逐折结果及 LassoNet 路径](verified-folds.jsonl)
 
-统一入口为 `experiments/ranking_polynomial.py`。Ring 参照分别使用 `--method gate` 和 `--method lassonet`、`--basis linear` 和 `--basis square`，逐折设置 `--fold 0` 至 `--fold 5`。补测用 `--method gate`，XOR 的 `--task xor` 覆盖 `linear`、`square`、`cross`，Ring 补 `--task ring --basis cross`。输入来源和输出目录见下方。新跑的分数写入空目录，核验时通过 `--runs` 和 `--gate-extension-runs` 指向对应运行。
+统一入口为 `studies/feature_ranking/ranking_polynomial.py`。Ring 参照分别使用 `--method gate` 和 `--method lassonet`、`--basis linear` 和 `--basis square`，逐折设置 `--fold 0` 至 `--fold 5`。补测用 `--method gate`，XOR 的 `--task xor` 覆盖 `linear`、`square`、`cross`，Ring 补 `--task ring --basis cross`。输入来源和输出目录见下方。新跑的分数写入空目录，核验时通过 `--runs` 和 `--gate-extension-runs` 指向对应运行。
 
 ```powershell
-python experiments/ranking_polynomial.py --cases .tmp/all-baselines-512-20261128/cases --square-gate .tmp/effective-gate-512-20261128/run --task xor --method gate --basis cross --fold 0 --output .tmp/polynomial-gate-replay
-python experiments/verify_ring_polynomial.py --cases .tmp/all-baselines-512-20261128/cases --square-gate .tmp/effective-gate-512-20261128/run --runs .tmp/ring-polynomial-512 --gate-extension-runs .tmp/polynomial-gate-replay --output docs/ranking-dashboard/ring-polynomial-512
-python experiments/update_ranking_dashboard.py
+python -m studies.feature_ranking.ranking_polynomial --cases .tmp/all-baselines-512-20261128/cases --square-gate .tmp/effective-gate-512-20261128/run --task xor --method gate --basis cross --fold 0 --output .tmp/polynomial-gate-replay
+python -m studies.feature_ranking.verify_ring_polynomial --cases .tmp/all-baselines-512-20261128/cases --square-gate .tmp/effective-gate-512-20261128/run --runs .tmp/ring-polynomial-512 --gate-extension-runs .tmp/polynomial-gate-replay --output docs/ranking-dashboard/ring-polynomial-512
+python -m studies.feature_ranking.update_ranking_dashboard
 ```

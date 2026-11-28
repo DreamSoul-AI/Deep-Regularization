@@ -13,6 +13,20 @@ Research evidence and reproducibility notes. Consult the retained research index
 - [项目首页](README.md) 维护用途、安装和使用方式。
 
 - [研发文档导航](docs/README.md) 定位现行设计、计划与历史记录。
+- [特征排序实验入口](studies/feature_ranking/README.md) 维护运行命令、依赖和结果核验入口。
+
+## 目录与路径约定
+
+目录职责参照 [RPipe 的仓库布局](https://github.com/DreamSoul-AI/RPipe/tree/cb9620099465df7df63fdc51e68e5d54463c0161)，共用协作规则沿当前 Workspace 研发模板采用记录维护。
+
+- `src/deep_regularization/` 放本项目复用的模型、训练、正则化和特征评分代码。
+- `studies/feature_ranking/` 放特征排序的运行、baseline、复算和核验脚本。命令在仓库根目录用 `python -m studies.feature_ranking.<模块名>` 执行。
+- `tests/` 放验证现行代码的测试。从仓库根目录运行 `python -m unittest discover -s tests`。
+- `docs/` 放看板、研究文档和带版本的证据。历史运行引用自身记录的提交和路径。一次性结果、新运行日志和检查点仍按各实验指定位置保存，仓内临时产物放 `.tmp/任务名/`。
+
+迁移前的入口及 `src/` 下原始文件可从 [提交 `fbf90bb`](https://github.com/DreamSoul-AI/Deep-Regularization/tree/fbf90bb478f0ffeb389c67ca0627c276815891b8) 查阅。旧运行目录保留原源码哈希，新布局下的训练复跑使用新的输出目录。
+
+早期代码和原始运行输出从 `ADMM-SGD/`、`deprecated/` 和 `output/` 追溯。
 
 
 
@@ -64,7 +78,7 @@ The original research workspace keeps retained research under `research/legacy-m
 
 ## 候选一代码与排名初测，2026年11月27日
 
-本次用户明确授权建立独立分支、修复代码并测试候选一，只做 feature ranking。新增[运行入口](experiments/ranking_taylor_fisher.py)及[实现与结果记录](<docs/研究记录 Research Record/2026年11月27日 候选一 Ranking 初测.md>)。已完成128维 XOR/Ring 的配对初测；这项授权不扩展为候选二至四、下游重训、完整参数搜索或默认版本提升，原历史证据不改写。
+本次用户明确授权建立独立分支、修复代码并测试候选一，只做 feature ranking。新增[运行入口](studies/feature_ranking/ranking_taylor_fisher.py)及[实现与结果记录](<docs/研究记录 Research Record/2026年11月27日 候选一 Ranking 初测.md>)。已完成128维 XOR/Ring 的配对初测；这项授权不扩展为候选二至四、下游重训、完整参数搜索或默认版本提升，原历史证据不改写。
 
 ## 原方案复现与候选一排名对照，2026年11月28日
 
@@ -84,7 +98,7 @@ The original research workspace keeps retained research under `research/legacy-m
 
 ## 当前统一看板与512维全量授权，2026年11月28日
 
-用户要求512维四任务跑齐全部已接入 baseline、核对原仓库commit，并采用一个持续更新的当前看板。[实验看板](<docs/实验看板 Deep Regularization.md>)为唯一当前汇总入口，日期记录保留追溯。范围为四任务×六折，既有方法和参数不改，新增原公开包装器的512维ρ200默认参照；旧ρ50行明确标作固定128配方扩维。所有完整/缺折/失败按实际证据显示，不以部分任务均值冒充四任务Macro，不扩展到下游、自动调参或其他候选。刷新入口为 `experiments/update_ranking_dashboard.py`。
+用户要求512维四任务跑齐全部已接入 baseline、核对原仓库commit，并采用一个持续更新的当前看板。[实验看板](<docs/实验看板 Deep Regularization.md>)为唯一当前汇总入口，日期记录保留追溯。范围为四任务×六折，既有方法和参数不改，新增原公开包装器的512维ρ200默认参照；旧ρ50行明确标作固定128配方扩维。所有完整/缺折/失败按实际证据显示，不以部分任务均值冒充四任务Macro，不扩展到下游、自动调参或其他候选。刷新入口为 `studies/feature_ranking/update_ranking_dashboard.py`。
 
 用户随后要求保留原方案并运行 gate 阈值对照。沿用512维四任务六折和ρ50配方，先跑统一阈值，再比较 A × gate 与一阶、纯二阶、一阶加二阶各自乘 A 的结果。所有方法统一按最终 |s| 排名。原列范数、一阶和一阶加二阶复用同配方已核验分数。公式与结果写入现有看板，逐折数据见 [score 对照汇总](docs/ranking-dashboard/score-ablation-512/summary.json)。
 

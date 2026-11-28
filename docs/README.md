@@ -8,6 +8,7 @@ Research evidence and reproducibility notes. Consult the retained research index
 | --- | --- |
 | 项目说明与使用 | [README.md](../README.md) |
 | 仓库专用工作约定 | [REPO.md](../REPO.md) |
+| 特征排序命令 | [特征排序实验入口](../studies/feature_ranking/README.md) |
 | 调研与证据 | [调研与证据](<调研 Search/README.md>) |
 | 开发与验证 | [开发与验证](<开发 Development/README.md>) |
 

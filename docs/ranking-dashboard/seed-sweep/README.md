@@ -8,4 +8,4 @@
 
 [汇总结果](summary.json) 保存逐维数、逐种子、逐任务恢复率和配对差值。[逐折结果](verified_folds.jsonl) 保存每折真实支持、模型与数据哈希、每种评分的正分 Top-k、恢复率和 AP。汇总前重载各模型，核验训练配方、数据、训练折标准化和四种读出。checkpoint 在本机 `.tmp/ranking-seed-sweep/`。
 
-训练入口为 `python experiments/ranking_seed_sweep.py --dimension 512 --seed 1 --output .tmp/ranking-seed-sweep/512-1`。各维数及种子完成后运行 `python experiments/summarize_ranking_seed_sweep.py --runs .tmp/ranking-seed-sweep --output docs/ranking-dashboard/seed-sweep`，再刷新现有看板。
+训练入口为 `python -m studies.feature_ranking.ranking_seed_sweep --dimension 512 --seed 1 --output .tmp/ranking-seed-sweep/512-1`。各维数及种子完成后运行 `python -m studies.feature_ranking.summarize_ranking_seed_sweep --runs .tmp/ranking-seed-sweep --output docs/ranking-dashboard/seed-sweep`，再刷新现有看板。
