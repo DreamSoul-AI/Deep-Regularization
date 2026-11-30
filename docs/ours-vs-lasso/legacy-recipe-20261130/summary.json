@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "completed_fits": 12,
+  "reused_fits": 12,
+  "seconds": 223.62744529999327,
+  "completed_at": "2026-11-30T03:43:28.385642+00:00",
+  "mean_recall": {
+    "admm240": 0.25,
+    "warm120_admm120": 0.16666666666666666
+  },
+  "epoch120_recall": {
+    "admm240": 0.08333333333333333,
+    "warm120_admm120": 0.0
+  },
+  "control_mean_recall": {
+    "admm240": 0.0,
+    "warm120_admm120": 0.0
+  }
+}

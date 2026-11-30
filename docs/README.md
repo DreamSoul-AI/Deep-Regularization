@@ -15,6 +15,8 @@ Research evidence and reproducibility notes. Consult the retained research index
 
 ## Ours vs Lasso 探索
 
+[2026年11月30日：有效gate恢复旧版Mish、dropout和weight decay](<研究记录 Research Record/2026年11月30日 XOR512旧版训练设置对照.md>)已完成12次新拟合，复用上一轮12份对照。全程ADMM的六折恢复率从0%升至25%，预热后ADMM从0%升至16.67%；有局部改善，但多数折仍为0%，尚未做单因素归因或独立数据确认。
+
 [2026年11月30日：XOR512 warm-up对照](<研究记录 Research Record/2026年11月30日 XOR512 Warm-up对照.md>)已完成12次拟合；纯BCE预热后ADMM与等总预算的全程ADMM，六折恢复率均0%。仅比较本机恢复数据上的新两臂，历史数据字节身份未建立。
 
 [独立研究目录](ours-vs-lasso/README.md)收录一帆侧的既有探索、候选4更新稳定性工作和本地 LassoFlexNet 复用入口。它与上述四任务六折结果的口径不同，不合成同一张胜负表。

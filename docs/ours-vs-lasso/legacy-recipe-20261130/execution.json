@@ -1,0 +1,26 @@
+{
+  "run_id": "xor-legacy-recipe-20261130-v1",
+  "pid": 52080,
+  "base_commit": "dc9240bdad607c802d3310bdc0f55f31497d9f45",
+  "started_at": "2026-11-30T03:39:45.570261+00:00",
+  "completed_at": "2026-11-30T03:43:28.385642+00:00",
+  "run_exit_code": 0,
+  "verification_exit_code": 0,
+  "seconds": 223.62744529999327,
+  "new_fits": 12,
+  "reused_fits": 12,
+  "available_ram_gib_before": 40.55,
+  "available_ram_gib_during": 40.63,
+  "commands": [
+    "python -B -m experiments.ours_vs_lasso.effective_gate_legacy_recipe --control .tmp/xor-warmup-20261130-v1 --output .tmp/xor-legacy-recipe-20261130-v1",
+    "python -B -m experiments.ours_vs_lasso.verify_effective_legacy_recipe .tmp/xor-legacy-recipe-20261130-v1 --control .tmp/xor-warmup-20261130-v1 --output .tmp/xor-legacy-recipe-20261130-v1/verification.json"
+  ],
+  "local_artifacts": ".tmp/xor-legacy-recipe-20261130-v1",
+  "local_logs": ".tmp/xor-legacy-recipe-20261130-preflight",
+  "log_sha256": {
+    "tests.log": "dbd0ef59f6e3e58723bf1b0a2526c3b17fd5efa39403950687908f62f1b5a1c6",
+    "run.log": "2f876fce011d9e85da62bc854df132039a274cfbf372bb448dc08e74469d810b",
+    "verification.log": "07d8f491f06db70eb74e4561a3faab3d06626e4103374109399a6659d8949462"
+  },
+  "scope": "No model inference, downstream refit, retries, extra seeds or baseline retraining."
+}

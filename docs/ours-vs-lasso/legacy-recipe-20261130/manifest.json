@@ -1,0 +1,139 @@
+{
+  "scope": "XOR512 paired legacy recipe bundle: 12 new fits, 12 saved controls; ranking only",
+  "run_id": "xor-legacy-recipe-20261130-v1",
+  "pid": 52080,
+  "started_at": "2026-11-30T03:39:45.570261+00:00",
+  "config": {
+    "epochs": 240,
+    "batch_size": 64,
+    "hidden_size": 32,
+    "penalty": 0.003172,
+    "rho": 0.18857,
+    "learning_rate": 0.002084
+  },
+  "recipe": {
+    "activation": "mish",
+    "feature_dropout": 0.6,
+    "dropout": 0.04308691548552568,
+    "weight_decay": 0.001,
+    "dropout_seed": 1000003
+  },
+  "arms": {
+    "admm240": 0,
+    "warm120_admm120": 120
+  },
+  "seed": 0,
+  "threads": 1,
+  "device": "cpu",
+  "python": "3.10.7",
+  "torch": "2.5.1+cu121",
+  "numpy": "2.2.6",
+  "cases": [
+    {
+      "fold": 0,
+      "sha256": "2f8d6213ac1474973e548268414273fd3c416f1cc31bddb393e8402eb65d4688",
+      "arrays_sha256": "fe4e2db5b13fe6379cfd0703763de1ec691e481edee29545e4b04c6dc7ddc7ee",
+      "historical_sha256": "60018dc68a833d30b47f51e9aef7dc941581f1ff577d5463708d29e145c2d4fb",
+      "historical_bytes_equal": false,
+      "support": [
+        143,
+        195
+      ],
+      "train_rows": 833
+    },
+    {
+      "fold": 1,
+      "sha256": "d9c220e24752f6fa93829b8de48538c23600fb1f43ed10d10b77f7c9871c2fbb",
+      "arrays_sha256": "3ddcc2dcd2af70b2fe2a486ce376585c14cf75a3037a6f79180b2067d71f971b",
+      "historical_sha256": "a2aa81854431d6f04ed1aa80d6afd270fcb67e49ec3c5c0e4c7c1843f47b385e",
+      "historical_bytes_equal": false,
+      "support": [
+        209,
+        245
+      ],
+      "train_rows": 833
+    },
+    {
+      "fold": 2,
+      "sha256": "445ebeae945c34bdd80f3cf54a902058ea93f3fe000cf82f889eef7400e193e4",
+      "arrays_sha256": "27b394370790b59cb108657b08d58ee0e91a85aa8149e4d6afca4091c1ab25d2",
+      "historical_sha256": "2e572312d8e65db0e5577420aa37b64237a1c4c1e62bb00eaac4176f99158e1c",
+      "historical_bytes_equal": false,
+      "support": [
+        110,
+        399
+      ],
+      "train_rows": 833
+    },
+    {
+      "fold": 3,
+      "sha256": "4b483b99583b8e99e30c68576befa58cc7e6afb39700537c7f4547ca8b0890da",
+      "arrays_sha256": "4bd00b05ce285621629768d36633d1b47bc5cf3081c0e483089f1bded8e13a81",
+      "historical_sha256": "c954e0b09654b0e5e0376c2221bde858a1166db580307fd657f4d34fca3461c4",
+      "historical_bytes_equal": false,
+      "support": [
+        305,
+        356
+      ],
+      "train_rows": 833
+    },
+    {
+      "fold": 4,
+      "sha256": "4d98e138eca10e25d906b13ef9510012da9eb8050962720572c48d1f679edb28",
+      "arrays_sha256": "96b969768055afd075e4f12504d19acebe4602f338d5260b0d51c504c8b648be",
+      "historical_sha256": "a5479c1e0bac6b5d49c8557532cceeb1d9f4fcfe949e59c10d3b448db8d29144",
+      "historical_bytes_equal": false,
+      "support": [
+        96,
+        436
+      ],
+      "train_rows": 834
+    },
+    {
+      "fold": 5,
+      "sha256": "39a901a9a1048915ee93f21537b2d7a82dcf68d007c20b11a6e28bb17efb4ae3",
+      "arrays_sha256": "400a44004258c28f499e65c8c71e2a981a1f2ca61d290a31b5aa779a8aef27fa",
+      "historical_sha256": "1c1b387b74caa6ff851c1fd99174cb04afb861246b3902bdc4cacc9228454659",
+      "historical_bytes_equal": false,
+      "support": [
+        20,
+        183
+      ],
+      "train_rows": 834
+    }
+  ],
+  "historical_pairing": "Not established: regenerated archive hashes differ; original archives unavailable. Compare only the two new arms.",
+  "pairing": "Exact same input bytes, initial trainable tensors, environment and minibatch RNG as previous warm-up controls.",
+  "sources": {
+    "src/effective_gate.py": "7220beee8ddfa55c0488beb3a1ae925a24d99463db433cb44812d56e2fd91486",
+    "src/feature_selection_data.py": "e676fa774f4b7194ae599e0508b2d2feb553ef4c76de9ea64fd9865388cdfb24",
+    "experiments/ours_vs_lasso/effective_gate_warmup.py": "9ef5b8c311ba3108d81ec1897c264f7a2374fe5a2a344237b52c5752abbdad3b",
+    "docs/research/20260920-xor-ring-thread/sources/2f836a8e083b6831da0a.py": "2f836a8e083b6831da0a8db7a80681e2e2f7c0b1f19d0d3f08569a1503bf428b",
+    "docs/research/20260920-xor-ring-thread/sources/6ed77fc604592abeabf3.py": "6ed77fc604592abeabf3ab3087ff937a04911c8f87a023279bd63c1c3615b0a6",
+    "src/feature_selection.py": "13b674b50ce380c6a75ba0e1fa546dad13830bacdf1241102de7839fc317d1fa",
+    "experiments/ours_vs_lasso/effective_gate_legacy_recipe.py": "cfa3849c489987ea5c5a799d3c2aff463bb217f65a0fae6e0082a2d8727aa9cc",
+    "experiments/ours_vs_lasso/verify_effective_warmup.py": "a9c714c4cf4bd4b5e6330cf14755defddbb8cbc562ebd0f7723022eb278a967b",
+    "experiments/ours_vs_lasso/verify_effective_legacy_recipe.py": "72a8ff0e4ef1d0f663023ab8a485c4aa91a89e566710a6c70f1e83a5677143d7",
+    "tests/ours_vs_lasso/test_effective_legacy_recipe.py": "dd451bbbcfc54b06959a1095be054fad410bbf30c439cc3dae3250be03952032",
+    "docs/ours-vs-lasso/legacy-recipe-20261130/PROTOCOL.md": "dc471cb0f0feff4b473205abf9d1810a9ab153a21cc905869f0e48c0396ee31d"
+  },
+  "controls": {
+    "run_id": "xor-warmup-20261130-v1",
+    "manifest_sha256": "68c9a2aaa8b06fea3bc3a82ab4808902ef94a5f20ce4ab1c399181aad3191fb4",
+    "results_sha256": "7ddeec0b117a68af9501e98b6aab15f00e7afe18f02f84f8806e08ad270c5080",
+    "checkpoints": {
+      "xor-fold0-admm240.pt": "8920fd64bf6773a052201b8d7360d1388f9e03d96e4fed351c04312ace04e3e1",
+      "xor-fold0-warm120_admm120.pt": "50168c83d5e230ac46fafe6adc94220a6b87a27561b1a3e247d27b62e6c1de69",
+      "xor-fold1-admm240.pt": "9f33ab471dae3614c49bb05f129af9c1a1a30959670357b0d94795c17aa1d674",
+      "xor-fold1-warm120_admm120.pt": "c4cde9e972c2ea1016b3f9380f76e67372b8315bc556a7f3b1ad3a8a967a054c",
+      "xor-fold2-admm240.pt": "2c0e027aedfd601906d6a34f47e034e9ddd53d29796faa22f3ef15fcdc9209b8",
+      "xor-fold2-warm120_admm120.pt": "82fca8fdd1175bc00e0e101087cbd8d98e9ea98a5f3929c956f87fd25f4d4e4f",
+      "xor-fold3-admm240.pt": "06da0d1d08e5dce67917b4fb9e95eab8a3da27248e8ceb105242fc8643f34a4e",
+      "xor-fold3-warm120_admm120.pt": "af29f5fc840aece064faebcdf369a9b463f0b1deb1ea014a6cfa95a726630602",
+      "xor-fold4-admm240.pt": "7d5a0c2243cca928ef77e9e014e562d50c7c33c79c39dc33497975f78ba7ee56",
+      "xor-fold4-warm120_admm120.pt": "4bb40daa54799c25816d9de0b74ce58bb6c3d6934a0e3386bed29023c79fbfc9",
+      "xor-fold5-admm240.pt": "df973517999f8a740c6cd6d858824194f32d3f205e75f91b2838ff6930c4f6f7",
+      "xor-fold5-warm120_admm120.pt": "16ba626d754682fa72db83125e71c9d852cdbe35e7c2add3fa9992b8b7bb9b2f"
+    }
+  }
+}

@@ -116,3 +116,9 @@ The original research workspace keeps retained research under `research/legacy-m
 用户在XOR只读审计后要求尝试warm-up。新增范围为[六折XOR512的配对对照](docs/ours-vs-lasso/warmup-20261130/PROTOCOL.md)：120轮仅BCE再120轮ADMM，与全程240轮ADMM比较，固定其他设置；记录环境差异，不重复团队已有baseline。此授权覆盖所需实现、针对性测试、12次拟合、核验和同步，不扩展到其他任务、参数扫描或PQI。
 
 该对照已完成并核验，两组六折最终恢复率均0%。恢复数据与历史NPZ哈希不一致，训练前已明确限定为本轮两臂配对，不声称历史数据精确相同；协议保留预检失败和修订。本轮关闭，未提升默认模型或追加实验。
+
+## 有效 gate 恢复旧版训练设置授权，2026年11月30日
+
+用户随后要求恢复旧版 Mish、dropout 和 weight decay，保留有效 gate，检验 XOR 排名。[本轮协议](docs/ours-vs-lasso/legacy-recipe-20261130/PROTOCOL.md)限定为两种既有日程各六折、共十二次新拟合；直接复用上一轮十二份已核验对照及相同输入。其余模型、有效坐标、canonical ADMM、参数和总训练量固定。仅判断整组设置的作用，不扩展为单因素扫描、其他数据种子、下游或默认提升。
+
+本轮已完成并核验：[全程ADMM为25%、预热后ADMM为16.67%](<docs/研究记录 Research Record/2026年11月30日 XOR512旧版训练设置对照.md>)，相同输入的原保存对照均0%。分别两折、一折命中，多数折仍失败；只建立整组设置在当前数据上的局部收益，未证明单因素因果或跨数据稳定性。本轮关闭。
