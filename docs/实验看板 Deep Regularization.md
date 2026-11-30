@@ -1,5 +1,7 @@
 # Deep Regularization 实验看板
 
+[512 维 XOR 首裁时机对照](ours-vs-lasso/current-dropout/xor-budget-first36/README.md)报告第 24 与第 36 轮首裁的逐折真列退出、Recall@2 及翻转预测。
+
 [512 维 XOR 逐步收紧输入预算](ours-vs-lasso/current-dropout/xor-budget/README.md)列出了两列真特征在六折中的退出轮次及翻转后的预测变化。
 
 [纯 XOR 的排名与预测诊断](ours-vs-lasso/current-dropout/xor-diagnosis.md)比较了固定模型翻转真列、替换噪声及仅用真列训练的结果。
