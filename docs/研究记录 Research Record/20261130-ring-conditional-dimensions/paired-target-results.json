@@ -1,0 +1,41 @@
+{
+  "data_seed": 3,
+  "fold": 0,
+  "steps": 9000,
+  "fit_rows": 705,
+  "test_rows": 167,
+  "device": "NVIDIA GeForce RTX 5090 D v2",
+  "torch": "2.11.0+cu130",
+  "dimensions_requested": [
+    128
+  ],
+  "admm": false,
+  "train_gate": false,
+  "target": "paired",
+  "velocity_loss": "mean squared over all output columns",
+  "source_columns": "Nested original columns beginning with the two benchmark truth columns",
+  "noise_per_label": 4096,
+  "ode_midpoint_steps": 256,
+  "results": [
+    {
+      "x_dimension": 128,
+      "labels": [
+        {
+          "radial_class_agreement": 0.628662109375,
+          "in_support": 0.322509765625,
+          "outside_square": 0.30615234375,
+          "sliced_wasserstein": 0.12200364578549153,
+          "radial_wasserstein": 0.19423326970685253
+        },
+        {
+          "radial_class_agreement": 0.36669921875,
+          "in_support": 0.36669921875,
+          "outside_square": 0.303955078125,
+          "sliced_wasserstein": 0.15103980412278706,
+          "radial_wasserstein": 0.29063550516380354
+        }
+      ],
+      "both_correct_same_noise": 0.046630859375
+    }
+  ]
+}
