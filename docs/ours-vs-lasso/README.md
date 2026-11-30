@@ -16,6 +16,8 @@
 
 ## 当前工作
 
+[512 维 XOR 每轮有效 gate 硬阈值与软阈值](current-dropout/xor-epoch-threshold/README.md)使用同一 ε 对照两种永久锁零规则，提供逐折逐轮列数、真列退出及最终翻转预测。
+
 [512 维 XOR 首裁推迟到第 36 轮](current-dropout/xor-budget-first36/README.md)复用第 24 轮六折对照。原先失败的四折仍在首裁各退出一列真特征，最终找全两列由两折减为一折。
 
 [512 维 XOR 输入 gate 预算对照](current-dropout/xor-budget/README.md)复用了全输入六折。最终 Recall@2 从 25.00% 升至 33.33%，首轮减半时四折各退出一列真特征。

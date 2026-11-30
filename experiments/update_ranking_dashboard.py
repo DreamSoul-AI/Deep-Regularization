@@ -123,6 +123,7 @@ def main():
     head=['# Deep Regularization 实验看板','',f'以下既有基线主表更新时间：{now}（北京时间）。这是当前唯一汇总入口；旧日期记录只作方法与证据追溯。','',
       f'512维全量任务：**{complete}/{len(planned)}条方法线完成**，已核验{len(records)}/{len(planned)*24}个逐折结果。范围为 XOR、Ring、Ring+XOR、Ring+XOR+Sum，各1000样本、普通六折，只做ranking，不调参或下游重训。全量指本轮声明的方法清单，不扩到原CLI的attr-t、10模型bootstrap attr-b、普通NN预测或DAG2000维。','',
       '128维也已完成36条方法线、864个逐折结果。下方并列保留两张完整表；方法名只写名称，实现和参数差异统一放在表后。有效 gate 重建参照尚未跑128维，不用旧报告数字填入本轮表。','',
+      '[512 维 XOR 每轮硬、软阈值对照](ours-vs-lasso/current-dropout/xor-epoch-threshold/README.md)列出有效 gate 永久锁零后剩余的特征数、真列退出轮次与翻转表现。','',
       '[512 维 XOR 首裁时机对照](ours-vs-lasso/current-dropout/xor-budget-first36/README.md)报告第 24 与第 36 轮首裁的逐折真列退出、Recall@2 及翻转预测。','',
       '[512 维 XOR 逐步收紧输入预算](ours-vs-lasso/current-dropout/xor-budget/README.md)列出了两列真特征在六折中的退出轮次及翻转后的预测变化。','',
       '[纯 XOR 的排名与预测诊断](ours-vs-lasso/current-dropout/xor-diagnosis.md)比较了固定模型翻转真列、替换噪声及仅用真列训练的结果。','',
