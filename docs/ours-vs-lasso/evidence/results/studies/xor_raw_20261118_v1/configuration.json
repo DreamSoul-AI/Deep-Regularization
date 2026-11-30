@@ -1,0 +1,128 @@
+{
+  "source_sha256": "a87b8cd8ccfeb1836050ab13736899981e0b6a3c9f99ab409cf68bd1da2ca3f7",
+  "configuration": {
+    "study_id": "xor_raw_20261118_v1",
+    "jobs": [
+      {
+        "job_id": "xor512_i1_raw",
+        "arm": "raw",
+        "instance": 1,
+        "method": "current",
+        "seed": 2166120900,
+        "sampler_seed": 2666120900,
+        "input": "xor512_i1.npz",
+        "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+        "p": 512,
+        "k": 2,
+        "n_train": 720,
+        "epochs": 2400,
+        "batch_size": 72,
+        "updates": 24000,
+        "hidden_dims": [
+          32,
+          32
+        ],
+        "scaling": "affine",
+        "device": "cuda:0",
+        "study_id": "xor_raw_20261118_v1",
+        "protocol_ref": "docs/plans/PLAN_20261118_XOR_RAW_V1.md",
+        "C": 0.01,
+        "rho": 1.0,
+        "lr": 0.001,
+        "input_mode": "raw",
+        "parent_job_id": "xor512_i1_current_affine"
+      },
+      {
+        "job_id": "xor512_i2_raw",
+        "arm": "raw",
+        "instance": 2,
+        "method": "current",
+        "seed": 2166130900,
+        "sampler_seed": 2666130900,
+        "input": "xor512_i2.npz",
+        "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+        "p": 512,
+        "k": 2,
+        "n_train": 720,
+        "epochs": 2400,
+        "batch_size": 72,
+        "updates": 24000,
+        "hidden_dims": [
+          32,
+          32
+        ],
+        "scaling": "affine",
+        "device": "cuda:0",
+        "study_id": "xor_raw_20261118_v1",
+        "protocol_ref": "docs/plans/PLAN_20261118_XOR_RAW_V1.md",
+        "C": 0.01,
+        "rho": 1.0,
+        "lr": 0.001,
+        "input_mode": "raw",
+        "parent_job_id": "xor512_i2_current_affine"
+      }
+    ],
+    "reused": [
+      {
+        "job_id": "xor512_i1_current_affine",
+        "arm": "current_affine",
+        "instance": 1,
+        "method": "current",
+        "seed": 2166120900,
+        "sampler_seed": 2666120900,
+        "input": "xor512_i1.npz",
+        "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+        "p": 512,
+        "k": 2,
+        "n_train": 720,
+        "epochs": 2400,
+        "batch_size": 72,
+        "updates": 24000,
+        "hidden_dims": [
+          32,
+          32
+        ],
+        "scaling": "affine",
+        "device": "cuda:0",
+        "study_id": "xor_components_20261109_v1",
+        "protocol_ref": "docs/plans/PLAN_20261109_XOR_COMPONENTS_V1.md",
+        "C": 0.01,
+        "rho": 1.0,
+        "lr": 0.001
+      },
+      {
+        "job_id": "xor512_i2_current_affine",
+        "arm": "current_affine",
+        "instance": 2,
+        "method": "current",
+        "seed": 2166130900,
+        "sampler_seed": 2666130900,
+        "input": "xor512_i2.npz",
+        "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+        "p": 512,
+        "k": 2,
+        "n_train": 720,
+        "epochs": 2400,
+        "batch_size": 72,
+        "updates": 24000,
+        "hidden_dims": [
+          32,
+          32
+        ],
+        "scaling": "affine",
+        "device": "cuda:0",
+        "study_id": "xor_components_20261109_v1",
+        "protocol_ref": "docs/plans/PLAN_20261109_XOR_COMPONENTS_V1.md",
+        "C": 0.01,
+        "rho": 1.0,
+        "lr": 0.001
+      }
+    ],
+    "execution_target": "local",
+    "budget_seconds": 7200,
+    "training_deadline_seconds": 6900,
+    "report_every": 100,
+    "total_evaluations": 4,
+    "reused_evaluations": 2
+  }
+}

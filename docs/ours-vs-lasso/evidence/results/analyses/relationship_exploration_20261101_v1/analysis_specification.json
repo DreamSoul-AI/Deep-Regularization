@@ -1,0 +1,25 @@
+{
+  "analysis_id": "relationship_exploration_20261101_v1",
+  "authorization": "User requested exploration of the actual C/rho/lr relationship and allowed additional local experiments up to 1-2 hours on 2026-11-01.",
+  "status": "recorded before this expanded comparison",
+  "target": "Top-K Recall@2 only; separate models for Ring and XOR, predicted two-instance means",
+  "existing_data": "600 authenticated rows: 500 main, 36 upper C, 64 scaling; same two previously observed datasets per task",
+  "models": [
+    "product",
+    "product_lr_anisotropic_with_zero_lr_option",
+    "full3d_anisotropic",
+    "quadratic_additive",
+    "quadratic_pairwise"
+  ],
+  "assessment": "Main grid nested parameter-level CV; old upper-C/scaling scored separately as retrospective. Final models refit on all 600 existing rows for prospective predictions.",
+  "aliasing": "For equal projected coordinates, compute the empirical median absolute-error lower bound and observed ranges; descriptive on seen configurations, not a population impossibility theorem.",
+  "future_design": "12 triples: C={.02,.08},rho={1,4},lr={.0002,.001,.005}; 2 tasks x 2 old + 2 fresh datasets =96 new fits. No point selection after new outcomes.",
+  "prospective_rule": "Freeze point estimates, parameter contrasts, models, sources, inputs, scope, budget and failure rules before one launch. New outcomes excluded from refitting/selection.",
+  "limits": [
+    "No global scaling-law claim",
+    "Nested CV cannot undo historical representation adaptation",
+    "Unequal family search sizes must be disclosed",
+    "Only two fresh independent datasets per task",
+    "Fixed 120 epochs; no dynamics, architecture or LassoNet changes"
+  ]
+}

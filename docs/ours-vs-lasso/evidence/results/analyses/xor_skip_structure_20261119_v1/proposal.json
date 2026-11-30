@@ -1,0 +1,15 @@
+{
+  "status": "concept_only_no_training",
+  "date": "2026-11-19",
+  "forward": "logit=f_W(s*x)+sum_j b_j*s_j*x_j",
+  "old_raw_gate": "g_j=s_j*norm(W[:,j],2)",
+  "proposed_gate": "g_j=s_j*sqrt(norm(W[:,j],2)^2+b_j^2)",
+  "initialization": "b=0; reuse existing s and neural weights",
+  "scope": "A skip branch plus joint gate-norm proposal; no hierarchy constraint or standalone L1.",
+  "source_files": {
+    "src/deep_regularization/models/gated_mlp.py": "d55fa3d3ea287a091a6d540e1c58bb085df762c11768b63cffb385c4703ece5c",
+    "src/deep_regularization/training/admm.py": "165a3801d1d7cd8a4273529145bc5e8080da67b29ae433b1f33da2fa87277fec",
+    "results/studies/xor_components_20261109_v1/SUMMARY.md": "e8423ff0bf6e5d92f1ec57a8df3c6fb5df88131d156b0ff283a13a9d76586460",
+    "results/studies/xor_components_20261109_v1/source_snapshot/vendor/lassonet/model.py": "f91cccdb283fa0314136881f75a392249e670eed523e11416b361d37f54d9b51"
+  }
+}

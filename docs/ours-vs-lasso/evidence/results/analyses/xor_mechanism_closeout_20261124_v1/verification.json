@@ -1,0 +1,23 @@
+{
+  "status": "verified",
+  "verification_action": "frozen xor_mechanism_study.py verify",
+  "freeze_sha256": "d869548ed8214b6576b8434758eb7ec6383342b69c5c86f74766ee231b26a07b",
+  "completion_sha256": "400ac3650ad73a8570e715482ba2a261de8e515c46796cc5ada9546726d7936d",
+  "completed_jobs": 28,
+  "confirmation_fits": 0,
+  "frozen_files": 129,
+  "output_hashes": 424,
+  "unchanged_parent_files": 136,
+  "report_rows": 28,
+  "paired_contrasts": 20,
+  "interaction_rows": 4,
+  "trajectory_rows": 67200,
+  "verified_utc": "2026-11-24T14:22:28.219700+00:00",
+  "exit_code": 0,
+  "saved_sample_replay_scope": "Each worker and controller acceptance replayed frozen samples; independent closeout verifies artifacts, recurrence certificates, initialization, readouts and paired minibatches without repeating sample solves.",
+  "visual_inspection": [
+    "frozen figures/recall.png",
+    "analysis figures/readouts.png",
+    "analysis figures/true_ranks.png"
+  ]
+}

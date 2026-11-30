@@ -1,0 +1,6 @@
+{
+  "scientific_gate": false,
+  "reason": "Stage-1 exact two-instance recovery gate not met; RatioNorm remains untested",
+  "runtime_admitted": true,
+  "admitted": false
+}

@@ -1,0 +1,25 @@
+{
+  "status": "verified",
+  "verified_utc": "2026-11-29T12:48:46.621303+00:00",
+  "independent_frozen_cli": {
+    "exit_code": 0,
+    "accepted_jobs": 4,
+    "output_hashes": 65
+  },
+  "frozen_files": 112,
+  "unchanged_parent_files": 304,
+  "unchanged_live_hash_counts": {
+    "source_hashes": 94,
+    "test_hashes": 66
+  },
+  "software_tests_passed": 715,
+  "software_tests_skipped": 0,
+  "update_replays": 516,
+  "epoch_rows": 9600,
+  "visual_inspection": [
+    "study figures/recall.png",
+    "analysis copy_consensus.png"
+  ],
+  "freeze_sha256": "4c31716428514880d7ebce84758657f1224fd0e8611ab0b29b38526597ed9141",
+  "completion_sha256": "02f5df01e5395b000b65aa46d7ee51abf8ecc46850163cd2d10584764ac87d19"
+}

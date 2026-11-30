@@ -1,0 +1,13 @@
+{
+  "pid": 99488,
+  "freeze_sha256": "a093b5b42a4693b0de374959dfad9c16bf5dc81cdb1d29296d4457b0a3bb0585",
+  "started_wall": 1794640964.5743635,
+  "budget_seconds": 7200,
+  "cleanup_seconds": 60.0,
+  "hard_deadline_utc": "2026-11-14T09:22:44.574363+00:00",
+  "child_deadline_utc": "2026-11-14T09:21:44.574363+00:00",
+  "child_launcher_pid": 74612,
+  "status": "exited",
+  "exit_code": 0,
+  "elapsed_seconds": 6169.703000000212
+}

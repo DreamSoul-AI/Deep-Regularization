@@ -1,0 +1,69 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "job_id": "xor512_i1_current_affine",
+      "arm": "square",
+      "instance": 1,
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "job_id": "xor512_i2_current_affine",
+      "arm": "square",
+      "instance": 2,
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "job_id": "xor512_i1_raw",
+      "arm": "raw",
+      "instance": 1,
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "job_id": "xor512_i2_raw",
+      "arm": "raw",
+      "instance": 2,
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    }
+  ],
+  "paired_differences": [
+    {
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  ],
+  "means": [
+    {
+      "arm": "square",
+      "mean_recall": 0.0
+    },
+    {
+      "arm": "raw",
+      "mean_recall": 0.0
+    }
+  ]
+}

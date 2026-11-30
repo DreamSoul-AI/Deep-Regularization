@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "training_runs_started": 0,
+  "files": {
+    "findings.json": "ca319120c147940a2baa9180baba4de580e1f5856b13e285c6b62b423f958921",
+    "provenance.json": "ac68896b75b757710ce93deb31c61af4a8e72b67196abb1c322338fb1d3cf190",
+    "ranking_detail.json": "92ef94825bba2882346561aea3056a01bb42e7d855faaddce26026ff2f9ac4f1",
+    "SUMMARY.md": "4a44a2095f505fc3654edbb331860a745c68549532419886b52b1a7e5dde3735",
+    "trajectories.json": "41eafc5ba9dffe03fc0c9c7f43a2eb65a1c43154c0630cdd26b5f81ba29f95f7",
+    "figures/absolute_gate_scores.pdf": "21b7c99a54467d802c425b280f1e1e54b0a532bd144820ddaee7c107786d7df5",
+    "figures/absolute_gate_scores.png": "80f58cdc711827a56eb90a4b423c5d41b001cd4d6cd4e474a5dbe272ca97f975",
+    "figures/actual_network.pdf": "573dd24aed6114645aceda1e0af7b118746f57a657edbf7f41a775573dc2599e",
+    "figures/actual_network.png": "6994ca2bdb72e60a37f16ac3ee354737e0fcfed3907a208af291c3e4f14cd495",
+    "figures/actual_network.svg": "bddd4a5df9779a0f57b9adeb95ae6597eff56397e4db76379ca8279f578c7f81",
+    "figures/component_evidence.pdf": "512d0a755fdf2ee49d9f08a237463d2b6be608888a50c1ff50f8c36ad22198e0",
+    "figures/component_evidence.png": "29322aaa4e7976bd3f75354c6fb2f871cfd5a527f8ea2177e5025a194090abd4",
+    "figures/model_and_training.pdf": "0dd5a481bf102a8171cd95e57c2e7d7fb358899d9e384db2b945cf064e4d7570",
+    "figures/model_and_training.png": "d2bb3a65649246aab1ce78a18865d8c1189b23cf8e2df58f7e19f9ba6e636ccb",
+    "figures/ratio_path_progress.pdf": "eff4b9a8ddf2bc29312df7514307f26f9956d2eee107bc9bff8994312e0dfedc",
+    "figures/ratio_path_progress.png": "401a1f381ec08fca0501c5f622d1a46d77e28670828cb18fa50359c1c58bd4e6",
+    "figures/recall_progress.pdf": "c8c84b9290b23979a5f4e6143da807965c2b198c8d82fd7a52bf8f7eb3060cf5",
+    "figures/recall_progress.png": "1cce51372fb9ea08c40db7675abd721c2b8615cd0e9fed7e8d3abfd78402b632",
+    "figures/score_distance_trajectories.pdf": "33e366d3126711893db7a5b89996075fab77fed402ad27ccaf9ab27908da5e55",
+    "figures/score_distance_trajectories.png": "ebcd2ec5cdefed9bdf6caabba243168433cc5f50e3afb393dcd71eb3b6bebb6a",
+    "figures/support_diagnostic.pdf": "1dba817746c1b32faa520bd0b981904ac3e53d610c2f8ce539707602625cbf6c",
+    "figures/support_diagnostic.png": "0b060ee64758d1a59cf8021a2c92a9b351a0011f1849cdc0f057301bf36c3bc3",
+    "figures/true_feature_ranks.pdf": "39b55e8a82744ef4379d24a5530f9ce45898955c8a287c733371d4459b83f108",
+    "figures/true_feature_ranks.png": "b9193975f5750ebac3affe8a8c09102cf62f3dc5719607dcec65fca4a55733cd"
+  },
+  "plot_source_sha256": "3ebed908d0797d551e18d531fe2131458c41d29b8862c95097d1fb3f84e379b7",
+  "network_and_score_source_sha256": "620708a03752ba439ccb0ae7fcaec7b06ab9f90dd7432a3102cf428f658b7651"
+}

@@ -1,0 +1,35 @@
+{
+  "method": "lassoflexnet_reimpl_sequential_feasible",
+  "definition": {
+    "label": "LassoFlexNet local numerical/binary reimplementation",
+    "author_code": false,
+    "model_source": "src/lassoflexnet.py",
+    "training_source": "experiments/ranking_lassoflexnet.py",
+    "ranking": "absolute skip coefficient at the best positive-lambda validation checkpoint",
+    "official_repository": "https://github.com/BorealisAI/lassoflexnet",
+    "official_source_status": "README says code coming soon; checked 2026-11-30",
+    "mode": "sequential_feasible"
+  },
+  "status": "reused_verified_scores",
+  "cohort": "maoge_seed0_p512_four_tasks_six_folds",
+  "new_trainings": 0,
+  "reused_folds": 24,
+  "matched_to_candidate4_inputs": false,
+  "task_recall": {
+    "xor": 0.0,
+    "ring": 0.25,
+    "ring+xor": 0.125,
+    "ring+xor+sum": 0.3055555555555555
+  },
+  "macro_recall": 0.1701388888888889,
+  "source_hashes": {
+    "docs/ranking-dashboard/512/verified_results.jsonl": "a846055b6324d071e5a2e0255a5edd4ca44511778176e45254af5dd1d1e27207",
+    "docs/ranking-dashboard/512/cases.json": "6ca9be3dc12c1f34b745b86e31daf902199a7c0ad5172e08b147f6a3d958bd39",
+    "docs/ranking-dashboard/512/summary.json": "58830e8200d63b11943dfa28a8911610aca4194996735cfc3a9ad77ad3968552"
+  },
+  "implementation_hashes": {
+    "src/lassoflexnet.py": "25fab08569fba2aae660282f247797fa695e001d1b00e8dfb855761add724059",
+    "experiments/ranking_lassoflexnet.py": "653ba85d4a2b0b61cbf07b2b937a6ea990401f83df3f16e82465f16345943efe"
+  },
+  "record_policy": "Preserve archived evaluator and cohort; never relabel these as new matched candidate4 fits"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "stopped_failure",
+  "controller_pid": 28644,
+  "worker_pid": null,
+  "completed_jobs": 14,
+  "total_jobs": 50,
+  "freeze_sha256": "57e637f1d3d7c450bb24167ede03be357a579b37a35ded11d1f070e51fb00cad",
+  "reused_jobs": 0,
+  "phase": "controller_audit",
+  "started_utc": "2026-11-23T07:36:12.729607+00:00",
+  "training_deadline_utc": "2026-11-23T19:26:04.429871+00:00",
+  "current_job": "xor512_i1_O_independent",
+  "updated_utc": "2026-11-23T09:31:24.822672+00:00",
+  "elapsed_seconds": 6920.392801761627,
+  "error": "Tensor-likes are not equal!\n\nMismatched elements: 196 / 512 (38.3%)\nGreatest absolute difference: 2.9802322387695312e-08 at index (138,)\nGreatest relative difference: 1.8692601599923364e-07 at index (138,)",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Projects\\NEW_Pruning_20251110\\results\\studies\\xor_structural_20261123_v1\\source_snapshot\\experiments\\deep_regularization\\adaptive_study.py\", line 256, in run\n    job_validator(root, job)\n  File \"E:\\Projects\\NEW_Pruning_20251110\\results\\studies\\xor_structural_20261123_v1\\source_snapshot\\experiments\\deep_regularization\\xor_structural_study.py\", line 204, in validate_job\n    if d!=ref:check_initial(d,ref,job)\n  File \"E:\\Projects\\NEW_Pruning_20251110\\results\\studies\\xor_structural_20261123_v1\\source_snapshot\\experiments\\deep_regularization\\xor_structural_study.py\", line 158, in check_initial\n    torch.testing.assert_close(value,target,rtol=0,atol=0)\n  File \"C:\\Users\\12425\\AppData\\Roaming\\Python\\Python310\\site-packages\\torch\\testing\\_comparison.py\", line 1530, in assert_close\n    raise error_metas[0].to_error(msg)\nAssertionError: Tensor-likes are not equal!\n\nMismatched elements: 196 / 512 (38.3%)\nGreatest absolute difference: 2.9802322387695312e-08 at index (138,)\nGreatest relative difference: 1.8692601599923364e-07 at index (138,)\n"
+}

@@ -1,0 +1,23 @@
+{
+  "study_id": "dense_grid_20261029_v1",
+  "status": "complete",
+  "controller_pid": 79648,
+  "started_utc": "2026-10-29T15:55:24.536704+00:00",
+  "total_jobs": 428,
+  "completed_jobs": 428,
+  "reused_evaluations": 108,
+  "completed_evaluations": 536,
+  "total_evaluations": 536,
+  "freeze_sha256": "930881d7d07d308d51969bf69613cb3472137045c1e6479892f7d0cc51ce59dd",
+  "worker_pid": null,
+  "keep_awake": {
+    "system_required": true,
+    "display_required": false,
+    "scope": "controller_lifetime"
+  },
+  "current_job": null,
+  "region": "upper_C",
+  "updated_utc": "2026-10-29T20:52:43.371673+00:00",
+  "elapsed_seconds": 17838.95399999991,
+  "completed_utc": "2026-10-29T20:52:43.371673+00:00"
+}

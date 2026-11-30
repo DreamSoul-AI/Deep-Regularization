@@ -1,0 +1,987 @@
+{
+  "study": "results/studies/xor_bidirectional_20261121_v1",
+  "note": "Post-completion diagnosis only; frozen primary and secondary metrics are unchanged. Epoch norm readout uses nonzero-only selection.",
+  "rows": [
+    {
+      "arm": "L_native",
+      "instance": 1,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": 4200,
+      "epochs_with_positive_norm_recall": 1646,
+      "epochs_with_unambiguous_full_norm_recall": 1642,
+      "final_norm_true_ranks": [
+        [
+          1,
+          512
+        ],
+        [
+          1,
+          512
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "primary_recall": 1.0,
+      "primary_tie_bounds": [
+        1.0,
+        1.0
+      ],
+      "path_events": [
+        {
+          "feature": 0,
+          "first_zero_point": 338,
+          "first_zero_updates": 20640,
+          "first_zero_lambda": 2644.283350346948,
+          "first_reentry_point": null,
+          "first_reentry_updates": null
+        },
+        {
+          "feature": 1,
+          "first_zero_point": 338,
+          "first_zero_updates": 20640,
+          "first_zero_lambda": 2644.283350346948,
+          "first_reentry_point": null,
+          "first_reentry_updates": null
+        }
+      ],
+      "secondary": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_updates": 20580,
+      "last_nonempty_positive_features": [
+        0,
+        1
+      ],
+      "last_nonempty_norm_true_ranks": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "last_nonempty_positive_only_evaluation": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "arm": "L_native",
+      "instance": 2,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": 9030,
+      "epochs_with_positive_norm_recall": 1142,
+      "epochs_with_unambiguous_full_norm_recall": 1138,
+      "final_norm_true_ranks": [
+        [
+          1,
+          512
+        ],
+        [
+          1,
+          512
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          426,
+          426
+        ],
+        [
+          422,
+          422
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ],
+      "path_events": [
+        {
+          "feature": 0,
+          "first_zero_point": 101,
+          "first_zero_updates": 6420,
+          "first_zero_lambda": 24.214041528295084,
+          "first_reentry_point": 103,
+          "first_reentry_updates": 6540
+        },
+        {
+          "feature": 1,
+          "first_zero_point": 104,
+          "first_zero_updates": 6600,
+          "first_zero_lambda": 25.69613458215897,
+          "first_reentry_point": 105,
+          "first_reentry_updates": 6660
+        }
+      ],
+      "secondary": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_updates": 20400,
+      "last_nonempty_positive_features": [
+        1,
+        0
+      ],
+      "last_nonempty_norm_true_ranks": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "last_nonempty_positive_only_evaluation": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "arm": "O_native",
+      "instance": 1,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": null,
+      "epochs_with_positive_norm_recall": 0,
+      "epochs_with_unambiguous_full_norm_recall": 0,
+      "final_norm_true_ranks": [
+        [
+          142,
+          142
+        ],
+        [
+          259,
+          259
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          142,
+          142
+        ],
+        [
+          259,
+          259
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "O_native",
+      "instance": 2,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": null,
+      "epochs_with_positive_norm_recall": 0,
+      "epochs_with_unambiguous_full_norm_recall": 0,
+      "final_norm_true_ranks": [
+        [
+          283,
+          283
+        ],
+        [
+          278,
+          278
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          283,
+          283
+        ],
+        [
+          278,
+          278
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "L_affine",
+      "instance": 1,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": 4130,
+      "epochs_with_positive_norm_recall": 1483,
+      "epochs_with_unambiguous_full_norm_recall": 1468,
+      "final_norm_true_ranks": [
+        [
+          1,
+          512
+        ],
+        [
+          1,
+          512
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "primary_recall": 1.0,
+      "primary_tie_bounds": [
+        1.0,
+        1.0
+      ],
+      "path_events": [
+        {
+          "feature": 0,
+          "first_zero_point": 308,
+          "first_zero_updates": 18840,
+          "first_zero_lambda": 1459.8318599408187,
+          "first_reentry_point": null,
+          "first_reentry_updates": null
+        },
+        {
+          "feature": 1,
+          "first_zero_point": 308,
+          "first_zero_updates": 18840,
+          "first_zero_lambda": 1459.8318599408187,
+          "first_reentry_point": null,
+          "first_reentry_updates": null
+        }
+      ],
+      "secondary": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_updates": 18780,
+      "last_nonempty_positive_features": [
+        0,
+        1
+      ],
+      "last_nonempty_norm_true_ranks": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "last_nonempty_positive_only_evaluation": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "arm": "L_affine",
+      "instance": 2,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": null,
+      "epochs_with_positive_norm_recall": 0,
+      "epochs_with_unambiguous_full_norm_recall": 0,
+      "final_norm_true_ranks": [
+        [
+          1,
+          512
+        ],
+        [
+          1,
+          512
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          425,
+          425
+        ],
+        [
+          420,
+          423
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ],
+      "path_events": [
+        {
+          "feature": 0,
+          "first_zero_point": 91,
+          "first_zero_updates": 5820,
+          "first_zero_lambda": 19.863947800843274,
+          "first_reentry_point": 92,
+          "first_reentry_updates": 5880
+        },
+        {
+          "feature": 1,
+          "first_zero_point": 94,
+          "first_zero_updates": 6000,
+          "first_zero_lambda": 21.07978031783729,
+          "first_reentry_point": 95,
+          "first_reentry_updates": 6060
+        }
+      ],
+      "secondary": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": true
+      },
+      "last_nonempty_updates": 13620,
+      "last_nonempty_positive_features": [
+        308
+      ],
+      "last_nonempty_norm_true_ranks": [
+        [
+          2,
+          512
+        ],
+        [
+          2,
+          512
+        ]
+      ],
+      "last_nonempty_positive_only_evaluation": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "arm": "O_zscore",
+      "instance": 1,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": null,
+      "epochs_with_positive_norm_recall": 0,
+      "epochs_with_unambiguous_full_norm_recall": 0,
+      "final_norm_true_ranks": [
+        [
+          116,
+          116
+        ],
+        [
+          138,
+          138
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          116,
+          116
+        ],
+        [
+          138,
+          138
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "O_zscore",
+      "instance": 2,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": null,
+      "epochs_with_positive_norm_recall": 0,
+      "epochs_with_unambiguous_full_norm_recall": 0,
+      "final_norm_true_ranks": [
+        [
+          152,
+          152
+        ],
+        [
+          510,
+          510
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          152,
+          152
+        ],
+        [
+          510,
+          510
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "L_adam",
+      "instance": 1,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": 5320,
+      "epochs_with_positive_norm_recall": 997,
+      "epochs_with_unambiguous_full_norm_recall": 991,
+      "final_norm_true_ranks": [
+        [
+          1,
+          512
+        ],
+        [
+          1,
+          512
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "primary_recall": 1.0,
+      "primary_tie_bounds": [
+        1.0,
+        1.0
+      ],
+      "path_events": [
+        {
+          "feature": 0,
+          "first_zero_point": 248,
+          "first_zero_updates": 15240,
+          "first_zero_lambda": 444.9308629219223,
+          "first_reentry_point": null,
+          "first_reentry_updates": null
+        },
+        {
+          "feature": 1,
+          "first_zero_point": 248,
+          "first_zero_updates": 15240,
+          "first_zero_lambda": 444.9308629219223,
+          "first_reentry_point": null,
+          "first_reentry_updates": null
+        }
+      ],
+      "secondary": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_updates": 15180,
+      "last_nonempty_positive_features": [
+        0,
+        1
+      ],
+      "last_nonempty_norm_true_ranks": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "last_nonempty_positive_only_evaluation": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "arm": "L_adam",
+      "instance": 2,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": 4520,
+      "epochs_with_positive_norm_recall": 1042,
+      "epochs_with_unambiguous_full_norm_recall": 997,
+      "final_norm_true_ranks": [
+        [
+          1,
+          512
+        ],
+        [
+          1,
+          512
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "primary_recall": 1.0,
+      "primary_tie_bounds": [
+        1.0,
+        1.0
+      ],
+      "path_events": [
+        {
+          "feature": 0,
+          "first_zero_point": 246,
+          "first_zero_updates": 15120,
+          "first_zero_lambda": 427.65365524982917,
+          "first_reentry_point": null,
+          "first_reentry_updates": null
+        },
+        {
+          "feature": 1,
+          "first_zero_point": 246,
+          "first_zero_updates": 15120,
+          "first_zero_lambda": 427.65365524982917,
+          "first_reentry_point": null,
+          "first_reentry_updates": null
+        }
+      ],
+      "secondary": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_updates": 15060,
+      "last_nonempty_positive_features": [
+        1,
+        0
+      ],
+      "last_nonempty_norm_true_ranks": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "last_nonempty_positive_only_evaluation": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "arm": "O_switch",
+      "instance": 1,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": null,
+      "epochs_with_positive_norm_recall": 0,
+      "epochs_with_unambiguous_full_norm_recall": 0,
+      "final_norm_true_ranks": [
+        [
+          41,
+          41
+        ],
+        [
+          110,
+          110
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          41,
+          41
+        ],
+        [
+          110,
+          110
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "O_switch",
+      "instance": 2,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": null,
+      "epochs_with_positive_norm_recall": 0,
+      "epochs_with_unambiguous_full_norm_recall": 0,
+      "final_norm_true_ranks": [
+        [
+          260,
+          260
+        ],
+        [
+          253,
+          253
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          260,
+          260
+        ],
+        [
+          253,
+          253
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "L_delayed",
+      "instance": 1,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": 4970,
+      "epochs_with_positive_norm_recall": 1120,
+      "epochs_with_unambiguous_full_norm_recall": 1118,
+      "final_norm_true_ranks": [
+        [
+          1,
+          512
+        ],
+        [
+          1,
+          512
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "primary_recall": 1.0,
+      "primary_tie_bounds": [
+        1.0,
+        1.0
+      ],
+      "path_events": [
+        {
+          "feature": 0,
+          "first_zero_point": 264,
+          "first_zero_updates": 16200,
+          "first_zero_lambda": 610.7947283728457,
+          "first_reentry_point": null,
+          "first_reentry_updates": null
+        },
+        {
+          "feature": 1,
+          "first_zero_point": 264,
+          "first_zero_updates": 16200,
+          "first_zero_lambda": 610.7947283728457,
+          "first_reentry_point": null,
+          "first_reentry_updates": null
+        }
+      ],
+      "secondary": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_updates": 16140,
+      "last_nonempty_positive_features": [
+        0,
+        1
+      ],
+      "last_nonempty_norm_true_ranks": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "last_nonempty_positive_only_evaluation": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "arm": "L_delayed",
+      "instance": 2,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": null,
+      "epochs_with_positive_norm_recall": 0,
+      "epochs_with_unambiguous_full_norm_recall": 0,
+      "final_norm_true_ranks": [
+        [
+          1,
+          512
+        ],
+        [
+          1,
+          512
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          380,
+          382
+        ],
+        [
+          309,
+          315
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ],
+      "path_events": [
+        {
+          "feature": 0,
+          "first_zero_point": 78,
+          "first_zero_updates": 5040,
+          "first_zero_lambda": 15.355477726544283,
+          "first_reentry_point": 79,
+          "first_reentry_updates": 5100
+        },
+        {
+          "feature": 1,
+          "first_zero_point": 100,
+          "first_zero_updates": 6360,
+          "first_zero_lambda": 23.739256400289296,
+          "first_reentry_point": 101,
+          "first_reentry_updates": 6420
+        }
+      ],
+      "secondary": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": true
+      },
+      "last_nonempty_updates": 12300,
+      "last_nonempty_positive_features": [
+        147
+      ],
+      "last_nonempty_norm_true_ranks": [
+        [
+          2,
+          512
+        ],
+        [
+          2,
+          512
+        ]
+      ],
+      "last_nonempty_positive_only_evaluation": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "arm": "O_frequent",
+      "instance": 1,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": null,
+      "epochs_with_positive_norm_recall": 0,
+      "epochs_with_unambiguous_full_norm_recall": 0,
+      "final_norm_true_ranks": [
+        [
+          31,
+          31
+        ],
+        [
+          138,
+          138
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          31,
+          31
+        ],
+        [
+          138,
+          138
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "O_frequent",
+      "instance": 2,
+      "true_features": [
+        0,
+        1
+      ],
+      "first_unambiguous_full_norm_recall_update": null,
+      "epochs_with_positive_norm_recall": 0,
+      "epochs_with_unambiguous_full_norm_recall": 0,
+      "final_norm_true_ranks": [
+        [
+          176,
+          176
+        ],
+        [
+          321,
+          321
+        ]
+      ],
+      "final_primary_true_ranks": [
+        [
+          176,
+          176
+        ],
+        [
+          321,
+          321
+        ]
+      ],
+      "primary_recall": 0.0,
+      "primary_tie_bounds": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "source_sha256": {
+    "results/studies/xor_bidirectional_20261121_v1/summary.json": "2de5a6c35c44c2086184970aadb0e9fba7ab46656a7593d7ed8fb26eb5f894a9",
+    "results/studies/xor_bidirectional_20261121_v1/freeze.json": "b9db4dea2f7f223000e5660a0fe43eb5e647f953865d7a0b344f11ed9c6c46c2",
+    "results/studies/xor_bidirectional_20261121_v1/completion.json": "e92a52e65ce717f64260b66e754a6ad455f6d893ec19ea66649809addd5ea38f",
+    "results/studies/xor_bidirectional_20261121_v1/inputs/xor512_i1.npz": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_native/epoch_scores.npy": "0e6a9e8eaaf962e211c914524b4948951f2f774f2ae252e6817676ab3aeae2e7",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_native/result.json": "fb0b7ed7ff3ebc3579be3b89816353ca5c94da8fcfc8202f21cfb5435c8fc4a8",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_native/path.jsonl": "430d981d5f8a812badd8947033c0660264433d1db9e7f70850037267265795a9",
+    "results/studies/xor_bidirectional_20261121_v1/inputs/xor512_i2.npz": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_native/epoch_scores.npy": "37d38f7a15306d011df4cb43bac92a1c817920586a6f4a68cd287d5f98ec62f0",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_native/result.json": "622a0c1fdf74524721b6f9faa9914c913e08515566fd7df5c7c58379fb06a1b6",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_native/path.jsonl": "0b30ddf51cafcd3394450fd8ecc6da4dd1d360204148d2a9e8ef4ba9371e6584",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_O_native/epoch_scores.npy": "fd2e5b424216f5ba522bf8bc97e01bc96fc8df0c0b0ebb021338d77b4663afa3",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_O_native/result.json": "8e6e5f1b6cb07230e20bb3b5ff8ba7f1906675b8bb14585a7d8aeb328772f108",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_O_native/epoch_scores.npy": "6fd6680e5a4e0900264aab673b73ba6e639863dba12f478e9642f18a458d2e57",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_O_native/result.json": "fbfa3c257cac7475d48b866a468a7460dd6d5718d58226aab58d94173310ab6d",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_affine/epoch_scores.npy": "faa6e6b3f66c515d70104609ee7f5afdd1fa6b7462b650d2c6f6752c25093920",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_affine/result.json": "6250d48f56b764337b43922be9372acc8130482ec0d063be5f92c385cb0afc8d",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_affine/path.jsonl": "0cfd7abc54188a977f2bd406241ba418f0de33bef347c21046703f8f1c882e3b",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_affine/epoch_scores.npy": "2beeff986ecb0d7222b512cc39086903eda2aaac6ea28e05f1c8cf4b4fe56978",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_affine/result.json": "5725491ffc9e320ccd4393dda72af630e41afa992b444db03d1f2423a51902f3",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_affine/path.jsonl": "3f8db362564abbc494f30ad231f81e72e958b93401460c0b08fd22ee49145e9d",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_O_zscore/epoch_scores.npy": "953cc26e32e6e2db3641c792533b3096c1f88f9c0e262c89b828ef26e078b92c",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_O_zscore/result.json": "6e4ace5f4c72a8acbbd2a3262e68c33f29d4bbdc18a3eaf1fd3bc414ef3bb11e",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_O_zscore/epoch_scores.npy": "f3b109331db202c15cab16db68c53ac02a9295b8f460d0fa29475664ddc6c37c",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_O_zscore/result.json": "643001eb5c37a84980fe5f46d9b35e283367f3ec280bbb03e55f255ef1e20c8e",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_adam/epoch_scores.npy": "4e20bc2e43d69f52f2a67024c332cb5349f2a30eb14793fb3733c64f9b368020",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_adam/result.json": "850e38ad98cf4b743f8d8727113fc14c19a9fa04f886bfde47ff1d160fe64be9",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_adam/path.jsonl": "c86ac084c738ffb2cd206d4cc885ddfaedb5cb85bcc8477b5bb22ef542094004",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_adam/epoch_scores.npy": "c2b3ddad29d24bf77ee3f191416aa3de0bfd4713071d240fdb9f11aa8c72f425",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_adam/result.json": "fce2a76c556c33c3db2b4517dc3442d0992c188a541e20a598b694f25275cb75",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_adam/path.jsonl": "9184545184ee391adc0c79bfa4adb77912129c8bd464b6f196cebbcd67beb945",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_O_switch/epoch_scores.npy": "91e6e88d1476ee5b82d9c8723df87cbf644df717dd9a20b35e603a9642e394b2",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_O_switch/result.json": "167f5edd317f0e84a88ff39752dda7cf222ecc41dccc5836f843596bc9d026e8",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_O_switch/epoch_scores.npy": "50224a92df05ef5ed3bcf7e3767d217871630505c6cd4c9f3963ffc2981bdbf9",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_O_switch/result.json": "ebe5adcdad773a99f915e8bf05076c7a2c47afd207626916897b84ed99210a4a",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_delayed/epoch_scores.npy": "66135143a038fb318aed6548b9b8a60cf3cfca4aff59f61d3d8938d5814fa2bd",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_delayed/result.json": "aa6a27c2fca5efd21d9ce6ae9035c515a23c82472fc96156b5a4c0b7fb59b69d",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_L_delayed/path.jsonl": "11451f815f4c04959726faad28fe0850d6885c9bd47dd46f53cab992994a7e91",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_delayed/epoch_scores.npy": "a1702c3a3c08e23a586892460a77ae0f25d4f9ebae4ca3c3d3fa965051976e3a",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_delayed/result.json": "e3bcdc208d6cd8c8c529eac02262131010188c3456ff41b08fb757222e578bbd",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_L_delayed/path.jsonl": "40db58632c767204f686614bc45af143a66f9c1dc65202d39cb059b787ce7b95",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_O_frequent/epoch_scores.npy": "62773aaf894eff14608978ba9d9b0f3caa23b8fe4033ee14b26afaf717610474",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i1_O_frequent/result.json": "9b60e944429d5ca720763f4f5b524748241dcb548f75947e3e331d806e3a50f3",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_O_frequent/epoch_scores.npy": "51248714ad13edd5d968e060fbaf46115cf6ba1aedcd10a741162299fc999865",
+    "results/studies/xor_bidirectional_20261121_v1/jobs/xor512_i2_O_frequent/result.json": "d3ff9259af05eedd5d40343c8a81dca0a7c81fd2ca4e62afab163603d71d7101"
+  }
+}

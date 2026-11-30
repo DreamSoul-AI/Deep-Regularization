@@ -1,0 +1,678 @@
+{
+  "studies": [
+    {
+      "key": "P1",
+      "root": "parameter_lassonet_20261028_v1",
+      "date": "Oct 28",
+      "title": "Parameter sensitivity and matched LassoNet reference",
+      "new_trainings_in_round": 264,
+      "reused_from_other_rounds": 0,
+      "note": "264 new jobs; per-instance repeated splits are not independent datasets.",
+      "status": "complete"
+    },
+    {
+      "key": "P2",
+      "root": "grid_skip_20261029_v1",
+      "date": "Oct 29",
+      "title": "Full 3×3×3 grid and predictive-skip on/off",
+      "new_trainings_in_round": 116,
+      "reused_from_other_rounds": 0,
+      "note": "108 grid fits and 8 skip paths; XOR128/512 skip on/off each recovers 100% on both instances.",
+      "status": "complete"
+    },
+    {
+      "key": "P3",
+      "root": "dense_grid_20261029_v1",
+      "date": "Oct 29",
+      "title": "Dense 5×5×5 grid and upper-C checks",
+      "new_trainings_in_round": 428,
+      "reused_from_other_rounds": 108,
+      "note": "536 evaluations; 108 are reused P2 outcomes, not new fits.",
+      "status": "complete"
+    },
+    {
+      "key": "P4",
+      "root": "predictive_scaling_20261030_v1",
+      "date": "Oct 30",
+      "title": "Larger C/rho/lr values and frozen response predictions",
+      "new_trainings_in_round": 64,
+      "reused_from_other_rounds": 0,
+      "note": "16 unseen triples; response-model assessment, not an architecture change.",
+      "status": "complete"
+    },
+    {
+      "key": "P5",
+      "root": "relationship_20261101_continuation_v1",
+      "date": "Nov 1",
+      "title": "C × rho × learning-rate factorial; observed and fresh inputs",
+      "new_trainings_in_round": 96,
+      "reused_from_other_rounds": 0,
+      "note": "44 preserved plus 52 new in continuation; 96 unique completed fits in the round.",
+      "status": "complete"
+    },
+    {
+      "key": "A1",
+      "root": "adaptive_alpha_20261108_v1",
+      "date": "Nov 8",
+      "title": "Adaptive alpha from target m=K,2K,4K",
+      "new_trainings_in_round": 16,
+      "reused_from_other_rounds": 0,
+      "note": "Ring/XOR128; all arms 100%; adaptive targets collapse to alpha=0.",
+      "status": "complete"
+    },
+    {
+      "key": "A2",
+      "root": "harder_alpha_20261109_v1",
+      "date": "Nov 9",
+      "title": "Adaptive targets versus fixed C and explicit alpha=0",
+      "new_trainings_in_round": 40,
+      "reused_from_other_rounds": 0,
+      "note": "XOR512 and mixed tasks at 512/1024; all adaptive trajectories equal alpha=0.",
+      "status": "complete"
+    },
+    {
+      "key": "X1",
+      "root": "xor_path_20261109_v1",
+      "date": "Nov 9",
+      "title": "Duration, penalty strength and predetermined ramp",
+      "new_trainings_in_round": 10,
+      "reused_from_other_rounds": 0,
+      "note": "Current long arms: 9,600 updates; full-path LassoNet uses 74,503/73,282 updates.",
+      "status": "complete"
+    },
+    {
+      "key": "X2",
+      "root": "xor_components_20261109_v1",
+      "date": "Nov 9",
+      "title": "Equal-update LassoNet component ablations",
+      "new_trainings_in_round": 16,
+      "reused_from_other_rounds": 0,
+      "note": "8 arms × 2 inputs; 24,000 supervised updates per arm.",
+      "status": "complete"
+    },
+    {
+      "key": "X3",
+      "root": "xor_hierarchy_20261111_continuation_v1",
+      "date": "Nov 10–11",
+      "title": "Independent selector and hierarchy M=10 / M=1",
+      "new_trainings_in_round": 8,
+      "reused_from_other_rounds": 0,
+      "note": "6 preserved plus 2 new in continuation; 8 unique fits, not 14.",
+      "status": "complete"
+    },
+    {
+      "key": "X4",
+      "root": "xor_hierarchy_path_20261112_v1",
+      "date": "Nov 14",
+      "title": "Hierarchy × fixed strong C / increasing C",
+      "new_trainings_in_round": 8,
+      "reused_from_other_rounds": 4,
+      "note": "12 displayed outcomes; 4 are earlier X3 controls.",
+      "status": "complete"
+    },
+    {
+      "key": "X5",
+      "root": "xor_raw_20261118_v1",
+      "date": "Nov 18",
+      "title": "Remove square channels",
+      "new_trainings_in_round": 2,
+      "reused_from_other_rounds": 2,
+      "note": "2 new raw fits and 2 saved X2 square controls.",
+      "status": "complete"
+    },
+    {
+      "key": "X6",
+      "root": "xor_update_20261119_v1",
+      "date": "Nov 19",
+      "title": "Optimizer switch and more frequent prox/dual separately",
+      "new_trainings_in_round": 4,
+      "reused_from_other_rounds": 2,
+      "note": "4 new fits and 2 saved X2 controls.",
+      "status": "complete"
+    },
+    {
+      "key": "X7",
+      "root": "xor_combined_20261120_v1",
+      "date": "Nov 20",
+      "title": "Optimizer switch plus minibatch prox/dual",
+      "new_trainings_in_round": 2,
+      "reused_from_other_rounds": 6,
+      "note": "2 new fits and 6 saved X2/X6 controls; completes the 2×2.",
+      "status": "complete"
+    },
+    {
+      "key": "X8",
+      "root": "xor_bidirectional_20261121_v1",
+      "date": "Nov 21",
+      "title": "Freshly trained reciprocal scaling/optimizer/cadence swaps",
+      "new_trainings_in_round": 16,
+      "reused_from_other_rounds": 0,
+      "note": "One shared observed input pair; new paired training seeds and controls.",
+      "status": "complete"
+    },
+    {
+      "key": "X9",
+      "root": "xor_structural_20261123_continuation_v1",
+      "date": "Nov 23",
+      "title": "Reciprocal structural changes and progressive combinations",
+      "new_trainings_in_round": 50,
+      "reused_from_other_rounds": 0,
+      "note": "15 preserved plus 35 new in continuation; 36 single/bridge fits and 14 progressive fits.",
+      "status": "complete"
+    },
+    {
+      "key": "X10",
+      "root": "xor_mechanism_20261124_continuation_v1",
+      "date": "Nov 24",
+      "title": "Parameterization bridge and joint RatioNorm mechanism tests",
+      "new_trainings_in_round": 28,
+      "reused_from_other_rounds": 0,
+      "note": "1 preserved plus 27 new; 14 initial and 14 admitted stage-2 fits. Confirmation not admitted.",
+      "status": "complete_development"
+    }
+  ],
+  "modifications": [
+    {
+      "group": "Parameter and support policy",
+      "change": "C / rho / learning-rate search",
+      "comparison": "One-factor, 3³, 5³, upper-C and larger-scale/factorial checks",
+      "outcome": "Completed P1–P5; conditional response patterns, no universally selected triple.",
+      "limit": "Parameter studies retain their own inputs, initialization and frozen claims.",
+      "sources": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "group": "Parameter and support policy",
+      "change": "Adaptive alpha: m=K, 2K, 4K",
+      "comparison": "Fixed C=.01 versus each target; rho=1",
+      "outcome": "Ring/XOR128: every arm 100% / 100%; all adaptive updates choose alpha=0.",
+      "limit": "No effective comparison among target multipliers was achieved.",
+      "sources": [
+        "A1"
+      ]
+    },
+    {
+      "group": "Parameter and support policy",
+      "change": "Explicit alpha=0 and harder adaptive tasks",
+      "comparison": "Five paired arms on each task/dimension",
+      "outcome": "XOR512: all 0% / 0%; fixed C beats alpha=0 on 2 of 8 datasets and ties on 6.",
+      "limit": "All adaptive arms collapse to alpha=0; mixed-task values are in the detailed table.",
+      "sources": [
+        "A2"
+      ]
+    },
+    {
+      "group": "Training and penalty schedule",
+      "change": "Longer current training",
+      "comparison": "120 versus 800 epochs at C=.01",
+      "outcome": "0% / 0% → 0% / 0%.",
+      "limit": "No duration benefit in this tested range; not a universal training-length result.",
+      "sources": [
+        "X1"
+      ]
+    },
+    {
+      "group": "Training and penalty schedule",
+      "change": "Stronger fixed C",
+      "comparison": "C=.01 versus .1 at 800 epochs; later C=1 at 2,400 epochs",
+      "outcome": "All tested current and hierarchy arms 0% / 0%.",
+      "limit": "Strength is conditional on the specified rho, learning rate, model and updates.",
+      "sources": [
+        "X1",
+        "X4"
+      ]
+    },
+    {
+      "group": "Training and penalty schedule",
+      "change": "Warmup plus increasing RatioNorm",
+      "comparison": "Current fixed endpoint versus predetermined ramp",
+      "outcome": "0% / 0% for both schedules.",
+      "limit": "Zero-ratio warmup retains consensus; it is not loss-only pretraining.",
+      "sources": [
+        "X1",
+        "X4"
+      ]
+    },
+    {
+      "group": "Training and penalty schedule",
+      "change": "Penalty path exchanges",
+      "comparison": "Ours: equal-total-C path; LassoNet: fixed mean lambda instead of path",
+      "outcome": "O_path 0% / 0%; L_fixed unresolved 0–100% / 0–100%.",
+      "limit": "Tied first-removal scores do not demonstrate recovery or path irrelevance.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Input representation",
+      "change": "Train-only z-score ↔ affine scaling",
+      "comparison": "Within each recipient; other settings fixed",
+      "outcome": "Ours stays 0% / 0%. LassoNet X2: 100% / 100%; X8: 100% / 0%, same as its native control.",
+      "limit": "No successful z-score transfer to ours; native controls differ across rounds.",
+      "sources": [
+        "X2",
+        "X8"
+      ]
+    },
+    {
+      "group": "Input representation",
+      "change": "Remove square channels from ours",
+      "comparison": "Raw input versus local raw+square",
+      "outcome": "Both 0% / 0%, also replicated in X9.",
+      "limit": "Norm-rank changes alone are not a Recall@2 gain.",
+      "sources": [
+        "X5",
+        "X9"
+      ]
+    },
+    {
+      "group": "Input representation",
+      "change": "Add square channels to LassoNet",
+      "comparison": "L_square versus L_native",
+      "outcome": "100% / 100% → 0% / 0%.",
+      "limit": "Harm is established for this recipient and configuration.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Skip and hierarchy",
+      "change": "Remove additive skip prediction",
+      "comparison": "LassoNet skip off; selector and hierarchy retained",
+      "outcome": "100% / 100% retained in P2, X2 and X9.",
+      "limit": "This does not remove the selection/hierarchy mechanism; zero-norm guard activates in no-skip arms.",
+      "sources": [
+        "P2",
+        "X2",
+        "X9"
+      ]
+    },
+    {
+      "group": "Skip and hierarchy",
+      "change": "Add predictive skip to ours",
+      "comparison": "O_skip versus O_native",
+      "outcome": "0% / 0% → 0% / 0%.",
+      "limit": "Uses the existing signed effective gate, not a free unpenalized selector.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Skip and hierarchy",
+      "change": "Independent selector without coupling",
+      "comparison": "Direct input A plus independent theta versus current model",
+      "outcome": "0% / 0%.",
+      "limit": "Deliberate disconnected negative control; changes coordinates and readout.",
+      "sources": [
+        "X3",
+        "X9"
+      ]
+    },
+    {
+      "group": "Skip and hierarchy",
+      "change": "Borrow hierarchy M=10",
+      "comparison": "Independent theta/direct A with versus without max|A_j|≤10|theta_j|",
+      "outcome": "Coupled and uncoupled both 0% / 0%; current also 0% / 0%.",
+      "limit": "Within-bridge coupling and whole-transfer effects are different comparisons.",
+      "sources": [
+        "X3",
+        "X9"
+      ]
+    },
+    {
+      "group": "Skip and hierarchy",
+      "change": "Tighter hierarchy M=1",
+      "comparison": "M=1 versus M=10 and current",
+      "outcome": "All 0% / 0%; projection active.",
+      "limit": "No preferred M established.",
+      "sources": [
+        "X3"
+      ]
+    },
+    {
+      "group": "Skip and hierarchy",
+      "change": "Remove LassoNet hierarchy",
+      "comparison": "Keep predictive skip/group-L1; free nonlinear input weights",
+      "outcome": "Unresolved 0–100% / 0–100%.",
+      "limit": "X2 has 512-way censoring; X9 ties at removal. Neither establishes 100% recovery.",
+      "sources": [
+        "X2",
+        "X9"
+      ]
+    },
+    {
+      "group": "Optimizer and feedback",
+      "change": "Transfer Adam→SGD momentum to ours",
+      "comparison": "300 Adam updates then SGD .9 versus continuous Adam",
+      "outcome": "Both 0% / 0%.",
+      "limit": "Fixed learning rate; no claim about all SGD tuning.",
+      "sources": [
+        "X6",
+        "X8"
+      ]
+    },
+    {
+      "group": "Optimizer and feedback",
+      "change": "Transfer continuous Adam to LassoNet",
+      "comparison": "L_adam versus L_native",
+      "outcome": "X8: 100% / 0% → 100% / 100%.",
+      "limit": "Benefit occurs on the second input only; not a universal optimizer ranking.",
+      "sources": [
+        "X8"
+      ]
+    },
+    {
+      "group": "Optimizer and feedback",
+      "change": "Reset LassoNet momentum",
+      "comparison": "Reset SGD state at each path point; retain weights",
+      "outcome": "100% / 100% retained.",
+      "limit": "Momentum continuation not necessary in this tested configuration.",
+      "sources": [
+        "X2"
+      ]
+    },
+    {
+      "group": "Optimizer and feedback",
+      "change": "Remove weight continuation",
+      "comparison": "Restore dense weights at each point, compared with optimizer-reset control",
+      "outcome": "100% / 100% → 0% / 0%.",
+      "limit": "Evidence for weight continuation in LassoNet; ours already preserves weights.",
+      "sources": [
+        "X2"
+      ]
+    },
+    {
+      "group": "Optimizer and feedback",
+      "change": "More frequent RatioNorm feedback",
+      "comparison": "Ours prox and dual each minibatch instead of each epoch",
+      "outcome": "0% / 0% → 0% / 0%.",
+      "limit": "Changes ADMM dynamics and cost; not LassoNet joint prox.",
+      "sources": [
+        "X6",
+        "X8"
+      ]
+    },
+    {
+      "group": "Optimizer and feedback",
+      "change": "Delay LassoNet joint prox",
+      "comparison": "Every 10 updates with accumulated coefficient versus every update",
+      "outcome": "X8: 100% / 0% retained.",
+      "limit": "Hierarchy enforcement is delayed too; this is not an ADMM transplant.",
+      "sources": [
+        "X8"
+      ]
+    },
+    {
+      "group": "Coordinates and penalty delivery",
+      "change": "Matrix-split bridge in ours",
+      "comparison": "Direct A with A=Z consensus and group RatioNorm each minibatch",
+      "outcome": "O_matrix 0% / 0%.",
+      "limit": "Changes parameterization, consensus geometry and cadence together.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Coordinates and penalty delivery",
+      "change": "Direct group RatioNorm update",
+      "comparison": "O_direct versus O_matrix in direct coordinates",
+      "outcome": "Both 0% / 0%.",
+      "limit": "Direct coefficient lr*C differs from split C/rho; no pure parameterization claim.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Coordinates and penalty delivery",
+      "change": "LassoNet scalar split with L1",
+      "comparison": "L_split_l1 versus native joint group-L1/hierarchy",
+      "outcome": "Unresolved 0–100% / 0–100%; all features censored.",
+      "limit": "Failed informative ranking prevents a clean penalty attribution through this bridge.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Coordinates and penalty delivery",
+      "change": "L1→RatioNorm within LassoNet split",
+      "comparison": "L_split_ratio versus L_split_l1",
+      "outcome": "Both unresolved 0–100% / 0–100%.",
+      "limit": "No demonstrated superiority or equivalence from the tie.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Coordinates and penalty delivery",
+      "change": "L1 diagnostic in ours",
+      "comparison": "Signed L1 z-step instead of signed RatioNorm z-step",
+      "outcome": "0% / 0% → 100% / 0%.",
+      "limit": "One-instance gain only; main method and progressive arms remain RatioNorm-only.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Coordinates and penalty delivery",
+      "change": "Signed→magnitude scalar coordinate",
+      "comparison": "O_absolute versus signed factorized O_native",
+      "outcome": "Both 0% / 0%.",
+      "limit": "RatioNorm value unchanged, but split geometry changes.",
+      "sources": [
+        "X10"
+      ]
+    },
+    {
+      "group": "Coordinates and penalty delivery",
+      "change": "Factorized→direct under the same scalar split",
+      "comparison": "O_scalar_direct versus O_absolute",
+      "outcome": "Both 0% / 0%.",
+      "limit": "This comparison holds the norm-coordinate scalar objective fixed.",
+      "sources": [
+        "X10"
+      ]
+    },
+    {
+      "group": "Coordinates and penalty delivery",
+      "change": "Joint RatioNorm in LassoNet structure",
+      "comparison": "Gradient-calibrated multipliers .1, 1, 10 versus group-L1 reference",
+      "outcome": "Small: [0–100%] / [50–100%]; center: [50–100%] / [50–100%]; strong: 50% / 50%; reference: 100% / 100%.",
+      "limit": "Finite three-step descent, not exact joint prox. Strong final/last-nonempty norm recovery is 0% / 0%.",
+      "sources": [
+        "X10"
+      ]
+    },
+    {
+      "group": "Output head",
+      "change": "LassoNet two logits→one",
+      "comparison": "Difference-logit construction with matched initial probability",
+      "outcome": "X9: 100% / 100% → 100% / 0%.",
+      "limit": "Also changes selector geometry, not only CE versus BCE.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Output head",
+      "change": "Our one logit→two",
+      "comparison": "Symmetric logits with matched initial probability",
+      "outcome": "0% / 0% retained.",
+      "limit": "No rescue of our baseline.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Output head",
+      "change": "One logit in joint RatioNorm recipient",
+      "comparison": "L_ratio_one versus strong recipient",
+      "outcome": "50% / 50% retained.",
+      "limit": "Effect differs from group-L1 recipient; configuration matters.",
+      "sources": [
+        "X10"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Optimizer switch + frequent feedback",
+      "comparison": "Complete 2×2 in ours",
+      "outcome": "Every cell 0% / 0%; interaction 0 / 0 pp.",
+      "limit": "A zero effect at a recovery floor does not establish universal irrelevance.",
+      "sources": [
+        "X7"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Hierarchy + increasing C",
+      "comparison": "Current/hierarchy × fixed1/ramp, with C=.01 controls",
+      "outcome": "All cells 0% / 0%; primary hierarchy ramp-minus-fixed1 effect 0 / 0 pp.",
+      "limit": "Only within-parameterization schedule contrast is isolated.",
+      "sources": [
+        "X4"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Raw + predictive skip",
+      "comparison": "O_raw_skip; raw-by-skip 2×2",
+      "outcome": "All four cells 0% / 0%; interaction 0 / 0 pp.",
+      "limit": "Each arm starts anew with paired batches.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Raw + skip + independent selector bridge",
+      "comparison": "O_raw_skip_independent",
+      "outcome": "0% / 0%.",
+      "limit": "Required uncoupled construction control.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Raw + skip + hierarchy",
+      "comparison": "O_raw_skip_hierarchy versus raw+skip and uncoupled bridge",
+      "outcome": "0% / 0%.",
+      "limit": "No whole-transfer or within-bridge coupling gain.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Raw + skip + hierarchy + increasing C",
+      "comparison": "Final predeclared current progressive prefix",
+      "outcome": "0% / 0%.",
+      "limit": "One fixed cumulative ordering; not every subset/order.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Square + skip removal in LassoNet",
+      "comparison": "L_square_no_skip; square-by-skip-removal 2×2",
+      "outcome": "0% / 0%; interaction 0 / 0 pp.",
+      "limit": "Removing skip does not repair this square-induced failure.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Square + no skip + no hierarchy (+ fixed penalty)",
+      "comparison": "Two further LassoNet cumulative prefixes",
+      "outcome": "Both unresolved 0–100% / 0–100%.",
+      "limit": "Selector disconnection control; nominal 100% is not recovery.",
+      "sources": [
+        "X9"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Magnitude/direct parameterization × raw inputs",
+      "comparison": "O_absolute_raw and O_scalar_direct_raw with square controls",
+      "outcome": "All cells 0% / 0%; interaction 0 / 0 pp.",
+      "limit": "Separates parameterization conditional on common scalar split.",
+      "sources": [
+        "X10"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Affine scaling in strong joint RatioNorm",
+      "comparison": "Affine-only versus strong recipient",
+      "outcome": "50% / 50% → 50% / 0%.",
+      "limit": "Harm occurs only on input 2.",
+      "sources": [
+        "X10"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "One logit + affine in strong joint RatioNorm",
+      "comparison": "Full head-by-scaling 2×2",
+      "outcome": "Combined 50% / 50%; interaction 0 / +50 pp.",
+      "limit": "Interaction does not repeat in both inputs.",
+      "sources": [
+        "X10"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Previous joint RatioNorm prefix + continuous Adam",
+      "comparison": "Cumulative optimizer transfer",
+      "outcome": "50% / 50% retained.",
+      "limit": "No incremental recovery gain.",
+      "sources": [
+        "X10"
+      ]
+    },
+    {
+      "group": "Combinations",
+      "change": "Previous prefix + square channels",
+      "comparison": "Final joint RatioNorm cumulative prefix",
+      "outcome": "50% / 50% → 0% / 0%.",
+      "limit": "Main penalty remains RatioNorm; this tested prefix fails.",
+      "sources": [
+        "X10"
+      ]
+    }
+  ],
+  "pending": [
+    [
+      "Joint solver precision audit: 3/10/30/100 steps",
+      "Proposed Nov 26; not executed",
+      "Saved subproblems first. Hitting the three-step cap alone is not evidence of nonconvergence."
+    ],
+    [
+      "Full training with more complete local joint solves",
+      "Proposed; not executed",
+      "No new Recall@2 outcome exists."
+    ],
+    [
+      "Uniform relative-growth constraint on all feature groups",
+      "Proposed; not implemented/tested",
+      "A new constraint, still RatioNorm-only; no true-support-driven intervention."
+    ],
+    [
+      "Conditional delivery-withdrawal pair and 40 fresh fits",
+      "Registered Nov 24, not admitted",
+      "No development candidate met unambiguous 100% on both inputs."
+    ],
+    [
+      "All possible component subsets/orderings, global joint prox, universal best hyperparameters",
+      "Not established",
+      "Fixed chains, bounded local algorithms and small exploratory input sets do not cover these claims."
+    ]
+  ]
+}

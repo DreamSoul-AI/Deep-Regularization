@@ -2,6 +2,8 @@
 
 当前实验状态与完整结果统一从 [Deep Regularization 实验看板](<docs/实验看板 Deep Regularization.md>) 查看。看板区分512维全量配对运行、原仓库默认及历史均值，未完成项明确保留；下列日期记录用于追溯。
 
+[Ours vs Lasso 探索与本地 LassoFlexNet 基线](docs/ours-vs-lasso/README.md)：一帆侧10—11月研究记录、候选4稳定性对照及跨版本口径说明。已有团队实验直接复用。
+
 ## Research notes
 
 - [XOR / Ring 研究线程总结（2026-09-20）](docs/research/20260920-xor-ring-thread/README.md)

@@ -1,5 +1,7 @@
 # Deep Regularization 实验看板
 
+[Ours vs Lasso 专题](ours-vs-lasso/README.md)：有效 gate、LassoNet 组件与候选4的独立探索；包含不同数据和读出，请按各轮冻结口径阅读。LassoFlexNet 直接复用本看板已有24折，不重复训练。
+
 更新时间：2026-11-29 03:16（北京时间）。这是当前唯一汇总入口；旧日期记录只作方法与证据追溯。
 
 512维全量任务：**38/38条方法线完成**，已核验912/912个逐折结果。范围为 XOR、Ring、Ring+XOR、Ring+XOR+Sum，各1000样本、普通六折，只做ranking，不调参或下游重训。全量指本轮声明的方法清单，不扩到原CLI的attr-t、10模型bootstrap attr-b、普通NN预测或DAG2000维。

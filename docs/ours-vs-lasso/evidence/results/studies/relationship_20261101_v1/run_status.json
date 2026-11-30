@@ -1,0 +1,21 @@
+{
+  "study_id": "relationship_20261101_v1",
+  "status": "stopped_failure",
+  "controller_pid": 57180,
+  "started_utc": "2026-11-01T09:08:23.113588+00:00",
+  "total_jobs": 96,
+  "completed_jobs": 44,
+  "freeze_sha256": "13d786d1f09b741534b91267b70b4cb2f44f8a9a7877c0031f21fd91a65643c6",
+  "worker_pid": null,
+  "keep_awake": {
+    "system_required": true,
+    "display_required": false,
+    "scope": "controller_lifetime"
+  },
+  "current_job": "rel_c0_r1_l2_xor_i1",
+  "updated_utc": "2026-11-01T09:40:08.509862+00:00",
+  "elapsed_seconds": 1905.4219999997877,
+  "error": "Worker rel_c0_r1_l2_xor_i1 exited 1; inspect rel_c0_r1_l2_xor_i1.txt",
+  "stopped_utc": "2026-11-01T09:40:01.881213+00:00",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Projects\\NEW_Pruning_20251110\\results\\studies\\relationship_20261101_v1\\source_snapshot\\experiments\\deep_regularization\\relationship_study.py\", line 314, in run\n    raise RuntimeError(f\"Worker {job['job_id']} exited {code}; inspect {log.name}\")\nRuntimeError: Worker rel_c0_r1_l2_xor_i1 exited 1; inspect rel_c0_r1_l2_xor_i1.txt\n"
+}

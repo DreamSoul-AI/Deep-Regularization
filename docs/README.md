@@ -13,6 +13,10 @@ Research evidence and reproducibility notes. Consult the retained research index
 
 现行设计与计划从对应入口维护。历史开发、运行证据和研究素材按原有记录定位，保留实际日期、版本及证据来源。
 
+## Ours vs Lasso 探索
+
+[独立研究目录](ours-vs-lasso/README.md)收录一帆侧的既有探索、候选4更新稳定性工作和本地 LassoFlexNet 复用入口。它与上述四任务六折结果的口径不同，不合成同一张胜负表。
+
 ## Deep Regularization 研究计划
 
 - [研究计划与实验协议](<研究计划 Research Plan Deep Regularization.md>)

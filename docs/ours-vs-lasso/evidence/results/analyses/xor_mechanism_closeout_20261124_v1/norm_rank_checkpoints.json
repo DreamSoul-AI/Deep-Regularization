@@ -1,0 +1,1310 @@
+[
+  {
+    "instance": 1,
+    "arm": "L_native",
+    "epoch": 30,
+    "updates": 300,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          471,
+          471
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          166,
+          166
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_native",
+    "epoch": 100,
+    "updates": 1000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          25,
+          25
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          247,
+          247
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_native",
+    "epoch": 300,
+    "updates": 3000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          1,
+          1
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_native",
+    "epoch": 600,
+    "updates": 6000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_native",
+    "epoch": 1200,
+    "updates": 12000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          1,
+          1
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_native",
+    "epoch": 1800,
+    "updates": 18000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_native",
+    "epoch": 2400,
+    "updates": 24000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": false,
+        "rank_bounds": null
+      },
+      {
+        "feature": 1,
+        "eligible": false,
+        "rank_bounds": null
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_small",
+    "epoch": 30,
+    "updates": 300,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          471,
+          471
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          166,
+          166
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_small",
+    "epoch": 100,
+    "updates": 1000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          75,
+          75
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          339,
+          339
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_small",
+    "epoch": 300,
+    "updates": 3000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          46,
+          46
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          227,
+          227
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_small",
+    "epoch": 600,
+    "updates": 6000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          17,
+          17
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          116,
+          116
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_small",
+    "epoch": 1200,
+    "updates": 12000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_small",
+    "epoch": 1800,
+    "updates": 18000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_small",
+    "epoch": 2400,
+    "updates": 24000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_center",
+    "epoch": 30,
+    "updates": 300,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          471,
+          471
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          166,
+          166
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_center",
+    "epoch": 100,
+    "updates": 1000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          24,
+          24
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          189,
+          189
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_center",
+    "epoch": 300,
+    "updates": 3000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          7,
+          7
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          44,
+          44
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_center",
+    "epoch": 600,
+    "updates": 6000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_center",
+    "epoch": 1200,
+    "updates": 12000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_center",
+    "epoch": 1800,
+    "updates": 18000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_center",
+    "epoch": 2400,
+    "updates": 24000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_large",
+    "epoch": 30,
+    "updates": 300,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          471,
+          471
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          166,
+          166
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_large",
+    "epoch": 100,
+    "updates": 1000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_large",
+    "epoch": 300,
+    "updates": 3000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_large",
+    "epoch": 600,
+    "updates": 6000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_large",
+    "epoch": 1200,
+    "updates": 12000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_large",
+    "epoch": 1800,
+    "updates": 18000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": false,
+        "rank_bounds": null
+      },
+      {
+        "feature": 1,
+        "eligible": false,
+        "rank_bounds": null
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_large",
+    "epoch": 2400,
+    "updates": 24000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": false,
+        "rank_bounds": null
+      },
+      {
+        "feature": 1,
+        "eligible": false,
+        "rank_bounds": null
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_native",
+    "epoch": 30,
+    "updates": 300,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          206,
+          206
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          157,
+          157
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_native",
+    "epoch": 100,
+    "updates": 1000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          7,
+          7
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          12,
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_native",
+    "epoch": 300,
+    "updates": 3000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_native",
+    "epoch": 600,
+    "updates": 6000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          1,
+          1
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_native",
+    "epoch": 1200,
+    "updates": 12000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_native",
+    "epoch": 1800,
+    "updates": 18000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_native",
+    "epoch": 2400,
+    "updates": 24000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": false,
+        "rank_bounds": null
+      },
+      {
+        "feature": 1,
+        "eligible": false,
+        "rank_bounds": null
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_small",
+    "epoch": 30,
+    "updates": 300,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          206,
+          206
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          157,
+          157
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_small",
+    "epoch": 100,
+    "updates": 1000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          109,
+          109
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          63,
+          63
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_small",
+    "epoch": 300,
+    "updates": 3000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          39,
+          39
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          26,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_small",
+    "epoch": 600,
+    "updates": 6000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          12,
+          12
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          11,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_small",
+    "epoch": 1200,
+    "updates": 12000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_small",
+    "epoch": 1800,
+    "updates": 18000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_small",
+    "epoch": 2400,
+    "updates": 24000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_center",
+    "epoch": 30,
+    "updates": 300,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          206,
+          206
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          157,
+          157
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_center",
+    "epoch": 100,
+    "updates": 1000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          22,
+          22
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          18,
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_center",
+    "epoch": 300,
+    "updates": 3000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          10,
+          10
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          6,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_center",
+    "epoch": 600,
+    "updates": 6000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_center",
+    "epoch": 1200,
+    "updates": 12000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_center",
+    "epoch": 1800,
+    "updates": 18000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_center",
+    "epoch": 2400,
+    "updates": 24000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_large",
+    "epoch": 30,
+    "updates": 300,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          206,
+          206
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          157,
+          157
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_large",
+    "epoch": 100,
+    "updates": 1000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          6,
+          6
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_large",
+    "epoch": 300,
+    "updates": 3000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_large",
+    "epoch": 600,
+    "updates": 6000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_large",
+    "epoch": 1200,
+    "updates": 12000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": true,
+        "rank_bounds": [
+          2,
+          2
+        ]
+      },
+      {
+        "feature": 1,
+        "eligible": true,
+        "rank_bounds": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_large",
+    "epoch": 1800,
+    "updates": 18000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": false,
+        "rank_bounds": null
+      },
+      {
+        "feature": 1,
+        "eligible": false,
+        "rank_bounds": null
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_large",
+    "epoch": 2400,
+    "updates": 24000,
+    "true_features": [
+      {
+        "feature": 0,
+        "eligible": false,
+        "rank_bounds": null
+      },
+      {
+        "feature": 1,
+        "eligible": false,
+        "rank_bounds": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,3657 @@
+{
+  "source_sha256": "982f2b7d1f20fb5d3837f7f4f1b7c103cb22ab34aad88ef8038d801c41e54b22",
+  "configuration": {
+    "study_id": "grid_skip_20261029_v1",
+    "execution_target": "local",
+    "lease": null,
+    "created_utc": "2026-10-29T09:02:29.647573+00:00",
+    "environment": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.5.1+cu121",
+      "scikit-learn": "1.7.2",
+      "lassonet": "0.0.20",
+      "python": "3.10.7 (tags/v3.10.7:6cc6b13, Sep  5 2022, 14:08:36) [MSC v.1933 64 bit (AMD64)]",
+      "executable": "E:\\Projects\\NEW_Pruning_20251110\\.venv-deep-regularization\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.26120-SP0",
+      "machine": "AMD64",
+      "cuda_available": true,
+      "cuda_runtime": "12.1",
+      "cudnn_version": 90100,
+      "cuda_device": {
+        "name": "NVIDIA GeForce RTX 3060 Ti",
+        "capability": [
+          8,
+          6
+        ],
+        "total_memory": 8589279232
+      },
+      "cuda_driver": "610.88"
+    },
+    "grid_levels": {
+      "C": [
+        0.001,
+        0.01,
+        0.1
+      ],
+      "rho": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "lr": [
+        0.0001,
+        0.001,
+        0.01
+      ]
+    },
+    "total_jobs": 116,
+    "jobs": [
+      {
+        "stage": "skip",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "skip/skip_xor_p128_i1_f1.npz",
+        "input_sha256": "25dfbea7bcc2cdaab234ec10effa796e09d2f99403abd91a2abec430a97dacfd",
+        "job_id": "skip_xor_128_i1_skip_on",
+        "method": "lassonet",
+        "point": "skip_on",
+        "config": {
+          "seed": 2726113910,
+          "device": "cpu",
+          "runtime_profile": "cpu_reference_v1",
+          "max_sparse_points": 1000,
+          "profile": {
+            "package_version": "0.0.20",
+            "hidden_dims": [
+              32,
+              32
+            ],
+            "n_iters": [
+              30,
+              30
+            ],
+            "batch_size": 64,
+            "dropout": 0.0,
+            "patience": [
+              10,
+              10
+            ],
+            "lambda_start": 3.2768,
+            "lambda_seq": null,
+            "path_multiplier": 1.02,
+            "M": 10.0,
+            "gamma": 0.0,
+            "gamma_skip": 0.0,
+            "groups": null,
+            "backtrack": false,
+            "val_size": 0.1,
+            "tol": 0.9999,
+            "class_weight": null,
+            "dense_optimizer": {
+              "name": "Adam",
+              "lr": 0.001
+            },
+            "path_optimizer": {
+              "name": "SGD",
+              "lr": 0.001,
+              "momentum": 0.9
+            },
+            "verbose": 0
+          },
+          "skip_prediction": true
+        }
+      },
+      {
+        "stage": "skip",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "skip/skip_xor_p128_i1_f1.npz",
+        "input_sha256": "25dfbea7bcc2cdaab234ec10effa796e09d2f99403abd91a2abec430a97dacfd",
+        "job_id": "skip_xor_128_i1_skip_off",
+        "method": "lassonet",
+        "point": "skip_off",
+        "config": {
+          "seed": 2726113910,
+          "device": "cpu",
+          "runtime_profile": "cpu_reference_v1",
+          "max_sparse_points": 1000,
+          "profile": {
+            "package_version": "0.0.20",
+            "hidden_dims": [
+              32,
+              32
+            ],
+            "n_iters": [
+              30,
+              30
+            ],
+            "batch_size": 64,
+            "dropout": 0.0,
+            "patience": [
+              10,
+              10
+            ],
+            "lambda_start": 3.2768,
+            "lambda_seq": null,
+            "path_multiplier": 1.02,
+            "M": 10.0,
+            "gamma": 0.0,
+            "gamma_skip": 0.0,
+            "groups": null,
+            "backtrack": false,
+            "val_size": 0.1,
+            "tol": 0.9999,
+            "class_weight": null,
+            "dense_optimizer": {
+              "name": "Adam",
+              "lr": 0.001
+            },
+            "path_optimizer": {
+              "name": "SGD",
+              "lr": 0.001,
+              "momentum": 0.9
+            },
+            "verbose": 0
+          },
+          "skip_prediction": false
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c0_r0_l0",
+        "method": "current",
+        "point": "c0_r0_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c0_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c0_r0_l1",
+        "method": "current",
+        "point": "c0_r0_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c0_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c0_r0_l2",
+        "method": "current",
+        "point": "c0_r0_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c0_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c0_r1_l0",
+        "method": "current",
+        "point": "c0_r1_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c0_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c0_r1_l1",
+        "method": "current",
+        "point": "c0_r1_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c0_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c0_r1_l2",
+        "method": "current",
+        "point": "c0_r1_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c0_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c0_r2_l0",
+        "method": "current",
+        "point": "c0_r2_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c0_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c0_r2_l1",
+        "method": "current",
+        "point": "c0_r2_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c0_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c0_r2_l2",
+        "method": "current",
+        "point": "c0_r2_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c0_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c1_r0_l0",
+        "method": "current",
+        "point": "c1_r0_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c1_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c1_r0_l1",
+        "method": "current",
+        "point": "c1_r0_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c1_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c1_r0_l2",
+        "method": "current",
+        "point": "c1_r0_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c1_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c1_r1_l0",
+        "method": "current",
+        "point": "c1_r1_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c1_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c1_r1_l1",
+        "method": "current",
+        "point": "c1_r1_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c1_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c1_r1_l2",
+        "method": "current",
+        "point": "c1_r1_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c1_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c1_r2_l0",
+        "method": "current",
+        "point": "c1_r2_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c1_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c1_r2_l1",
+        "method": "current",
+        "point": "c1_r2_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c1_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c1_r2_l2",
+        "method": "current",
+        "point": "c1_r2_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c1_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c2_r0_l0",
+        "method": "current",
+        "point": "c2_r0_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c2_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c2_r0_l1",
+        "method": "current",
+        "point": "c2_r0_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c2_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c2_r0_l2",
+        "method": "current",
+        "point": "c2_r0_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c2_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c2_r1_l0",
+        "method": "current",
+        "point": "c2_r1_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c2_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c2_r1_l1",
+        "method": "current",
+        "point": "c2_r1_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c2_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c2_r1_l2",
+        "method": "current",
+        "point": "c2_r1_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c2_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c2_r2_l0",
+        "method": "current",
+        "point": "c2_r2_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c2_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c2_r2_l1",
+        "method": "current",
+        "point": "c2_r2_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c2_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i1_f1.npz",
+        "input_sha256": "ed227d683e7985c8e403e3b7ff233f468a9e3c33ba705f26a9481dd8b81662d8",
+        "job_id": "grid_ring_128_i1_c2_r2_l2",
+        "method": "current",
+        "point": "c2_r2_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726102910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i1_c2_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "skip",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "skip/skip_xor_p128_i2_f1.npz",
+        "input_sha256": "cf618e9471da4c07dfa7f32620a1a215b0ce4468709fd5d5685ee227e437f4cc",
+        "job_id": "skip_xor_128_i2_skip_on",
+        "method": "lassonet",
+        "point": "skip_on",
+        "config": {
+          "seed": 2726113920,
+          "device": "cpu",
+          "runtime_profile": "cpu_reference_v1",
+          "max_sparse_points": 1000,
+          "profile": {
+            "package_version": "0.0.20",
+            "hidden_dims": [
+              32,
+              32
+            ],
+            "n_iters": [
+              30,
+              30
+            ],
+            "batch_size": 64,
+            "dropout": 0.0,
+            "patience": [
+              10,
+              10
+            ],
+            "lambda_start": 3.2768,
+            "lambda_seq": null,
+            "path_multiplier": 1.02,
+            "M": 10.0,
+            "gamma": 0.0,
+            "gamma_skip": 0.0,
+            "groups": null,
+            "backtrack": false,
+            "val_size": 0.1,
+            "tol": 0.9999,
+            "class_weight": null,
+            "dense_optimizer": {
+              "name": "Adam",
+              "lr": 0.001
+            },
+            "path_optimizer": {
+              "name": "SGD",
+              "lr": 0.001,
+              "momentum": 0.9
+            },
+            "verbose": 0
+          },
+          "skip_prediction": true
+        }
+      },
+      {
+        "stage": "skip",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "skip/skip_xor_p128_i2_f1.npz",
+        "input_sha256": "cf618e9471da4c07dfa7f32620a1a215b0ce4468709fd5d5685ee227e437f4cc",
+        "job_id": "skip_xor_128_i2_skip_off",
+        "method": "lassonet",
+        "point": "skip_off",
+        "config": {
+          "seed": 2726113920,
+          "device": "cpu",
+          "runtime_profile": "cpu_reference_v1",
+          "max_sparse_points": 1000,
+          "profile": {
+            "package_version": "0.0.20",
+            "hidden_dims": [
+              32,
+              32
+            ],
+            "n_iters": [
+              30,
+              30
+            ],
+            "batch_size": 64,
+            "dropout": 0.0,
+            "patience": [
+              10,
+              10
+            ],
+            "lambda_start": 3.2768,
+            "lambda_seq": null,
+            "path_multiplier": 1.02,
+            "M": 10.0,
+            "gamma": 0.0,
+            "gamma_skip": 0.0,
+            "groups": null,
+            "backtrack": false,
+            "val_size": 0.1,
+            "tol": 0.9999,
+            "class_weight": null,
+            "dense_optimizer": {
+              "name": "Adam",
+              "lr": 0.001
+            },
+            "path_optimizer": {
+              "name": "SGD",
+              "lr": 0.001,
+              "momentum": 0.9
+            },
+            "verbose": 0
+          },
+          "skip_prediction": false
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c0_r0_l0",
+        "method": "current",
+        "point": "c0_r0_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c0_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c0_r0_l1",
+        "method": "current",
+        "point": "c0_r0_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c0_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c0_r0_l2",
+        "method": "current",
+        "point": "c0_r0_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c0_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c0_r1_l0",
+        "method": "current",
+        "point": "c0_r1_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c0_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c0_r1_l1",
+        "method": "current",
+        "point": "c0_r1_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c0_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c0_r1_l2",
+        "method": "current",
+        "point": "c0_r1_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c0_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c0_r2_l0",
+        "method": "current",
+        "point": "c0_r2_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c0_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c0_r2_l1",
+        "method": "current",
+        "point": "c0_r2_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c0_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c0_r2_l2",
+        "method": "current",
+        "point": "c0_r2_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c0_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c1_r0_l0",
+        "method": "current",
+        "point": "c1_r0_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c1_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c1_r0_l1",
+        "method": "current",
+        "point": "c1_r0_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c1_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c1_r0_l2",
+        "method": "current",
+        "point": "c1_r0_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c1_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c1_r1_l0",
+        "method": "current",
+        "point": "c1_r1_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c1_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c1_r1_l1",
+        "method": "current",
+        "point": "c1_r1_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c1_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c1_r1_l2",
+        "method": "current",
+        "point": "c1_r1_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c1_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c1_r2_l0",
+        "method": "current",
+        "point": "c1_r2_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c1_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c1_r2_l1",
+        "method": "current",
+        "point": "c1_r2_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c1_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c1_r2_l2",
+        "method": "current",
+        "point": "c1_r2_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c1_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c2_r0_l0",
+        "method": "current",
+        "point": "c2_r0_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c2_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c2_r0_l1",
+        "method": "current",
+        "point": "c2_r0_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c2_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c2_r0_l2",
+        "method": "current",
+        "point": "c2_r0_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c2_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c2_r1_l0",
+        "method": "current",
+        "point": "c2_r1_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c2_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c2_r1_l1",
+        "method": "current",
+        "point": "c2_r1_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c2_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c2_r1_l2",
+        "method": "current",
+        "point": "c2_r1_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c2_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c2_r2_l0",
+        "method": "current",
+        "point": "c2_r2_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c2_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c2_r2_l1",
+        "method": "current",
+        "point": "c2_r2_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c2_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "ring",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_ring_p128_i2_f1.npz",
+        "input_sha256": "ed8e3392535fd852e26dfea51665d1e464830561872990616ffbb92f50e92711",
+        "job_id": "grid_ring_128_i2_c2_r2_l2",
+        "method": "current",
+        "point": "c2_r2_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726102920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_ring_128_i2_c2_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "skip",
+        "task": "xor",
+        "p": 512,
+        "instance": 1,
+        "fold": 1,
+        "input": "skip/skip_xor_p512_i1_f1.npz",
+        "input_sha256": "510c774d5965182207793f806baf405916644826de7cf0648337ad2692a1af55",
+        "job_id": "skip_xor_512_i1_skip_on",
+        "method": "lassonet",
+        "point": "skip_on",
+        "config": {
+          "seed": 2726114010,
+          "device": "cpu",
+          "runtime_profile": "cpu_reference_v1",
+          "max_sparse_points": 1000,
+          "profile": {
+            "package_version": "0.0.20",
+            "hidden_dims": [
+              32,
+              32
+            ],
+            "n_iters": [
+              30,
+              30
+            ],
+            "batch_size": 64,
+            "dropout": 0.0,
+            "patience": [
+              10,
+              10
+            ],
+            "lambda_start": 3.2768,
+            "lambda_seq": null,
+            "path_multiplier": 1.02,
+            "M": 10.0,
+            "gamma": 0.0,
+            "gamma_skip": 0.0,
+            "groups": null,
+            "backtrack": false,
+            "val_size": 0.1,
+            "tol": 0.9999,
+            "class_weight": null,
+            "dense_optimizer": {
+              "name": "Adam",
+              "lr": 0.001
+            },
+            "path_optimizer": {
+              "name": "SGD",
+              "lr": 0.001,
+              "momentum": 0.9
+            },
+            "verbose": 0
+          },
+          "skip_prediction": true
+        }
+      },
+      {
+        "stage": "skip",
+        "task": "xor",
+        "p": 512,
+        "instance": 1,
+        "fold": 1,
+        "input": "skip/skip_xor_p512_i1_f1.npz",
+        "input_sha256": "510c774d5965182207793f806baf405916644826de7cf0648337ad2692a1af55",
+        "job_id": "skip_xor_512_i1_skip_off",
+        "method": "lassonet",
+        "point": "skip_off",
+        "config": {
+          "seed": 2726114010,
+          "device": "cpu",
+          "runtime_profile": "cpu_reference_v1",
+          "max_sparse_points": 1000,
+          "profile": {
+            "package_version": "0.0.20",
+            "hidden_dims": [
+              32,
+              32
+            ],
+            "n_iters": [
+              30,
+              30
+            ],
+            "batch_size": 64,
+            "dropout": 0.0,
+            "patience": [
+              10,
+              10
+            ],
+            "lambda_start": 3.2768,
+            "lambda_seq": null,
+            "path_multiplier": 1.02,
+            "M": 10.0,
+            "gamma": 0.0,
+            "gamma_skip": 0.0,
+            "groups": null,
+            "backtrack": false,
+            "val_size": 0.1,
+            "tol": 0.9999,
+            "class_weight": null,
+            "dense_optimizer": {
+              "name": "Adam",
+              "lr": 0.001
+            },
+            "path_optimizer": {
+              "name": "SGD",
+              "lr": 0.001,
+              "momentum": 0.9
+            },
+            "verbose": 0
+          },
+          "skip_prediction": false
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c0_r0_l0",
+        "method": "current",
+        "point": "c0_r0_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c0_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c0_r0_l1",
+        "method": "current",
+        "point": "c0_r0_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c0_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c0_r0_l2",
+        "method": "current",
+        "point": "c0_r0_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c0_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c0_r1_l0",
+        "method": "current",
+        "point": "c0_r1_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c0_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c0_r1_l1",
+        "method": "current",
+        "point": "c0_r1_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c0_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c0_r1_l2",
+        "method": "current",
+        "point": "c0_r1_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c0_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c0_r2_l0",
+        "method": "current",
+        "point": "c0_r2_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c0_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c0_r2_l1",
+        "method": "current",
+        "point": "c0_r2_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c0_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c0_r2_l2",
+        "method": "current",
+        "point": "c0_r2_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c0_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c1_r0_l0",
+        "method": "current",
+        "point": "c1_r0_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c1_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c1_r0_l1",
+        "method": "current",
+        "point": "c1_r0_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c1_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c1_r0_l2",
+        "method": "current",
+        "point": "c1_r0_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c1_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c1_r1_l0",
+        "method": "current",
+        "point": "c1_r1_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c1_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c1_r1_l1",
+        "method": "current",
+        "point": "c1_r1_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c1_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c1_r1_l2",
+        "method": "current",
+        "point": "c1_r1_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c1_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c1_r2_l0",
+        "method": "current",
+        "point": "c1_r2_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c1_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c1_r2_l1",
+        "method": "current",
+        "point": "c1_r2_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c1_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c1_r2_l2",
+        "method": "current",
+        "point": "c1_r2_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c1_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c2_r0_l0",
+        "method": "current",
+        "point": "c2_r0_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c2_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c2_r0_l1",
+        "method": "current",
+        "point": "c2_r0_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c2_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c2_r0_l2",
+        "method": "current",
+        "point": "c2_r0_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c2_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c2_r1_l0",
+        "method": "current",
+        "point": "c2_r1_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c2_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c2_r1_l1",
+        "method": "current",
+        "point": "c2_r1_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c2_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c2_r1_l2",
+        "method": "current",
+        "point": "c2_r1_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c2_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c2_r2_l0",
+        "method": "current",
+        "point": "c2_r2_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c2_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c2_r2_l1",
+        "method": "current",
+        "point": "c2_r2_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c2_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 1,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i1_f1.npz",
+        "input_sha256": "7a2c69cd301896e9677a20cebfc62e71791aa748e5ba56d93290bfbf7225cbd6",
+        "job_id": "grid_xor_128_i1_c2_r2_l2",
+        "method": "current",
+        "point": "c2_r2_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726103910,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i1_c2_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "skip",
+        "task": "xor",
+        "p": 512,
+        "instance": 2,
+        "fold": 1,
+        "input": "skip/skip_xor_p512_i2_f1.npz",
+        "input_sha256": "6caf174a023494396047d7d6de988bc2bae107fcc3c02e3d8cee90f3f06e9ccb",
+        "job_id": "skip_xor_512_i2_skip_on",
+        "method": "lassonet",
+        "point": "skip_on",
+        "config": {
+          "seed": 2726114020,
+          "device": "cpu",
+          "runtime_profile": "cpu_reference_v1",
+          "max_sparse_points": 1000,
+          "profile": {
+            "package_version": "0.0.20",
+            "hidden_dims": [
+              32,
+              32
+            ],
+            "n_iters": [
+              30,
+              30
+            ],
+            "batch_size": 64,
+            "dropout": 0.0,
+            "patience": [
+              10,
+              10
+            ],
+            "lambda_start": 3.2768,
+            "lambda_seq": null,
+            "path_multiplier": 1.02,
+            "M": 10.0,
+            "gamma": 0.0,
+            "gamma_skip": 0.0,
+            "groups": null,
+            "backtrack": false,
+            "val_size": 0.1,
+            "tol": 0.9999,
+            "class_weight": null,
+            "dense_optimizer": {
+              "name": "Adam",
+              "lr": 0.001
+            },
+            "path_optimizer": {
+              "name": "SGD",
+              "lr": 0.001,
+              "momentum": 0.9
+            },
+            "verbose": 0
+          },
+          "skip_prediction": true
+        }
+      },
+      {
+        "stage": "skip",
+        "task": "xor",
+        "p": 512,
+        "instance": 2,
+        "fold": 1,
+        "input": "skip/skip_xor_p512_i2_f1.npz",
+        "input_sha256": "6caf174a023494396047d7d6de988bc2bae107fcc3c02e3d8cee90f3f06e9ccb",
+        "job_id": "skip_xor_512_i2_skip_off",
+        "method": "lassonet",
+        "point": "skip_off",
+        "config": {
+          "seed": 2726114020,
+          "device": "cpu",
+          "runtime_profile": "cpu_reference_v1",
+          "max_sparse_points": 1000,
+          "profile": {
+            "package_version": "0.0.20",
+            "hidden_dims": [
+              32,
+              32
+            ],
+            "n_iters": [
+              30,
+              30
+            ],
+            "batch_size": 64,
+            "dropout": 0.0,
+            "patience": [
+              10,
+              10
+            ],
+            "lambda_start": 3.2768,
+            "lambda_seq": null,
+            "path_multiplier": 1.02,
+            "M": 10.0,
+            "gamma": 0.0,
+            "gamma_skip": 0.0,
+            "groups": null,
+            "backtrack": false,
+            "val_size": 0.1,
+            "tol": 0.9999,
+            "class_weight": null,
+            "dense_optimizer": {
+              "name": "Adam",
+              "lr": 0.001
+            },
+            "path_optimizer": {
+              "name": "SGD",
+              "lr": 0.001,
+              "momentum": 0.9
+            },
+            "verbose": 0
+          },
+          "skip_prediction": false
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c0_r0_l0",
+        "method": "current",
+        "point": "c0_r0_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c0_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c0_r0_l1",
+        "method": "current",
+        "point": "c0_r0_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c0_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c0_r0_l2",
+        "method": "current",
+        "point": "c0_r0_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c0_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c0_r1_l0",
+        "method": "current",
+        "point": "c0_r1_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c0_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c0_r1_l1",
+        "method": "current",
+        "point": "c0_r1_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c0_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c0_r1_l2",
+        "method": "current",
+        "point": "c0_r1_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c0_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c0_r2_l0",
+        "method": "current",
+        "point": "c0_r2_l0",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c0_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c0_r2_l1",
+        "method": "current",
+        "point": "c0_r2_l1",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c0_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c0_r2_l2",
+        "method": "current",
+        "point": "c0_r2_l2",
+        "config": {
+          "C": 0.001,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c0_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c1_r0_l0",
+        "method": "current",
+        "point": "c1_r0_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c1_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c1_r0_l1",
+        "method": "current",
+        "point": "c1_r0_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c1_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c1_r0_l2",
+        "method": "current",
+        "point": "c1_r0_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c1_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c1_r1_l0",
+        "method": "current",
+        "point": "c1_r1_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c1_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c1_r1_l1",
+        "method": "current",
+        "point": "c1_r1_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c1_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c1_r1_l2",
+        "method": "current",
+        "point": "c1_r1_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c1_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c1_r2_l0",
+        "method": "current",
+        "point": "c1_r2_l0",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c1_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c1_r2_l1",
+        "method": "current",
+        "point": "c1_r2_l1",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c1_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c1_r2_l2",
+        "method": "current",
+        "point": "c1_r2_l2",
+        "config": {
+          "C": 0.01,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c1_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c2_r0_l0",
+        "method": "current",
+        "point": "c2_r0_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.0001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c2_r0_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c2_r0_l1",
+        "method": "current",
+        "point": "c2_r0_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c2_r0_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c2_r0_l2",
+        "method": "current",
+        "point": "c2_r0_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 0.1,
+          "lr": 0.01,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c2_r0_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c2_r1_l0",
+        "method": "current",
+        "point": "c2_r1_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.0001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c2_r1_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c2_r1_l1",
+        "method": "current",
+        "point": "c2_r1_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c2_r1_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c2_r1_l2",
+        "method": "current",
+        "point": "c2_r1_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 1.0,
+          "lr": 0.01,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c2_r1_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c2_r2_l0",
+        "method": "current",
+        "point": "c2_r2_l0",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.0001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c2_r2_l0",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c2_r2_l1",
+        "method": "current",
+        "point": "c2_r2_l1",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.001,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c2_r2_l1",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      },
+      {
+        "stage": "grid",
+        "task": "xor",
+        "p": 128,
+        "instance": 2,
+        "fold": 1,
+        "input": "grid/grid_xor_p128_i2_f1.npz",
+        "input_sha256": "91f46c0692bf16524a77c913af12837b478267ce6a1b7116c3e4f906ce6792d6",
+        "job_id": "grid_xor_128_i2_c2_r2_l2",
+        "method": "current",
+        "point": "c2_r2_l2",
+        "config": {
+          "C": 0.1,
+          "rho": 10.0,
+          "lr": 0.01,
+          "seed": 2726103920,
+          "device": "cuda:0",
+          "epochs": 120,
+          "batch_size": 64,
+          "hidden_dims": [
+            32,
+            32
+          ],
+          "checkpoint_every": 10,
+          "study_id": "grid_skip_20261029_v1",
+          "job_id": "grid_xor_128_i2_c2_r2_l2",
+          "protocol_ref": "docs/plans/PLAN_20261029_GRID_SKIP_V1.md"
+        }
+      }
+    ],
+    "budget": {
+      "current_trainings": 108,
+      "lassonet_paths": 8,
+      "wall_time_target_seconds": 7200
+    },
+    "runtime_policy": "Check budget before each job; finish active bounded job, then stop; no retry or extension",
+    "selection": "No grid winner promotion; fixed epoch120; LassoNet earliest minimum inner-validation loss",
+    "pairing": "Same input and initialization seed within every grid and skip pair",
+    "failure_policy": "Stop on first software/numeric/resource/incomplete-path failure; retain all evidence",
+    "skip_scope": "Direct additive skip prediction on/off; retain original theta, hierarchy, prox, optimizers and path",
+    "lassonet_numerics": "Official 0.0.20 plus identical local zero-norm radial fallback in both arms; activation counted",
+    "deferred": [
+      "current-method skip transfer",
+      "other LassoNet modifications",
+      "RF500",
+      "recipe confirmation"
+    ]
+  }
+}

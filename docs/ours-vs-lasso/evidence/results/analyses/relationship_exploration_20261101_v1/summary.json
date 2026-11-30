@@ -1,0 +1,750 @@
+{
+  "analysis_id": "relationship_exploration_20261101_v1",
+  "metric": "mean_recall_at_2",
+  "post_outcome_development": true,
+  "assessment": [
+    {
+      "cohort": "main_nested_cv",
+      "task": "ring",
+      "scored_cases": 375,
+      "unique_configurations": 125,
+      "zero_target_cases": 0,
+      "models": {
+        "product": {
+          "mae": 0.1817981507075435,
+          "worst_error": 0.7028703338671543,
+          "per_instance_deviation": [
+            0.30561842727082345,
+            0.194753822183343
+          ]
+        },
+        "product_lr": {
+          "mae": 0.18626808783535148,
+          "worst_error": 0.7028703338671543,
+          "per_instance_deviation": [
+            0.3095131097604314,
+            0.19936880857504782
+          ]
+        },
+        "full3d": {
+          "mae": 0.1585569138141646,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.27914243744927875,
+            0.2115547403798419
+          ]
+        },
+        "quadratic_additive": {
+          "mae": 0.1877029443301997,
+          "worst_error": 0.6387886503015974,
+          "per_instance_deviation": [
+            0.30695688102128044,
+            0.20564038356697562
+          ]
+        },
+        "quadratic_full": {
+          "mae": 0.1696092632203525,
+          "worst_error": 0.9188624712846503,
+          "per_instance_deviation": [
+            0.29452781534212613,
+            0.20511240408176823
+          ]
+        },
+        "constant": {
+          "mae": 0.25095999999999974,
+          "worst_error": 0.59,
+          "per_instance_deviation": [
+            0.40221333333333315,
+            0.2253733333333327
+          ]
+        },
+        "zero": {
+          "mae": 0.788,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.644,
+            0.932
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "main_nested_cv",
+      "task": "xor",
+      "scored_cases": 375,
+      "unique_configurations": 125,
+      "zero_target_cases": 57,
+      "models": {
+        "product": {
+          "mae": 0.25421092433214953,
+          "worst_error": 0.8061313155639804,
+          "per_instance_deviation": [
+            0.4128933946292218,
+            0.34078788549821504
+          ]
+        },
+        "product_lr": {
+          "mae": 0.24881626415619734,
+          "worst_error": 0.9789315534595158,
+          "per_instance_deviation": [
+            0.3933625955255388,
+            0.32857494669831466
+          ]
+        },
+        "full3d": {
+          "mae": 0.1994769756572765,
+          "worst_error": 0.9292246640808459,
+          "per_instance_deviation": [
+            0.3621854642185089,
+            0.2701684934158679
+          ]
+        },
+        "quadratic_additive": {
+          "mae": 0.2455941979780156,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.38909881272695185,
+            0.32487194756397264
+          ]
+        },
+        "quadratic_full": {
+          "mae": 0.2424189275573378,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.38978836509424286,
+            0.3123448292827758
+          ]
+        },
+        "constant": {
+          "mae": 0.31580000000000036,
+          "worst_error": 0.7,
+          "per_instance_deviation": [
+            0.48025333333333386,
+            0.4120933333333335
+          ]
+        },
+        "zero": {
+          "mae": 0.61,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.424,
+            0.796
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "main_nested_cv",
+      "task": "macro",
+      "scored_cases": 750,
+      "unique_configurations": 250,
+      "models": {
+        "product": {
+          "mae": 0.2180045375198465,
+          "worst_error": 0.8061313155639804
+        },
+        "product_lr": {
+          "mae": 0.2175421759957744,
+          "worst_error": 0.9789315534595158
+        },
+        "full3d": {
+          "mae": 0.17901694473572055,
+          "worst_error": 1.0
+        },
+        "quadratic_additive": {
+          "mae": 0.21664857115410766,
+          "worst_error": 1.0
+        },
+        "quadratic_full": {
+          "mae": 0.20601409538884513,
+          "worst_error": 1.0
+        },
+        "constant": {
+          "mae": 0.2833800000000001,
+          "worst_error": 0.7
+        },
+        "zero": {
+          "mae": 0.6990000000000001,
+          "worst_error": 1.0
+        }
+      }
+    },
+    {
+      "cohort": "upper_C",
+      "task": "ring",
+      "scored_cases": 9,
+      "unique_configurations": 9,
+      "zero_target_cases": 2,
+      "models": {
+        "product": {
+          "mae": 0.3020364257094368,
+          "worst_error": 0.6212144347557069,
+          "per_instance_deviation": [
+            0.46870309237610347,
+            0.40890623486668837
+          ]
+        },
+        "product_lr": {
+          "mae": 0.3020364257094368,
+          "worst_error": 0.6212144347557069,
+          "per_instance_deviation": [
+            0.46870309237610347,
+            0.40890623486668837
+          ]
+        },
+        "full3d": {
+          "mae": 0.3206369758634079,
+          "worst_error": 0.6966479348785388,
+          "per_instance_deviation": [
+            0.48435983519818315,
+            0.34461266290005826
+          ]
+        },
+        "quadratic_additive": {
+          "mae": 0.2883918401491099,
+          "worst_error": 0.5744888144326208,
+          "per_instance_deviation": [
+            0.417520503375367,
+            0.47683707209583953
+          ]
+        },
+        "quadratic_full": {
+          "mae": 0.3413281360940922,
+          "worst_error": 0.5957988432005359,
+          "per_instance_deviation": [
+            0.48304221379674217,
+            0.4476068058134906
+          ]
+        },
+        "constant": {
+          "mae": 0.43777777777777793,
+          "worst_error": 0.788,
+          "per_instance_deviation": [
+            0.6044444444444446,
+            0.4124444444444444
+          ]
+        },
+        "zero": {
+          "mae": 0.4444444444444444,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.2777777777777778,
+            0.6111111111111112
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "upper_C",
+      "task": "xor",
+      "scored_cases": 9,
+      "unique_configurations": 9,
+      "zero_target_cases": 5,
+      "models": {
+        "product": {
+          "mae": 0.2666401954917639,
+          "worst_error": 0.534921129591242,
+          "per_instance_deviation": [
+            0.41305182402511353,
+            0.43804139825119554
+          ]
+        },
+        "product_lr": {
+          "mae": 0.24343151861410492,
+          "worst_error": 0.5305852599275084,
+          "per_instance_deviation": [
+            0.38599483885503383,
+            0.4254693189755334
+          ]
+        },
+        "full3d": {
+          "mae": 0.4393408150309897,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.5548780113569133,
+            0.4142153313984738
+          ]
+        },
+        "quadratic_additive": {
+          "mae": 0.29757518458508614,
+          "worst_error": 0.4326457256447602,
+          "per_instance_deviation": [
+            0.33824517425203215,
+            0.46842748664699396
+          ]
+        },
+        "quadratic_full": {
+          "mae": 0.2678734762079107,
+          "worst_error": 0.4760211644191309,
+          "per_instance_deviation": [
+            0.40281535940041374,
+            0.4212820509238021
+          ]
+        },
+        "constant": {
+          "mae": 0.41555555555555546,
+          "worst_error": 0.61,
+          "per_instance_deviation": [
+            0.61,
+            0.48111111111111104
+          ]
+        },
+        "zero": {
+          "mae": 0.19444444444444445,
+          "worst_error": 0.5,
+          "per_instance_deviation": [
+            0.0,
+            0.3888888888888889
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "upper_C",
+      "task": "macro",
+      "scored_cases": 18,
+      "unique_configurations": 18,
+      "models": {
+        "product": {
+          "mae": 0.28433831060060033,
+          "worst_error": 0.6212144347557069
+        },
+        "product_lr": {
+          "mae": 0.27273397216177087,
+          "worst_error": 0.6212144347557069
+        },
+        "full3d": {
+          "mae": 0.3799888954471988,
+          "worst_error": 1.0
+        },
+        "quadratic_additive": {
+          "mae": 0.292983512367098,
+          "worst_error": 0.5744888144326208
+        },
+        "quadratic_full": {
+          "mae": 0.30460080615100144,
+          "worst_error": 0.5957988432005359
+        },
+        "constant": {
+          "mae": 0.4266666666666667,
+          "worst_error": 0.788
+        },
+        "zero": {
+          "mae": 0.3194444444444444,
+          "worst_error": 1.0
+        }
+      }
+    },
+    {
+      "cohort": "scaling",
+      "task": "ring",
+      "scored_cases": 16,
+      "unique_configurations": 16,
+      "zero_target_cases": 6,
+      "models": {
+        "product": {
+          "mae": 0.19513496264045332,
+          "worst_error": 0.43839707008936557,
+          "per_instance_deviation": [
+            0.36723423016279483,
+            0.2602443722913047
+          ]
+        },
+        "product_lr": {
+          "mae": 0.19513496264045332,
+          "worst_error": 0.43839707008936557,
+          "per_instance_deviation": [
+            0.36723423016279483,
+            0.2602443722913047
+          ]
+        },
+        "full3d": {
+          "mae": 0.44028410140306146,
+          "worst_error": 0.8178607647445585,
+          "per_instance_deviation": [
+            0.6146921423579682,
+            0.3832676262200808
+          ]
+        },
+        "quadratic_additive": {
+          "mae": 0.09361275445129302,
+          "worst_error": 0.25,
+          "per_instance_deviation": [
+            0.19061877752933531,
+            0.22511000570034334
+          ]
+        },
+        "quadratic_full": {
+          "mae": 0.11160353611004388,
+          "worst_error": 0.28530624427968077,
+          "per_instance_deviation": [
+            0.1874713237104079,
+            0.24077954439264718
+          ]
+        },
+        "constant": {
+          "mae": 0.5692500000000001,
+          "worst_error": 0.788,
+          "per_instance_deviation": [
+            0.7567500000000001,
+            0.4612500000000001
+          ]
+        },
+        "zero": {
+          "mae": 0.21875,
+          "worst_error": 0.75,
+          "per_instance_deviation": [
+            0.03125,
+            0.40625
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "scaling",
+      "task": "xor",
+      "scored_cases": 16,
+      "unique_configurations": 16,
+      "zero_target_cases": 12,
+      "models": {
+        "product": {
+          "mae": 0.11200953347026477,
+          "worst_error": 0.3819742353068071,
+          "per_instance_deviation": [
+            0.09671602642460364,
+            0.15888453347026477
+          ]
+        },
+        "product_lr": {
+          "mae": 0.2646758344888841,
+          "worst_error": 0.5730771799138028,
+          "per_instance_deviation": [
+            0.2869653627680867,
+            0.31155083448888404
+          ]
+        },
+        "full3d": {
+          "mae": 0.3109532560320142,
+          "worst_error": 0.599666470492995,
+          "per_instance_deviation": [
+            0.362441361921712,
+            0.3578282560320142
+          ]
+        },
+        "quadratic_additive": {
+          "mae": 0.07351735836755019,
+          "worst_error": 0.5,
+          "per_instance_deviation": [
+            0.052518201868672454,
+            0.12039235836755019
+          ]
+        },
+        "quadratic_full": {
+          "mae": 0.06769584946545602,
+          "worst_error": 0.4674194453659467,
+          "per_instance_deviation": [
+            0.055843328434833125,
+            0.11457084946545601
+          ]
+        },
+        "constant": {
+          "mae": 0.5318750000000001,
+          "worst_error": 0.61,
+          "per_instance_deviation": [
+            0.61,
+            0.5025000000000001
+          ]
+        },
+        "zero": {
+          "mae": 0.078125,
+          "worst_error": 0.5,
+          "per_instance_deviation": [
+            0.0,
+            0.15625
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "scaling",
+      "task": "macro",
+      "scored_cases": 32,
+      "unique_configurations": 32,
+      "models": {
+        "product": {
+          "mae": 0.15357224805535905,
+          "worst_error": 0.43839707008936557
+        },
+        "product_lr": {
+          "mae": 0.2299053985646687,
+          "worst_error": 0.5730771799138028
+        },
+        "full3d": {
+          "mae": 0.37561867871753785,
+          "worst_error": 0.8178607647445585
+        },
+        "quadratic_additive": {
+          "mae": 0.0835650564094216,
+          "worst_error": 0.5
+        },
+        "quadratic_full": {
+          "mae": 0.08964969278774995,
+          "worst_error": 0.4674194453659467
+        },
+        "constant": {
+          "mae": 0.5505625000000001,
+          "worst_error": 0.788
+        },
+        "zero": {
+          "mae": 0.1484375,
+          "worst_error": 0.75
+        }
+      }
+    },
+    {
+      "cohort": "all_development_cv",
+      "task": "ring",
+      "scored_cases": 450,
+      "unique_configurations": 150,
+      "zero_target_cases": 24,
+      "models": {
+        "product": {
+          "mae": 0.18433210253115054,
+          "worst_error": 0.6758733955264611,
+          "per_instance_deviation": [
+            0.2974873711878235,
+            0.2270162993866911
+          ]
+        },
+        "product_lr": {
+          "mae": 0.18433210253115054,
+          "worst_error": 0.6758733955264611,
+          "per_instance_deviation": [
+            0.2974873711878235,
+            0.2270162993866911
+          ]
+        },
+        "full3d": {
+          "mae": 0.16168869770283986,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.2766056821409857,
+            0.22959651973118966
+          ]
+        },
+        "quadratic_additive": {
+          "mae": 0.17537644508689504,
+          "worst_error": 0.6366837911580077,
+          "per_instance_deviation": [
+            0.3003987230421146,
+            0.21695301142203383
+          ]
+        },
+        "quadratic_full": {
+          "mae": 0.16892954773298474,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.2960988328204604,
+            0.22224978713857987
+          ]
+        },
+        "constant": {
+          "mae": 0.3067305873571326,
+          "worst_error": 0.7479508196721312,
+          "per_instance_deviation": [
+            0.45411266306252407,
+            0.3131182293983152
+          ]
+        },
+        "zero": {
+          "mae": 0.7066666666666667,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.5566666666666666,
+            0.8566666666666667
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "all_development_cv",
+      "task": "xor",
+      "scored_cases": 450,
+      "unique_configurations": 150,
+      "zero_target_cases": 108,
+      "models": {
+        "product": {
+          "mae": 0.23639117306409835,
+          "worst_error": 0.7933228387497654,
+          "per_instance_deviation": [
+            0.3655377552608932,
+            0.332641531918481
+          ]
+        },
+        "product_lr": {
+          "mae": 0.21774809185731075,
+          "worst_error": 0.8200699703360506,
+          "per_instance_deviation": [
+            0.33728400585471885,
+            0.3306121462973078
+          ]
+        },
+        "full3d": {
+          "mae": 0.17788992366297424,
+          "worst_error": 0.8241804503337387,
+          "per_instance_deviation": [
+            0.3167571626418199,
+            0.2839442289085469
+          ]
+        },
+        "quadratic_additive": {
+          "mae": 0.24719738960210516,
+          "worst_error": 0.8016324845238628,
+          "per_instance_deviation": [
+            0.39255774855652775,
+            0.33813506042447633
+          ]
+        },
+        "quadratic_full": {
+          "mae": 0.2191773687367376,
+          "worst_error": 0.9457866567509963,
+          "per_instance_deviation": [
+            0.36717074245093634,
+            0.3004414465929521
+          ]
+        },
+        "constant": {
+          "mae": 0.3276837683883587,
+          "worst_error": 0.5963114754098361,
+          "per_instance_deviation": [
+            0.46725761332381427,
+            0.45492284122900895
+          ]
+        },
+        "zero": {
+          "mae": 0.5283333333333333,
+          "worst_error": 1.0,
+          "per_instance_deviation": [
+            0.35333333333333333,
+            0.7033333333333334
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "all_development_cv",
+      "task": "macro",
+      "scored_cases": 900,
+      "unique_configurations": 300,
+      "models": {
+        "product": {
+          "mae": 0.21036163779762446,
+          "worst_error": 0.7933228387497654
+        },
+        "product_lr": {
+          "mae": 0.20104009719423066,
+          "worst_error": 0.8200699703360506
+        },
+        "full3d": {
+          "mae": 0.16978931068290704,
+          "worst_error": 1.0
+        },
+        "quadratic_additive": {
+          "mae": 0.2112869173445001,
+          "worst_error": 0.8016324845238628
+        },
+        "quadratic_full": {
+          "mae": 0.19405345823486117,
+          "worst_error": 1.0
+        },
+        "constant": {
+          "mae": 0.31720717787274566,
+          "worst_error": 0.7479508196721312
+        },
+        "zero": {
+          "mae": 0.6174999999999999,
+          "worst_error": 1.0
+        }
+      }
+    }
+  ],
+  "nominated_models": {
+    "ring": "full3d",
+    "xor": "full3d"
+  },
+  "fixed_future_configurations": [
+    {
+      "config_id": "rel_c0_r0_l0",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005
+    }
+  ],
+  "future_prediction_rows": 168
+}

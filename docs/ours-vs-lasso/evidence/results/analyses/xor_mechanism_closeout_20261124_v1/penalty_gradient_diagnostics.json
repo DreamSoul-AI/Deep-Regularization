@@ -1,0 +1,250 @@
+[
+  {
+    "instance": 1,
+    "arm": "L_ratio_center",
+    "epoch": 600,
+    "updates": 6000,
+    "formula": "dR/dg_j = 1/||g||2 - ||g||1*g_j/||g||2^3 for g_j>0",
+    "scope": "Regularizer term only, not total training gradient or a causal intervention",
+    "features": [
+      {
+        "feature": 81,
+        "true_feature": false,
+        "norm": 5.695970058441162,
+        "ratio_radial_derivative": -0.003078449903590754,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 0,
+        "true_feature": true,
+        "norm": 0.00884011760354042,
+        "ratio_radial_derivative": 0.17528495260766794,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 1,
+        "true_feature": true,
+        "norm": 0.009106237441301346,
+        "ratio_radial_derivative": 0.17527660638730153,
+        "group_l1_radial_derivative": 1.0
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_center",
+    "epoch": 1200,
+    "updates": 12000,
+    "formula": "dR/dg_j = 1/||g||2 - ||g||1*g_j/||g||2^3 for g_j>0",
+    "scope": "Regularizer term only, not total training gradient or a causal intervention",
+    "features": [
+      {
+        "feature": 81,
+        "true_feature": false,
+        "norm": 6.567669868469238,
+        "ratio_radial_derivative": -0.0005910731285149657,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 0,
+        "true_feature": true,
+        "norm": 0.00870632752776146,
+        "ratio_radial_derivative": 0.15205811903244432,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 1,
+        "true_feature": true,
+        "norm": 0.008343527093529701,
+        "ratio_radial_derivative": 0.15206656262156557,
+        "group_l1_radial_derivative": 1.0
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_large",
+    "epoch": 600,
+    "updates": 6000,
+    "formula": "dR/dg_j = 1/||g||2 - ||g||1*g_j/||g||2^3 for g_j>0",
+    "scope": "Regularizer term only, not total training gradient or a causal intervention",
+    "features": [
+      {
+        "feature": 81,
+        "true_feature": false,
+        "norm": 6.3270487785339355,
+        "ratio_radial_derivative": -0.0005298229094844526,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 0,
+        "true_feature": true,
+        "norm": 0.007898521609604359,
+        "ratio_radial_derivative": 0.1578533670953966,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 1,
+        "true_feature": true,
+        "norm": 0.007512086536735296,
+        "ratio_radial_derivative": 0.1578630527045501,
+        "group_l1_radial_derivative": 1.0
+      }
+    ]
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_large",
+    "epoch": 1200,
+    "updates": 12000,
+    "formula": "dR/dg_j = 1/||g||2 - ||g||1*g_j/||g||2^3 for g_j>0",
+    "scope": "Regularizer term only, not total training gradient or a causal intervention",
+    "features": [
+      {
+        "feature": 81,
+        "true_feature": false,
+        "norm": 7.954931735992432,
+        "ratio_radial_derivative": -6.809403559152813e-05,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 0,
+        "true_feature": true,
+        "norm": 0.0020877092611044645,
+        "ratio_radial_derivative": 0.12567516352790573,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 1,
+        "true_feature": true,
+        "norm": 0.0020884471014142036,
+        "ratio_radial_derivative": 0.12567515186183462,
+        "group_l1_radial_derivative": 1.0
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_center",
+    "epoch": 600,
+    "updates": 6000,
+    "formula": "dR/dg_j = 1/||g||2 - ||g||1*g_j/||g||2^3 for g_j>0",
+    "scope": "Regularizer term only, not total training gradient or a causal intervention",
+    "features": [
+      {
+        "feature": 482,
+        "true_feature": false,
+        "norm": 5.608850002288818,
+        "ratio_radial_derivative": -0.003801376663345473,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 1,
+        "true_feature": true,
+        "norm": 0.006773694884032011,
+        "ratio_radial_derivative": 0.17806935816801753,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 0,
+        "true_feature": true,
+        "norm": 0.0068052466958761215,
+        "ratio_radial_derivative": 0.17806833384223358,
+        "group_l1_radial_derivative": 1.0
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_center",
+    "epoch": 1200,
+    "updates": 12000,
+    "formula": "dR/dg_j = 1/||g||2 - ||g||1*g_j/||g||2^3 for g_j>0",
+    "scope": "Regularizer term only, not total training gradient or a causal intervention",
+    "features": [
+      {
+        "feature": 482,
+        "true_feature": false,
+        "norm": 6.479360103607178,
+        "ratio_radial_derivative": -0.0005708669027369906,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 1,
+        "true_feature": true,
+        "norm": 0.008189764805138111,
+        "ratio_radial_derivative": 0.15414017160809582,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 0,
+        "true_feature": true,
+        "norm": 0.008519538678228855,
+        "ratio_radial_derivative": 0.1541322874610701,
+        "group_l1_radial_derivative": 1.0
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_large",
+    "epoch": 600,
+    "updates": 6000,
+    "formula": "dR/dg_j = 1/||g||2 - ||g||1*g_j/||g||2^3 for g_j>0",
+    "scope": "Regularizer term only, not total training gradient or a causal intervention",
+    "features": [
+      {
+        "feature": 482,
+        "true_feature": false,
+        "norm": 6.288150310516357,
+        "ratio_radial_derivative": -0.0005344539815481112,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 1,
+        "true_feature": true,
+        "norm": 0.0076154679991304874,
+        "ratio_radial_derivative": 0.1588357928589495,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 0,
+        "true_feature": true,
+        "norm": 0.007807599846273661,
+        "ratio_radial_derivative": 0.15883091746208078,
+        "group_l1_radial_derivative": 1.0
+      }
+    ]
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_large",
+    "epoch": 1200,
+    "updates": 12000,
+    "formula": "dR/dg_j = 1/||g||2 - ||g||1*g_j/||g||2^3 for g_j>0",
+    "scope": "Regularizer term only, not total training gradient or a causal intervention",
+    "features": [
+      {
+        "feature": 482,
+        "true_feature": false,
+        "norm": 7.857515811920166,
+        "ratio_radial_derivative": -7.212122185458183e-05,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 1,
+        "true_feature": true,
+        "norm": 0.002203497104346752,
+        "ratio_radial_derivative": 0.127230966253989,
+        "group_l1_radial_derivative": 1.0
+      },
+      {
+        "feature": 0,
+        "true_feature": true,
+        "norm": 0.0022473365534096956,
+        "ratio_radial_derivative": 0.12723025579245734,
+        "group_l1_radial_derivative": 1.0
+      }
+    ]
+  }
+]

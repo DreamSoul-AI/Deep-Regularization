@@ -1,0 +1,23 @@
+{
+  "study_root": "E:\\Projects\\NEW_Pruning_20251110\\results\\studies\\xor_mechanism_20261124_continuation_v1",
+  "freeze_sha256": "d869548ed8214b6576b8434758eb7ec6383342b69c5c86f74766ee231b26a07b",
+  "completion_sha256": "400ac3650ad73a8570e715482ba2a261de8e515c46796cc5ada9546726d7936d",
+  "summary_sha256": "6a8fe357cb0abdb8c4018f11374bab840779cccdd4e84b4c251ed20e5d7a556a",
+  "unique_training_count": 28,
+  "new_trainings_started_by_analysis": 0,
+  "note": "Retrospective diagnostics only; no changed readout, candidate or frozen report.",
+  "files": {
+    "analysis.py": "d465497623aff4a20d105e6bec1a1ce42e8763815003cb5513eb59260ab88e9f",
+    "dense_prefix_checks.json": "74072e544049390bcc13e7bbbffc41ecc5ff3878eb1a5b5c53679635336e9605",
+    "norm_rank_checkpoints.json": "b851dd3d8c45b0b47b551da9da7d69eb553fe7d6d6fd9dee1481030d119cf4c9",
+    "penalty_gradient_diagnostics.json": "2fab255a7305c7500c40cd8b9d4ed339186233181378a329f7c5eec099bc6b85",
+    "readouts.json": "b9262ce0e933bd09b6d336a55008213acc48fbaad88d7c06c9a1d000772c5eb8",
+    "solver_diagnostics.json": "adc942a593b03b5c1acd537ccc5f29ec9a91638a6b1fef35d128ef201ca647ad",
+    "SUMMARY.md": "0f2c5c66010da874a4925785e39fbe8575db0481e2d0561f36dfa5c5971f586e",
+    "verification.json": "bae80897edb49d9654c346c8e7547a30c112532be7af909d9f8845bc33305060",
+    "figures/readouts.pdf": "4ef7b9cb8de9f6c803a0f5160b22dd15cdd526f5704c7ac367a64b3511a4f433",
+    "figures/readouts.png": "da1b615b25535e27267a8b2e2e60e3ff7e8c47e3c51e66bea034453dcad3eb24",
+    "figures/true_ranks.pdf": "19a5b3c2d89968e0c0c669e6ccd81ff1102a5b4503eb29694cbe7fa52671d8ea",
+    "figures/true_ranks.png": "8aa5b2037adc9d61cf6f210e4a42e45b8204e31e394fd97b625b98dabec9d240"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "analysis_id": "product_lr_20261101_v1",
+  "authorization": "User requested comparison of C*rho versus C*rho plus learning rate using existing results first, 2026-11-01.",
+  "status": "specification recorded before computing the new comparison",
+  "scope": "Retrospective CPU surrogate fitting on saved Top-K outcomes only; no neural training, new datasets, reruns, or frozen-study changes.",
+  "models": {
+    "product": "Gaussian kernel ridge on (log10(C)+log10(rho))/sqrt(2)",
+    "product_lr": "Same estimator on [(log10(C)+log10(rho))/sqrt(2), log10(lr)]"
+  },
+  "selection": {
+    "fit_region": "dense main grid only, 500 rows -> 125 paired means per task",
+    "bandwidths": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "ridges": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "ties": "CV MAE rounded to 12 decimal places, then bandwidth/ridge iteration order",
+    "folds": "15 complete parameter-level folds; instances aggregated before any split",
+    "nested_cv": "15 outer parameter-level folds; tune only in each outer training set using its 14 parameter-level folds; never use outer targets in tuning",
+    "inner_loss": "Pool all 300 held-out absolute errors across unequal-sized inner folds; each outer-training cell contributes three times equally.",
+    "outer_loss": "Average 375 individual held-out absolute errors per task/model; do not average predictions before scoring."
+  },
+  "evaluations": [
+    "Nested blocked-CV error on main-grid cells; each cell appears in three outer tests, not independent repetitions",
+    "Already-observed 36 upper-C rows: 9 pairs per task; excluded from fitting and selection",
+    "Already-observed 64 larger-scale rows: 16 pairs per task; excluded from fitting and selection"
+  ],
+  "metrics": [
+    "MAE of predicted two-instance mean Recall@2, per task and equal-task macro",
+    "Worst configuration/fold prediction error",
+    "Paired error difference: product_lr minus product; negative means improvement",
+    "Individual-instance deviations from the predicted pair mean, descriptive only"
+  ],
+  "baselines": [
+    "Training-target mean, fitted inside each applicable training fold",
+    "Fixed zero-recovery forecast, now explicitly declared for this retrospective comparison"
+  ],
+  "limits": [
+    "All outcomes were already inspected; this is not a new prospective validation",
+    "Only two observed datasets per task; no population confidence intervals",
+    "Same kernel and tuning budget; conclusion is conditional on this estimator and finite smoothing grid",
+    "Adding learning rate changes kernel distances; dimensionality and smoothing interact",
+    "Original product coordinate was chosen using the full previous grid; outer CV retunes smoothing only and does not undo that historical feature-choice adaptation",
+    "Do not combine overlapping cohorts into a single overall error or promote a scientific default"
+  ],
+  "required_checks": [
+    "Verify pinned parent/scaling freezes and accepted outcome identities",
+    "Reproduce original frozen product fit and larger-scale predictions within 1e-10",
+    "Check held-out label isolation, complete paired coverage and serialization on software fixtures",
+    "Retain original files and plots; record source/evidence/output hashes and recheck source evidence after analysis"
+  ]
+}

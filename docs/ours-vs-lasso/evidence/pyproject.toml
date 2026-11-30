@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deep-regularization"
+version = "0.1.0"
+description = "Explicit, resumable deep regularization research components"
+requires-python = ">=3.10"
+dependencies = ["numpy", "torch", "scipy"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+study = ["scikit-learn==1.7.2", "lassonet==0.0.20"]
+
+[project.scripts]
+deep-regularization = "deep_regularization.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["deep_regularization*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests/deep_regularization"]

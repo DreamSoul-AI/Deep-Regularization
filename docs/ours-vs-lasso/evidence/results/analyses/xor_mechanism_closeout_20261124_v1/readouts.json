@@ -1,0 +1,1318 @@
+[
+  {
+    "arm": "L_native",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 0,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 338.0,
+        "rank_lower": 1,
+        "rank_upper": 2,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 338.0,
+        "rank_lower": 1,
+        "rank_upper": 2,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "L_native",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 0,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 334.0,
+        "rank_lower": 1,
+        "rank_upper": 2,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 334.0,
+        "rank_lower": 1,
+        "rank_upper": 2,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "O_native",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 512,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 0.0003037249844055623,
+        "rank_lower": 83,
+        "rank_upper": 83,
+        "tie_size": 1
+      },
+      {
+        "feature": 1,
+        "score": 0.00012388294271659106,
+        "rank_lower": 211,
+        "rank_upper": 211,
+        "tie_size": 1
+      }
+    ],
+    "primary_readout": "final nonzero norm",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "O_native",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 512,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 0.0007189001771621406,
+        "rank_lower": 104,
+        "rank_upper": 104,
+        "tie_size": 1
+      },
+      {
+        "feature": 1,
+        "score": 8.308963515446521e-06,
+        "rank_lower": 497,
+        "rank_upper": 497,
+        "tie_size": 1
+      }
+    ],
+    "primary_readout": "final nonzero norm",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "O_absolute",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 512,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 0.00025203454424627125,
+        "rank_lower": 81,
+        "rank_upper": 81,
+        "tie_size": 1
+      },
+      {
+        "feature": 1,
+        "score": 4.9417558329878375e-06,
+        "rank_lower": 419,
+        "rank_upper": 419,
+        "tie_size": 1
+      }
+    ],
+    "primary_readout": "final nonzero norm",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "O_absolute",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 512,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 0.00035890366416424513,
+        "rank_lower": 129,
+        "rank_upper": 129,
+        "tie_size": 1
+      },
+      {
+        "feature": 1,
+        "score": 2.0659263100242242e-06,
+        "rank_lower": 465,
+        "rank_upper": 465,
+        "tie_size": 1
+      }
+    ],
+    "primary_readout": "final nonzero norm",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "O_scalar_direct",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 512,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 0.14369739592075348,
+        "rank_lower": 117,
+        "rank_upper": 117,
+        "tie_size": 1
+      },
+      {
+        "feature": 1,
+        "score": 0.1241939514875412,
+        "rank_lower": 221,
+        "rank_upper": 221,
+        "tie_size": 1
+      }
+    ],
+    "primary_readout": "final nonzero norm",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "O_scalar_direct",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 512,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 0.00038950121961534023,
+        "rank_lower": 454,
+        "rank_upper": 454,
+        "tie_size": 1
+      },
+      {
+        "feature": 1,
+        "score": 0.0013412106782197952,
+        "rank_lower": 392,
+        "rank_upper": 392,
+        "tie_size": 1
+      }
+    ],
+    "primary_readout": "final nonzero norm",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "L_ratio_center",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 3,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 396.0,
+        "rank_lower": 1,
+        "rank_upper": 3,
+        "tie_size": 3
+      },
+      {
+        "feature": 1,
+        "score": 396.0,
+        "rank_lower": 1,
+        "rank_upper": 3,
+        "tie_size": 3
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "L_ratio_center",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 3,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 396.0,
+        "rank_lower": 1,
+        "rank_upper": 3,
+        "tie_size": 3
+      },
+      {
+        "feature": 1,
+        "score": 396.0,
+        "rank_lower": 1,
+        "rank_upper": 3,
+        "tie_size": 3
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "L_ratio_small",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 5,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 396.0,
+        "rank_lower": 1,
+        "rank_upper": 5,
+        "tie_size": 5
+      },
+      {
+        "feature": 1,
+        "score": 396.0,
+        "rank_lower": 1,
+        "rank_upper": 5,
+        "tie_size": 5
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "L_ratio_small",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 3,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 396.0,
+        "rank_lower": 1,
+        "rank_upper": 3,
+        "tie_size": 3
+      },
+      {
+        "feature": 1,
+        "score": 396.0,
+        "rank_lower": 1,
+        "rank_upper": 3,
+        "tie_size": 3
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "L_ratio_large",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 290.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 290.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "L_ratio_large",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 290.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 290.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "O_absolute_raw",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 512,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 0.06386289745569229,
+        "rank_lower": 161,
+        "rank_upper": 161,
+        "tie_size": 1
+      },
+      {
+        "feature": 1,
+        "score": 0.051313918083906174,
+        "rank_lower": 232,
+        "rank_upper": 232,
+        "tie_size": 1
+      }
+    ],
+    "primary_readout": "final nonzero norm",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "O_absolute_raw",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 512,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 0.014072389341890812,
+        "rank_lower": 481,
+        "rank_upper": 481,
+        "tie_size": 1
+      },
+      {
+        "feature": 1,
+        "score": 0.01486040186136961,
+        "rank_lower": 479,
+        "rank_upper": 479,
+        "tie_size": 1
+      }
+    ],
+    "primary_readout": "final nonzero norm",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "O_scalar_direct_raw",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 512,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 0.0005185637273825705,
+        "rank_lower": 419,
+        "rank_upper": 419,
+        "tie_size": 1
+      },
+      {
+        "feature": 1,
+        "score": 0.000445807003416121,
+        "rank_lower": 472,
+        "rank_upper": 472,
+        "tie_size": 1
+      }
+    ],
+    "primary_readout": "final nonzero norm",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "O_scalar_direct_raw",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 512,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 0.00032640088465996087,
+        "rank_lower": 459,
+        "rank_upper": 459,
+        "tie_size": 1
+      },
+      {
+        "feature": 1,
+        "score": 0.0004966378910467029,
+        "rank_lower": 358,
+        "rank_upper": 358,
+        "tie_size": 1
+      }
+    ],
+    "primary_readout": "final nonzero norm",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "L_ratio_one",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 311.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 311.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "L_ratio_one",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 306.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 306.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "L_ratio_affine",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 257.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 257.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "L_ratio_affine",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 23.0,
+        "rank_lower": 334,
+        "rank_upper": 340,
+        "tie_size": 7
+      },
+      {
+        "feature": 1,
+        "score": 20.0,
+        "rank_lower": 347,
+        "rank_upper": 352,
+        "tie_size": 6
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "L_ratio_one_affine",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 280.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 280.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "L_ratio_one_affine",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 274.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 274.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "L_ratio_one_affine_adam",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 237.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 237.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "L_ratio_one_affine_adam",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.5,
+      "recall_at_k_lower": 0.5,
+      "recall_at_k_upper": 0.5,
+      "boundary_crossed_by_tie": true
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 230.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      },
+      {
+        "feature": 1,
+        "score": 230.0,
+        "rank_lower": 2,
+        "rank_upper": 3,
+        "tie_size": 2
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      260,
+      163
+    ]
+  },
+  {
+    "arm": "L_ratio_one_affine_adam_square",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 125.0,
+        "rank_lower": 259,
+        "rank_upper": 266,
+        "tie_size": 8
+      },
+      {
+        "feature": 1,
+        "score": 118.0,
+        "rank_lower": 291,
+        "rank_upper": 323,
+        "tie_size": 33
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      228,
+      280
+    ]
+  },
+  {
+    "arm": "L_ratio_one_affine_adam_square",
+    "instance": 2,
+    "dataset": 2,
+    "replicate": 1,
+    "cohort": "development",
+    "primary": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored": 1,
+    "true_features": [
+      {
+        "feature": 0,
+        "score": 186.0,
+        "rank_lower": 70,
+        "rank_upper": 76,
+        "tie_size": 7
+      },
+      {
+        "feature": 1,
+        "score": 191.0,
+        "rank_lower": 40,
+        "rank_upper": 45,
+        "tie_size": 6
+      }
+    ],
+    "primary_readout": "first-removal point",
+    "positions": [
+      260,
+      163
+    ]
+  }
+]
