@@ -32,4 +32,4 @@ Research evidence and reproducibility notes. Consult the retained research index
 - [保持方法的有效 gate 512维 ranking 对照](<研究记录 Research Record/2026年11月28日 有效 gate 的512维 Ranking 对照.md>)
 - [候选二至四配对排名与复跑入口](ranking-dashboard/candidate-followups/README.md)
 
-此前已完成 mRMR、本地 LassoFlexNet 数值二分类实现，以及512维 XOR/Ring 的固定设置比较。随后按报告恢复有效 gate 参照，并扩展到512维四任务全部既定方法。最新覆盖与结果见当前看板。10月原驱动及11月 A—L 源码仍未取得，下游实验尚未执行。
+此前已完成 mRMR、本地 LassoFlexNet 数值二分类实现，以及512维 XOR/Ring 的固定设置比较。随后按报告恢复有效 gate 参照，并扩展到512维四任务全部既定方法。最新覆盖与结果见当前看板。此前审计未取得10月原驱动及11月 A—L 源码；11月30日已补入[一帆侧当前源码、逐轮报告与冻结身份](ours-vs-lasso/README.md)。这些资料不等于10月历史驱动的逐位复现，下游实验仍未执行。

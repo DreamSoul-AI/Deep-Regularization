@@ -369,7 +369,7 @@ def main():
     head += ['', '## 表外说明','',
       'LassoFlexNet这一行是非官方自实现，采用论文正文的可行更新；mRMR使用原生完整贪心顺序评价排名。这些实现说明不再放进方法名。两张表中的原方案分别采用该维数的公开默认值：128维初始ρ50，512维初始ρ200；512维的列范数对照则保持ρ50。','',
       '## 原实验仓库到底是什么基线','',
-      '固定来源为 [feature-selection@555ba11（2026-07-10）](https://github.com/DreamSoul-AI/Deep-Regularization/tree/555ba11e8872bd6618cd721bd3b08f7128db9e6b)。main/dev根模型与研究分支不同，9月模型以证据快照保留；未发现10月9日或11月A—L的新源码分支。','',
+      '固定来源为 [feature-selection@555ba11（2026-07-10）](https://github.com/DreamSoul-AI/Deep-Regularization/tree/555ba11e8872bd6618cd721bd3b08f7128db9e6b)。main/dev根模型与研究分支不同，9月模型以证据快照保留；此前审计未发现10月9日或11月A—L的新源码分支。11月30日补入的[一帆侧源码与研究记录](ours-vs-lasso/README.md)提供当前源码、逐轮报告及冻结身份；不据此宣称10月历史逐位复现。','',
       '- 原公开512默认采用 Mish32×32、500轮/120 warm-up、C=.05、lr=.005、初始ρ200、batch64、WD=.001、feature dropout=.6。训练直接调用固定Git对象内的原函数，主表按本轮约定用最终 A 排名。维数分段ρ见 [原包装器](https://github.com/DreamSoul-AI/Deep-Regularization/blob/555ba11e8872bd6618cd721bd3b08f7128db9e6b/src/admm_input_group_wrapper.py#L1338)。','- 先前公开快照三条线是固定128维配方扩到512，初始ρ50。','- 10月有效gate参照采用共享线性/平方父gate、ReLU32×32、120轮、全局C=.003172、ρ=.18857、lr=.002084、canonical prox、零warm/WD/dropout。该行沿用有效 gate 的排序。','- 一阶和一阶＋Fisher沿用 raw gate 训练，每折按对应梯度评分排序。','',
       '旧版按 |s| 排时，ρ50和ρ200的四任务恢复率恰好一致。旧结果见 [逐折核对](ranking-dashboard/512/rho-reference-comparison.json)。','',
       '原清单含RF、TreeSHAP、Relief、FSNet、E2E-FS、mRMR、MI、LassoNet、CAE、两种CancelOut、DeepPINK及10种归因；普通NN是归因骨干。STG、随机控制、XGBoost、Localized Lasso、LassoFlexNet及论文补充选择器也纳入本轮。LassoFlexNet是明确标记的本地文本可行变体，官方代码未取得，不另造官方成绩。','',

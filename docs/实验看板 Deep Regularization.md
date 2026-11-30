@@ -292,7 +292,7 @@ LassoFlexNet这一行是非官方自实现，采用论文正文的可行更新�
 
 ## 原实验仓库到底是什么基线
 
-固定来源为 [feature-selection@555ba11（2026-07-10）](https://github.com/DreamSoul-AI/Deep-Regularization/tree/555ba11e8872bd6618cd721bd3b08f7128db9e6b)。main/dev根模型与研究分支不同，9月模型以证据快照保留；未发现10月9日或11月A—L的新源码分支。
+固定来源为 [feature-selection@555ba11（2026-07-10）](https://github.com/DreamSoul-AI/Deep-Regularization/tree/555ba11e8872bd6618cd721bd3b08f7128db9e6b)。main/dev根模型与研究分支不同，9月模型以证据快照保留；此前审计未发现10月9日或11月A—L的新源码分支。11月30日补入的[一帆侧源码与研究记录](ours-vs-lasso/README.md)提供当前源码、逐轮报告及冻结身份；不据此宣称10月历史逐位复现。
 
 - 原公开512默认采用 Mish32×32、500轮/120 warm-up、C=.05、lr=.005、初始ρ200、batch64、WD=.001、feature dropout=.6。训练直接调用固定Git对象内的原函数，主表按本轮约定用最终 A 排名。维数分段ρ见 [原包装器](https://github.com/DreamSoul-AI/Deep-Regularization/blob/555ba11e8872bd6618cd721bd3b08f7128db9e6b/src/admm_input_group_wrapper.py#L1338)。
 - 先前公开快照三条线是固定128维配方扩到512，初始ρ50。

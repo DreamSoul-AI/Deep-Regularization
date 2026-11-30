@@ -19,9 +19,12 @@
   },
   {
     "study": "candidate4_stability_20261130_v1",
-    "status": "running",
-    "complete_report": false,
-    "report": "evidence/results/studies/candidate4_stability_20261130_v1/run_status.json"
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 2,
+    "total_jobs": 2,
+    "freeze_sha256": "36bcecb03a5d9276f1ded8956ef15da805d49981c7617101ad3bc1abbb008d97",
+    "report": "evidence/results/studies/candidate4_stability_20261130_v1/SUMMARY.md"
   },
   {
     "study": "dense_grid_20261029_v1",
