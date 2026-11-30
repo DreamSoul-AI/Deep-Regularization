@@ -15,6 +15,8 @@ Research evidence and reproducibility notes. Consult the retained research index
 
 ## Ours vs Lasso 探索
 
+[2026年11月30日：XOR512 warm-up对照](<研究记录 Research Record/2026年11月30日 XOR512 Warm-up对照.md>)已完成12次拟合；纯BCE预热后ADMM与等总预算的全程ADMM，六折恢复率均0%。仅比较本机恢复数据上的新两臂，历史数据字节身份未建立。
+
 [独立研究目录](ours-vs-lasso/README.md)收录一帆侧的既有探索、候选4更新稳定性工作和本地 LassoFlexNet 复用入口。它与上述四任务六折结果的口径不同，不合成同一张胜负表。
 
 [2026年11月30日：512维探索进展整理](<研究记录 Research Record/2026年11月30日 512维探索进展整理.md>)按实现版本汇总已确认收益、失败对照、远端状态和待验证问题；本次整理没有新增训练。
