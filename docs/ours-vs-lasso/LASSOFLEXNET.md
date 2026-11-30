@@ -15,6 +15,10 @@
 
 ## “后训练”指什么
 
+2026 年 12 月 1 日复核。LassoFlexNet §7.1 直接沿用 Cherepanova 等人的 NeurIPS 2023 性能导向特征选择 benchmark。两者共享 12 个真实表格数据集。LassoFlexNet 主比较涵盖随机噪声和二阶额外特征，各占扩展后输入的 50% 或 75%。NeurIPS 原作还包含 corrupted features；LassoFlexNet 论文的 TabZilla、TabReD 则属于另两套实验。当前 XOR、Ring 和 DAG 所用的是 Passemiers 等人的合成特征恢复 benchmark。[LassoFlexNet §7.1](https://arxiv.org/html/2603.20631v1#S7.SS1) · [NeurIPS 2023 原文](https://proceedings.neurips.cc/paper_files/paper/2023/hash/82f39c7409155b74d15d73b048f06771-Abstract-Datasets_and_Benchmarks.html) · [合成 benchmark 原文](https://www.nature.com/articles/s41598-024-82583-5)
+
+可复用 NeurIPS 作者公开的数据增强、划分、下游训练及联合选参管线。两阶段对照按原始特征数 k 从增强后的所有列中取前 k，再用这些列训练 MLP 或 FT-Transformer；LassoFlexNet 的论文原生行直接预测并自行稀疏化。分类比较测试准确率，回归比较 RMSE。适合先用 Higgs 98k 的二分类、50% 随机噪声，在同一划分下比较全列 MLP、RF 选列 + MLP 和当前方法选列 + MLP。完整 12 数据集对标还需覆盖多分类与回归、对齐两种噪声以及原表的下游模型及选参预算。当前方法的训练损失为二分类 BCE，团队已有 LassoFlexNet 基线也只覆盖数值二分类。现有 128、512 维记录为合成任务的排名结果；本次未运行这套 12 数据集实验。[上游代码和数据入口](https://github.com/vcherepanova/tabular-feature-selection) · [项目下游实验计划](<../研究计划 Research Plan Deep Regularization.md>)
+
 这里有两种不同过程。LassoFlexNet 自己先稠密预训练，再沿 lambda 路径继续稀疏训练；
 论文中的部分比较方法先筛选特征，再训练下游 MLP / FT-Transformer。
 该论文主要比较测试预测指标。我们现在只评估 Top-K 真特征恢复，不执行下游再训练。

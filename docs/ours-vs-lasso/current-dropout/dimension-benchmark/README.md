@@ -1,5 +1,9 @@
 # 开关 dropout 后，四种任务的特征恢复率如何随维度变化
 
+[打开交互式特征选择图谱](benchmark-explorer.html)。下载 HTML 后可离线打开。点击任一曲线或表中方法名，可查看对应的算法框架和实现入口。图谱包含四个合成任务、DAG 的两套标注和原 benchmark 的 11 个真实分类数据集。真实数据集使用已保存预测绘制 ROC，合成任务使用已核验的特征恢复率。[图谱生成入口](../../../../experiments/ours_vs_lasso/build_benchmark_explorer.py)
+
+Ring+XOR 上的第一条外部基线是 **Random Forest**。128、256、512、1024、2048 维依次为 100.00%、75.00%、75.00%、70.83%、66.67%。前两档与 TreeSHAP 并列，后三档单独第一。原实现训练 500 棵分类树，按各列累计的不纯度下降排名。2048 维时当前 dropout 版为 29.17%，与这条历史曲线相差 37.50 个百分点。[RF 原始结果](https://github.com/DreamSoul-AI/Deep-Regularization/blob/555ba11e8872bd6618cd721bd3b08f7128db9e6b/Feature-Selection-Benchmark/results/rf-ring+xor-1000.txt)
+
 在同一有效 gate 上，dropout 的收益取决于任务。1024 和 2048 维时，打开 dropout 都能提高 Ring 的恢复率，也都会降低 Ring+XOR 的恢复率。XOR 在 1024 维只多找回 1 个真特征（六折共 12 次命中机会），到 2048 维两版六折均为 0。现有结果支持把 dropout 保留为可选配置，高维 XOR 的排名仍待解决。
 
 ![四种合成任务的维度与特征恢复率，绿线为开 dropout，红色虚线为关 dropout，灰线为 benchmark](dimension-recovery.png)

@@ -16,6 +16,8 @@
 
 ## 当前工作
 
+[交互式特征选择图谱](current-dropout/dimension-benchmark/benchmark-explorer.html)覆盖合成、DAG 与真实数据任务，支持点击曲线查看方法框架。Ring+XOR 在 512 至 2048 维最强的历史基线为 Random Forest。
+
 [开关 dropout 的维度折线图与配对结果](current-dropout/dimension-benchmark/README.md)覆盖 128、512、1024 和 2048 维。四个任务分别比较同一有效 gate 的两种设置，灰线给出原 benchmark 的 21 种方法。
 
 当前 dropout 版本的 DAG 两档特征预算与 benchmark 原表 21 种方法已汇总。[折线图与全表](current-dropout/dag-benchmark/README.md)

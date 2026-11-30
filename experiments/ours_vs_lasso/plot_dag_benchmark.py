@@ -28,18 +28,18 @@ def benchmark_table():
     return methods, hashlib.sha256(raw).hexdigest()
 
 
-def from_checkpoints():
+def from_checkpoints(arm='on'):
     import torch
     torch.set_num_threads(1)
     records = [json.loads(s) for s in (DOC/'results.jsonl').read_bytes().splitlines()]
     folds = []
     for row in records:
-        if (row['task'], row['arm']) != ('dag','on'):
+        if (row['task'], row['arm']) != ('dag',arm):
             continue
         path = ROOT / row['checkpoint']
         assert hashlib.sha256(path.read_bytes()).hexdigest() == row['checkpoint_sha256']
         payload = torch.load(path,map_location='cpu',weights_only=True)
-        assert payload['arm']=='on' and payload['identity']==row['case_sha256']
+        assert payload['arm']==arm and payload['identity']==row['case_sha256']
         state = payload['state']
         weights = state['model']
         scores = (weights['gate'] * torch.cat([weights['linear.weight'], weights['square_weight']]).norm(dim=0)).abs()
@@ -113,7 +113,7 @@ def plot(data):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--refresh',action='store_true',help='Read the original Git table and six local checkpoints')
+    parser.add_argument('--refresh',action='store_true',help='Read the original Git table and the paired local checkpoints')
     args=parser.parse_args()
     path=DEST/'plot-data.json'
     if args.refresh:
@@ -121,7 +121,7 @@ if __name__=='__main__':
         methods,table_sha = benchmark_table()
         data=dict(benchmark_commit=REV,benchmark_table=TABLE,benchmark_sha256=table_sha,
                   columns=['chain_top7','chain_top14','chain_fork_top81','chain_fork_top162'],
-                  benchmark_percent=methods,current_folds=from_checkpoints())
+                  benchmark_percent=methods,current_folds=from_checkpoints(),off_folds=from_checkpoints('off'))
         path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     data=json.loads(path.read_bytes())
     plot(data)

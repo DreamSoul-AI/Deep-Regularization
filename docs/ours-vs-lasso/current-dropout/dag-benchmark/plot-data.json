@@ -197,5 +197,67 @@
         19
       ]
     }
+  ],
+  "off_folds": [
+    {
+      "fold": 0,
+      "checkpoint_sha256": "b7392981b5d1964320f2e90f56b77fd370ac58dd70f8f7d995ba1ad18a7f683d",
+      "hits": [
+        1,
+        2,
+        6,
+        10
+      ]
+    },
+    {
+      "fold": 1,
+      "checkpoint_sha256": "24c2c36a793dbc64f9523a595ed00c7dac3528d14c175421c9ebea2f1647fc2d",
+      "hits": [
+        1,
+        1,
+        7,
+        10
+      ]
+    },
+    {
+      "fold": 2,
+      "checkpoint_sha256": "9fd1255aebfeadf04b751cce403da80c5aed4aea172ae4587cce43a2642bdbf0",
+      "hits": [
+        1,
+        1,
+        10,
+        16
+      ]
+    },
+    {
+      "fold": 3,
+      "checkpoint_sha256": "8e51e3d02b934f9a969b4b50cec6a11174c9a604fddd21b933869a089c82d11d",
+      "hits": [
+        1,
+        1,
+        11,
+        12
+      ]
+    },
+    {
+      "fold": 4,
+      "checkpoint_sha256": "50e339b184b7eb6b34ead22b42bd74db9787c173c28e690c917f72c43ce76a91",
+      "hits": [
+        1,
+        2,
+        8,
+        12
+      ]
+    },
+    {
+      "fold": 5,
+      "checkpoint_sha256": "ff955877eb4206305a6ef165da8a316ba252864f0c153346fa1a1681386697a6",
+      "hits": [
+        1,
+        1,
+        10,
+        12
+      ]
+    }
   ]
 }
