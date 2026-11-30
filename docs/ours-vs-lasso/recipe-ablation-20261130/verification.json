@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-11-30T12:16:46.768208+00:00",
+  "finished_utc": "2026-11-30T12:23:16.119526+00:00",
+  "workers": 6,
+  "threads_per_fit": 1,
+  "reused": 24,
+  "new": 72,
+  "status": "passed",
+  "boundary_ties": 0,
+  "results_sha256": "c238518e35d99ef39d5fb4e5d3ca117fbca8ea6a50bdd8c56903ced228904edd",
+  "manifest_sha256": "03facaa09c9b9f682949f9f96eecd3c630b32e8421ed0b6a4f5ef9c696ede6dd"
+}

@@ -122,3 +122,5 @@ The original research workspace keeps retained research under `research/legacy-m
 用户随后要求恢复旧版 Mish、dropout 和 weight decay，保留有效 gate，检验 XOR 排名。[本轮协议](docs/ours-vs-lasso/legacy-recipe-20261130/PROTOCOL.md)限定为两种既有日程各六折、共十二次新拟合；直接复用上一轮十二份已核验对照及相同输入。其余模型、有效坐标、canonical ADMM、参数和总训练量固定。仅判断整组设置的作用，不扩展为单因素扫描、其他数据种子、下游或默认提升。
 
 本轮已完成并核验：[全程ADMM为25%、预热后ADMM为16.67%](<docs/研究记录 Research Record/2026年11月30日 XOR512旧版训练设置对照.md>)，相同输入的原保存对照均0%。分别两折、一折命中，多数折仍失败；只建立整组设置在当前数据上的局部收益，未证明单因素因果或跨数据稳定性。本轮关闭。
+
+用户随后确认进行 Mish、dropout、weight decay 三因素消融。[配对协议](docs/ours-vs-lasso/recipe-ablation-20261130/PROTOCOL.md)沿用同一批六折输入、有效 gate 与两种日程，全开和全关的 24 份端点直接复用，补齐六种缺失组合，按最终 Recall@2 比较单项收益与组合效应。
