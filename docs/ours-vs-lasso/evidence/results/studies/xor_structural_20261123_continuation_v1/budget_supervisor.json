@@ -1,0 +1,14 @@
+{
+  "pid": 31768,
+  "freeze_sha256": "45c70fdc34d29bb5ff384dabd5b4611f41c0c427f0e8b2d30164a3bc2ec64e70",
+  "started_wall": 1795428897.937949,
+  "budget_seconds": 33666.49192214012,
+  "cleanup_seconds": 60.0,
+  "hard_deadline_utc": "2026-11-23T19:36:04.429871+00:00",
+  "child_deadline_utc": "2026-11-23T19:35:04.429871+00:00",
+  "absolute_deadline_wall": 1795462564.429871,
+  "child_launcher_pid": 34680,
+  "status": "exited",
+  "exit_code": 0,
+  "elapsed_seconds": 19502.296000000002
+}

@@ -1,0 +1,15 @@
+{
+  "status": "stopped_budget",
+  "controller_pid": 41124,
+  "worker_pid": null,
+  "completed_jobs": 6,
+  "total_jobs": 8,
+  "freeze_sha256": "abc4257073a8b5d83bf9479a1749ce2c4a3343d33219ba911341ae992d6c3101",
+  "started_utc": "2026-11-10T12:42:54.005156+00:00",
+  "training_deadline_utc": "2026-11-10T14:37:54.005157+00:00",
+  "current_job": "xor512_i1_hierarchy_M1",
+  "updated_utc": "2026-11-10T14:54:46.148092+00:00",
+  "elapsed_seconds": 7912.142936229706,
+  "error": "Two-hour budget reserve reached; remaining jobs unstarted",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Projects\\NEW_Pruning_20251110\\results\\studies\\xor_hierarchy_20261110_v1\\source_snapshot\\experiments\\deep_regularization\\adaptive_study.py\", line 231, in run\n    raise TimeoutError(\"Two-hour budget reserve reached; remaining jobs unstarted\")\nTimeoutError: Two-hour budget reserve reached; remaining jobs unstarted\n"
+}

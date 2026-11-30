@@ -1,0 +1,373 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "job_id": "xor512_i1_lasso_reference",
+      "arm": "lasso_reference",
+      "instance": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_reference",
+      "arm": "lasso_reference",
+      "instance": 2,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "job_id": "xor512_i1_lasso_affine",
+      "arm": "lasso_affine",
+      "instance": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_affine",
+      "arm": "lasso_affine",
+      "instance": 2,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "job_id": "xor512_i1_lasso_no_skip",
+      "arm": "lasso_no_skip",
+      "instance": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 22077,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_no_skip",
+      "arm": "lasso_no_skip",
+      "instance": 2,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 21942,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "job_id": "xor512_i1_lasso_no_hierarchy",
+      "arm": "lasso_no_hierarchy",
+      "instance": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": true,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": true
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_no_hierarchy",
+      "arm": "lasso_no_hierarchy",
+      "instance": 2,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": true,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": true
+      }
+    },
+    {
+      "job_id": "xor512_i1_lasso_reset_optimizer",
+      "arm": "lasso_reset_optimizer",
+      "instance": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_reset_optimizer",
+      "arm": "lasso_reset_optimizer",
+      "instance": 2,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "job_id": "xor512_i1_lasso_cold_restart",
+      "arm": "lasso_cold_restart",
+      "instance": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_cold_restart",
+      "arm": "lasso_cold_restart",
+      "instance": 2,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": true
+      }
+    },
+    {
+      "job_id": "xor512_i1_current_affine",
+      "arm": "current_affine",
+      "instance": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": null
+    },
+    {
+      "job_id": "xor512_i2_current_affine",
+      "arm": "current_affine",
+      "instance": 2,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": null
+    },
+    {
+      "job_id": "xor512_i1_current_zscore",
+      "arm": "current_zscore",
+      "instance": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": null
+    },
+    {
+      "job_id": "xor512_i2_current_zscore",
+      "arm": "current_zscore",
+      "instance": 2,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "guard_activations": 0,
+      "censored_features": 0,
+      "secondary_readout": null
+    }
+  ],
+  "paired_differences": [
+    {
+      "contrast": "remove_zscore",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "remove_zscore",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "remove_skip",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "remove_skip",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "remove_hierarchy",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": -1.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "remove_hierarchy",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": -1.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "reset_momentum",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "reset_momentum",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "remove_weight_continuation",
+      "instance": 1,
+      "delta": -1.0,
+      "lower": -1.0,
+      "upper": -1.0
+    },
+    {
+      "contrast": "remove_weight_continuation",
+      "instance": 2,
+      "delta": -1.0,
+      "lower": -1.0,
+      "upper": -1.0
+    },
+    {
+      "contrast": "transfer_zscore",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "transfer_zscore",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "whole_pipeline_gap",
+      "instance": 1,
+      "delta": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    {
+      "contrast": "whole_pipeline_gap",
+      "instance": 2,
+      "delta": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    }
+  ]
+}

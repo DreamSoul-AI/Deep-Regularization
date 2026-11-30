@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "analysis_id": "product_lr_20261101_v1",
+  "provenance_sha256": "b38183587f75d175d331285a1b873622a9d81a42f477264d20f15509f4af2e12",
+  "summary_sha256": "09e0a6994dfdd56131da27e209433f31d78016599348cd826107bdf02e422104",
+  "summary_markdown_sha256": "9281843fc42782a6e2b843e0354b5dae47dc18f4e5cd1610d5bd1fad6891dcf5",
+  "no_new_neural_training": true
+}

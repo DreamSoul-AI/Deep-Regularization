@@ -1,0 +1,438 @@
+{
+  "study_id": "xor_structural_20261123_v1",
+  "status": "stopped_failure",
+  "objective": "Recall@2 only",
+  "new_jobs": 14,
+  "reused_jobs": 0,
+  "rows": [
+    {
+      "job_id": "xor512_i1_L_native",
+      "arm": "L_native",
+      "instance": 1,
+      "stage": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 0,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_L_native",
+      "arm": "L_native",
+      "instance": 2,
+      "stage": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 0,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i1_O_native",
+      "arm": "O_native",
+      "instance": 1,
+      "stage": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 512,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_O_native",
+      "arm": "O_native",
+      "instance": 2,
+      "stage": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 512,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i1_L_square",
+      "arm": "L_square",
+      "instance": 1,
+      "stage": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 0,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_L_square",
+      "arm": "L_square",
+      "instance": 2,
+      "stage": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 0,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i1_O_raw",
+      "arm": "O_raw",
+      "instance": 1,
+      "stage": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 512,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_O_raw",
+      "arm": "O_raw",
+      "instance": 2,
+      "stage": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 512,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i1_L_no_skip",
+      "arm": "L_no_skip",
+      "instance": 1,
+      "stage": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 0,
+      "guard_activations": 21867
+    },
+    {
+      "job_id": "xor512_i2_L_no_skip",
+      "arm": "L_no_skip",
+      "instance": 2,
+      "stage": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 0,
+      "guard_activations": 22033
+    },
+    {
+      "job_id": "xor512_i1_O_skip",
+      "arm": "O_skip",
+      "instance": 1,
+      "stage": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 512,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_O_skip",
+      "arm": "O_skip",
+      "instance": 2,
+      "stage": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 512,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i1_L_no_hierarchy",
+      "arm": "L_no_hierarchy",
+      "instance": 1,
+      "stage": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": true,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 0,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_L_no_hierarchy",
+      "arm": "L_no_hierarchy",
+      "instance": 2,
+      "stage": 1,
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": true,
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "censored_features": 0,
+      "guard_activations": 0
+    }
+  ],
+  "paired_differences": [
+    {
+      "arm": "L_square",
+      "control": "L_native",
+      "contrast": "vs_native",
+      "instance": 1,
+      "delta": -1.0,
+      "lower": -1.0,
+      "upper": -1.0
+    },
+    {
+      "arm": "L_square",
+      "control": "L_native",
+      "contrast": "vs_native",
+      "instance": 2,
+      "delta": -1.0,
+      "lower": -1.0,
+      "upper": -1.0
+    },
+    {
+      "arm": "O_raw",
+      "control": "O_native",
+      "contrast": "vs_native",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "arm": "O_raw",
+      "control": "O_native",
+      "contrast": "vs_native",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "arm": "L_no_skip",
+      "control": "L_native",
+      "contrast": "vs_native",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "arm": "L_no_skip",
+      "control": "L_native",
+      "contrast": "vs_native",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "arm": "O_skip",
+      "control": "O_native",
+      "contrast": "vs_native",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "arm": "O_skip",
+      "control": "O_native",
+      "contrast": "vs_native",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "arm": "L_no_hierarchy",
+      "control": "L_native",
+      "contrast": "vs_native",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": -1.0,
+      "upper": 0.0
+    },
+    {
+      "arm": "L_no_hierarchy",
+      "control": "L_native",
+      "contrast": "vs_native",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": -1.0,
+      "upper": 0.0
+    }
+  ],
+  "interactions": []
+}

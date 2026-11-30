@@ -1,0 +1,19 @@
+{
+  "study_id": "grid_skip_20261029_v1",
+  "status": "complete",
+  "controller_pid": 79732,
+  "started_utc": "2026-10-29T09:03:23.235570+00:00",
+  "total_jobs": 116,
+  "completed_jobs": 116,
+  "freeze_sha256": "414fa4a6745daeca1442c42c5856ace2e09a0e7a1b54f5bff957e76cd475e2b4",
+  "worker_pid": null,
+  "keep_awake": {
+    "system_required": true,
+    "display_required": false,
+    "scope": "controller_lifetime"
+  },
+  "current_job": null,
+  "updated_utc": "2026-10-29T10:41:06.197072+00:00",
+  "elapsed_seconds": 5863.01500000013,
+  "completed_utc": "2026-10-29T10:41:06.197072+00:00"
+}

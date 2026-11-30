@@ -1,0 +1,2515 @@
+{
+  "components": [
+    {
+      "job_id": "xor512_i1_lasso_reference",
+      "arm": "lasso_reference",
+      "instance": 1,
+      "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 1.0,
+        "lower": 1.0,
+        "upper": 1.0,
+        "selected": [
+          0,
+          1
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              30,
+              72
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              212,
+              212
+            ],
+            [
+              166,
+              166
+            ]
+          ],
+          "true_scores": [
+            0.03833891078829765,
+            0.04199142009019852
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": {
+          "updates": 20100,
+          "recall": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              1,
+              0
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "true_scores": [
+            0.0004668359470088035,
+            0.0004917304031550884
+          ],
+          "active": 2,
+          "phase": "path",
+          "point": 329,
+          "penalty": 2212.6180178622044,
+          "prefix": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          }
+        },
+        "first_empty": 20160,
+        "first_guaranteed_prefix_full": 14040,
+        "first_guaranteed_norm_full": 3180,
+        "guard_activations": 0
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_reference",
+      "arm": "lasso_reference",
+      "instance": 2,
+      "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 1.0,
+        "lower": 1.0,
+        "upper": 1.0,
+        "selected": [
+          0,
+          1
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              410,
+              497
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              406,
+              406
+            ],
+            [
+              308,
+              308
+            ]
+          ],
+          "true_scores": [
+            0.0211314894258976,
+            0.029066698625683784
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": {
+          "updates": 20400,
+          "recall": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "true_scores": [
+            0.00028016974101774395,
+            0.00024294662580359727
+          ],
+          "active": 2,
+          "phase": "path",
+          "point": 334,
+          "penalty": 2442.9090783360944,
+          "prefix": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          }
+        },
+        "first_empty": 20460,
+        "first_guaranteed_prefix_full": 13440,
+        "first_guaranteed_norm_full": 2940,
+        "guard_activations": 0
+      }
+    },
+    {
+      "job_id": "xor512_i1_lasso_affine",
+      "arm": "lasso_affine",
+      "instance": 1,
+      "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 1.0,
+        "lower": 1.0,
+        "upper": 1.0,
+        "selected": [
+          0,
+          1
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              30,
+              342
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              204,
+              204
+            ],
+            [
+              175,
+              175
+            ]
+          ],
+          "true_scores": [
+            0.040799468755722046,
+            0.04332905635237694
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": {
+          "updates": 18900,
+          "recall": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "true_scores": [
+            0.0003056610585190356,
+            0.000285704416455701
+          ],
+          "active": 2,
+          "phase": "path",
+          "point": 309,
+          "penalty": 1489.0284971396352,
+          "prefix": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          }
+        },
+        "first_empty": 18960,
+        "first_guaranteed_prefix_full": 13260,
+        "first_guaranteed_norm_full": 3360,
+        "guard_activations": 0
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_affine",
+      "arm": "lasso_affine",
+      "instance": 2,
+      "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 1.0,
+        "lower": 1.0,
+        "upper": 1.0,
+        "selected": [
+          0,
+          1
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              410,
+              497
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              401,
+              401
+            ],
+            [
+              292,
+              292
+            ]
+          ],
+          "true_scores": [
+            0.02180590108036995,
+            0.033123597502708435
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": {
+          "updates": 18780,
+          "recall": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "true_scores": [
+            0.00011054527567466721,
+            2.4486565962433815e-05
+          ],
+          "active": 2,
+          "phase": "path",
+          "point": 307,
+          "penalty": 1431.2077058243322,
+          "prefix": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          }
+        },
+        "first_empty": 18840,
+        "first_guaranteed_prefix_full": 13020,
+        "first_guaranteed_norm_full": 3780,
+        "guard_activations": 0
+      }
+    },
+    {
+      "job_id": "xor512_i1_lasso_no_skip",
+      "arm": "lasso_no_skip",
+      "instance": 1,
+      "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 1.0,
+        "lower": 1.0,
+        "upper": 1.0,
+        "selected": [
+          0,
+          1
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              258,
+              478
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              307,
+              307
+            ],
+            [
+              422,
+              422
+            ]
+          ],
+          "true_scores": [
+            0.033056098967790604,
+            0.022564398124814034
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": {
+          "updates": 20220,
+          "recall": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "true_scores": [
+            0.00037775395321659744,
+            0.00033844044082798064
+          ],
+          "active": 2,
+          "phase": "path",
+          "point": 331,
+          "penalty": 2302.007785783837,
+          "prefix": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          }
+        },
+        "first_empty": 20280,
+        "first_guaranteed_prefix_full": 13740,
+        "first_guaranteed_norm_full": 2880,
+        "guard_activations": 22077
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_no_skip",
+      "arm": "lasso_no_skip",
+      "instance": 2,
+      "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 1.0,
+        "lower": 1.0,
+        "upper": 1.0,
+        "selected": [
+          0,
+          1
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              16,
+              389
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              382,
+              382
+            ],
+            [
+              164,
+              164
+            ]
+          ],
+          "true_scores": [
+            0.02529691345989704,
+            0.041214268654584885
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": {
+          "updates": 20700,
+          "recall": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              1,
+              0
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "true_scores": [
+            0.00018019267008639872,
+            0.00025140048819594085
+          ],
+          "active": 2,
+          "phase": "path",
+          "point": 339,
+          "penalty": 2697.1690173538873,
+          "prefix": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          }
+        },
+        "first_empty": 20760,
+        "first_guaranteed_prefix_full": 13140,
+        "first_guaranteed_norm_full": 2400,
+        "guard_activations": 21942
+      }
+    },
+    {
+      "job_id": "xor512_i1_lasso_no_hierarchy",
+      "arm": "lasso_no_hierarchy",
+      "instance": 1,
+      "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 1.0,
+        "lower": 0.0,
+        "upper": 1.0,
+        "selected": [
+          0,
+          1
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              30,
+              72
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              210,
+              210
+            ],
+            [
+              168,
+              168
+            ]
+          ],
+          "true_scores": [
+            0.038324519991874695,
+            0.04194534569978714
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": null,
+        "first_empty": 360,
+        "first_guaranteed_prefix_full": null,
+        "first_guaranteed_norm_full": null,
+        "guard_activations": 0
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_no_hierarchy",
+      "arm": "lasso_no_hierarchy",
+      "instance": 2,
+      "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 1.0,
+        "lower": 0.0,
+        "upper": 1.0,
+        "selected": [
+          0,
+          1
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              410,
+              497
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              406,
+              406
+            ],
+            [
+              307,
+              307
+            ]
+          ],
+          "true_scores": [
+            0.020713316276669502,
+            0.02886323258280754
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": null,
+        "first_empty": 360,
+        "first_guaranteed_prefix_full": null,
+        "first_guaranteed_norm_full": null,
+        "guard_activations": 0
+      }
+    },
+    {
+      "job_id": "xor512_i1_lasso_reset_optimizer",
+      "arm": "lasso_reset_optimizer",
+      "instance": 1,
+      "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 1.0,
+        "lower": 1.0,
+        "upper": 1.0,
+        "selected": [
+          0,
+          1
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              30,
+              72
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              212,
+              212
+            ],
+            [
+              166,
+              166
+            ]
+          ],
+          "true_scores": [
+            0.03833891078829765,
+            0.04199142009019852
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": {
+          "updates": 17700,
+          "recall": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              1,
+              0
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "true_scores": [
+            0.001059511792846024,
+            0.0011217736173421144
+          ],
+          "active": 2,
+          "phase": "path",
+          "point": 289,
+          "penalty": 1002.0734927559477,
+          "prefix": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          }
+        },
+        "first_empty": 17760,
+        "first_guaranteed_prefix_full": 13680,
+        "first_guaranteed_norm_full": 3180,
+        "guard_activations": 0
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_reset_optimizer",
+      "arm": "lasso_reset_optimizer",
+      "instance": 2,
+      "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 1.0,
+        "lower": 1.0,
+        "upper": 1.0,
+        "selected": [
+          0,
+          1
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              410,
+              497
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              406,
+              406
+            ],
+            [
+              308,
+              308
+            ]
+          ],
+          "true_scores": [
+            0.0211314894258976,
+            0.029066698625683784
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": {
+          "updates": 17580,
+          "recall": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "true_scores": [
+            0.0012153456918895245,
+            0.0011719135800376534
+          ],
+          "active": 2,
+          "phase": "path",
+          "point": 287,
+          "penalty": 963.1617577431252,
+          "prefix": {
+            "value": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "selected": [
+              0,
+              1
+            ]
+          }
+        },
+        "first_empty": 17640,
+        "first_guaranteed_prefix_full": 13440,
+        "first_guaranteed_norm_full": 2940,
+        "guard_activations": 0
+      }
+    },
+    {
+      "job_id": "xor512_i1_lasso_cold_restart",
+      "arm": "lasso_cold_restart",
+      "instance": 1,
+      "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          285,
+          404
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              30,
+              72
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              212,
+              212
+            ],
+            [
+              166,
+              166
+            ]
+          ],
+          "true_scores": [
+            0.03833891078829765,
+            0.04199142009019852
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": {
+          "updates": 13380,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              285,
+              404
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              3,
+              512
+            ],
+            [
+              3,
+              512
+            ]
+          ],
+          "true_scores": [
+            0.0,
+            0.0
+          ],
+          "active": 2,
+          "phase": "path",
+          "point": 217,
+          "penalty": 240.8170363018675,
+          "prefix": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              285,
+              404
+            ]
+          }
+        },
+        "first_empty": 13440,
+        "first_guaranteed_prefix_full": null,
+        "first_guaranteed_norm_full": null,
+        "guard_activations": 0
+      }
+    },
+    {
+      "job_id": "xor512_i2_lasso_cold_restart",
+      "arm": "lasso_cold_restart",
+      "instance": 2,
+      "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          147,
+          451
+        ]
+      },
+      "summary": {
+        "dense": {
+          "updates": 300,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              410,
+              497
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              406,
+              406
+            ],
+            [
+              308,
+              308
+            ]
+          ],
+          "true_scores": [
+            0.0211314894258976,
+            0.029066698625683784
+          ],
+          "active": 512,
+          "phase": "dense"
+        },
+        "last_nonempty": {
+          "updates": 13380,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              147
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              2,
+              512
+            ],
+            [
+              2,
+              512
+            ]
+          ],
+          "true_scores": [
+            0.0,
+            0.0
+          ],
+          "active": 1,
+          "phase": "path",
+          "point": 217,
+          "penalty": 240.8170363018675,
+          "prefix": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              147,
+              451
+            ]
+          }
+        },
+        "first_empty": 13440,
+        "first_guaranteed_prefix_full": null,
+        "first_guaranteed_norm_full": null,
+        "guard_activations": 0
+      }
+    },
+    {
+      "job_id": "xor512_i1_current_affine",
+      "arm": "current_affine",
+      "instance": 1,
+      "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          72,
+          5
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              493,
+              260
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              272,
+              272
+            ],
+            [
+              130,
+              130
+            ]
+          ],
+          "true_scores": [
+            0.1443614661693573,
+            0.1520843803882599
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.01
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              72,
+              5
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              64,
+              64
+            ],
+            [
+              171,
+              171
+            ]
+          ],
+          "true_scores": [
+            0.051188163459300995,
+            0.017370708286762238
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.01
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              72,
+              5
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              64,
+              64
+            ],
+            [
+              171,
+              171
+            ]
+          ],
+          "true_scores": [
+            0.051188211888074875,
+            0.01737079955637455
+          ],
+          "active": 298,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 0,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 0,
+        "ever_recovered_ids": [],
+        "min_true_rank": [
+          42,
+          66
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          298,
+          512
+        ]
+      }
+    },
+    {
+      "job_id": "xor512_i2_current_affine",
+      "arm": "current_affine",
+      "instance": 2,
+      "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          147,
+          138
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              184,
+              8
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              393,
+              393
+            ],
+            [
+              318,
+              318
+            ]
+          ],
+          "true_scores": [
+            0.13321779668331146,
+            0.13975279033184052
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.01
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              147,
+              138
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              131,
+              131
+            ],
+            [
+              315,
+              315
+            ]
+          ],
+          "true_scores": [
+            0.027351366356015205,
+            0.00013009874965064228
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.01
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              147,
+              138
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              131,
+              131
+            ],
+            [
+              282,
+              512
+            ]
+          ],
+          "true_scores": [
+            0.02735138311982155,
+            0.0
+          ],
+          "active": 281,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 0,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 0,
+        "ever_recovered_ids": [],
+        "min_true_rank": [
+          65,
+          156
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          281,
+          512
+        ]
+      }
+    },
+    {
+      "job_id": "xor512_i1_current_zscore",
+      "arm": "current_zscore",
+      "instance": 1,
+      "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          72,
+          5
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              493,
+              260
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              269,
+              269
+            ],
+            [
+              130,
+              130
+            ]
+          ],
+          "true_scores": [
+            0.14426104724407196,
+            0.15176904201507568
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.01
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              72,
+              5
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              178,
+              178
+            ],
+            [
+              232,
+              232
+            ]
+          ],
+          "true_scores": [
+            0.019006110727787018,
+            0.005469184834510088
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.01
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              72,
+              5
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              178,
+              178
+            ],
+            [
+              232,
+              232
+            ]
+          ],
+          "true_scores": [
+            0.01900613307952881,
+            0.005469214171171188
+          ],
+          "active": 306,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 0,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 0,
+        "ever_recovered_ids": [],
+        "min_true_rank": [
+          83,
+          79
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          249,
+          512
+        ]
+      }
+    },
+    {
+      "job_id": "xor512_i2_current_zscore",
+      "arm": "current_zscore",
+      "instance": 2,
+      "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          147,
+          482
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              184,
+              8
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              392,
+              392
+            ],
+            [
+              299,
+              299
+            ]
+          ],
+          "true_scores": [
+            0.13366581499576569,
+            0.1409240961074829
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.01
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              147,
+              482
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              106,
+              106
+            ],
+            [
+              512,
+              512
+            ]
+          ],
+          "true_scores": [
+            0.04982485622167587,
+            3.023816361746867e-06
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.01
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              147,
+              482
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              106,
+              106
+            ],
+            [
+              380,
+              512
+            ]
+          ],
+          "true_scores": [
+            0.049824945628643036,
+            0.0
+          ],
+          "active": 379,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 0,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 0,
+        "ever_recovered_ids": [],
+        "min_true_rank": [
+          58,
+          168
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          178,
+          512
+        ]
+      }
+    }
+  ],
+  "path": [
+    {
+      "job_id": "xor512_i1_hierarchy_ramp",
+      "arm": "hierarchy_ramp",
+      "instance": 1,
+      "input_sha256": "3432a06243c7b7b07c54597106b5a5c51206321b696cac82fd60e28a59aa5d9c",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          261,
+          202
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              261,
+              433
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              276,
+              276
+            ],
+            [
+              412,
+              412
+            ]
+          ],
+          "true_scores": [
+            0.14225570857524872,
+            0.13260501623153687
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.0
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              261,
+              202
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              75,
+              75
+            ],
+            [
+              164,
+              164
+            ]
+          ],
+          "true_scores": [
+            0.004953697789460421,
+            0.0037092112470418215
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              261,
+              409
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              74,
+              74
+            ],
+            [
+              163,
+              163
+            ]
+          ],
+          "true_scores": [
+            0.005006937775760889,
+            0.0037624395918101072
+          ],
+          "active": 511,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 0,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 0,
+        "ever_recovered_ids": [],
+        "min_true_rank": [
+          34,
+          159
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          494,
+          512
+        ]
+      }
+    },
+    {
+      "job_id": "xor512_i2_hierarchy_ramp",
+      "arm": "hierarchy_ramp",
+      "instance": 2,
+      "input_sha256": "922cc27c394ea90a9697ee07d0d22fc1f294fd739fc99a0207e081096d2eb341",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          222,
+          244
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              222,
+              169
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              354,
+              354
+            ],
+            [
+              475,
+              475
+            ]
+          ],
+          "true_scores": [
+            0.13847267627716064,
+            0.12754912674427032
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.0
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              222,
+              244
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              409,
+              409
+            ],
+            [
+              230,
+              230
+            ]
+          ],
+          "true_scores": [
+            0.0014010117156431079,
+            0.002452889457345009
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              222,
+              293
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              396,
+              396
+            ],
+            [
+              217,
+              217
+            ]
+          ],
+          "true_scores": [
+            0.0014603075105696917,
+            0.0025121059734374285
+          ],
+          "active": 489,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 0,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 0,
+        "ever_recovered_ids": [],
+        "min_true_rank": [
+          354,
+          168
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          437,
+          512
+        ]
+      }
+    },
+    {
+      "job_id": "xor512_i1_hierarchy_fixed1",
+      "arm": "hierarchy_fixed1",
+      "instance": 1,
+      "input_sha256": "3432a06243c7b7b07c54597106b5a5c51206321b696cac82fd60e28a59aa5d9c",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          229,
+          154
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              261,
+              433
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              276,
+              276
+            ],
+            [
+              412,
+              412
+            ]
+          ],
+          "true_scores": [
+            0.14225570857524872,
+            0.13260501623153687
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              229,
+              154
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              75,
+              75
+            ],
+            [
+              83,
+              83
+            ]
+          ],
+          "true_scores": [
+            0.014623533934354782,
+            0.013585146516561508
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              130
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              2,
+              512
+            ],
+            [
+              2,
+              512
+            ]
+          ],
+          "true_scores": [
+            0.0,
+            0.0
+          ],
+          "active": 1,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 37,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 20,
+        "ever_recovered_ids": [
+          0
+        ],
+        "min_true_rank": [
+          1,
+          26
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "job_id": "xor512_i2_hierarchy_fixed1",
+      "arm": "hierarchy_fixed1",
+      "instance": 2,
+      "input_sha256": "922cc27c394ea90a9697ee07d0d22fc1f294fd739fc99a0207e081096d2eb341",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          274,
+          383
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              222,
+              169
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              354,
+              354
+            ],
+            [
+              475,
+              475
+            ]
+          ],
+          "true_scores": [
+            0.13847267627716064,
+            0.12754912674427032
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              274,
+              383
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              16,
+              16
+            ],
+            [
+              317,
+              317
+            ]
+          ],
+          "true_scores": [
+            0.046602651476860046,
+            0.0021461693104356527
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              412
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              2,
+              512
+            ],
+            [
+              2,
+              512
+            ]
+          ],
+          "true_scores": [
+            0.0,
+            0.0
+          ],
+          "active": 1,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 8,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 1,
+        "ever_recovered_ids": [
+          0
+        ],
+        "min_true_rank": [
+          1,
+          33
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "job_id": "xor512_i1_current_ramp",
+      "arm": "current_ramp",
+      "instance": 1,
+      "input_sha256": "3432a06243c7b7b07c54597106b5a5c51206321b696cac82fd60e28a59aa5d9c",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          409,
+          427
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              261,
+              433
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              263,
+              263
+            ],
+            [
+              405,
+              405
+            ]
+          ],
+          "true_scores": [
+            0.14296971261501312,
+            0.1330859661102295
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.0
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              409,
+              427
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              59,
+              59
+            ],
+            [
+              423,
+              423
+            ]
+          ],
+          "true_scores": [
+            0.007217246573418379,
+            0.0005014128400944173
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              409,
+              427
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              54,
+              54
+            ],
+            [
+              250,
+              512
+            ]
+          ],
+          "true_scores": [
+            0.007226935587823391,
+            0.0
+          ],
+          "active": 249,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 0,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 0,
+        "ever_recovered_ids": [],
+        "min_true_rank": [
+          13,
+          25
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          249,
+          512
+        ]
+      }
+    },
+    {
+      "job_id": "xor512_i2_current_ramp",
+      "arm": "current_ramp",
+      "instance": 2,
+      "input_sha256": "922cc27c394ea90a9697ee07d0d22fc1f294fd739fc99a0207e081096d2eb341",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          59,
+          293
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              222,
+              169
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              386,
+              386
+            ],
+            [
+              467,
+              467
+            ]
+          ],
+          "true_scores": [
+            0.13664290308952332,
+            0.12878084182739258
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 0.0
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              59,
+              293
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              460,
+              460
+            ],
+            [
+              124,
+              124
+            ]
+          ],
+          "true_scores": [
+            0.00017393563757650554,
+            0.003841528668999672
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              59,
+              293
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              282,
+              512
+            ],
+            [
+              117,
+              117
+            ]
+          ],
+          "true_scores": [
+            0.0,
+            0.00385510316118598
+          ],
+          "active": 281,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 0,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 0,
+        "ever_recovered_ids": [],
+        "min_true_rank": [
+          156,
+          84
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          235,
+          512
+        ]
+      }
+    },
+    {
+      "job_id": "xor512_i1_current_fixed1",
+      "arm": "current_fixed1",
+      "instance": 1,
+      "input_sha256": "3432a06243c7b7b07c54597106b5a5c51206321b696cac82fd60e28a59aa5d9c",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          224,
+          388
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              261,
+              433
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              263,
+              263
+            ],
+            [
+              405,
+              405
+            ]
+          ],
+          "true_scores": [
+            0.14296971261501312,
+            0.1330859661102295
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              224,
+              388
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              82,
+              82
+            ],
+            [
+              321,
+              321
+            ]
+          ],
+          "true_scores": [
+            0.0029520506504923105,
+            0.0008513841312378645
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              394
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              2,
+              512
+            ],
+            [
+              2,
+              512
+            ]
+          ],
+          "true_scores": [
+            0.0,
+            0.0
+          ],
+          "active": 1,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 17,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 14,
+        "ever_recovered_ids": [
+          0,
+          1
+        ],
+        "min_true_rank": [
+          1,
+          1
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          1,
+          511
+        ]
+      }
+    },
+    {
+      "job_id": "xor512_i2_current_fixed1",
+      "arm": "current_fixed1",
+      "instance": 2,
+      "input_sha256": "922cc27c394ea90a9697ee07d0d22fc1f294fd739fc99a0207e081096d2eb341",
+      "support": [
+        0,
+        1
+      ],
+      "final": {
+        "value": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "selected": [
+          3,
+          56
+        ]
+      },
+      "summary": {
+        "first": {
+          "updates": 10,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              222,
+              169
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              386,
+              386
+            ],
+            [
+              467,
+              467
+            ]
+          ],
+          "true_scores": [
+            0.13664290308952332,
+            0.12878084182739258
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              3,
+              56
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              508,
+              508
+            ],
+            [
+              402,
+              402
+            ]
+          ],
+          "true_scores": [
+            2.605649751785677e-05,
+            0.0003489779483061284
+          ],
+          "active": 512,
+          "phase": "train",
+          "penalty": 1.0
+        },
+        "auxiliary_final": {
+          "updates": 24000,
+          "recall": {
+            "value": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "selected": [
+              68
+            ]
+          },
+          "true_rank_bounds": [
+            [
+              2,
+              512
+            ],
+            [
+              2,
+              512
+            ]
+          ],
+          "true_scores": [
+            0.0,
+            0.0
+          ],
+          "active": 1,
+          "phase": "auxiliary"
+        },
+        "epochs_with_any_recovery": 7,
+        "epochs_with_full_recovery": 0,
+        "auxiliary_epochs_with_any_recovery": 3,
+        "ever_recovered_ids": [
+          0,
+          1
+        ],
+        "min_true_rank": [
+          1,
+          1
+        ],
+        "g_active_range": [
+          512,
+          512
+        ],
+        "z_active_range": [
+          1,
+          511
+        ]
+      }
+    }
+  ]
+}

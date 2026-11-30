@@ -1,0 +1,121 @@
+{
+  "status": "stopped_budget",
+  "rows": [
+    {
+      "job_id": "xor512_i1_current",
+      "arm": "current",
+      "instance": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 0,
+      "changed_column_events": 0
+    },
+    {
+      "job_id": "xor512_i2_current",
+      "arm": "current",
+      "instance": 2,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 0,
+      "changed_column_events": 0
+    },
+    {
+      "job_id": "xor512_i1_uncoupled",
+      "arm": "uncoupled",
+      "instance": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 0,
+      "changed_column_events": 0
+    },
+    {
+      "job_id": "xor512_i2_uncoupled",
+      "arm": "uncoupled",
+      "instance": 2,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 0,
+      "changed_column_events": 0
+    },
+    {
+      "job_id": "xor512_i1_hierarchy_M10",
+      "arm": "hierarchy_M10",
+      "instance": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 24000,
+      "changed_column_events": 11347705
+    },
+    {
+      "job_id": "xor512_i2_hierarchy_M10",
+      "arm": "hierarchy_M10",
+      "instance": 2,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 24000,
+      "changed_column_events": 11218599
+    }
+  ],
+  "paired_differences": [
+    {
+      "contrast": "coupling_M10",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "coupling_M10",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "transfer_M10",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "transfer_M10",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "parameterization",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "parameterization",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  ]
+}

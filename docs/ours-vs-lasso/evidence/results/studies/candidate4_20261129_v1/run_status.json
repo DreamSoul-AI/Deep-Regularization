@@ -1,0 +1,14 @@
+{
+  "status": "complete_stage1",
+  "controller_pid": 63500,
+  "worker_pid": null,
+  "freeze_sha256": "4c31716428514880d7ebce84758657f1224fd0e8611ab0b29b38526597ed9141",
+  "started_wall": 1795955139.6025975,
+  "work_deadline_wall": 1795962039.6025975,
+  "completed_jobs": 4,
+  "total_jobs": 4,
+  "current_job": "xor512_i2_admm_l1",
+  "phase": "training_and_audit",
+  "updated_utc": "2026-11-29T12:39:57.470334+00:00",
+  "elapsed_seconds": 1172.566578388214
+}

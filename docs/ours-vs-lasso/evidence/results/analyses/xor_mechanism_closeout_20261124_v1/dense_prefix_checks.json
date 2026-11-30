@@ -1,0 +1,50 @@
+[
+  {
+    "instance": 1,
+    "arm": "L_native",
+    "supervised_updates": 300,
+    "saved_score_prefix_bitwise_equal": true
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_small",
+    "supervised_updates": 300,
+    "saved_score_prefix_bitwise_equal": true
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_center",
+    "supervised_updates": 300,
+    "saved_score_prefix_bitwise_equal": true
+  },
+  {
+    "instance": 1,
+    "arm": "L_ratio_large",
+    "supervised_updates": 300,
+    "saved_score_prefix_bitwise_equal": true
+  },
+  {
+    "instance": 2,
+    "arm": "L_native",
+    "supervised_updates": 300,
+    "saved_score_prefix_bitwise_equal": true
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_small",
+    "supervised_updates": 300,
+    "saved_score_prefix_bitwise_equal": true
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_center",
+    "supervised_updates": 300,
+    "saved_score_prefix_bitwise_equal": true
+  },
+  {
+    "instance": 2,
+    "arm": "L_ratio_large",
+    "supervised_updates": 300,
+    "saved_score_prefix_bitwise_equal": true
+  }
+]

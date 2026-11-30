@@ -1,0 +1,264 @@
+{
+  "status": "complete",
+  "completed_jobs": 16,
+  "rows": [
+    {
+      "job_id": "ring_i1_fixed_C",
+      "task": "ring",
+      "instance": 1,
+      "arm": "fixed_C",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "ring_i1_m_K",
+      "task": "ring",
+      "instance": 1,
+      "arm": "m_K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "ring_i1_m_2K",
+      "task": "ring",
+      "instance": 1,
+      "arm": "m_2K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "ring_i1_m_4K",
+      "task": "ring",
+      "instance": 1,
+      "arm": "m_4K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "xor_i1_fixed_C",
+      "task": "xor",
+      "instance": 1,
+      "arm": "fixed_C",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "xor_i1_m_K",
+      "task": "xor",
+      "instance": 1,
+      "arm": "m_K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "xor_i1_m_2K",
+      "task": "xor",
+      "instance": 1,
+      "arm": "m_2K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "xor_i1_m_4K",
+      "task": "xor",
+      "instance": 1,
+      "arm": "m_4K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "ring_i2_fixed_C",
+      "task": "ring",
+      "instance": 2,
+      "arm": "fixed_C",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "ring_i2_m_K",
+      "task": "ring",
+      "instance": 2,
+      "arm": "m_K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "ring_i2_m_2K",
+      "task": "ring",
+      "instance": 2,
+      "arm": "m_2K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "ring_i2_m_4K",
+      "task": "ring",
+      "instance": 2,
+      "arm": "m_4K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "xor_i2_fixed_C",
+      "task": "xor",
+      "instance": 2,
+      "arm": "fixed_C",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "xor_i2_m_K",
+      "task": "xor",
+      "instance": 2,
+      "arm": "m_K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "xor_i2_m_2K",
+      "task": "xor",
+      "instance": 2,
+      "arm": "m_2K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    },
+    {
+      "job_id": "xor_i2_m_4K",
+      "task": "xor",
+      "instance": 2,
+      "arm": "m_4K",
+      "recall_at_k": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false
+    }
+  ],
+  "paired_differences": [
+    {
+      "task": "ring",
+      "instance": 1,
+      "arm": "m_K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "ring",
+      "instance": 1,
+      "arm": "m_2K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "ring",
+      "instance": 1,
+      "arm": "m_4K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "xor",
+      "instance": 1,
+      "arm": "m_K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "xor",
+      "instance": 1,
+      "arm": "m_2K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "xor",
+      "instance": 1,
+      "arm": "m_4K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "ring",
+      "instance": 2,
+      "arm": "m_K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "ring",
+      "instance": 2,
+      "arm": "m_2K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "ring",
+      "instance": 2,
+      "arm": "m_4K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "xor",
+      "instance": 2,
+      "arm": "m_K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "xor",
+      "instance": 2,
+      "arm": "m_2K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "task": "xor",
+      "instance": 2,
+      "arm": "m_4K",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "accepted_jobs": 2,
+  "reused_controls": 4,
+  "output_hashes": 34,
+  "freeze_sha256": "36bcecb03a5d9276f1ded8956ef15da805d49981c7617101ad3bc1abbb008d97",
+  "frozen_files": 116,
+  "unchanged_parent_files": 192,
+  "independent_update_replays": 258,
+  "new_training_fits": 2,
+  "reused_control_fits": 4,
+  "new_lassoflexnet_fits": 0,
+  "guard_activations": 0,
+  "elapsed_from_original_launch_seconds": 741.7099692821503,
+  "primary": [
+    {
+      "instance": 1,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "instance": 2,
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    }
+  ],
+  "source_sha256": "f8a0ce09bc6ef32034576185bd2a797b2e211aa6c8e9f03cf3a9f43fe99adc68"
+}

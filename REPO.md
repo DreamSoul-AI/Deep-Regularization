@@ -102,3 +102,29 @@ The original research workspace keeps retained research under `research/legacy-m
 
 用户确认候选一暂缓，要求对比不乘与乘第一层列范数的 gate 排名，并启动候选三、四。已在固定原模型上完成两档训练强度的多种子配对读出，另外检验了有效幅度一致性坐标。候选三完成 128／512 维初测和 512 维五种子续训。候选四完成相同骨干的组 L1 与组 L1/L2 短程 ADMM 初测，层级副本和导出权重可行，原始训练参数仍有一致性残差。后续需先与原生 LassoNet 对齐 L1 路径。见 [候选二至四对照](docs/ranking-dashboard/candidate-followups/README.md)。实验仍限特征排名。
 - 2026年11月30日适用增量：[Workspace a399b6a](https://github.com/DreamSoul-AI/workspace/tree/a399b6a1a042b2fdce26e1af98ccaa6c4b5f429d)。采用按项目及个人入口查询模糊词库、明确纠正后合并去重及保留来源记录的条款；共用规范沿已有入口读取，保留项目专有约定、原整版基线、个人配置和业务代码，不分发个人词条。
+
+## Ours vs Lasso 同步与稳定性对照，2026年11月30日
+
+用户要求汇总并持续同步一帆侧实验进展，建立 [ours-vs-lasso](docs/ours-vs-lasso/README.md) 专题；采用团队现有 LassoFlexNet 本地复现，不重复茂哥已经完成的实验。每个后续工作阶段先获取远端进展，按数据、参数、种子和读出核查重复，再提交代码和轻量证据。完整检查点、训练输入与运行环境留本地。该约定不创建无人值守的周期任务。
+
+本次新增范围仅为候选4的两个 ADMM-L1 稳定性对照：去掉稀疏阶段 SGD 动量，其他条件保持不变，复用四份11月29日已完成对照；主指标仍为 Top-K 恢复。完整软件预检后冻结，训练、审计和报告合计最多两小时，不自动重试、扩展或运行 PQI。LassoFlexNet 复用原有24折分数并核对数据与源码身份，明确为非官方可行变体；没有新训练或下游重训。当前状态和证据从专题入口查看，历史暂停和失败记录保留。
+
+本轮已完成并独立核验：两次新ADMM-L1训练约10.9分钟，Recall@2为0%/0%、无边界并列。绝对B–Z差距从360.897降至约0.0154，但相对差距仍为100%，不宣称充分一致或ADMM收敛。721项软件检查、34个输出哈希及258次更新回放通过；既有记录不变，本轮关闭，不追加训练或默认提升。
+
+## 有效gate warm-up新增授权，2026年11月30日
+
+用户在XOR只读审计后要求尝试warm-up。新增范围为[六折XOR512的配对对照](docs/ours-vs-lasso/warmup-20261130/PROTOCOL.md)：120轮仅BCE再120轮ADMM，与全程240轮ADMM比较，固定其他设置；记录环境差异，不重复团队已有baseline。此授权覆盖所需实现、针对性测试、12次拟合、核验和同步，不扩展到其他任务、参数扫描或PQI。
+
+该对照已完成并核验，两组六折最终恢复率均0%。恢复数据与历史NPZ哈希不一致，训练前已明确限定为本轮两臂配对，不声称历史数据精确相同；协议保留预检失败和修订。本轮关闭，未提升默认模型或追加实验。
+
+## 有效 gate 恢复旧版训练设置授权，2026年11月30日
+
+用户随后要求恢复旧版 Mish、dropout 和 weight decay，保留有效 gate，检验 XOR 排名。[本轮协议](docs/ours-vs-lasso/legacy-recipe-20261130/PROTOCOL.md)限定为两种既有日程各六折、共十二次新拟合；直接复用上一轮十二份已核验对照及相同输入。其余模型、有效坐标、canonical ADMM、参数和总训练量固定。仅判断整组设置的作用，不扩展为单因素扫描、其他数据种子、下游或默认提升。
+
+本轮已完成并核验：[全程ADMM为25%、预热后ADMM为16.67%](<docs/研究记录 Research Record/2026年11月30日 XOR512旧版训练设置对照.md>)，相同输入的原保存对照均0%。分别两折、一折命中，多数折仍失败；只建立整组设置在当前数据上的局部收益，未证明单因素因果或跨数据稳定性。本轮关闭。
+
+用户随后确认进行 Mish、dropout、weight decay 三因素消融。[配对协议](docs/ours-vs-lasso/recipe-ablation-20261130/PROTOCOL.md)沿用同一批六折输入、有效 gate 与两种日程，全开和全关的 24 份端点直接复用，补齐六种缺失组合，按最终 Recall@2 比较单项收益与组合效应。
+
+用户根据消融结果确认[当前有效 gate 配方](docs/ours-vs-lasso/current-dropout/PROTOCOL.md)采用 ReLU、旧版两类 dropout、240 轮全程 ADMM、零 weight decay。128/512 维四个任务及既有 DAG 的两套标注按六折与关闭 dropout 配对验证。512 维 XOR 直接复用。
+
+用户要求将同一配方的 dropout 开关对照延伸至更高维度。[高维协议](docs/ours-vs-lasso/current-dropout/highdim/PROTOCOL.md)覆盖 1024、2048 维的四个合成任务，每档每任务一个数据种子、配对六折。[维度折线图与结果](docs/ours-vs-lasso/current-dropout/dimension-benchmark/README.md)保留完整原始数据。当前研究的主要对照为神经选择器与神经网络归因。可视化保留非 NN 方法作为参照，合成任务的显示顺序为 XOR、RING、XOR+RING、XOR+RING+SUM。真实数据历史 ROC 的统一下游评测器依据原协议标注。

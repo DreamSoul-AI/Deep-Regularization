@@ -1,0 +1,79 @@
+{
+  "source_sha256": "a30fcb592b91387aa5aa5df0d056af35a1e80a9303b493554e2a7a88835535ac",
+  "configuration": {
+    "study_id": "xor_combined_20261120_v1",
+    "jobs": [
+      {
+        "job_id": "xor512_i1_combined",
+        "arm": "combined",
+        "instance": 1,
+        "method": "current",
+        "seed": 2166120900,
+        "sampler_seed": 2666120900,
+        "input": "xor512_i1.npz",
+        "input_sha256": "174ed6fd469b8c0b4e003d55b883990ea1dacb87148e3855731b6a795642d84e",
+        "p": 512,
+        "k": 2,
+        "n_train": 720,
+        "epochs": 2400,
+        "batch_size": 72,
+        "updates": 24000,
+        "hidden_dims": [
+          32,
+          32
+        ],
+        "scaling": "affine",
+        "device": "cuda:0",
+        "study_id": "xor_combined_20261120_v1",
+        "protocol_ref": "docs/plans/PLAN_20261120_XOR_COMBINED_V1.md",
+        "C": 0.01,
+        "rho": 1.0,
+        "lr": 0.001,
+        "parent_job_id": "xor512_i1_feedback",
+        "per_batch": true,
+        "switch_epoch": 30,
+        "batch_count": 10
+      },
+      {
+        "job_id": "xor512_i2_combined",
+        "arm": "combined",
+        "instance": 2,
+        "method": "current",
+        "seed": 2166130900,
+        "sampler_seed": 2666130900,
+        "input": "xor512_i2.npz",
+        "input_sha256": "acb249f8b3e7a15e5dcc350c502d3bd50be546aece8ca5662cbee0ada7b489fa",
+        "p": 512,
+        "k": 2,
+        "n_train": 720,
+        "epochs": 2400,
+        "batch_size": 72,
+        "updates": 24000,
+        "hidden_dims": [
+          32,
+          32
+        ],
+        "scaling": "affine",
+        "device": "cuda:0",
+        "study_id": "xor_combined_20261120_v1",
+        "protocol_ref": "docs/plans/PLAN_20261120_XOR_COMBINED_V1.md",
+        "C": 0.01,
+        "rho": 1.0,
+        "lr": 0.001,
+        "parent_job_id": "xor512_i2_feedback",
+        "per_batch": true,
+        "switch_epoch": 30,
+        "batch_count": 10
+      }
+    ],
+    "execution_target": "local",
+    "budget_seconds": 7200,
+    "training_deadline_seconds": 6900,
+    "report_every": 100,
+    "total_evaluations": 8,
+    "reused_evaluations": 6,
+    "readout": "final_nonzero_abs_effective_gate",
+    "objective": "Recall@2 only",
+    "numerical_audit": "Every online certificate/recurrence; 129 fixed independent solver replays per fit"
+  }
+}

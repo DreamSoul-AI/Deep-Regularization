@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "completed_utc": "2026-11-01T08:57:07.537819+00:00",
+  "analysis_id": "relationship_exploration_20261101_v1",
+  "input_sha256": {
+    "rows.json": "858a540c6152026bd4700b048d94f9335b76baab922ecd3263209a47632def43",
+    "evidence.json": "0d36f99331f12e13206e0ebfdcead3a6e439a4dc0654cf97f3706eae7ebaa844",
+    "analysis_specification.json": "8d4b567a7bd7dac5e54e4fc027fc40ee9ad2c23147c1f43d07f3ef925f2ef3e6"
+  },
+  "output_sha256": {
+    "models.json": "4fb4aaf54e8c42d8c26467e00c42c344484003c412a15ecd08e66584c6c18100",
+    "records.json": "c272743f0855c0e6759c092d95d767f969762f7508db8aa3ba63c6a5e69324f7",
+    "aliasing.json": "b03cb165195a066a9d2eee3bfd77a9822afb005b9da4bb91d6e99590893f414f",
+    "predictions.json": "3b5a1ae3def25bfb7350897250827a91148b5b78742ebd56264d05408a65e00c",
+    "summary.json": "ce01b22e9f3d8498ba779b05279e01660a89ea919aaf7ae7a97953b3e195aedb",
+    "SUMMARY.md": "2aeea1f09dc275d72a214b2cd369158d977ce0bbd96b292355aede49ab44167c",
+    "figures/01_retrospective_errors.png": "aec9911304a572cca3fd73e81195dd807a1ed2795c0563996c4c65fd0d7290c0",
+    "figures/02_same_product_lr_counterexamples.png": "13453453908fdc8f49f75fe805d681364819b0e28fca9ce40c5a4f2bd1b1ea13",
+    "figures/03_frozen_predictions.png": "51bba10f98a7fd0af32b865ab3f2710330fcd457b7ad0d27c701a54f46cab838"
+  },
+  "provenance_sha256": "4907f1cb2f739a449b444bf09168c99492852c610d352265428ff3aa8246592f",
+  "development_rows": 600,
+  "future_predictions": 168
+}

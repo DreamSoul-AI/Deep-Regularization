@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "controller_pid": 31388,
+  "worker_pid": null,
+  "completed_jobs": 2,
+  "total_jobs": 2,
+  "freeze_sha256": "e4f728ff92548574bb05b43da7233f427a8d9125dee9ecf7fdce43ac2c9602d9",
+  "reused_jobs": 6,
+  "phase": "complete",
+  "started_utc": "2026-11-20T06:25:39.660130+00:00",
+  "training_deadline_utc": "2026-11-20T08:20:27.126423+00:00",
+  "current_job": null,
+  "updated_utc": "2026-11-20T07:17:35.089669+00:00",
+  "elapsed_seconds": 3127.963245868683
+}

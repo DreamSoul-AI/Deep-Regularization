@@ -1,0 +1,17 @@
+{
+  "status": "stopped_failure",
+  "controller_pid": 7304,
+  "worker_pid": null,
+  "freeze_sha256": "60a9802fb3386e1a33b61c18fe8f3918215d1c2d95d66c74419b04e8d240ef06",
+  "completed_jobs": 0,
+  "total_jobs": 14,
+  "planned_maximum_fits": 70,
+  "started_wall": 1795514922.335447,
+  "work_deadline_wall": 1795557522.335447,
+  "current_job": "xor512_i1_L_native",
+  "phase": "controller_audit",
+  "updated_utc": "2026-11-24T10:13:39.011894+00:00",
+  "elapsed_seconds": 296.67644739151,
+  "error": "Tensor-likes are not equal!\n\nMismatched elements: 17 / 32 (53.1%)\nGreatest absolute difference: 1.1920928955078125e-07 at index (15, 0)\nGreatest relative difference: 2.6131152480957098e-05 at index (2, 1)",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Projects\\NEW_Pruning_20251110\\results\\studies\\xor_mechanism_20261124_v1\\source_snapshot\\experiments\\deep_regularization\\xor_mechanism_study.py\", line 412, in run\n    if not launch(p['stage1_jobs']):raise TimeoutError('Stage1 does not fit remaining budget')\n  File \"E:\\Projects\\NEW_Pruning_20251110\\results\\studies\\xor_mechanism_20261124_v1\\source_snapshot\\experiments\\deep_regularization\\xor_mechanism_study.py\", line 403, in launch\n    row=validate_job(root,job)\n  File \"E:\\Projects\\NEW_Pruning_20251110\\results\\studies\\xor_mechanism_20261124_v1\\source_snapshot\\experiments\\deep_regularization\\xor_mechanism_study.py\", line 210, in validate_job\n    torch.testing.assert_close(replayed_logits,torch.load(d/'initial_logits.pt',weights_only=False),rtol=0,atol=0)\n  File \"C:\\Users\\12425\\AppData\\Roaming\\Python\\Python310\\site-packages\\torch\\testing\\_comparison.py\", line 1530, in assert_close\n    raise error_metas[0].to_error(msg)\nAssertionError: Tensor-likes are not equal!\n\nMismatched elements: 17 / 32 (53.1%)\nGreatest absolute difference: 1.1920928955078125e-07 at index (15, 0)\nGreatest relative difference: 2.6131152480957098e-05 at index (2, 1)\n"
+}

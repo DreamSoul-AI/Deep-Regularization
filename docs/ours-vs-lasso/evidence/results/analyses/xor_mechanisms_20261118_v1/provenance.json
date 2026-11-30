@@ -1,0 +1,22 @@
+{
+  "status": "verified",
+  "studies": {
+    "components": {
+      "freeze_sha256": "b4210308d7a3c078c7f9302f774443ef8a8e158a620b1864419c3c3fccf71e5d",
+      "frozen_files": 91,
+      "output_hashes": 191,
+      "preserved_parent_files": 0,
+      "completion_sha256": "8d5681f6c3f007628a4737a260f5fa0ec6dc69bd2845b999d292de3a0c60a84f"
+    },
+    "path": {
+      "freeze_sha256": "a093b5b42a4693b0de374959dfad9c16bf5dc81cdb1d29296d4457b0a3bb0585",
+      "frozen_files": 90,
+      "output_hashes": 100,
+      "preserved_parent_files": 192,
+      "completion_sha256": "08fc241c74577513068ae597123ea90be54bab99f44f38955f01163efaea6427"
+    }
+  },
+  "training_runs_started": 0,
+  "scope": "Retrospective saved-score diagnostics. No checkpoint or readout selected for deployment.",
+  "analysis_source_sha256": "c0317267dbaf16ffaad0bbb4383809629bdbd8835b5a4570bdcf5b57e390289f"
+}

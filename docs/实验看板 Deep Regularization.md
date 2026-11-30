@@ -1,6 +1,30 @@
 # Deep Regularization 实验看板
 
-更新时间：2026-11-29 03:16（北京时间）。这是当前唯一汇总入口；旧日期记录只作方法与证据追溯。
+[512 维 XOR 每轮硬、软阈值对照](ours-vs-lasso/current-dropout/xor-epoch-threshold/README.md)列出有效 gate 永久锁零后剩余的特征数、真列退出轮次与翻转表现。
+
+[512 维 XOR 首裁时机对照](ours-vs-lasso/current-dropout/xor-budget-first36/README.md)报告第 24 与第 36 轮首裁的逐折真列退出、Recall@2 及翻转预测。
+
+[512 维 XOR 逐步收紧输入预算](ours-vs-lasso/current-dropout/xor-budget/README.md)列出了两列真特征在六折中的退出轮次及翻转后的预测变化。
+
+[纯 XOR 的排名与预测诊断](ours-vs-lasso/current-dropout/xor-diagnosis.md)比较了固定模型翻转真列、替换噪声及仅用真列训练的结果。
+
+[Ours vs Lasso 专题](ours-vs-lasso/README.md)：有效 gate、LassoNet 组件与候选4的独立探索；包含不同数据和读出，请按各轮冻结口径阅读。LassoFlexNet 直接复用本看板已有24折，不重复训练。
+
+[11月30日512维进展整理](<研究记录 Research Record/2026年11月30日 512维探索进展整理.md>)：按实现版本汇总已确认收益、失败对照、远端状态和待验证问题。本次仅整理已有证据，下面数据的更新时间不变。
+
+[XOR旧版与有效 gate 审计](<研究记录 Research Record/2026年11月30日 XOR共享gate与有效gate代码结果审计.md>)：同批100%对0%的差距成立；有效幅度续训可以保留旧版100%的排名，训练配方与求解器仍有混杂。只读既有证据，没有新实验。
+
+[11月30日XOR512 warm-up对照](<研究记录 Research Record/2026年11月30日 XOR512 Warm-up对照.md>)：12次拟合完成，120轮纯BCE再120轮ADMM与全程240轮ADMM，六折恢复率均0%。两臂使用同一本机恢复数据；历史文件字节身份未建立，不并入以下旧批次主表。
+
+[11月30日XOR512恢复旧版训练设置](<研究记录 Research Record/2026年11月30日 XOR512旧版训练设置对照.md>)：保留有效gate，恢复Mish、dropout和weight decay；新增12次拟合，复用上轮12份对照。全程ADMM从0%升至25%，预热后ADMM从0%升至16.67%，有局部改善但尚不稳定。此批次与旧主表分开，不重跑已有baseline。
+
+XOR512 三因素消融已完成。单开 dropout，全程和预热后 ADMM 的六折 Recall@2 都为 25%。关掉 dropout 的四种组合全为 0%。复用 24 份端点，新增 72 次拟合。[11月30日 XOR512 三因素消融](<研究记录 Research Record/2026年11月30日 XOR512三因素消融.md>)
+
+当前配方仅加入 dropout。128 维四任务平均 59.72% → 79.17%，512 维 52.43% → 41.32%，DAG 的 Top-7 和 Top-81 均小幅提高。[当前方法加 dropout 跨任务验证](<研究记录 Research Record/2026年11月30日 当前方法加dropout跨任务验证.md>)
+
+[维度与特征恢复率对照](ours-vs-lasso/current-dropout/dimension-benchmark/README.md)汇总 128 至 2048 维四个任务的 dropout 开关配对结果，以及原 benchmark 的 16 种神经网络基线与 5 种非 NN 参照。
+
+以下既有基线主表更新时间：2026-11-29 03:16（北京时间）。这是当前唯一汇总入口；旧日期记录只作方法与证据追溯。
 
 512维全量任务：**38/38条方法线完成**，已核验912/912个逐折结果。范围为 XOR、Ring、Ring+XOR、Ring+XOR+Sum，各1000样本、普通六折，只做ranking，不调参或下游重训。全量指本轮声明的方法清单，不扩到原CLI的attr-t、10模型bootstrap attr-b、普通NN预测或DAG2000维。
 
@@ -290,7 +314,7 @@ LassoFlexNet这一行是非官方自实现，采用论文正文的可行更新�
 
 ## 原实验仓库到底是什么基线
 
-固定来源为 [feature-selection@555ba11（2026-07-10）](https://github.com/DreamSoul-AI/Deep-Regularization/tree/555ba11e8872bd6618cd721bd3b08f7128db9e6b)。main/dev根模型与研究分支不同，9月模型以证据快照保留；未发现10月9日或11月A—L的新源码分支。
+固定来源为 [feature-selection@555ba11（2026-07-10）](https://github.com/DreamSoul-AI/Deep-Regularization/tree/555ba11e8872bd6618cd721bd3b08f7128db9e6b)。main/dev根模型与研究分支不同，9月模型以证据快照保留；此前审计未发现10月9日或11月A—L的新源码分支。11月30日补入的[一帆侧源码与研究记录](ours-vs-lasso/README.md)提供当前源码、逐轮报告及冻结身份；不据此宣称10月历史逐位复现。
 
 - 原公开512默认采用 Mish32×32、500轮/120 warm-up、C=.05、lr=.005、初始ρ200、batch64、WD=.001、feature dropout=.6。训练直接调用固定Git对象内的原函数，主表按本轮约定用最终 A 排名。维数分段ρ见 [原包装器](https://github.com/DreamSoul-AI/Deep-Regularization/blob/555ba11e8872bd6618cd721bd3b08f7128db9e6b/src/admm_input_group_wrapper.py#L1338)。
 - 先前公开快照三条线是固定128维配方扩到512，初始ρ50。

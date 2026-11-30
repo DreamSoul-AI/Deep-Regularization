@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "tests": 9,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "exit_code": 0,
+  "scope": "Six adapter checks plus three retained effective-gate/solver checks; tiny random inputs, no benchmark fits.",
+  "command": "python -B -m pytest tests/ours_vs_lasso/test_effective_legacy_recipe.py tests/test_effective_gate.py -q -p no:cacheprovider --junitxml=.tmp/xor-legacy-recipe-20261130-preflight/tests.xml",
+  "sources": {
+    "tests\\ours_vs_lasso\\test_effective_legacy_recipe.py": "dd451bbbcfc54b06959a1095be054fad410bbf30c439cc3dae3250be03952032",
+    "tests\\test_effective_gate.py": "e89d2710cddf7eb7f3683e2cac32b62b14d73dcd691f1e0d970b1eedf472784a"
+  },
+  "test_log_sha256": "dbd0ef59f6e3e58723bf1b0a2526c3b17fd5efa39403950687908f62f1b5a1c6",
+  "teardown_warning": "pyreadline3 Console destructor WinError 0xc0000008 after passing tests; process exit 0."
+}

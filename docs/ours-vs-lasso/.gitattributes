@@ -1,0 +1,2 @@
+# Evidence copies retain their original byte hashes on every platform.
+evidence/** -text -whitespace

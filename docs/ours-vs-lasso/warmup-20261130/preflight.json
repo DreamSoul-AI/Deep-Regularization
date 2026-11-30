@@ -1,0 +1,29 @@
+{
+  "initial": {
+    "passed": 5,
+    "failed": 1,
+    "reason": "Regenerated NPZ bytes differed from historical archive; no scientific fit had started.",
+    "log_sha256": "552f3192205a201b5451cb65c91e29b39a18416b39816adbf11ab6063ee8ffac"
+  },
+  "final": {
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "log_sha256": "fde613e17b6c9f5041cbb6ee8679e6dcb476b9453ec7458d882173e6250a2f0b"
+  },
+  "changes": "Documented comparison on regenerated paired inputs; exact historical data identity is NOT asserted.",
+  "runtime": {
+    "python": "3.10.7",
+    "torch": "2.5.1+cu121",
+    "numpy": "2.2.6",
+    "pytest": "9.0.3",
+    "device": "cpu",
+    "threads": 1
+  },
+  "tests": [
+    "tests/ours_vs_lasso/test_effective_warmup.py",
+    "tests/test_effective_gate.py"
+  ],
+  "note": "A pyreadline console cleanup warning followed pytest completion; pytest exit status was zero. Formal fit process and saved-artifact verification exited zero."
+}

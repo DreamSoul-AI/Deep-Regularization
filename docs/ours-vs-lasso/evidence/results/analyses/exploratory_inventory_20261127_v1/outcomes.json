@@ -1,0 +1,4604 @@
+[
+  {
+    "study": "A1",
+    "job_id": "ring_i1_fixed_C",
+    "arm": "fixed_C",
+    "instance": 1,
+    "task": "ring",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "ring_i1_m_K",
+    "arm": "m_K",
+    "instance": 1,
+    "task": "ring",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "ring_i1_m_2K",
+    "arm": "m_2K",
+    "instance": 1,
+    "task": "ring",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "ring_i1_m_4K",
+    "arm": "m_4K",
+    "instance": 1,
+    "task": "ring",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "xor_i1_fixed_C",
+    "arm": "fixed_C",
+    "instance": 1,
+    "task": "xor",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "xor_i1_m_K",
+    "arm": "m_K",
+    "instance": 1,
+    "task": "xor",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "xor_i1_m_2K",
+    "arm": "m_2K",
+    "instance": 1,
+    "task": "xor",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "xor_i1_m_4K",
+    "arm": "m_4K",
+    "instance": 1,
+    "task": "xor",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "ring_i2_fixed_C",
+    "arm": "fixed_C",
+    "instance": 2,
+    "task": "ring",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "ring_i2_m_K",
+    "arm": "m_K",
+    "instance": 2,
+    "task": "ring",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "ring_i2_m_2K",
+    "arm": "m_2K",
+    "instance": 2,
+    "task": "ring",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "ring_i2_m_4K",
+    "arm": "m_4K",
+    "instance": 2,
+    "task": "ring",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "xor_i2_fixed_C",
+    "arm": "fixed_C",
+    "instance": 2,
+    "task": "xor",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "xor_i2_m_K",
+    "arm": "m_K",
+    "instance": 2,
+    "task": "xor",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "xor_i2_m_2K",
+    "arm": "m_2K",
+    "instance": 2,
+    "task": "xor",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A1",
+    "job_id": "xor_i2_m_4K",
+    "arm": "m_4K",
+    "instance": 2,
+    "task": "xor",
+    "p": 128,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "xor_p512_i1_fixed_C",
+    "arm": "fixed_C",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "xor_p512_i1_alpha_zero",
+    "arm": "alpha_zero",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "xor_p512_i1_m_K",
+    "arm": "m_K",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "xor_p512_i1_m_2K",
+    "arm": "m_2K",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "xor_p512_i1_m_4K",
+    "arm": "m_4K",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor_p512_i1_fixed_C",
+    "arm": "fixed_C",
+    "instance": 1,
+    "task": "ring+xor",
+    "p": 512,
+    "k": 4,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor_p512_i1_alpha_zero",
+    "arm": "alpha_zero",
+    "instance": 1,
+    "task": "ring+xor",
+    "p": 512,
+    "k": 4,
+    "evaluation": {
+      "nominal": 0.25,
+      "lower": 0.25,
+      "upper": 0.25
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor_p512_i1_m_K",
+    "arm": "m_K",
+    "instance": 1,
+    "task": "ring+xor",
+    "p": 512,
+    "k": 4,
+    "evaluation": {
+      "nominal": 0.25,
+      "lower": 0.25,
+      "upper": 0.25
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor_p512_i1_m_2K",
+    "arm": "m_2K",
+    "instance": 1,
+    "task": "ring+xor",
+    "p": 512,
+    "k": 4,
+    "evaluation": {
+      "nominal": 0.25,
+      "lower": 0.25,
+      "upper": 0.25
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor_p512_i1_m_4K",
+    "arm": "m_4K",
+    "instance": 1,
+    "task": "ring+xor",
+    "p": 512,
+    "k": 4,
+    "evaluation": {
+      "nominal": 0.25,
+      "lower": 0.25,
+      "upper": 0.25
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p512_i1_fixed_C",
+    "arm": "fixed_C",
+    "instance": 1,
+    "task": "ring+xor+sum",
+    "p": 512,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p512_i1_alpha_zero",
+    "arm": "alpha_zero",
+    "instance": 1,
+    "task": "ring+xor+sum",
+    "p": 512,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p512_i1_m_K",
+    "arm": "m_K",
+    "instance": 1,
+    "task": "ring+xor+sum",
+    "p": 512,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p512_i1_m_2K",
+    "arm": "m_2K",
+    "instance": 1,
+    "task": "ring+xor+sum",
+    "p": 512,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p512_i1_m_4K",
+    "arm": "m_4K",
+    "instance": 1,
+    "task": "ring+xor+sum",
+    "p": 512,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p1024_i1_fixed_C",
+    "arm": "fixed_C",
+    "instance": 1,
+    "task": "ring+xor+sum",
+    "p": 1024,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p1024_i1_alpha_zero",
+    "arm": "alpha_zero",
+    "instance": 1,
+    "task": "ring+xor+sum",
+    "p": 1024,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p1024_i1_m_K",
+    "arm": "m_K",
+    "instance": 1,
+    "task": "ring+xor+sum",
+    "p": 1024,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p1024_i1_m_2K",
+    "arm": "m_2K",
+    "instance": 1,
+    "task": "ring+xor+sum",
+    "p": 1024,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p1024_i1_m_4K",
+    "arm": "m_4K",
+    "instance": 1,
+    "task": "ring+xor+sum",
+    "p": 1024,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "xor_p512_i2_fixed_C",
+    "arm": "fixed_C",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "xor_p512_i2_alpha_zero",
+    "arm": "alpha_zero",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "xor_p512_i2_m_K",
+    "arm": "m_K",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "xor_p512_i2_m_2K",
+    "arm": "m_2K",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "xor_p512_i2_m_4K",
+    "arm": "m_4K",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor_p512_i2_fixed_C",
+    "arm": "fixed_C",
+    "instance": 2,
+    "task": "ring+xor",
+    "p": 512,
+    "k": 4,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor_p512_i2_alpha_zero",
+    "arm": "alpha_zero",
+    "instance": 2,
+    "task": "ring+xor",
+    "p": 512,
+    "k": 4,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor_p512_i2_m_K",
+    "arm": "m_K",
+    "instance": 2,
+    "task": "ring+xor",
+    "p": 512,
+    "k": 4,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor_p512_i2_m_2K",
+    "arm": "m_2K",
+    "instance": 2,
+    "task": "ring+xor",
+    "p": 512,
+    "k": 4,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor_p512_i2_m_4K",
+    "arm": "m_4K",
+    "instance": 2,
+    "task": "ring+xor",
+    "p": 512,
+    "k": 4,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p512_i2_fixed_C",
+    "arm": "fixed_C",
+    "instance": 2,
+    "task": "ring+xor+sum",
+    "p": 512,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p512_i2_alpha_zero",
+    "arm": "alpha_zero",
+    "instance": 2,
+    "task": "ring+xor+sum",
+    "p": 512,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p512_i2_m_K",
+    "arm": "m_K",
+    "instance": 2,
+    "task": "ring+xor+sum",
+    "p": 512,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p512_i2_m_2K",
+    "arm": "m_2K",
+    "instance": 2,
+    "task": "ring+xor+sum",
+    "p": 512,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p512_i2_m_4K",
+    "arm": "m_4K",
+    "instance": 2,
+    "task": "ring+xor+sum",
+    "p": 512,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p1024_i2_fixed_C",
+    "arm": "fixed_C",
+    "instance": 2,
+    "task": "ring+xor+sum",
+    "p": 1024,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p1024_i2_alpha_zero",
+    "arm": "alpha_zero",
+    "instance": 2,
+    "task": "ring+xor+sum",
+    "p": 1024,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p1024_i2_m_K",
+    "arm": "m_K",
+    "instance": 2,
+    "task": "ring+xor+sum",
+    "p": 1024,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p1024_i2_m_2K",
+    "arm": "m_2K",
+    "instance": 2,
+    "task": "ring+xor+sum",
+    "p": 1024,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "A2",
+    "job_id": "ring+xor+sum_p1024_i2_m_4K",
+    "arm": "m_4K",
+    "instance": 2,
+    "task": "ring+xor+sum",
+    "p": 1024,
+    "k": 6,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X1",
+    "job_id": "xor512_i1_baseline_120",
+    "arm": "baseline_120",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X1",
+    "job_id": "xor512_i2_baseline_120",
+    "arm": "baseline_120",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X1",
+    "job_id": "xor512_i1_lassonet",
+    "arm": "lassonet",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X1",
+    "job_id": "xor512_i2_lassonet",
+    "arm": "lassonet",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X1",
+    "job_id": "xor512_i1_fixed_01_800",
+    "arm": "fixed_01_800",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X1",
+    "job_id": "xor512_i2_fixed_01_800",
+    "arm": "fixed_01_800",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X1",
+    "job_id": "xor512_i1_fixed_10_800",
+    "arm": "fixed_10_800",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X1",
+    "job_id": "xor512_i2_fixed_10_800",
+    "arm": "fixed_10_800",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X1",
+    "job_id": "xor512_i1_ramp_800",
+    "arm": "ramp_800",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X1",
+    "job_id": "xor512_i2_ramp_800",
+    "arm": "ramp_800",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i1_lasso_reference",
+    "arm": "lasso_reference",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i2_lasso_reference",
+    "arm": "lasso_reference",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i1_lasso_affine",
+    "arm": "lasso_affine",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i2_lasso_affine",
+    "arm": "lasso_affine",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i1_lasso_no_skip",
+    "arm": "lasso_no_skip",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i2_lasso_no_skip",
+    "arm": "lasso_no_skip",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i1_lasso_no_hierarchy",
+    "arm": "lasso_no_hierarchy",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": true
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i2_lasso_no_hierarchy",
+    "arm": "lasso_no_hierarchy",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": true
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i1_lasso_reset_optimizer",
+    "arm": "lasso_reset_optimizer",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i2_lasso_reset_optimizer",
+    "arm": "lasso_reset_optimizer",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i1_lasso_cold_restart",
+    "arm": "lasso_cold_restart",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i2_lasso_cold_restart",
+    "arm": "lasso_cold_restart",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": true
+      }
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i1_current_affine",
+    "arm": "current_affine",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i2_current_affine",
+    "arm": "current_affine",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i1_current_zscore",
+    "arm": "current_zscore",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X2",
+    "job_id": "xor512_i2_current_zscore",
+    "arm": "current_zscore",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X3",
+    "job_id": "xor512_i1_current",
+    "arm": "current",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X3",
+    "job_id": "xor512_i2_current",
+    "arm": "current",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X3",
+    "job_id": "xor512_i1_uncoupled",
+    "arm": "uncoupled",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X3",
+    "job_id": "xor512_i2_uncoupled",
+    "arm": "uncoupled",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X3",
+    "job_id": "xor512_i1_hierarchy_M10",
+    "arm": "hierarchy_M10",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X3",
+    "job_id": "xor512_i2_hierarchy_M10",
+    "arm": "hierarchy_M10",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X3",
+    "job_id": "xor512_i1_hierarchy_M1",
+    "arm": "hierarchy_M1",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X3",
+    "job_id": "xor512_i2_hierarchy_M1",
+    "arm": "hierarchy_M1",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i1_current",
+    "arm": "current_C001",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i2_current",
+    "arm": "current_C001",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i1_hierarchy_M10",
+    "arm": "hierarchy_C001",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i2_hierarchy_M10",
+    "arm": "hierarchy_C001",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i1_hierarchy_ramp",
+    "arm": "hierarchy_ramp",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i2_hierarchy_ramp",
+    "arm": "hierarchy_ramp",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i1_hierarchy_fixed1",
+    "arm": "hierarchy_fixed1",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i2_hierarchy_fixed1",
+    "arm": "hierarchy_fixed1",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i1_current_ramp",
+    "arm": "current_ramp",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i2_current_ramp",
+    "arm": "current_ramp",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i1_current_fixed1",
+    "arm": "current_fixed1",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X4",
+    "job_id": "xor512_i2_current_fixed1",
+    "arm": "current_fixed1",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X5",
+    "job_id": "xor512_i1_current_affine",
+    "arm": "square",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X5",
+    "job_id": "xor512_i2_current_affine",
+    "arm": "square",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X5",
+    "job_id": "xor512_i1_raw",
+    "arm": "raw",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X5",
+    "job_id": "xor512_i2_raw",
+    "arm": "raw",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X6",
+    "job_id": "xor512_i1_current_affine",
+    "arm": "baseline",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X6",
+    "job_id": "xor512_i2_current_affine",
+    "arm": "baseline",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X6",
+    "job_id": "xor512_i1_optimizer",
+    "arm": "optimizer",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X6",
+    "job_id": "xor512_i2_optimizer",
+    "arm": "optimizer",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X6",
+    "job_id": "xor512_i1_feedback",
+    "arm": "feedback",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X6",
+    "job_id": "xor512_i2_feedback",
+    "arm": "feedback",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X7",
+    "job_id": "xor512_i1_current_affine",
+    "arm": "baseline",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X7",
+    "job_id": "xor512_i2_current_affine",
+    "arm": "baseline",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X7",
+    "job_id": "xor512_i1_optimizer",
+    "arm": "optimizer",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X7",
+    "job_id": "xor512_i2_optimizer",
+    "arm": "optimizer",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X7",
+    "job_id": "xor512_i1_feedback",
+    "arm": "feedback",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X7",
+    "job_id": "xor512_i2_feedback",
+    "arm": "feedback",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "reused",
+    "secondary": {}
+  },
+  {
+    "study": "X7",
+    "job_id": "xor512_i1_combined",
+    "arm": "combined",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X7",
+    "job_id": "xor512_i2_combined",
+    "arm": "combined",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {}
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i1_L_native",
+    "arm": "L_native",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i2_L_native",
+    "arm": "L_native",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i1_O_native",
+    "arm": "O_native",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i2_O_native",
+    "arm": "O_native",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i1_L_affine",
+    "arm": "L_affine",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i2_L_affine",
+    "arm": "L_affine",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": true
+      }
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i1_O_zscore",
+    "arm": "O_zscore",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i2_O_zscore",
+    "arm": "O_zscore",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i1_L_adam",
+    "arm": "L_adam",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i2_L_adam",
+    "arm": "L_adam",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i1_O_switch",
+    "arm": "O_switch",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i2_O_switch",
+    "arm": "O_switch",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i1_L_delayed",
+    "arm": "L_delayed",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i2_L_delayed",
+    "arm": "L_delayed",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": true
+      }
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i1_O_frequent",
+    "arm": "O_frequent",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X8",
+    "job_id": "xor512_i2_O_frequent",
+    "arm": "O_frequent",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "new",
+    "secondary": {
+      "secondary_readout": null
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_native",
+    "arm": "L_native",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_native",
+    "arm": "L_native",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_native",
+    "arm": "O_native",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_native",
+    "arm": "O_native",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_square",
+    "arm": "L_square",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_square",
+    "arm": "L_square",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_raw",
+    "arm": "O_raw",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_raw",
+    "arm": "O_raw",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_no_skip",
+    "arm": "L_no_skip",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_no_skip",
+    "arm": "L_no_skip",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_skip",
+    "arm": "O_skip",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_skip",
+    "arm": "O_skip",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_no_hierarchy",
+    "arm": "L_no_hierarchy",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_no_hierarchy",
+    "arm": "L_no_hierarchy",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_independent",
+    "arm": "O_independent",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_independent",
+    "arm": "O_independent",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_hierarchy",
+    "arm": "O_hierarchy",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_hierarchy",
+    "arm": "O_hierarchy",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_fixed",
+    "arm": "L_fixed",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_fixed",
+    "arm": "L_fixed",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_path",
+    "arm": "O_path",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_path",
+    "arm": "O_path",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_split_l1",
+    "arm": "L_split_l1",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_split_l1",
+    "arm": "L_split_l1",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_matrix",
+    "arm": "O_matrix",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_matrix",
+    "arm": "O_matrix",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_direct",
+    "arm": "O_direct",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_direct",
+    "arm": "O_direct",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_split_ratio",
+    "arm": "L_split_ratio",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_split_ratio",
+    "arm": "L_split_ratio",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_l1_control",
+    "arm": "O_l1_control",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_l1_control",
+    "arm": "O_l1_control",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_one_logit",
+    "arm": "L_one_logit",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_one_logit",
+    "arm": "L_one_logit",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_two_logits",
+    "arm": "O_two_logits",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_two_logits",
+    "arm": "O_two_logits",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_square_no_skip",
+    "arm": "L_square_no_skip",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_square_no_skip",
+    "arm": "L_square_no_skip",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_square_no_skip_no_hierarchy",
+    "arm": "L_square_no_skip_no_hierarchy",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_square_no_skip_no_hierarchy",
+    "arm": "L_square_no_skip_no_hierarchy",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_L_square_no_skip_no_hierarchy_fixed",
+    "arm": "L_square_no_skip_no_hierarchy_fixed",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_L_square_no_skip_no_hierarchy_fixed",
+    "arm": "L_square_no_skip_no_hierarchy_fixed",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_raw_skip",
+    "arm": "O_raw_skip",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_raw_skip",
+    "arm": "O_raw_skip",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_raw_skip_independent",
+    "arm": "O_raw_skip_independent",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_raw_skip_independent",
+    "arm": "O_raw_skip_independent",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_raw_skip_hierarchy",
+    "arm": "O_raw_skip_hierarchy",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_raw_skip_hierarchy",
+    "arm": "O_raw_skip_hierarchy",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i1_O_raw_skip_hierarchy_path",
+    "arm": "O_raw_skip_hierarchy_path",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X9",
+    "job_id": "xor512_i2_O_raw_skip_hierarchy_path",
+    "arm": "O_raw_skip_hierarchy_path",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_L_native",
+    "arm": "L_native",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_L_native",
+    "arm": "L_native",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 1.0,
+        "recall_at_k_lower": 1.0,
+        "recall_at_k_upper": 1.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_O_native",
+    "arm": "O_native",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_O_native",
+    "arm": "O_native",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_O_absolute",
+    "arm": "O_absolute",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_O_absolute",
+    "arm": "O_absolute",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_O_scalar_direct",
+    "arm": "O_scalar_direct",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_O_scalar_direct",
+    "arm": "O_scalar_direct",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_L_ratio_center",
+    "arm": "L_ratio_center",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.5,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.5,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.5,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_L_ratio_center",
+    "arm": "L_ratio_center",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.5,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.5,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.5,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_L_ratio_small",
+    "arm": "L_ratio_small",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.5,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.5,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_L_ratio_small",
+    "arm": "L_ratio_small",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 1.0,
+      "lower": 0.5,
+      "upper": 1.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.5,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.5,
+        "recall_at_k_lower": 0.5,
+        "recall_at_k_upper": 0.5,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_L_ratio_large",
+    "arm": "L_ratio_large",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_L_ratio_large",
+    "arm": "L_ratio_large",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_O_absolute_raw",
+    "arm": "O_absolute_raw",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_O_absolute_raw",
+    "arm": "O_absolute_raw",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_O_scalar_direct_raw",
+    "arm": "O_scalar_direct_raw",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_O_scalar_direct_raw",
+    "arm": "O_scalar_direct_raw",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_L_ratio_one",
+    "arm": "L_ratio_one",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_L_ratio_one",
+    "arm": "L_ratio_one",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_L_ratio_affine",
+    "arm": "L_ratio_affine",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_L_ratio_affine",
+    "arm": "L_ratio_affine",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_L_ratio_one_affine",
+    "arm": "L_ratio_one_affine",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_L_ratio_one_affine",
+    "arm": "L_ratio_one_affine",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_L_ratio_one_affine_adam",
+    "arm": "L_ratio_one_affine_adam",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_L_ratio_one_affine_adam",
+    "arm": "L_ratio_one_affine_adam",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.5,
+      "lower": 0.5,
+      "upper": 0.5
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i1_L_ratio_one_affine_adam_square",
+    "arm": "L_ratio_one_affine_adam_square",
+    "instance": 1,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  },
+  {
+    "study": "X10",
+    "job_id": "xor512_i2_L_ratio_one_affine_adam_square",
+    "arm": "L_ratio_one_affine_adam_square",
+    "instance": 2,
+    "task": "xor",
+    "p": 512,
+    "k": 2,
+    "evaluation": {
+      "nominal": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "origin": "See round provenance",
+    "secondary": {
+      "final_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      },
+      "last_nonempty_norm": {
+        "recall_at_k": 0.0,
+        "recall_at_k_lower": 0.0,
+        "recall_at_k_upper": 0.0,
+        "boundary_crossed_by_tie": false
+      }
+    }
+  }
+]

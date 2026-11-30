@@ -1,0 +1,339 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "job_id": "xor512_i1_current",
+      "instance": 1,
+      "arm": "current_C001",
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 0,
+      "changed_column_events": 0
+    },
+    {
+      "job_id": "xor512_i2_current",
+      "instance": 2,
+      "arm": "current_C001",
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 0,
+      "changed_column_events": 0
+    },
+    {
+      "job_id": "xor512_i1_hierarchy_M10",
+      "instance": 1,
+      "arm": "hierarchy_C001",
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 24000,
+      "changed_column_events": 11347705
+    },
+    {
+      "job_id": "xor512_i2_hierarchy_M10",
+      "instance": 2,
+      "arm": "hierarchy_C001",
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 24000,
+      "changed_column_events": 11218599
+    },
+    {
+      "job_id": "xor512_i1_hierarchy_ramp",
+      "instance": 1,
+      "arm": "hierarchy_ramp",
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 24000,
+      "changed_column_events": 5901033
+    },
+    {
+      "job_id": "xor512_i2_hierarchy_ramp",
+      "instance": 2,
+      "arm": "hierarchy_ramp",
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 24000,
+      "changed_column_events": 5737103
+    },
+    {
+      "job_id": "xor512_i1_hierarchy_fixed1",
+      "instance": 1,
+      "arm": "hierarchy_fixed1",
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 24000,
+      "changed_column_events": 11267106
+    },
+    {
+      "job_id": "xor512_i2_hierarchy_fixed1",
+      "instance": 2,
+      "arm": "hierarchy_fixed1",
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 24000,
+      "changed_column_events": 10796954
+    },
+    {
+      "job_id": "xor512_i1_current_ramp",
+      "instance": 1,
+      "arm": "current_ramp",
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 0,
+      "changed_column_events": 0
+    },
+    {
+      "job_id": "xor512_i2_current_ramp",
+      "instance": 2,
+      "arm": "current_ramp",
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 0,
+      "changed_column_events": 0
+    },
+    {
+      "job_id": "xor512_i1_current_fixed1",
+      "instance": 1,
+      "arm": "current_fixed1",
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 0,
+      "changed_column_events": 0
+    },
+    {
+      "job_id": "xor512_i2_current_fixed1",
+      "instance": 2,
+      "arm": "current_fixed1",
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false,
+      "updates": 24000,
+      "projection_calls": 0,
+      "changed_column_events": 0
+    }
+  ],
+  "paired_differences": [
+    {
+      "contrast": "hierarchy_schedule",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "hierarchy_schedule",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "current_schedule",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "current_schedule",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "whole_transfer_ramp",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "whole_transfer_ramp",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "whole_transfer_fixed1",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "whole_transfer_fixed1",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "hierarchy_recipe",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "hierarchy_recipe",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "current_recipe",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "current_recipe",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "hierarchy_strength",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "hierarchy_strength",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "current_strength",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "current_strength",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "whole_transfer_by_schedule",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "whole_transfer_by_schedule",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  ],
+  "means": [
+    {
+      "arm": "current_C001",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    },
+    {
+      "arm": "hierarchy_C001",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    },
+    {
+      "arm": "current_fixed1",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    },
+    {
+      "arm": "hierarchy_fixed1",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    },
+    {
+      "arm": "current_ramp",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    },
+    {
+      "arm": "hierarchy_ramp",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    }
+  ]
+}

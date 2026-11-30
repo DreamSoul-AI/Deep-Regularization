@@ -1,0 +1,209 @@
+[
+  {
+    "study": "adaptive_alpha_20261108_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 16,
+    "total_jobs": 16,
+    "freeze_sha256": "e2fe89180563335bd6a85df8cb5a27801a420f1f255bdde6ffc4bbd8ebedbf65",
+    "report": "evidence/results/studies/adaptive_alpha_20261108_v1/SUMMARY.md"
+  },
+  {
+    "study": "candidate4_20261129_v1",
+    "status": "complete_stage1",
+    "complete_report": true,
+    "completed_jobs": 4,
+    "total_jobs": 4,
+    "freeze_sha256": "4c31716428514880d7ebce84758657f1224fd0e8611ab0b29b38526597ed9141",
+    "report": "evidence/results/studies/candidate4_20261129_v1/SUMMARY.md"
+  },
+  {
+    "study": "candidate4_stability_20261130_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 2,
+    "total_jobs": 2,
+    "freeze_sha256": "36bcecb03a5d9276f1ded8956ef15da805d49981c7617101ad3bc1abbb008d97",
+    "report": "evidence/results/studies/candidate4_stability_20261130_v1/SUMMARY.md"
+  },
+  {
+    "study": "dense_grid_20261029_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 428,
+    "total_jobs": 428,
+    "freeze_sha256": "930881d7d07d308d51969bf69613cb3472137045c1e6479892f7d0cc51ce59dd",
+    "report": "evidence/results/studies/dense_grid_20261029_v1/SUMMARY.md"
+  },
+  {
+    "study": "grid_skip_20261029_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 116,
+    "total_jobs": 116,
+    "freeze_sha256": "414fa4a6745daeca1442c42c5856ace2e09a0e7a1b54f5bff957e76cd475e2b4",
+    "report": "evidence/results/studies/grid_skip_20261029_v1/SUMMARY.md"
+  },
+  {
+    "study": "harder_alpha_20261109_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 40,
+    "total_jobs": 40,
+    "freeze_sha256": "547631f2f6530110956f1303c3166c41c70ba2b614c7e607678069f7c11de325",
+    "report": "evidence/results/studies/harder_alpha_20261109_v1/SUMMARY.md"
+  },
+  {
+    "study": "parameter_lassonet_20261028_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 264,
+    "total_jobs": 264,
+    "freeze_sha256": "f42154cad2969bfd6fc11b90f81d26ae133c4dfeb628bd72c032a3ddbb89d3a5",
+    "report": "evidence/results/studies/parameter_lassonet_20261028_v1/SUMMARY.md"
+  },
+  {
+    "study": "predictive_scaling_20261030_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 64,
+    "total_jobs": 64,
+    "freeze_sha256": "4f4f5f9819c7c985ed66cf124bac356a49ad6ee25ef96291313057570a85d053",
+    "report": "evidence/results/studies/predictive_scaling_20261030_v1/SUMMARY.md"
+  },
+  {
+    "study": "relationship_20261101_continuation_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 96,
+    "total_jobs": 96,
+    "freeze_sha256": "cc97bf9c0fedd0194a1b14c3caa81ccaf9775e247ed0da8a4e0cc6e354fc044f",
+    "report": "evidence/results/studies/relationship_20261101_continuation_v1/SUMMARY.md"
+  },
+  {
+    "study": "relationship_20261101_v1",
+    "status": "stopped_failure",
+    "complete_report": true,
+    "completed_jobs": 44,
+    "total_jobs": 96,
+    "freeze_sha256": "13d786d1f09b741534b91267b70b4cb2f44f8a9a7877c0031f21fd91a65643c6",
+    "report": "evidence/results/studies/relationship_20261101_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_bidirectional_20261121_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 16,
+    "total_jobs": 16,
+    "freeze_sha256": "b9db4dea2f7f223000e5660a0fe43eb5e647f953865d7a0b344f11ed9c6c46c2",
+    "report": "evidence/results/studies/xor_bidirectional_20261121_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_combined_20261120_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 2,
+    "total_jobs": 2,
+    "freeze_sha256": "e4f728ff92548574bb05b43da7233f427a8d9125dee9ecf7fdce43ac2c9602d9",
+    "report": "evidence/results/studies/xor_combined_20261120_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_components_20261109_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 16,
+    "total_jobs": 16,
+    "freeze_sha256": "b4210308d7a3c078c7f9302f774443ef8a8e158a620b1864419c3c3fccf71e5d",
+    "report": "evidence/results/studies/xor_components_20261109_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_hierarchy_20261110_v1",
+    "status": "stopped_budget",
+    "complete_report": true,
+    "completed_jobs": 6,
+    "total_jobs": 8,
+    "freeze_sha256": "abc4257073a8b5d83bf9479a1749ce2c4a3343d33219ba911341ae992d6c3101",
+    "report": "evidence/results/studies/xor_hierarchy_20261110_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_hierarchy_20261111_continuation_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 8,
+    "total_jobs": 8,
+    "freeze_sha256": "9266e0b65b1760ac0be709e1d66652dca6f68752d95fb484cdd4743336e00d42",
+    "report": "evidence/results/studies/xor_hierarchy_20261111_continuation_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_hierarchy_path_20261112_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 8,
+    "total_jobs": 8,
+    "freeze_sha256": "a093b5b42a4693b0de374959dfad9c16bf5dc81cdb1d29296d4457b0a3bb0585",
+    "report": "evidence/results/studies/xor_hierarchy_path_20261112_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_mechanism_20261124_continuation_v1",
+    "status": "complete_development",
+    "complete_report": true,
+    "completed_jobs": 28,
+    "total_jobs": 28,
+    "freeze_sha256": "d869548ed8214b6576b8434758eb7ec6383342b69c5c86f74766ee231b26a07b",
+    "report": "evidence/results/studies/xor_mechanism_20261124_continuation_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_mechanism_20261124_v1",
+    "status": "stopped_failure",
+    "complete_report": false,
+    "completed_jobs": 0,
+    "total_jobs": 14,
+    "freeze_sha256": "60a9802fb3386e1a33b61c18fe8f3918215d1c2d95d66c74419b04e8d240ef06",
+    "report": "evidence/results/studies/xor_mechanism_20261124_v1/run_status.json"
+  },
+  {
+    "study": "xor_path_20261109_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 10,
+    "total_jobs": 10,
+    "freeze_sha256": "320f120cf6bc81c949186da13135bcb48f591e3506c2cba3319a0d1f504f78c4",
+    "report": "evidence/results/studies/xor_path_20261109_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_raw_20261118_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 2,
+    "total_jobs": 2,
+    "freeze_sha256": "5ae4ec690ab2eabbb24860d197ccd21a5239da04f87742e37bbd4eed9a90ff4f",
+    "report": "evidence/results/studies/xor_raw_20261118_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_structural_20261123_continuation_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 50,
+    "total_jobs": 50,
+    "freeze_sha256": "45c70fdc34d29bb5ff384dabd5b4611f41c0c427f0e8b2d30164a3bc2ec64e70",
+    "report": "evidence/results/studies/xor_structural_20261123_continuation_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_structural_20261123_v1",
+    "status": "stopped_failure",
+    "complete_report": true,
+    "completed_jobs": 14,
+    "total_jobs": 50,
+    "freeze_sha256": "57e637f1d3d7c450bb24167ede03be357a579b37a35ded11d1f070e51fb00cad",
+    "report": "evidence/results/studies/xor_structural_20261123_v1/SUMMARY.md"
+  },
+  {
+    "study": "xor_update_20261119_v1",
+    "status": "complete",
+    "complete_report": true,
+    "completed_jobs": 4,
+    "total_jobs": 4,
+    "freeze_sha256": "308500c5a244efbd6f51eee53ec78dc4f3d63070118e13575132f809332b7d6a",
+    "report": "evidence/results/studies/xor_update_20261119_v1/SUMMARY.md"
+  }
+]

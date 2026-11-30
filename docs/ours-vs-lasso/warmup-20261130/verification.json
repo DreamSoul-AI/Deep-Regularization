@@ -1,0 +1,401 @@
+{
+  "status": "passed",
+  "fits": 12,
+  "neural_updates": 40320,
+  "certified_prox_updates": 2160,
+  "mean_recall": {
+    "admm240": 0.0,
+    "warm120_admm120": 0.0
+  },
+  "checks": [
+    {
+      "fold": 0,
+      "arm": "admm240",
+      "checkpoint_sha256": "8920fd64bf6773a052201b8d7360d1388f9e03d96e4fed351c04312ace04e3e1",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          274,
+          104
+        ],
+        "true_ranks": [
+          243,
+          108
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          274,
+          375
+        ],
+        "true_ranks": [
+          343,
+          162
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 240
+    },
+    {
+      "fold": 0,
+      "arm": "warm120_admm120",
+      "checkpoint_sha256": "50168c83d5e230ac46fafe6adc94220a6b87a27561b1a3e247d27b62e6c1de69",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          274,
+          338
+        ],
+        "true_ranks": [
+          314,
+          123
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          274,
+          338
+        ],
+        "true_ranks": [
+          306,
+          125
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 120
+    },
+    {
+      "fold": 1,
+      "arm": "admm240",
+      "checkpoint_sha256": "9f33ab471dae3614c49bb05f129af9c1a1a30959670357b0d94795c17aa1d674",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          349,
+          128
+        ],
+        "true_ranks": [
+          494,
+          131
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          395,
+          198
+        ],
+        "true_ranks": [
+          477,
+          47
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 240
+    },
+    {
+      "fold": 1,
+      "arm": "warm120_admm120",
+      "checkpoint_sha256": "c4cde9e972c2ea1016b3f9380f76e67372b8315bc556a7f3b1ad3a8a967a054c",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          128,
+          395
+        ],
+        "true_ranks": [
+          275,
+          99
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          128,
+          395
+        ],
+        "true_ranks": [
+          289,
+          103
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 120
+    },
+    {
+      "fold": 2,
+      "arm": "admm240",
+      "checkpoint_sha256": "2c0e027aedfd601906d6a34f47e034e9ddd53d29796faa22f3ef15fcdc9209b8",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          414,
+          238
+        ],
+        "true_ranks": [
+          350,
+          137
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          414,
+          238
+        ],
+        "true_ranks": [
+          346,
+          137
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 240
+    },
+    {
+      "fold": 2,
+      "arm": "warm120_admm120",
+      "checkpoint_sha256": "82fca8fdd1175bc00e0e101087cbd8d98e9ea98a5f3929c956f87fd25f4d4e4f",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          238,
+          102
+        ],
+        "true_ranks": [
+          496,
+          116
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          102,
+          238
+        ],
+        "true_ranks": [
+          484,
+          110
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 120
+    },
+    {
+      "fold": 3,
+      "arm": "admm240",
+      "checkpoint_sha256": "06da0d1d08e5dce67917b4fb9e95eab8a3da27248e8ceb105242fc8643f34a4e",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          434,
+          16
+        ],
+        "true_ranks": [
+          139,
+          305
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          125,
+          16
+        ],
+        "true_ranks": [
+          214,
+          172
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 240
+    },
+    {
+      "fold": 3,
+      "arm": "warm120_admm120",
+      "checkpoint_sha256": "af29f5fc840aece064faebcdf369a9b463f0b1deb1ea014a6cfa95a726630602",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          125,
+          16
+        ],
+        "true_ranks": [
+          247,
+          449
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          125,
+          434
+        ],
+        "true_ranks": [
+          252,
+          430
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 120
+    },
+    {
+      "fold": 4,
+      "arm": "admm240",
+      "checkpoint_sha256": "7d5a0c2243cca928ef77e9e014e562d50c7c33c79c39dc33497975f78ba7ee56",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          212,
+          183
+        ],
+        "true_ranks": [
+          218,
+          411
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          212,
+          91
+        ],
+        "true_ranks": [
+          252,
+          420
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 240
+    },
+    {
+      "fold": 4,
+      "arm": "warm120_admm120",
+      "checkpoint_sha256": "4bb40daa54799c25816d9de0b74ce58bb6c3d6934a0e3386bed29023c79fbfc9",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          212,
+          91
+        ],
+        "true_ranks": [
+          253,
+          507
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          212,
+          91
+        ],
+        "true_ranks": [
+          248,
+          508
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 120
+    },
+    {
+      "fold": 5,
+      "arm": "admm240",
+      "checkpoint_sha256": "df973517999f8a740c6cd6d858824194f32d3f205e75f91b2838ff6930c4f6f7",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          331,
+          409
+        ],
+        "true_ranks": [
+          318,
+          50
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          4,
+          331
+        ],
+        "true_ranks": [
+          483,
+          34
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 240
+    },
+    {
+      "fold": 5,
+      "arm": "warm120_admm120",
+      "checkpoint_sha256": "16ba626d754682fa72db83125e71c9d852cdbe35e7c2add3fa9992b8b7bb9b2f",
+      "epoch120": {
+        "recall": 0.0,
+        "selected": [
+          409,
+          331
+        ],
+        "true_ranks": [
+          443,
+          47
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "final": {
+        "recall": 0.0,
+        "selected": [
+          409,
+          331
+        ],
+        "true_ranks": [
+          422,
+          48
+        ],
+        "boundary_tie": false,
+        "nonzero": 512
+      },
+      "certified_updates": 120
+    }
+  ],
+  "manifest_sha256": "68c9a2aaa8b06fea3bc3a82ab4808902ef94a5f20ce4ab1c399181aad3191fb4",
+  "results_sha256": "7ddeec0b117a68af9501e98b6aab15f00e7afe18f02f84f8806e08ad270c5080",
+  "verifier_sha256": "a9c714c4cf4bd4b5e6330cf14755defddbb8cbc562ebd0f7723022eb278a967b",
+  "historical_data_identity": "Not established: regenerated archive hashes differ; original archives unavailable. Compare only the two new arms.",
+  "scope": "Reloaded checkpoints and recomputed saved-state rankings; no training or inference. Existing prox certificates checked, not a global ADMM convergence certificate."
+}

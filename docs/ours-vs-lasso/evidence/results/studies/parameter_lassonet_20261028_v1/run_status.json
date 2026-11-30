@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "controller_pid": 62604,
+  "started_utc": "2026-10-28T11:46:00.191090+00:00",
+  "freeze_sha256": "f42154cad2969bfd6fc11b90f81d26ae133c4dfeb628bd72c032a3ddbb89d3a5",
+  "total_jobs": 264,
+  "completed_jobs": 264,
+  "keep_awake": {
+    "system_required": true,
+    "display_required": false,
+    "scope": "controller_thread_lifetime"
+  },
+  "current_job": null,
+  "updated_utc": "2026-10-28T15:12:22.527391+00:00",
+  "elapsed_seconds": 12382.453000000212,
+  "worker_pid": null,
+  "completed_utc": "2026-10-28T15:12:22.527391+00:00"
+}

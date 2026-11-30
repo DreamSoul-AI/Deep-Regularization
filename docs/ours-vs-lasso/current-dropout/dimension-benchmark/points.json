@@ -1,0 +1,2714 @@
+[
+  {
+    "task": "ring",
+    "method": "Deconvolution",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "Deconvolution",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "Deconvolution",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "Deconvolution",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "Deconvolution",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "DeepLift",
+    "dimension": 128,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "ring",
+    "method": "DeepLift",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "DeepLift",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "DeepLift",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "DeepLift",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "FeatureAblation",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "FeatureAblation",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "FeatureAblation",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "FeatureAblation",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "FeatureAblation",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "FeaturePermutation",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "FeaturePermutation",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "FeaturePermutation",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "FeaturePermutation",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "FeaturePermutation",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "GuidedBackprop",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "GuidedBackprop",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "GuidedBackprop",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "GuidedBackprop",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "GuidedBackprop",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "IG_noMul",
+    "dimension": 128,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "ring",
+    "method": "IG_noMul",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "IG_noMul",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "IG_noMul",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "IG_noMul",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "InputXGradient",
+    "dimension": 128,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "ring",
+    "method": "InputXGradient",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "InputXGradient",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "InputXGradient",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "InputXGradient",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "Saliency",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "Saliency",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "Saliency",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "Saliency",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "Saliency",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "ShapleyValueSampling",
+    "dimension": 128,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "ring",
+    "method": "ShapleyValueSampling",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "ShapleyValueSampling",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "ShapleyValueSampling",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "ShapleyValueSampling",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "SmoothGrad",
+    "dimension": 128,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "ring",
+    "method": "SmoothGrad",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "SmoothGrad",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "SmoothGrad",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "SmoothGrad",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "cae",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "cae",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "cae",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "cae",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "cae",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "canceloutsigmoid",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "canceloutsigmoid",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "canceloutsigmoid",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "canceloutsigmoid",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "canceloutsigmoid",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "canceloutsoftmax",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "canceloutsoftmax",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "canceloutsoftmax",
+    "dimension": 512,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "ring",
+    "method": "canceloutsoftmax",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "canceloutsoftmax",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "deeppink",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "deeppink",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "deeppink",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "deeppink",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "deeppink",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "fsnet",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "fsnet",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "fsnet",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "fsnet",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "fsnet",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "lassonet",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "lassonet",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "lassonet",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "lassonet",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "lassonet",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "mi",
+    "dimension": 128,
+    "recall": 0.8333333333333334
+  },
+  {
+    "task": "ring",
+    "method": "mi",
+    "dimension": 256,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "mi",
+    "dimension": 512,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "mi",
+    "dimension": 1024,
+    "recall": 0.5
+  },
+  {
+    "task": "ring",
+    "method": "mi",
+    "dimension": 2048,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "mrmr",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "mrmr",
+    "dimension": 256,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "mrmr",
+    "dimension": 512,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "mrmr",
+    "dimension": 1024,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "mrmr",
+    "dimension": 2048,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "off",
+    "dimension": 128,
+    "recall": 0.6666666666666666
+  },
+  {
+    "task": "ring",
+    "method": "off",
+    "dimension": 512,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "off",
+    "dimension": 1024,
+    "recall": 0.9166666666666666
+  },
+  {
+    "task": "ring",
+    "method": "off",
+    "dimension": 2048,
+    "recall": 0.75
+  },
+  {
+    "task": "ring",
+    "method": "on",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "on",
+    "dimension": 512,
+    "recall": 0.9166666666666666
+  },
+  {
+    "task": "ring",
+    "method": "on",
+    "dimension": 1024,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "on",
+    "dimension": 2048,
+    "recall": 0.9166666666666666
+  },
+  {
+    "task": "ring",
+    "method": "relief",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "relief",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "relief",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "relief",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "relief",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "rf",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "rf",
+    "dimension": 256,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "rf",
+    "dimension": 512,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "rf",
+    "dimension": 1024,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "rf",
+    "dimension": 2048,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "treeshap",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "treeshap",
+    "dimension": 256,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "treeshap",
+    "dimension": 512,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "treeshap",
+    "dimension": 1024,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "treeshap",
+    "dimension": 2048,
+    "recall": 1.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "Deconvolution",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "Deconvolution",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "Deconvolution",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "Deconvolution",
+    "dimension": 1024,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "Deconvolution",
+    "dimension": 2048,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "DeepLift",
+    "dimension": 128,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "DeepLift",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "DeepLift",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "DeepLift",
+    "dimension": 1024,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "DeepLift",
+    "dimension": 2048,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "FeatureAblation",
+    "dimension": 128,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "ring+xor",
+    "method": "FeatureAblation",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "FeatureAblation",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "FeatureAblation",
+    "dimension": 1024,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "FeatureAblation",
+    "dimension": 2048,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "FeaturePermutation",
+    "dimension": 128,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "FeaturePermutation",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "FeaturePermutation",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "FeaturePermutation",
+    "dimension": 1024,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "FeaturePermutation",
+    "dimension": 2048,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "GuidedBackprop",
+    "dimension": 128,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "ring+xor",
+    "method": "GuidedBackprop",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "GuidedBackprop",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "GuidedBackprop",
+    "dimension": 1024,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "GuidedBackprop",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "IG_noMul",
+    "dimension": 128,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "IG_noMul",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "IG_noMul",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "IG_noMul",
+    "dimension": 1024,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "IG_noMul",
+    "dimension": 2048,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "InputXGradient",
+    "dimension": 128,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "InputXGradient",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "InputXGradient",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "InputXGradient",
+    "dimension": 1024,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "InputXGradient",
+    "dimension": 2048,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "Saliency",
+    "dimension": 128,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "ring+xor",
+    "method": "Saliency",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "Saliency",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "Saliency",
+    "dimension": 1024,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "Saliency",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "ShapleyValueSampling",
+    "dimension": 128,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "ShapleyValueSampling",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "ShapleyValueSampling",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "ShapleyValueSampling",
+    "dimension": 1024,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "ShapleyValueSampling",
+    "dimension": 2048,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "SmoothGrad",
+    "dimension": 128,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "SmoothGrad",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "SmoothGrad",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "SmoothGrad",
+    "dimension": 1024,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "SmoothGrad",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "cae",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "cae",
+    "dimension": 256,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "cae",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "cae",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "cae",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "canceloutsigmoid",
+    "dimension": 128,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor",
+    "method": "canceloutsigmoid",
+    "dimension": 256,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "canceloutsigmoid",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "canceloutsigmoid",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "canceloutsigmoid",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "canceloutsoftmax",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "canceloutsoftmax",
+    "dimension": 256,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "canceloutsoftmax",
+    "dimension": 512,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "canceloutsoftmax",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "canceloutsoftmax",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "deeppink",
+    "dimension": 128,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "deeppink",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "deeppink",
+    "dimension": 512,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "deeppink",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "deeppink",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "fsnet",
+    "dimension": 128,
+    "recall": 0.041666666666666664
+  },
+  {
+    "task": "ring+xor",
+    "method": "fsnet",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "fsnet",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "fsnet",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "fsnet",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "lassonet",
+    "dimension": 128,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor",
+    "method": "lassonet",
+    "dimension": 256,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor",
+    "method": "lassonet",
+    "dimension": 512,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor",
+    "method": "lassonet",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "lassonet",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "mi",
+    "dimension": 128,
+    "recall": 0.20833333333333334
+  },
+  {
+    "task": "ring+xor",
+    "method": "mi",
+    "dimension": 256,
+    "recall": 0.125
+  },
+  {
+    "task": "ring+xor",
+    "method": "mi",
+    "dimension": 512,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor",
+    "method": "mi",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "mi",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "mrmr",
+    "dimension": 128,
+    "recall": 0.7916666666666666
+  },
+  {
+    "task": "ring+xor",
+    "method": "mrmr",
+    "dimension": 256,
+    "recall": 0.7083333333333334
+  },
+  {
+    "task": "ring+xor",
+    "method": "mrmr",
+    "dimension": 512,
+    "recall": 0.7083333333333334
+  },
+  {
+    "task": "ring+xor",
+    "method": "mrmr",
+    "dimension": 1024,
+    "recall": 0.625
+  },
+  {
+    "task": "ring+xor",
+    "method": "mrmr",
+    "dimension": 2048,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor",
+    "method": "off",
+    "dimension": 128,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor",
+    "method": "off",
+    "dimension": 512,
+    "recall": 0.4583333333333333
+  },
+  {
+    "task": "ring+xor",
+    "method": "off",
+    "dimension": 1024,
+    "recall": 0.5833333333333334
+  },
+  {
+    "task": "ring+xor",
+    "method": "off",
+    "dimension": 2048,
+    "recall": 0.4166666666666667
+  },
+  {
+    "task": "ring+xor",
+    "method": "on",
+    "dimension": 128,
+    "recall": 0.6666666666666666
+  },
+  {
+    "task": "ring+xor",
+    "method": "on",
+    "dimension": 512,
+    "recall": 0.20833333333333334
+  },
+  {
+    "task": "ring+xor",
+    "method": "on",
+    "dimension": 1024,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor",
+    "method": "on",
+    "dimension": 2048,
+    "recall": 0.2916666666666667
+  },
+  {
+    "task": "ring+xor",
+    "method": "relief",
+    "dimension": 128,
+    "recall": 0.2916666666666667
+  },
+  {
+    "task": "ring+xor",
+    "method": "relief",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "relief",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "relief",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "relief",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "rf",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "rf",
+    "dimension": 256,
+    "recall": 0.75
+  },
+  {
+    "task": "ring+xor",
+    "method": "rf",
+    "dimension": 512,
+    "recall": 0.75
+  },
+  {
+    "task": "ring+xor",
+    "method": "rf",
+    "dimension": 1024,
+    "recall": 0.7083333333333334
+  },
+  {
+    "task": "ring+xor",
+    "method": "rf",
+    "dimension": 2048,
+    "recall": 0.6666666666666666
+  },
+  {
+    "task": "ring+xor",
+    "method": "treeshap",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "treeshap",
+    "dimension": 256,
+    "recall": 0.75
+  },
+  {
+    "task": "ring+xor",
+    "method": "treeshap",
+    "dimension": 512,
+    "recall": 0.5833333333333334
+  },
+  {
+    "task": "ring+xor",
+    "method": "treeshap",
+    "dimension": 1024,
+    "recall": 0.4166666666666667
+  },
+  {
+    "task": "ring+xor",
+    "method": "treeshap",
+    "dimension": 2048,
+    "recall": 0.5416666666666666
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "Deconvolution",
+    "dimension": 128,
+    "recall": 0.3611111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "Deconvolution",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "Deconvolution",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "Deconvolution",
+    "dimension": 1024,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "Deconvolution",
+    "dimension": 2048,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "DeepLift",
+    "dimension": 128,
+    "recall": 0.3611111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "DeepLift",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "DeepLift",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "DeepLift",
+    "dimension": 1024,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "DeepLift",
+    "dimension": 2048,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "FeatureAblation",
+    "dimension": 128,
+    "recall": 0.38888888888888884
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "FeatureAblation",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "FeatureAblation",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "FeatureAblation",
+    "dimension": 1024,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "FeatureAblation",
+    "dimension": 2048,
+    "recall": 0.27777777777777773
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "FeaturePermutation",
+    "dimension": 128,
+    "recall": 0.3611111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "FeaturePermutation",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "FeaturePermutation",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "FeaturePermutation",
+    "dimension": 1024,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "FeaturePermutation",
+    "dimension": 2048,
+    "recall": 0.27777777777777773
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "GuidedBackprop",
+    "dimension": 128,
+    "recall": 0.3611111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "GuidedBackprop",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "GuidedBackprop",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "GuidedBackprop",
+    "dimension": 1024,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "GuidedBackprop",
+    "dimension": 2048,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "IG_noMul",
+    "dimension": 128,
+    "recall": 0.3611111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "IG_noMul",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "IG_noMul",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "IG_noMul",
+    "dimension": 1024,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "IG_noMul",
+    "dimension": 2048,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "InputXGradient",
+    "dimension": 128,
+    "recall": 0.3611111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "InputXGradient",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "InputXGradient",
+    "dimension": 512,
+    "recall": 0.27777777777777773
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "InputXGradient",
+    "dimension": 1024,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "InputXGradient",
+    "dimension": 2048,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "Saliency",
+    "dimension": 128,
+    "recall": 0.3611111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "Saliency",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "Saliency",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "Saliency",
+    "dimension": 1024,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "Saliency",
+    "dimension": 2048,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "ShapleyValueSampling",
+    "dimension": 128,
+    "recall": 0.38888888888888884
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "ShapleyValueSampling",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "ShapleyValueSampling",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "ShapleyValueSampling",
+    "dimension": 1024,
+    "recall": 0.2777777777777778
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "ShapleyValueSampling",
+    "dimension": 2048,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "SmoothGrad",
+    "dimension": 128,
+    "recall": 0.38888888888888884
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "SmoothGrad",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "SmoothGrad",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "SmoothGrad",
+    "dimension": 1024,
+    "recall": 0.2777777777777778
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "SmoothGrad",
+    "dimension": 2048,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "cae",
+    "dimension": 128,
+    "recall": 0.027777777777777776
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "cae",
+    "dimension": 256,
+    "recall": 0.05555555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "cae",
+    "dimension": 512,
+    "recall": 0.027777777777777776
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "cae",
+    "dimension": 1024,
+    "recall": 0.05555555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "cae",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "canceloutsigmoid",
+    "dimension": 128,
+    "recall": 0.47222222222222215
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "canceloutsigmoid",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "canceloutsigmoid",
+    "dimension": 512,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "canceloutsigmoid",
+    "dimension": 1024,
+    "recall": 0.27777777777777773
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "canceloutsigmoid",
+    "dimension": 2048,
+    "recall": 0.25
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "canceloutsoftmax",
+    "dimension": 128,
+    "recall": 0.16666666666666666
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "canceloutsoftmax",
+    "dimension": 256,
+    "recall": 0.16666666666666666
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "canceloutsoftmax",
+    "dimension": 512,
+    "recall": 0.13888888888888887
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "canceloutsoftmax",
+    "dimension": 1024,
+    "recall": 0.13888888888888887
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "canceloutsoftmax",
+    "dimension": 2048,
+    "recall": 0.16666666666666666
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "deeppink",
+    "dimension": 128,
+    "recall": 0.4166666666666667
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "deeppink",
+    "dimension": 256,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "deeppink",
+    "dimension": 512,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "deeppink",
+    "dimension": 1024,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "deeppink",
+    "dimension": 2048,
+    "recall": 0.27777777777777773
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "fsnet",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "fsnet",
+    "dimension": 256,
+    "recall": 0.027777777777777776
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "fsnet",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "fsnet",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "fsnet",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "lassonet",
+    "dimension": 128,
+    "recall": 0.5555555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "lassonet",
+    "dimension": 256,
+    "recall": 0.6666666666666666
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "lassonet",
+    "dimension": 512,
+    "recall": 0.47222222222222215
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "lassonet",
+    "dimension": 1024,
+    "recall": 0.5277777777777778
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "lassonet",
+    "dimension": 2048,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "mi",
+    "dimension": 128,
+    "recall": 0.2222222222222222
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "mi",
+    "dimension": 256,
+    "recall": 0.2222222222222222
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "mi",
+    "dimension": 512,
+    "recall": 0.13888888888888887
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "mi",
+    "dimension": 1024,
+    "recall": 0.19444444444444442
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "mi",
+    "dimension": 2048,
+    "recall": 0.027777777777777776
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "mrmr",
+    "dimension": 128,
+    "recall": 0.7222222222222222
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "mrmr",
+    "dimension": 256,
+    "recall": 0.611111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "mrmr",
+    "dimension": 512,
+    "recall": 0.5555555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "mrmr",
+    "dimension": 1024,
+    "recall": 0.5833333333333334
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "mrmr",
+    "dimension": 2048,
+    "recall": 0.47222222222222215
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "off",
+    "dimension": 128,
+    "recall": 0.5555555555555556
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "off",
+    "dimension": 512,
+    "recall": 0.6388888888888888
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "off",
+    "dimension": 1024,
+    "recall": 0.5277777777777778
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "off",
+    "dimension": 2048,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "on",
+    "dimension": 128,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "on",
+    "dimension": 512,
+    "recall": 0.2777777777777778
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "on",
+    "dimension": 1024,
+    "recall": 0.4444444444444444
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "on",
+    "dimension": 2048,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "relief",
+    "dimension": 128,
+    "recall": 0.3055555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "relief",
+    "dimension": 256,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "relief",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "relief",
+    "dimension": 1024,
+    "recall": 0.05555555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "relief",
+    "dimension": 2048,
+    "recall": 0.1111111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "rf",
+    "dimension": 128,
+    "recall": 0.9722222222222223
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "rf",
+    "dimension": 256,
+    "recall": 0.6666666666666666
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "rf",
+    "dimension": 512,
+    "recall": 0.6388888888888888
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "rf",
+    "dimension": 1024,
+    "recall": 0.7222222222222222
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "rf",
+    "dimension": 2048,
+    "recall": 0.5833333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "treeshap",
+    "dimension": 128,
+    "recall": 0.9444444444444445
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "treeshap",
+    "dimension": 256,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "treeshap",
+    "dimension": 512,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "treeshap",
+    "dimension": 1024,
+    "recall": 0.611111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "treeshap",
+    "dimension": 2048,
+    "recall": 0.4444444444444444
+  },
+  {
+    "task": "xor",
+    "method": "Deconvolution",
+    "dimension": 128,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "Deconvolution",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "Deconvolution",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "Deconvolution",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "Deconvolution",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "DeepLift",
+    "dimension": 128,
+    "recall": 0.25
+  },
+  {
+    "task": "xor",
+    "method": "DeepLift",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "DeepLift",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "DeepLift",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "DeepLift",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "FeatureAblation",
+    "dimension": 128,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "FeatureAblation",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "FeatureAblation",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "FeatureAblation",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "FeatureAblation",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "FeaturePermutation",
+    "dimension": 128,
+    "recall": 0.25
+  },
+  {
+    "task": "xor",
+    "method": "FeaturePermutation",
+    "dimension": 256,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "FeaturePermutation",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "FeaturePermutation",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "FeaturePermutation",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "GuidedBackprop",
+    "dimension": 128,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "GuidedBackprop",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "GuidedBackprop",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "GuidedBackprop",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "GuidedBackprop",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "IG_noMul",
+    "dimension": 128,
+    "recall": 0.25
+  },
+  {
+    "task": "xor",
+    "method": "IG_noMul",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "IG_noMul",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "IG_noMul",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "IG_noMul",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "InputXGradient",
+    "dimension": 128,
+    "recall": 0.25
+  },
+  {
+    "task": "xor",
+    "method": "InputXGradient",
+    "dimension": 256,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "InputXGradient",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "InputXGradient",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "InputXGradient",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "Saliency",
+    "dimension": 128,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "Saliency",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "Saliency",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "Saliency",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "Saliency",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "ShapleyValueSampling",
+    "dimension": 128,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "ShapleyValueSampling",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "ShapleyValueSampling",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "ShapleyValueSampling",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "ShapleyValueSampling",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "SmoothGrad",
+    "dimension": 128,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "SmoothGrad",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "SmoothGrad",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "SmoothGrad",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "SmoothGrad",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "cae",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "cae",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "cae",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "cae",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "cae",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "canceloutsigmoid",
+    "dimension": 128,
+    "recall": 0.6666666666666666
+  },
+  {
+    "task": "xor",
+    "method": "canceloutsigmoid",
+    "dimension": 256,
+    "recall": 0.16666666666666666
+  },
+  {
+    "task": "xor",
+    "method": "canceloutsigmoid",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "canceloutsigmoid",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "canceloutsigmoid",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "canceloutsoftmax",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "canceloutsoftmax",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "canceloutsoftmax",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "canceloutsoftmax",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "canceloutsoftmax",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "deeppink",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "deeppink",
+    "dimension": 256,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "deeppink",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "deeppink",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "deeppink",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "fsnet",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "fsnet",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "fsnet",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "fsnet",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "fsnet",
+    "dimension": 2048,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "lassonet",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "xor",
+    "method": "lassonet",
+    "dimension": 256,
+    "recall": 1.0
+  },
+  {
+    "task": "xor",
+    "method": "lassonet",
+    "dimension": 512,
+    "recall": 1.0
+  },
+  {
+    "task": "xor",
+    "method": "lassonet",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "lassonet",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "mi",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "mi",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "mi",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "mi",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "mi",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "mrmr",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "mrmr",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "mrmr",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "mrmr",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "mrmr",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "off",
+    "dimension": 128,
+    "recall": 0.8333333333333334
+  },
+  {
+    "task": "xor",
+    "method": "off",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "off",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "off",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "on",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "xor",
+    "method": "on",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "xor",
+    "method": "on",
+    "dimension": 1024,
+    "recall": 0.08333333333333333
+  },
+  {
+    "task": "xor",
+    "method": "on",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "relief",
+    "dimension": 128,
+    "recall": 0.8333333333333334
+  },
+  {
+    "task": "xor",
+    "method": "relief",
+    "dimension": 256,
+    "recall": 1.0
+  },
+  {
+    "task": "xor",
+    "method": "relief",
+    "dimension": 512,
+    "recall": 0.16666666666666666
+  },
+  {
+    "task": "xor",
+    "method": "relief",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "relief",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "rf",
+    "dimension": 128,
+    "recall": 0.16666666666666666
+  },
+  {
+    "task": "xor",
+    "method": "rf",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "rf",
+    "dimension": 512,
+    "recall": 0.16666666666666666
+  },
+  {
+    "task": "xor",
+    "method": "rf",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "rf",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "treeshap",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "treeshap",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "treeshap",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "treeshap",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "treeshap",
+    "dimension": 2048,
+    "recall": 0.0
+  }
+]

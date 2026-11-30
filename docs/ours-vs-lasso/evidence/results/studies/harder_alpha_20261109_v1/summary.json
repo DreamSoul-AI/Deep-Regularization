@@ -1,0 +1,1621 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "job_id": "xor_p512_i1_fixed_C",
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "instance": 1,
+      "arm": "fixed_C",
+      "recall_at_k": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "trajectory_sha256": "a7b10df493fc2d0e2a50d779ae3ddaba54b70aa5acfb9af6dd520f9a382195d3"
+    },
+    {
+      "job_id": "xor_p512_i1_alpha_zero",
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "instance": 1,
+      "arm": "alpha_zero",
+      "recall_at_k": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "trajectory_sha256": "74dcd478b91355677795b0adda94135fb42d6b45f316d78ec82894c31ec0ae8c"
+    },
+    {
+      "job_id": "xor_p512_i1_m_K",
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "instance": 1,
+      "arm": "m_K",
+      "recall_at_k": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "trajectory_sha256": "74dcd478b91355677795b0adda94135fb42d6b45f316d78ec82894c31ec0ae8c",
+      "intervention": {
+        "target": 2,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "xor_p512_i1_m_2K",
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "instance": 1,
+      "arm": "m_2K",
+      "recall_at_k": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "trajectory_sha256": "74dcd478b91355677795b0adda94135fb42d6b45f316d78ec82894c31ec0ae8c",
+      "intervention": {
+        "target": 4,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "xor_p512_i1_m_4K",
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "instance": 1,
+      "arm": "m_4K",
+      "recall_at_k": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "trajectory_sha256": "74dcd478b91355677795b0adda94135fb42d6b45f316d78ec82894c31ec0ae8c",
+      "intervention": {
+        "target": 8,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor_p512_i1_fixed_C",
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "instance": 1,
+      "arm": "fixed_C",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "fde984fbd6eb8d1ecd8fe0dea5602795ad6d2bf09cb1b2468b50ca4f4e971f04"
+    },
+    {
+      "job_id": "ring+xor_p512_i1_alpha_zero",
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "instance": 1,
+      "arm": "alpha_zero",
+      "recall_at_k": 0.25,
+      "lower": 0.25,
+      "upper": 0.25,
+      "ambiguous": false,
+      "trajectory_sha256": "356baba182ef38e0165d0ea59b593f8e26bd102b8683a48b3eacc9f6247bea0f"
+    },
+    {
+      "job_id": "ring+xor_p512_i1_m_K",
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "instance": 1,
+      "arm": "m_K",
+      "recall_at_k": 0.25,
+      "lower": 0.25,
+      "upper": 0.25,
+      "ambiguous": false,
+      "trajectory_sha256": "356baba182ef38e0165d0ea59b593f8e26bd102b8683a48b3eacc9f6247bea0f",
+      "intervention": {
+        "target": 4,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor_p512_i1_m_2K",
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "instance": 1,
+      "arm": "m_2K",
+      "recall_at_k": 0.25,
+      "lower": 0.25,
+      "upper": 0.25,
+      "ambiguous": false,
+      "trajectory_sha256": "356baba182ef38e0165d0ea59b593f8e26bd102b8683a48b3eacc9f6247bea0f",
+      "intervention": {
+        "target": 8,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor_p512_i1_m_4K",
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "instance": 1,
+      "arm": "m_4K",
+      "recall_at_k": 0.25,
+      "lower": 0.25,
+      "upper": 0.25,
+      "ambiguous": false,
+      "trajectory_sha256": "356baba182ef38e0165d0ea59b593f8e26bd102b8683a48b3eacc9f6247bea0f",
+      "intervention": {
+        "target": 16,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p512_i1_fixed_C",
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "instance": 1,
+      "arm": "fixed_C",
+      "recall_at_k": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666,
+      "ambiguous": false,
+      "trajectory_sha256": "fd12bc0c6947c7380ca367634f2df8a9c0609fd4f606fdee3cac4772cf083250"
+    },
+    {
+      "job_id": "ring+xor+sum_p512_i1_alpha_zero",
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "instance": 1,
+      "arm": "alpha_zero",
+      "recall_at_k": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666,
+      "ambiguous": false,
+      "trajectory_sha256": "bde391f88ecb0569f85a6a153ac03f4201ab679e876a7fc8a603f306cc023996"
+    },
+    {
+      "job_id": "ring+xor+sum_p512_i1_m_K",
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "instance": 1,
+      "arm": "m_K",
+      "recall_at_k": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666,
+      "ambiguous": false,
+      "trajectory_sha256": "bde391f88ecb0569f85a6a153ac03f4201ab679e876a7fc8a603f306cc023996",
+      "intervention": {
+        "target": 6,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p512_i1_m_2K",
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "instance": 1,
+      "arm": "m_2K",
+      "recall_at_k": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666,
+      "ambiguous": false,
+      "trajectory_sha256": "bde391f88ecb0569f85a6a153ac03f4201ab679e876a7fc8a603f306cc023996",
+      "intervention": {
+        "target": 12,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p512_i1_m_4K",
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "instance": 1,
+      "arm": "m_4K",
+      "recall_at_k": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666,
+      "ambiguous": false,
+      "trajectory_sha256": "bde391f88ecb0569f85a6a153ac03f4201ab679e876a7fc8a603f306cc023996",
+      "intervention": {
+        "target": 24,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p1024_i1_fixed_C",
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "instance": 1,
+      "arm": "fixed_C",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "04036fc4c178a97865bf7811020eece17372d013f41798ff77d00144bea42335"
+    },
+    {
+      "job_id": "ring+xor+sum_p1024_i1_alpha_zero",
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "instance": 1,
+      "arm": "alpha_zero",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "d860918d0649883b9d35afb37852a9cfdcf5a5bea2c3fbf1af4a3477f01a77c7"
+    },
+    {
+      "job_id": "ring+xor+sum_p1024_i1_m_K",
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "instance": 1,
+      "arm": "m_K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "d860918d0649883b9d35afb37852a9cfdcf5a5bea2c3fbf1af4a3477f01a77c7",
+      "intervention": {
+        "target": 6,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 1024
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p1024_i1_m_2K",
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "instance": 1,
+      "arm": "m_2K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "d860918d0649883b9d35afb37852a9cfdcf5a5bea2c3fbf1af4a3477f01a77c7",
+      "intervention": {
+        "target": 12,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 1024
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p1024_i1_m_4K",
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "instance": 1,
+      "arm": "m_4K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "d860918d0649883b9d35afb37852a9cfdcf5a5bea2c3fbf1af4a3477f01a77c7",
+      "intervention": {
+        "target": 24,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 1024
+      }
+    },
+    {
+      "job_id": "xor_p512_i2_fixed_C",
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "instance": 2,
+      "arm": "fixed_C",
+      "recall_at_k": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "trajectory_sha256": "5217e208a9dbdcd646d8550896ed97598ded3c8dbde417e7123d9b5f08bac998"
+    },
+    {
+      "job_id": "xor_p512_i2_alpha_zero",
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "instance": 2,
+      "arm": "alpha_zero",
+      "recall_at_k": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "trajectory_sha256": "84f2770f09a2a98adeff335002c1cb3b66d8963da7d05c9b3c675b79ddf5c65f"
+    },
+    {
+      "job_id": "xor_p512_i2_m_K",
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "instance": 2,
+      "arm": "m_K",
+      "recall_at_k": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "trajectory_sha256": "84f2770f09a2a98adeff335002c1cb3b66d8963da7d05c9b3c675b79ddf5c65f",
+      "intervention": {
+        "target": 2,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "xor_p512_i2_m_2K",
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "instance": 2,
+      "arm": "m_2K",
+      "recall_at_k": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "trajectory_sha256": "84f2770f09a2a98adeff335002c1cb3b66d8963da7d05c9b3c675b79ddf5c65f",
+      "intervention": {
+        "target": 4,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "xor_p512_i2_m_4K",
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "instance": 2,
+      "arm": "m_4K",
+      "recall_at_k": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "trajectory_sha256": "84f2770f09a2a98adeff335002c1cb3b66d8963da7d05c9b3c675b79ddf5c65f",
+      "intervention": {
+        "target": 8,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor_p512_i2_fixed_C",
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "instance": 2,
+      "arm": "fixed_C",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "8fba30a0e77b1bb18e207c180cc8d3b2681c74a12054a31f312419caf4d763c5"
+    },
+    {
+      "job_id": "ring+xor_p512_i2_alpha_zero",
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "instance": 2,
+      "arm": "alpha_zero",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "d35c62ab01c6c0312c74528873af43a6555a4b3bcc5259be122c5f384822e7ea"
+    },
+    {
+      "job_id": "ring+xor_p512_i2_m_K",
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "instance": 2,
+      "arm": "m_K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "d35c62ab01c6c0312c74528873af43a6555a4b3bcc5259be122c5f384822e7ea",
+      "intervention": {
+        "target": 4,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor_p512_i2_m_2K",
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "instance": 2,
+      "arm": "m_2K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "d35c62ab01c6c0312c74528873af43a6555a4b3bcc5259be122c5f384822e7ea",
+      "intervention": {
+        "target": 8,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor_p512_i2_m_4K",
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "instance": 2,
+      "arm": "m_4K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "d35c62ab01c6c0312c74528873af43a6555a4b3bcc5259be122c5f384822e7ea",
+      "intervention": {
+        "target": 16,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p512_i2_fixed_C",
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "instance": 2,
+      "arm": "fixed_C",
+      "recall_at_k": 0.6666666666666666,
+      "lower": 0.6666666666666666,
+      "upper": 0.6666666666666666,
+      "ambiguous": false,
+      "trajectory_sha256": "2226966a155173c0ee46ebced9094feb4e43a79c811d083dd892e7b9ec97a526"
+    },
+    {
+      "job_id": "ring+xor+sum_p512_i2_alpha_zero",
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "instance": 2,
+      "arm": "alpha_zero",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "5aa42732657cb8d9c15ecbf5a0d0f14dd644216aff159f78fa2817f92cad7b39"
+    },
+    {
+      "job_id": "ring+xor+sum_p512_i2_m_K",
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "instance": 2,
+      "arm": "m_K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "5aa42732657cb8d9c15ecbf5a0d0f14dd644216aff159f78fa2817f92cad7b39",
+      "intervention": {
+        "target": 6,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p512_i2_m_2K",
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "instance": 2,
+      "arm": "m_2K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "5aa42732657cb8d9c15ecbf5a0d0f14dd644216aff159f78fa2817f92cad7b39",
+      "intervention": {
+        "target": 12,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p512_i2_m_4K",
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "instance": 2,
+      "arm": "m_4K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "5aa42732657cb8d9c15ecbf5a0d0f14dd644216aff159f78fa2817f92cad7b39",
+      "intervention": {
+        "target": 24,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 512
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p1024_i2_fixed_C",
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "instance": 2,
+      "arm": "fixed_C",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "ad4816060e1be2d28f09caae6b9e3b0c2c37d32997fd86c3fa15f9e7c764a4e2"
+    },
+    {
+      "job_id": "ring+xor+sum_p1024_i2_alpha_zero",
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "instance": 2,
+      "arm": "alpha_zero",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "200fd4b16430917357a2c3fe813ff9419ae105dd0de7d924303a54efc5ae0440"
+    },
+    {
+      "job_id": "ring+xor+sum_p1024_i2_m_K",
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "instance": 2,
+      "arm": "m_K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "200fd4b16430917357a2c3fe813ff9419ae105dd0de7d924303a54efc5ae0440",
+      "intervention": {
+        "target": 6,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 1024
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p1024_i2_m_2K",
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "instance": 2,
+      "arm": "m_2K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "200fd4b16430917357a2c3fe813ff9419ae105dd0de7d924303a54efc5ae0440",
+      "intervention": {
+        "target": 12,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 1024
+      }
+    },
+    {
+      "job_id": "ring+xor+sum_p1024_i2_m_4K",
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "instance": 2,
+      "arm": "m_4K",
+      "recall_at_k": 0.5,
+      "lower": 0.5,
+      "upper": 0.5,
+      "ambiguous": false,
+      "trajectory_sha256": "200fd4b16430917357a2c3fe813ff9419ae105dd0de7d924303a54efc5ae0440",
+      "intervention": {
+        "target": 24,
+        "epochs": 120,
+        "exact_target_epochs": 0,
+        "zero_alpha_epochs": 120,
+        "final_support": 1024
+      }
+    }
+  ],
+  "paired_differences": [
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "fixed_C",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "alpha_zero",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_2K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_2K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_4K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_4K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "fixed_C",
+      "control": "alpha_zero",
+      "difference": 0.25,
+      "lower": 0.25,
+      "upper": 0.25,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "alpha_zero",
+      "control": "fixed_C",
+      "difference": -0.25,
+      "lower": -0.25,
+      "upper": -0.25,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_K",
+      "control": "fixed_C",
+      "difference": -0.25,
+      "lower": -0.25,
+      "upper": -0.25,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_2K",
+      "control": "fixed_C",
+      "difference": -0.25,
+      "lower": -0.25,
+      "upper": -0.25,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_2K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_4K",
+      "control": "fixed_C",
+      "difference": -0.25,
+      "lower": -0.25,
+      "upper": -0.25,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_4K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 1,
+      "arm": "fixed_C",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 1,
+      "arm": "alpha_zero",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_2K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_2K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_4K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 1,
+      "arm": "m_4K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 1,
+      "arm": "fixed_C",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 1,
+      "arm": "alpha_zero",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 1,
+      "arm": "m_K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 1,
+      "arm": "m_K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 1,
+      "arm": "m_2K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 1,
+      "arm": "m_2K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 1,
+      "arm": "m_4K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 1,
+      "arm": "m_4K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "fixed_C",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "alpha_zero",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_2K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_2K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_4K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_4K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "fixed_C",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "alpha_zero",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_2K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_2K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_4K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_4K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 2,
+      "arm": "fixed_C",
+      "control": "alpha_zero",
+      "difference": 0.16666666666666663,
+      "lower": 0.16666666666666663,
+      "upper": 0.16666666666666663,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 2,
+      "arm": "alpha_zero",
+      "control": "fixed_C",
+      "difference": -0.16666666666666663,
+      "lower": -0.16666666666666663,
+      "upper": -0.16666666666666663,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_K",
+      "control": "fixed_C",
+      "difference": -0.16666666666666663,
+      "lower": -0.16666666666666663,
+      "upper": -0.16666666666666663,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_2K",
+      "control": "fixed_C",
+      "difference": -0.16666666666666663,
+      "lower": -0.16666666666666663,
+      "upper": -0.16666666666666663,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_2K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_4K",
+      "control": "fixed_C",
+      "difference": -0.16666666666666663,
+      "lower": -0.16666666666666663,
+      "upper": -0.16666666666666663,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "instance": 2,
+      "arm": "m_4K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 2,
+      "arm": "fixed_C",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 2,
+      "arm": "alpha_zero",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 2,
+      "arm": "m_K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 2,
+      "arm": "m_K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 2,
+      "arm": "m_2K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 2,
+      "arm": "m_2K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 2,
+      "arm": "m_4K",
+      "control": "fixed_C",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": false
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "instance": 2,
+      "arm": "m_4K",
+      "control": "alpha_zero",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "identical_trajectory": true
+    }
+  ],
+  "means": [
+    {
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "arm": "fixed_C",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "arm": "alpha_zero",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "arm": "m_K",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "arm": "m_2K",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    },
+    {
+      "task": "xor",
+      "p": 512,
+      "k": 2,
+      "arm": "m_4K",
+      "instances": [
+        0.0,
+        0.0
+      ],
+      "mean_recall": 0.0
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "arm": "fixed_C",
+      "instances": [
+        0.5,
+        0.5
+      ],
+      "mean_recall": 0.5
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "arm": "alpha_zero",
+      "instances": [
+        0.25,
+        0.5
+      ],
+      "mean_recall": 0.375
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "arm": "m_K",
+      "instances": [
+        0.25,
+        0.5
+      ],
+      "mean_recall": 0.375
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "arm": "m_2K",
+      "instances": [
+        0.25,
+        0.5
+      ],
+      "mean_recall": 0.375
+    },
+    {
+      "task": "ring+xor",
+      "p": 512,
+      "k": 4,
+      "arm": "m_4K",
+      "instances": [
+        0.25,
+        0.5
+      ],
+      "mean_recall": 0.375
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "arm": "fixed_C",
+      "instances": [
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "mean_recall": 0.6666666666666666
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "arm": "alpha_zero",
+      "instances": [
+        0.6666666666666666,
+        0.5
+      ],
+      "mean_recall": 0.5833333333333333
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "arm": "m_K",
+      "instances": [
+        0.6666666666666666,
+        0.5
+      ],
+      "mean_recall": 0.5833333333333333
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "arm": "m_2K",
+      "instances": [
+        0.6666666666666666,
+        0.5
+      ],
+      "mean_recall": 0.5833333333333333
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 512,
+      "k": 6,
+      "arm": "m_4K",
+      "instances": [
+        0.6666666666666666,
+        0.5
+      ],
+      "mean_recall": 0.5833333333333333
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "arm": "fixed_C",
+      "instances": [
+        0.5,
+        0.5
+      ],
+      "mean_recall": 0.5
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "arm": "alpha_zero",
+      "instances": [
+        0.5,
+        0.5
+      ],
+      "mean_recall": 0.5
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "arm": "m_K",
+      "instances": [
+        0.5,
+        0.5
+      ],
+      "mean_recall": 0.5
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "arm": "m_2K",
+      "instances": [
+        0.5,
+        0.5
+      ],
+      "mean_recall": 0.5
+    },
+    {
+      "task": "ring+xor+sum",
+      "p": 1024,
+      "k": 6,
+      "arm": "m_4K",
+      "instances": [
+        0.5,
+        0.5
+      ],
+      "mean_recall": 0.5
+    }
+  ]
+}

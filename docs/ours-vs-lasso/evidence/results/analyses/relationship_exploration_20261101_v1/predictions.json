@@ -1,0 +1,2951 @@
+{
+  "schema": "relationship_predictions_v1",
+  "metric": "mean_recall_at_2",
+  "before_new_training": true,
+  "training_scope": "all_development",
+  "models_sha256": "4fb4aaf54e8c42d8c26467e00c42c344484003c412a15ecd08e66584c6c18100",
+  "development_rows_sha256": "858a540c6152026bd4700b048d94f9335b76baab922ecd3263209a47632def43",
+  "analysis_specification_sha256": "8d4b567a7bd7dac5e54e4fc027fc40ee9ad2c23147c1f43d07f3ef925f2ef3e6",
+  "families": [
+    "product",
+    "product_lr",
+    "full3d",
+    "quadratic_additive",
+    "quadratic_full",
+    "constant",
+    "zero"
+  ],
+  "configs": [
+    {
+      "config_id": "rel_c0_r0_l0",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005
+    }
+  ],
+  "limits": "Point estimates learned from two previously observed datasets per task; future old-instance and fresh-instance assessment must remain separate; no fitted uncertainty",
+  "rows": [
+    {
+      "config_id": "rel_c0_r0_l0",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.7474386681369649,
+      "unclipped_prediction": 0.7474386681369649,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14069303931871557,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.7474386681369649,
+      "unclipped_prediction": 0.7474386681369649,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14069303931871557,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.7831580132785387,
+      "unclipped_prediction": 0.7831580132785387,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.8042365618995182,
+      "unclipped_prediction": 0.8042365618995182,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.8008290267665911,
+      "unclipped_prediction": 0.8008290267665911,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.539992876566238,
+      "unclipped_prediction": 0.539992876566238,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14069303931871557,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.6434448528060783,
+      "unclipped_prediction": 0.6434448528060783,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.24368749237130116,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.6471959678262678,
+      "unclipped_prediction": 0.6471959678262678,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.5343478420280185,
+      "unclipped_prediction": 0.5343478420280185,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.5858540290889214,
+      "unclipped_prediction": 0.5858540290889214,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.7474386681369649,
+      "unclipped_prediction": 0.7474386681369649,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14069303931871557,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.7474386681369649,
+      "unclipped_prediction": 0.7474386681369649,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14069303931871557,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.7763594326082779,
+      "unclipped_prediction": 0.7763594326082779,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.19897000433601875,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.7542250439396683,
+      "unclipped_prediction": 0.7542250439396683,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.19897000433601875,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.7649111407858531,
+      "unclipped_prediction": 0.7649111407858531,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.19897000433601875,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.539992876566238,
+      "unclipped_prediction": 0.539992876566238,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14069303931871557,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.5342718722320517,
+      "unclipped_prediction": 0.5342718722320517,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14069303931871557,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.8353376938130099,
+      "unclipped_prediction": 0.8353376938130099,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.19897000433601875,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.5650694891912241,
+      "unclipped_prediction": 0.5650694891912241,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.19897000433601875,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.6591778389914686,
+      "unclipped_prediction": 0.6591778389914686,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.19897000433601875,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.7474386681369649,
+      "unclipped_prediction": 0.7474386681369649,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14069303931871557,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.7474386681369649,
+      "unclipped_prediction": 0.7474386681369649,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14069303931871557,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.8546464832042406,
+      "unclipped_prediction": 0.8546464832042406,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.7647955871998428,
+      "unclipped_prediction": 0.7647955871998428,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.7838758707286371,
+      "unclipped_prediction": 0.7838758707286371,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.539992876566238,
+      "unclipped_prediction": 0.539992876566238,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14069303931871557,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.5994552867725738,
+      "unclipped_prediction": 0.5994552867725738,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.24368749237130116,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.9133371834828456,
+      "unclipped_prediction": 0.9133371834828456,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.5831294826469493,
+      "unclipped_prediction": 0.5831294826469493,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.672147072220296,
+      "unclipped_prediction": 0.672147072220296,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.28138607863743126,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.8113548943998239,
+      "unclipped_prediction": 0.8113548943998239,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.7024913312986873,
+      "unclipped_prediction": 0.7024913312986873,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.741910177769524,
+      "unclipped_prediction": 0.741910177769524,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.3931250341554047,
+      "unclipped_prediction": 0.3931250341554047,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.5526488094067317,
+      "unclipped_prediction": 0.5526488094067317,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.21043963014623968,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.6905529604467514,
+      "unclipped_prediction": 0.6905529604467514,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.41565574639678776,
+      "unclipped_prediction": 0.41565574639678776,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.5107823430970062,
+      "unclipped_prediction": 0.5107823430970062,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.6959673864151144,
+      "unclipped_prediction": 0.6959673864151144,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22361865855813348,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.6524798133388374,
+      "unclipped_prediction": 0.6524798133388374,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22361865855813348,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.6655939594087662,
+      "unclipped_prediction": 0.6655939594087662,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22361865855813348,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.3931250341554047,
+      "unclipped_prediction": 0.3931250341554047,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.33310187267283176,
+      "unclipped_prediction": 0.33310187267283176,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.4926959181880391,
+      "unclipped_prediction": 0.4926959181880391,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22361865855813348,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.4463773935599933,
+      "unclipped_prediction": 0.4463773935599933,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22361865855813348,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.5317497150749464,
+      "unclipped_prediction": 0.5317497150749464,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22361865855813348,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6610065069579012,
+      "unclipped_prediction": 0.6610065069579012,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6630503565990119,
+      "unclipped_prediction": 0.6630503565990119,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6441603569715306,
+      "unclipped_prediction": 0.6441603569715306,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.3931250341554047,
+      "unclipped_prediction": 0.3931250341554047,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.4191121690851974,
+      "unclipped_prediction": 0.4191121690851974,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.21043963014623968,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.45471658794813324,
+      "unclipped_prediction": 0.45471658794813324,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.4644373870157185,
+      "unclipped_prediction": 0.4644373870157185,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.49236251037916723,
+      "unclipped_prediction": 0.49236251037916723,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.29932318166292166,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.49715381678705983,
+      "unclipped_prediction": 0.49715381678705983,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.647738157422394,
+      "unclipped_prediction": 0.647738157422394,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.5998433403434605,
+      "unclipped_prediction": 0.5998433403434605,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.3931250341554047,
+      "unclipped_prediction": 0.3931250341554047,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.5526488094067317,
+      "unclipped_prediction": 0.5526488094067317,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.21043963014623968,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.3685593014605966,
+      "unclipped_prediction": 0.3685593014605966,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.4343747864521842,
+      "unclipped_prediction": 0.4343747864521842,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.3948224728854523,
+      "unclipped_prediction": 0.3948224728854523,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.5204197098687695,
+      "unclipped_prediction": 0.5204197098687695,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.09691001300805646,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.5977266394625441,
+      "unclipped_prediction": 0.5977266394625441,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.09691001300805646,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.5956987464775775,
+      "unclipped_prediction": 0.5956987464775775,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.09691001300805646,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.3931250341554047,
+      "unclipped_prediction": 0.3931250341554047,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.33310187267283176,
+      "unclipped_prediction": 0.33310187267283176,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.538797496949493,
+      "unclipped_prediction": 0.538797496949493,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.09691001300805646,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.46509643361538966,
+      "unclipped_prediction": 0.46509643361538966,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.09691001300805646,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.5073921092099205,
+      "unclipped_prediction": 0.5073921092099205,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.09691001300805646,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6114044991242003,
+      "unclipped_prediction": 0.6114044991242003,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6571416029333518,
+      "unclipped_prediction": 0.6571416029333518,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6082971827227186,
+      "unclipped_prediction": 0.6082971827227186,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6464367685352163,
+      "unclipped_prediction": 0.6464367685352163,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.3931250341554047,
+      "unclipped_prediction": 0.3931250341554047,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.06852572736287321,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.4191121690851974,
+      "unclipped_prediction": 0.4191121690851974,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.21043963014623968,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.6945542400751794,
+      "unclipped_prediction": 0.6945542400751794,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.4831564270711149,
+      "unclipped_prediction": 0.4831564270711149,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.5596071688606691,
+      "unclipped_prediction": 0.5596071688606691,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.22131564166749937,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.46597281996419926,
+      "unclipped_prediction": 0.46597281996419926,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.0036415845929692048,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.46597281996419926,
+      "unclipped_prediction": 0.46597281996419926,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.0036415845929692048,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.525068739767575,
+      "unclipped_prediction": 0.525068739767575,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.5459929268215632,
+      "unclipped_prediction": 0.5459929268215632,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.552127954909597,
+      "unclipped_prediction": 0.552127954909597,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.25330313175510955,
+      "unclipped_prediction": 0.25330313175510955,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.0036415845929692048,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.4751017358399309,
+      "unclipped_prediction": 0.4751017358399309,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.19900332601196158,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.46457147184752795,
+      "unclipped_prediction": 0.46457147184752795,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.31568269082095335,
+      "unclipped_prediction": 0.31568269082095335,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "predicted_recall_at_2": 0.3814792237752331,
+      "unclipped_prediction": 0.3814792237752331,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.46597281996419926,
+      "unclipped_prediction": 0.46597281996419926,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.0036415845929692048,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.46597281996419926,
+      "unclipped_prediction": 0.46597281996419926,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.0036415845929692048,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.488830098255419,
+      "unclipped_prediction": 0.488830098255419,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14074015934013087,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.49598140886171327,
+      "unclipped_prediction": 0.49598140886171327,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14074015934013087,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.5075850286636941,
+      "unclipped_prediction": 0.5075850286636941,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14074015934013087,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.25330313175510955,
+      "unclipped_prediction": 0.25330313175510955,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.0036415845929692048,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.16381845955457675,
+      "unclipped_prediction": 0.16381845955457675,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.0036415845929691493,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.3633490017979677,
+      "unclipped_prediction": 0.3633490017979677,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14074015934013087,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.3464043379841588,
+      "unclipped_prediction": 0.3464043379841588,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14074015934013087,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "predicted_recall_at_2": 0.44169242217509463,
+      "unclipped_prediction": 0.44169242217509463,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.14074015934013087,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "task": "ring",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.46597281996419926,
+      "unclipped_prediction": 0.46597281996419926,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.0036415845929692048,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "task": "ring",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.46597281996419926,
+      "unclipped_prediction": 0.46597281996419926,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.0036415845929692048,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "task": "ring",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.5412626535501288,
+      "unclipped_prediction": 0.5412626535501288,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "task": "ring",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.5065519521218877,
+      "unclipped_prediction": 0.5065519521218877,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "task": "ring",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.5179247183413132,
+      "unclipped_prediction": 0.5179247183413132,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "task": "xor",
+      "model_id": "product",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.25330313175510955,
+      "unclipped_prediction": 0.25330313175510955,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.0036415845929692048,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "task": "xor",
+      "model_id": "product_lr",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.23868294937216783,
+      "unclipped_prediction": 0.23868294937216783,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.19900332601196158,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "task": "xor",
+      "model_id": "full3d",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.31645050028383315,
+      "unclipped_prediction": 0.31645050028383315,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "task": "xor",
+      "model_id": "quadratic_additive",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.36446433143988405,
+      "unclipped_prediction": 0.36446433143988405,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "task": "xor",
+      "model_id": "quadratic_full",
+      "training_scope": "all_development",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "predicted_recall_at_2": 0.44155104390123645,
+      "unclipped_prediction": 0.44155104390123645,
+      "support": {
+        "raw_log_bbox_distance": 0.0,
+        "raw_within_bbox": true,
+        "projected_bbox_distance": 0.0,
+        "projected_within_bbox": true,
+        "nearest_projected_distance": 0.2437147001650921,
+        "projection_basis": "active finite-bandwidth coordinates for kernels; raw log coordinates for polynomials"
+      }
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l0",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l1",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.001,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r0_l2",
+      "C": 0.02,
+      "rho": 1.0,
+      "lr": 0.005,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l0",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l1",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.001,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c0_r1_l2",
+      "C": 0.02,
+      "rho": 4.0,
+      "lr": 0.005,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l0",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.0002,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l1",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.001,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r0_l2",
+      "C": 0.08,
+      "rho": 1.0,
+      "lr": 0.005,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l0",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.0002,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l1",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.001,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "task": "ring",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.7066666666666667,
+      "unclipped_prediction": 0.7066666666666667,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "task": "ring",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "task": "xor",
+      "model_id": "constant",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.5283333333333333,
+      "unclipped_prediction": 0.5283333333333333,
+      "support": null
+    },
+    {
+      "config_id": "rel_c1_r1_l2",
+      "C": 0.08,
+      "rho": 4.0,
+      "lr": 0.005,
+      "task": "xor",
+      "model_id": "zero",
+      "training_scope": "all_development",
+      "predicted_recall_at_2": 0.0,
+      "unclipped_prediction": 0.0,
+      "support": null
+    }
+  ]
+}

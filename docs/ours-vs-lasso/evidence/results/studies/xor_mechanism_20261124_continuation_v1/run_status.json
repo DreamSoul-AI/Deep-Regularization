@@ -1,0 +1,15 @@
+{
+  "status": "complete_development",
+  "controller_pid": 24192,
+  "worker_pid": null,
+  "freeze_sha256": "d869548ed8214b6576b8434758eb7ec6383342b69c5c86f74766ee231b26a07b",
+  "completed_jobs": 28,
+  "total_jobs": 28,
+  "planned_maximum_fits": 70,
+  "started_wall": 1795514922.335447,
+  "work_deadline_wall": 1795557522.335447,
+  "updated_utc": "2026-11-24T14:16:32.069792+00:00",
+  "elapsed_seconds": 14869.734345674515,
+  "current_job": null,
+  "phase": "complete"
+}

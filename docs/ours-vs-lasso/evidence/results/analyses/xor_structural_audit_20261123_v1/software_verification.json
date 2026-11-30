@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "tests": 15,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "source_sha256": "042a86c8098c3d2089ccff2f6ebe1337a9314a57f18fcd3a818057f0d3eded84",
+  "tests_source_sha256": "7fe61d30539091eeee0ada471bad3c01d93348c829dd4fac37e21c34b2b46906",
+  "test_report_sha256": "c6edc30c0ee94e908a3261d1141800eaed6c76d58a71b85a7ef141ed7ae8ab94",
+  "scientific_training": false
+}

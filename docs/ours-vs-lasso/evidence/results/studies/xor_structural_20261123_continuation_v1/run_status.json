@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "controller_pid": 38400,
+  "worker_pid": null,
+  "completed_jobs": 50,
+  "new_completed_jobs": 35,
+  "reused_jobs": 15,
+  "total_jobs": 50,
+  "new_total_jobs": 35,
+  "freeze_sha256": "45c70fdc34d29bb5ff384dabd5b4611f41c0c427f0e8b2d30164a3bc2ec64e70",
+  "phase": "complete",
+  "started_utc": "2026-11-23T10:15:11.780872+00:00",
+  "original_start_wall": 1795419364.429871,
+  "training_deadline_utc": "2026-11-23T19:26:04.429871+00:00",
+  "updated_utc": "2026-11-23T15:39:59.031913+00:00",
+  "elapsed_seconds": 19487.251041173935,
+  "original_elapsed_seconds": 29034.6020424366,
+  "current_job": null
+}

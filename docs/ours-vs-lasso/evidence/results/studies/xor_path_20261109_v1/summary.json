@@ -1,0 +1,239 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "job_id": "xor512_i1_baseline_120",
+      "instance": 1,
+      "arm": "baseline_120",
+      "recall": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "updates": 1440,
+      "elapsed_seconds": 32.694154024124146,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_baseline_120",
+      "instance": 2,
+      "arm": "baseline_120",
+      "recall": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "updates": 1440,
+      "elapsed_seconds": 33.018064737319946,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i1_lassonet",
+      "instance": 1,
+      "arm": "lassonet",
+      "recall": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false,
+      "updates": 74503,
+      "elapsed_seconds": 224.80991959571838,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_lassonet",
+      "instance": 2,
+      "arm": "lassonet",
+      "recall": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "ambiguous": false,
+      "updates": 73282,
+      "elapsed_seconds": 221.51000499725342,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i1_fixed_01_800",
+      "instance": 1,
+      "arm": "fixed_01_800",
+      "recall": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "updates": 9600,
+      "elapsed_seconds": 216.54552149772644,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_fixed_01_800",
+      "instance": 2,
+      "arm": "fixed_01_800",
+      "recall": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "updates": 9600,
+      "elapsed_seconds": 215.25796270370483,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i1_fixed_10_800",
+      "instance": 1,
+      "arm": "fixed_10_800",
+      "recall": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "updates": 9600,
+      "elapsed_seconds": 200.11746263504028,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_fixed_10_800",
+      "instance": 2,
+      "arm": "fixed_10_800",
+      "recall": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "updates": 9600,
+      "elapsed_seconds": 223.99859881401062,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i1_ramp_800",
+      "instance": 1,
+      "arm": "ramp_800",
+      "recall": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "updates": 9600,
+      "elapsed_seconds": 190.86118841171265,
+      "guard_activations": 0
+    },
+    {
+      "job_id": "xor512_i2_ramp_800",
+      "instance": 2,
+      "arm": "ramp_800",
+      "recall": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "ambiguous": false,
+      "updates": 9600,
+      "elapsed_seconds": 191.1865599155426,
+      "guard_activations": 0
+    }
+  ],
+  "paired_differences": [
+    {
+      "name": "duration",
+      "instance": 1,
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "duration",
+      "instance": 2,
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "strength",
+      "instance": 1,
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "strength",
+      "instance": 2,
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "schedule",
+      "instance": 1,
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "schedule",
+      "instance": 2,
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "combined_recipe",
+      "instance": 1,
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "combined_recipe",
+      "instance": 2,
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "whole_pipeline_reference",
+      "instance": 1,
+      "difference": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    {
+      "name": "whole_pipeline_reference",
+      "instance": 2,
+      "difference": 1.0,
+      "lower": 1.0,
+      "upper": 1.0
+    }
+  ],
+  "means": [
+    {
+      "arm": "baseline_120",
+      "mean_recall": 0.0,
+      "instances": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "fixed_01_800",
+      "mean_recall": 0.0,
+      "instances": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "fixed_10_800",
+      "mean_recall": 0.0,
+      "instances": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "ramp_800",
+      "mean_recall": 0.0,
+      "instances": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "lassonet",
+      "mean_recall": 1.0,
+      "instances": [
+        1.0,
+        1.0
+      ]
+    }
+  ]
+}

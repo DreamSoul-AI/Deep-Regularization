@@ -1,0 +1,191 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "job_id": "xor512_i1_current_affine",
+      "arm": "baseline",
+      "instance": 1,
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "job_id": "xor512_i2_current_affine",
+      "arm": "baseline",
+      "instance": 2,
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "job_id": "xor512_i1_optimizer",
+      "arm": "optimizer",
+      "instance": 1,
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "job_id": "xor512_i2_optimizer",
+      "arm": "optimizer",
+      "instance": 2,
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "job_id": "xor512_i1_feedback",
+      "arm": "feedback",
+      "instance": 1,
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "job_id": "xor512_i2_feedback",
+      "arm": "feedback",
+      "instance": 2,
+      "origin": "reused",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "job_id": "xor512_i1_combined",
+      "arm": "combined",
+      "instance": 1,
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    {
+      "job_id": "xor512_i2_combined",
+      "arm": "combined",
+      "instance": 2,
+      "origin": "new",
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    }
+  ],
+  "paired_differences": [
+    {
+      "contrast": "optimizer_minus_baseline",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "feedback_minus_baseline",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "combined_minus_baseline",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "combined_minus_optimizer",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "combined_minus_feedback",
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "optimizer_minus_baseline",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "feedback_minus_baseline",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "combined_minus_baseline",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "combined_minus_optimizer",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "contrast": "combined_minus_feedback",
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  ],
+  "interactions": [
+    {
+      "instance": 1,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "instance": 2,
+      "delta": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  ],
+  "means": [
+    {
+      "arm": "baseline",
+      "mean_recall": 0.0
+    },
+    {
+      "arm": "optimizer",
+      "mean_recall": 0.0
+    },
+    {
+      "arm": "feedback",
+      "mean_recall": 0.0
+    },
+    {
+      "arm": "combined",
+      "mean_recall": 0.0
+    }
+  ],
+  "candidate_passes_observed_pair": false,
+  "fresh_confirmation": false
+}

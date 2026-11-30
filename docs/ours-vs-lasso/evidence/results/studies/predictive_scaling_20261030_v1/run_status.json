@@ -1,0 +1,19 @@
+{
+  "study_id": "predictive_scaling_20261030_v1",
+  "status": "complete",
+  "controller_pid": 10836,
+  "started_utc": "2026-10-30T12:18:07.308003+00:00",
+  "total_jobs": 64,
+  "completed_jobs": 64,
+  "freeze_sha256": "4f4f5f9819c7c985ed66cf124bac356a49ad6ee25ef96291313057570a85d053",
+  "worker_pid": null,
+  "keep_awake": {
+    "system_required": true,
+    "display_required": false,
+    "scope": "controller_lifetime"
+  },
+  "current_job": null,
+  "updated_utc": "2026-10-30T13:01:56.387051+00:00",
+  "elapsed_seconds": 2629.1099999998696,
+  "completed_utc": "2026-10-30T13:01:56.387051+00:00"
+}

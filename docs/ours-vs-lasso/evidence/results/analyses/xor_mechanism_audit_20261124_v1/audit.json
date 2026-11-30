@@ -1,0 +1,56 @@
+{
+  "status": "verified_validation_only_failure",
+  "replays": [
+    {
+      "threads": 6,
+      "equal": false,
+      "mismatches": 17,
+      "max_abs": 1.1920928955078125e-07
+    },
+    {
+      "threads": 1,
+      "equal": true,
+      "mismatches": 0,
+      "max_abs": 0.0
+    }
+  ],
+  "full_saved_job_validation": "passed_with_exact_equality",
+  "saved_fit": {
+    "job_id": "xor512_i1_L_native",
+    "arm": "L_native",
+    "instance": 1,
+    "dataset": 1,
+    "replicate": 1,
+    "stage": 1,
+    "cohort": "development",
+    "evaluation": {
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false
+    },
+    "final_norm": {
+      "recall_at_k": 0.0,
+      "recall_at_k_lower": 0.0,
+      "recall_at_k_upper": 0.0,
+      "boundary_crossed_by_tie": false
+    },
+    "last_nonempty_norm": {
+      "recall_at_k": 1.0,
+      "recall_at_k_lower": 1.0,
+      "recall_at_k_upper": 1.0,
+      "boundary_crossed_by_tie": false
+    },
+    "censored_features": 0,
+    "guard_activations": 0
+  },
+  "parent_files": 136,
+  "parent_freeze_sha256": "60a9802fb3386e1a33b61c18fe8f3918215d1c2d95d66c74419b04e8d240ef06",
+  "frozen_files": 113,
+  "trainings_started": 0,
+  "training_updates_unchanged": 24000,
+  "controller_accepted_in_original": 0,
+  "original_start_wall": 1795514922.335447,
+  "original_hard_deadline_wall": 1795558122.335447,
+  "validator_sha256": "f8d311aa9e9b847524fc63ec3154535b6fe06b31ee31570249c3497ed7f41f51"
+}

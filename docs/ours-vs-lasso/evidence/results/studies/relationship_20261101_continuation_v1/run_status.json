@@ -1,0 +1,23 @@
+{
+  "study_id": "relationship_20261101_continuation_v1",
+  "status": "complete",
+  "controller_pid": 39024,
+  "started_utc": "2026-11-01T13:56:56.098487+00:00",
+  "total_jobs": 96,
+  "completed_jobs": 96,
+  "new_completed_jobs": 52,
+  "reused_jobs": 44,
+  "new_total_jobs": 52,
+  "freeze_sha256": "cc97bf9c0fedd0194a1b14c3caa81ccaf9775e247ed0da8a4e0cc6e354fc044f",
+  "worker_pid": null,
+  "keep_awake": {
+    "system_required": true,
+    "display_required": false,
+    "scope": "controller_lifetime"
+  },
+  "current_job": null,
+  "updated_utc": "2026-11-01T14:48:23.179782+00:00",
+  "elapsed_seconds": 3087.1099999998696,
+  "completed_utc": "2026-11-01T14:48:23.179782+00:00",
+  "combined_elapsed_seconds": 4992.531999999657
+}

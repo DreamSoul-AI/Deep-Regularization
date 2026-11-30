@@ -1,0 +1,66 @@
+[
+  {
+    "task": "ring",
+    "instance": 1,
+    "epoch": 1,
+    "alpha": 0.5131593367551613,
+    "minimum_abs_dense_z": 0.13471314311027527,
+    "support_tolerance": 1e-07
+  },
+  {
+    "task": "ring",
+    "instance": 1,
+    "epoch": 120,
+    "alpha": 0.998496316588239,
+    "minimum_abs_dense_z": 0.21550440788269043,
+    "support_tolerance": 1e-07
+  },
+  {
+    "task": "ring",
+    "instance": 2,
+    "epoch": 1,
+    "alpha": 0.526264441417772,
+    "minimum_abs_dense_z": 0.16175620257854462,
+    "support_tolerance": 1e-07
+  },
+  {
+    "task": "ring",
+    "instance": 2,
+    "epoch": 120,
+    "alpha": 1.012145268967204,
+    "minimum_abs_dense_z": 0.17710693180561066,
+    "support_tolerance": 1e-07
+  },
+  {
+    "task": "xor",
+    "instance": 1,
+    "epoch": 1,
+    "alpha": 0.5225975067380502,
+    "minimum_abs_dense_z": 0.08986623585224152,
+    "support_tolerance": 1e-07
+  },
+  {
+    "task": "xor",
+    "instance": 1,
+    "epoch": 120,
+    "alpha": 1.056901210074143,
+    "minimum_abs_dense_z": 0.1433287113904953,
+    "support_tolerance": 1e-07
+  },
+  {
+    "task": "xor",
+    "instance": 2,
+    "epoch": 1,
+    "alpha": 0.5091060088951442,
+    "minimum_abs_dense_z": 0.1559886634349823,
+    "support_tolerance": 1e-07
+  },
+  {
+    "task": "xor",
+    "instance": 2,
+    "epoch": 120,
+    "alpha": 0.9955038891691892,
+    "minimum_abs_dense_z": 0.15401461720466614,
+    "support_tolerance": 1e-07
+  }
+]
