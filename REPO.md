@@ -124,3 +124,5 @@ The original research workspace keeps retained research under `research/legacy-m
 本轮已完成并核验：[全程ADMM为25%、预热后ADMM为16.67%](<docs/研究记录 Research Record/2026年11月30日 XOR512旧版训练设置对照.md>)，相同输入的原保存对照均0%。分别两折、一折命中，多数折仍失败；只建立整组设置在当前数据上的局部收益，未证明单因素因果或跨数据稳定性。本轮关闭。
 
 用户随后确认进行 Mish、dropout、weight decay 三因素消融。[配对协议](docs/ours-vs-lasso/recipe-ablation-20261130/PROTOCOL.md)沿用同一批六折输入、有效 gate 与两种日程，全开和全关的 24 份端点直接复用，补齐六种缺失组合，按最终 Recall@2 比较单项收益与组合效应。
+
+用户根据消融结果确认[当前有效 gate 配方](docs/ours-vs-lasso/current-dropout/PROTOCOL.md)采用 ReLU、旧版两类 dropout、240 轮全程 ADMM、零 weight decay。128/512 维四个任务及既有 DAG 的两套标注按六折与关闭 dropout 配对验证。512 维 XOR 直接复用。
