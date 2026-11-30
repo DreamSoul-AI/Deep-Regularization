@@ -1,0 +1,105 @@
+{
+  "data_seed": 3,
+  "fold": 0,
+  "fit_rows": 705,
+  "test_rows": 167,
+  "steps": 9000,
+  "device": "NVIDIA GeForce RTX 5090 D v2",
+  "torch": "2.11.0+cu130",
+  "admm": false,
+  "label_condition_at_sampling": false,
+  "label_coordinate": "Y encoded as -1 or +1, then decoded by sign",
+  "coordinate_order": [
+    "X1",
+    "X2",
+    "encoded_Y"
+  ],
+  "midpoint_steps": 256,
+  "sampling_noise_seed": 51,
+  "training_mean_mse_final_window": {
+    "mse": 0.06402934032181899,
+    "by_coordinate": [
+      0.08184902369976044,
+      0.08208940178155899,
+      0.028149595484137535
+    ]
+  },
+  "heldout_velocity_mse": {
+    "single_path": {
+      "mse": 1.4200115203857422,
+      "by_coordinate": [
+        1.2854695320129395,
+        1.3310977220535278,
+        1.6434671878814697
+      ]
+    },
+    "empirical_target": {
+      "mse": 3.06948184967041,
+      "by_coordinate": [
+        1.5552088022232056,
+        7.637811183929443,
+        0.015425348654389381
+      ]
+    },
+    "zero_velocity_single_path": {
+      "mse": 1.9091275930404663,
+      "by_coordinate": [
+        1.6281651258468628,
+        1.6200038194656372,
+        2.4792134761810303
+      ]
+    }
+  },
+  "generated": {
+    "sample_count": 4096,
+    "agreement": 0.91748046875,
+    "agreement_and_in_bounds": 0.893310546875,
+    "out_of_bounds": 0.0244140625,
+    "generated_positive_rate": 0.518798828125,
+    "ring_positive_rate": 0.530029296875,
+    "confusion_rows_rule_y_columns_generated_y": [
+      [
+        1779,
+        146
+      ],
+      [
+        192,
+        1979
+      ]
+    ],
+    "generated_label_value_quantiles": [
+      -1.011988490819931,
+      -1.0006213784217834,
+      0.9825544059276581,
+      0.9986333847045898,
+      1.0095599293708801
+    ],
+    "generated_label_within_0p1_of_endpoint": 0.999755859375
+  },
+  "heldout_real": {
+    "sample_count": 167,
+    "agreement": 1.0,
+    "agreement_and_in_bounds": 1.0,
+    "out_of_bounds": 0.0,
+    "generated_positive_rate": 0.5089820359281437,
+    "ring_positive_rate": 0.5089820359281437,
+    "confusion_rows_rule_y_columns_generated_y": [
+      [
+        82,
+        0
+      ],
+      [
+        0,
+        85
+      ]
+    ],
+    "generated_label_value_quantiles": [
+      -1.0,
+      -1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "generated_label_within_0p1_of_endpoint": 1.0
+  }
+}

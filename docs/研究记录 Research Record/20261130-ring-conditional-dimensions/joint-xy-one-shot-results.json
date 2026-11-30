@@ -1,0 +1,86 @@
+{
+  "Joint loss, no ADMM": {
+    "kept_x": 2,
+    "kept_truth": 2,
+    "kept_original_columns": [
+      0,
+      1
+    ],
+    "deleted_original_column": null,
+    "heldout": {
+      "joint_mse": 1.5476329326629639,
+      "x_mse": 1.5395138263702393,
+      "truth_x_pair_mse": 1.3351452350616455,
+      "y_mse": 1.5638707876205444,
+      "early_y_mse": 2.3833436965942383
+    },
+    "generation": {
+      "sample_count": 2048,
+      "agreement": 0.8056640625,
+      "agreement_and_in_bounds": 0.775390625,
+      "out_of_bounds": 0.03173828125,
+      "generated_positive_rate": 0.51123046875,
+      "ring_positive_rate": 0.62060546875,
+      "confusion_rows_rule_y_columns_generated_y": [
+        [
+          690,
+          87
+        ],
+        [
+          311,
+          960
+        ]
+      ],
+      "generated_label_value_quantiles": [
+        -1.008441400527954,
+        -0.9948035031557083,
+        0.9879717528820038,
+        1.0072141289710999,
+        1.01994891166687
+      ],
+      "generated_label_within_0p1_of_endpoint": 1.0
+    }
+  },
+  "Joint loss + ADMM": {
+    "kept_x": 2,
+    "kept_truth": 2,
+    "kept_original_columns": [
+      0,
+      1
+    ],
+    "deleted_original_column": null,
+    "heldout": {
+      "joint_mse": 1.5471057891845703,
+      "x_mse": 1.5396003723144531,
+      "truth_x_pair_mse": 1.336005687713623,
+      "y_mse": 1.5621165037155151,
+      "early_y_mse": 2.382894277572632
+    },
+    "generation": {
+      "sample_count": 2048,
+      "agreement": 0.7939453125,
+      "agreement_and_in_bounds": 0.75830078125,
+      "out_of_bounds": 0.037109375,
+      "generated_positive_rate": 0.51123046875,
+      "ring_positive_rate": 0.63037109375,
+      "confusion_rows_rule_y_columns_generated_y": [
+        [
+          668,
+          89
+        ],
+        [
+          333,
+          958
+        ]
+      ],
+      "generated_label_value_quantiles": [
+        -1.0078252136707306,
+        -0.9945828914642334,
+        0.988991767168045,
+        1.006886512041092,
+        1.01893293261528
+      ],
+      "generated_label_within_0p1_of_endpoint": 1.0
+    }
+  }
+}

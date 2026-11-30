@@ -1,0 +1,2485 @@
+{
+  "checkpoint_only": true,
+  "paths_per_row": 16,
+  "early_time_maximum": 0.5,
+  "runs": [
+    {
+      "task": "ring",
+      "data_seed": 4,
+      "fit": "no_admm",
+      "agate_truth_ranks": [
+        5,
+        1
+      ],
+      "admm_retained_original_columns": null,
+      "truth_gate_abs": [
+        0.7621423602104187,
+        1.044873595237732
+      ],
+      "splits": {
+        "calibration": {
+          "full_y_mse": {
+            "first_quarter": 2.451387882232666,
+            "early": 2.5792129039764404,
+            "late": 0.8658864498138428,
+            "all_times": 1.7116740942001343
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0012410142226144671,
+                "early": -0.008519269526004791,
+                "late": 0.001718882704153657,
+                "all_times": -0.003335205838084221
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4501469135284424,
+                "early": 2.5706934928894043,
+                "late": 0.867605447769165,
+                "all_times": 1.708338975906372
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0009059903677552938,
+                "early": -0.008542434312403202,
+                "late": -0.004438215866684914,
+                "all_times": -0.006464272737503052
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.452293872833252,
+                "early": 2.5706706047058105,
+                "late": 0.8614482283592224,
+                "all_times": 1.7052099704742432
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0001298523275181651,
+                "early": -0.015847891569137573,
+                "late": -0.0019461782649159431,
+                "all_times": -0.008808793500065804
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4512579441070557,
+                "early": 2.5633654594421387,
+                "late": 0.8639403581619263,
+                "all_times": 1.7028653621673584
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                1,
+                12,
+                0,
+                25,
+                18,
+                16,
+                23,
+                17,
+                20,
+                31,
+                15,
+                3,
+                29,
+                8,
+                13,
+                11,
+                27,
+                2,
+                26,
+                30,
+                4,
+                10,
+                21,
+                22,
+                14,
+                19,
+                24,
+                7,
+                6,
+                28,
+                9,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.00986531563103199,
+                "early": -0.01270503643900156,
+                "late": 0.007963977754116058,
+                "all_times": -0.0022393278777599335
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4612534046173096,
+                "early": 2.5665078163146973,
+                "late": 0.8738504648208618,
+                "all_times": 1.7094348669052124
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                10
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0034916873555630445,
+                "early": -0.010288284160196781,
+                "late": -0.008709694258868694,
+                "all_times": -0.0094889672473073
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4478960037231445,
+                "early": 2.568924903869629,
+                "late": 0.8571767807006836,
+                "all_times": 1.7021852731704712
+              }
+            }
+          }
+        },
+        "heldout": {
+          "full_y_mse": {
+            "first_quarter": 2.5068438053131104,
+            "early": 2.450329542160034,
+            "late": 0.8245499730110168,
+            "all_times": 1.648391842842102
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.004774357657879591,
+                "early": 0.005142354406416416,
+                "late": 0.009635207243263721,
+                "all_times": 0.007358514703810215
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5116183757781982,
+                "early": 2.455471992492676,
+                "late": 0.8341851830482483,
+                "all_times": 1.6557503938674927
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0004008010437246412,
+                "early": 0.002604125766083598,
+                "late": -0.000518561340868473,
+                "all_times": 0.0010638192761689425
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.50724458694458,
+                "early": 2.4529337882995605,
+                "late": 0.824031412601471,
+                "all_times": 1.6494557857513428
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.005084322765469551,
+                "early": 0.008569002151489258,
+                "late": 0.01146455854177475,
+                "all_times": 0.009997274726629257
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.511928081512451,
+                "early": 2.4588983058929443,
+                "late": 0.8360145688056946,
+                "all_times": 1.6583892107009888
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                1,
+                12,
+                0,
+                25,
+                18,
+                16,
+                23,
+                17,
+                20,
+                31,
+                15,
+                3,
+                29,
+                8,
+                13,
+                11,
+                27,
+                2,
+                26,
+                30,
+                4,
+                10,
+                21,
+                22,
+                14,
+                19,
+                24,
+                7,
+                6,
+                28,
+                9,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0062079401686787605,
+                "early": -0.018322693184018135,
+                "late": 0.07355747371912003,
+                "all_times": 0.02699843794107437
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.500636100769043,
+                "early": 2.4320068359375,
+                "late": 0.8981072902679443,
+                "all_times": 1.675390362739563
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                10
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0034843888133764267,
+                "early": 0.0003738389350473881,
+                "late": 0.0027225129306316376,
+                "all_times": 0.0015323550906032324
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.503359317779541,
+                "early": 2.4507033824920654,
+                "late": 0.8272724747657776,
+                "all_times": 1.6499242782592773
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "task": "ring",
+      "data_seed": 4,
+      "fit": "auto_admm",
+      "agate_truth_ranks": [
+        16,
+        1
+      ],
+      "admm_retained_original_columns": [
+        1,
+        0,
+        18,
+        16,
+        23,
+        17,
+        20,
+        31,
+        8,
+        2,
+        26,
+        4,
+        10,
+        22,
+        14,
+        19,
+        7,
+        6,
+        9
+      ],
+      "truth_gate_abs": [
+        0.02533768117427826,
+        0.8615795969963074
+      ],
+      "splits": {
+        "calibration": {
+          "full_y_mse": {
+            "first_quarter": 2.461171865463257,
+            "early": 2.5783443450927734,
+            "late": 0.787646472454071,
+            "all_times": 1.671628475189209
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0007896022289060056,
+                "early": -0.0011242113541811705,
+                "late": -0.0005178579594939947,
+                "all_times": -0.0008171857334673405
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4603824615478516,
+                "early": 2.5772199630737305,
+                "late": 0.7871285080909729,
+                "all_times": 1.6708112955093384
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -9.332948684459552e-05,
+                "early": -0.00814653281122446,
+                "late": -0.006522671319544315,
+                "all_times": -0.007324294187128544
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.461078643798828,
+                "early": 2.570197582244873,
+                "late": 0.7811237573623657,
+                "all_times": 1.6643043756484985
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0008615034748800099,
+                "early": -0.009238742291927338,
+                "late": -0.006999813951551914,
+                "all_times": -0.008105066604912281
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.460310220718384,
+                "early": 2.569105386734009,
+                "late": 0.780646562576294,
+                "all_times": 1.663523554801941
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                1,
+                12,
+                0,
+                25,
+                18,
+                16,
+                23,
+                17,
+                20,
+                31,
+                15,
+                3,
+                29,
+                8,
+                13,
+                11,
+                27,
+                2,
+                26,
+                30,
+                4,
+                10,
+                21,
+                22,
+                14,
+                19,
+                24,
+                7,
+                6,
+                28,
+                9,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0035730155650526285,
+                "early": -0.0028514894656836987,
+                "late": -0.015183462761342525,
+                "all_times": -0.009095755405724049
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4575986862182617,
+                "early": 2.5754928588867188,
+                "late": 0.7724629640579224,
+                "all_times": 1.662532925605774
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                10
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0014835335314273834,
+                "early": 0.0029247163329273462,
+                "late": -0.005330853164196014,
+                "all_times": -0.0012554711429402232
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.459688186645508,
+                "early": 2.581268787384033,
+                "late": 0.7823154926300049,
+                "all_times": 1.6703730821609497
+              }
+            },
+            "admm_support": {
+              "dropped_original_columns": [
+                12,
+                25,
+                15,
+                3,
+                29,
+                13,
+                11,
+                27,
+                30,
+                21,
+                24,
+                28,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.00011845766857732087,
+                "early": -9.844020678428933e-05,
+                "late": -9.451511868974194e-05,
+                "all_times": -9.645274985814467e-05
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4610531330108643,
+                "early": 2.5782456398010254,
+                "late": 0.787551999092102,
+                "all_times": 1.671532154083252
+              }
+            }
+          }
+        },
+        "heldout": {
+          "full_y_mse": {
+            "first_quarter": 2.5055830478668213,
+            "early": 2.422846794128418,
+            "late": 0.7887391448020935,
+            "all_times": 1.616801381111145
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0006876381812617183,
+                "early": -2.347155168536119e-05,
+                "late": -0.00039287484833039343,
+                "all_times": -0.00020568474428728223
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.506270408630371,
+                "early": 2.422823429107666,
+                "late": 0.7883463501930237,
+                "all_times": 1.6165956258773804
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.001320020528510213,
+                "early": 0.0064747873693704605,
+                "late": 0.0016163428081199527,
+                "all_times": 0.004078294150531292
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5069029331207275,
+                "early": 2.429321765899658,
+                "late": 0.7903555631637573,
+                "all_times": 1.6208795309066772
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.002002549357712269,
+                "early": 0.006432367023080587,
+                "late": 0.001259875949472189,
+                "all_times": 0.003880966454744339
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.507585287094116,
+                "early": 2.4292795658111572,
+                "late": 0.7899990677833557,
+                "all_times": 1.6206823587417603
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                1,
+                12,
+                0,
+                25,
+                18,
+                16,
+                23,
+                17,
+                20,
+                31,
+                15,
+                3,
+                29,
+                8,
+                13,
+                11,
+                27,
+                2,
+                26,
+                30,
+                4,
+                10,
+                21,
+                22,
+                14,
+                19,
+                24,
+                7,
+                6,
+                28,
+                9,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0070200469344854355,
+                "early": -0.005526430904865265,
+                "late": -0.006287149153649807,
+                "all_times": -0.00590166449546814
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.498563051223755,
+                "early": 2.417320728302002,
+                "late": 0.7824521064758301,
+                "all_times": 1.610899567604065
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                10
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.001867233426310122,
+                "early": -0.00018259049102198333,
+                "late": 0.00454953545704484,
+                "all_times": 0.0021515940316021442
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5037155151367188,
+                "early": 2.4226644039154053,
+                "late": 0.7932887673377991,
+                "all_times": 1.618952751159668
+              }
+            },
+            "admm_support": {
+              "dropped_original_columns": [
+                12,
+                25,
+                15,
+                3,
+                29,
+                13,
+                11,
+                27,
+                30,
+                21,
+                24,
+                28,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": -7.522368105128407e-05,
+                "early": -0.00014481031394097954,
+                "late": -2.668472234290675e-07,
+                "all_times": -7.351228850893676e-05
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5055079460144043,
+                "early": 2.4227020740509033,
+                "late": 0.7887390851974487,
+                "all_times": 1.6167277097702026
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "task": "ring",
+      "data_seed": 5,
+      "fit": "no_admm",
+      "agate_truth_ranks": [
+        1,
+        22
+      ],
+      "admm_retained_original_columns": null,
+      "truth_gate_abs": [
+        0.9027155041694641,
+        0.5757728219032288
+      ],
+      "splits": {
+        "calibration": {
+          "full_y_mse": {
+            "first_quarter": 2.4877331256866455,
+            "early": 2.44756817817688,
+            "late": 0.9542620778083801,
+            "all_times": 1.6914360523223877
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0006521295290440321,
+                "early": -0.012587131932377815,
+                "late": -0.00939041469246149,
+                "all_times": -0.010968480259180069
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4883852005004883,
+                "early": 2.434981346130371,
+                "late": 0.9448715448379517,
+                "all_times": 1.6804677248001099
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0004796730063389987,
+                "early": -0.006995484698563814,
+                "late": -0.009220082312822342,
+                "all_times": -0.008121905848383904
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.487253427505493,
+                "early": 2.440572738647461,
+                "late": 0.9450419545173645,
+                "all_times": 1.6833140850067139
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.00032064280821941793,
+                "early": -0.01869089901447296,
+                "late": -0.019095836207270622,
+                "all_times": -0.018895937129855156
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.488054037094116,
+                "early": 2.428877353668213,
+                "late": 0.9351661801338196,
+                "all_times": 1.672540307044983
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                0,
+                5,
+                12,
+                19,
+                10,
+                2,
+                31,
+                20,
+                6,
+                9,
+                27,
+                3,
+                26,
+                22,
+                30,
+                16,
+                4,
+                8,
+                18,
+                14,
+                13,
+                21,
+                25,
+                24,
+                11,
+                28,
+                17,
+                1,
+                23,
+                29,
+                15,
+                7
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.015490980818867683,
+                "early": -0.029268773272633553,
+                "late": 0.014960396103560925,
+                "all_times": -0.006873437203466892
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4722418785095215,
+                "early": 2.418299436569214,
+                "late": 0.9692224860191345,
+                "all_times": 1.6845626831054688
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                28
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0005911739426665008,
+                "early": 0.0059881494380533695,
+                "late": -0.003360697301104665,
+                "all_times": 0.0012543832417577505
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4883244037628174,
+                "early": 2.4535562992095947,
+                "late": 0.9509013295173645,
+                "all_times": 1.6926906108856201
+              }
+            }
+          }
+        },
+        "heldout": {
+          "full_y_mse": {
+            "first_quarter": 2.4330646991729736,
+            "early": 2.380723476409912,
+            "late": 0.7719373106956482,
+            "all_times": 1.5871680974960327
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0027814735658466816,
+                "early": -0.0016477979952469468,
+                "late": -0.0054122209548950195,
+                "all_times": -0.0035046495031565428
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4358463287353516,
+                "early": 2.379075765609741,
+                "late": 0.7665250897407532,
+                "all_times": 1.5836631059646606
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0003239298821426928,
+                "early": -1.4106578873906983e-06,
+                "late": -0.008183853700757027,
+                "all_times": -0.004037511069327593
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4327406883239746,
+                "early": 2.3807220458984375,
+                "late": 0.7637534737586975,
+                "all_times": 1.5831304788589478
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0022158329375088215,
+                "early": -0.0031356981489807367,
+                "late": -0.013394092209637165,
+                "all_times": -0.008195789530873299
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4352803230285645,
+                "early": 2.3775875568389893,
+                "late": 0.7585432529449463,
+                "all_times": 1.5789722204208374
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                0,
+                5,
+                12,
+                19,
+                10,
+                2,
+                31,
+                20,
+                6,
+                9,
+                27,
+                3,
+                26,
+                22,
+                30,
+                16,
+                4,
+                8,
+                18,
+                14,
+                13,
+                21,
+                25,
+                24,
+                11,
+                28,
+                17,
+                1,
+                23,
+                29,
+                15,
+                7
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0028164777904748917,
+                "early": -0.03312350809574127,
+                "late": -0.009163102135062218,
+                "all_times": -0.021304715424776077
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4358808994293213,
+                "early": 2.347599744796753,
+                "late": 0.7627742886543274,
+                "all_times": 1.5658633708953857
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                28
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0044602095149457455,
+                "early": 0.004560826811939478,
+                "late": -0.007085179444402456,
+                "all_times": -0.0011837226338684559
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4375245571136475,
+                "early": 2.385284185409546,
+                "late": 0.7648521661758423,
+                "all_times": 1.5859841108322144
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "task": "ring",
+      "data_seed": 5,
+      "fit": "auto_admm",
+      "agate_truth_ranks": [
+        1,
+        23
+      ],
+      "admm_retained_original_columns": [
+        0,
+        12,
+        19,
+        10,
+        2,
+        31,
+        20,
+        6,
+        9,
+        27,
+        3,
+        26,
+        30,
+        16,
+        4,
+        8,
+        14,
+        21,
+        25,
+        11,
+        28,
+        17,
+        1,
+        23,
+        29,
+        15,
+        7
+      ],
+      "truth_gate_abs": [
+        0.696599006652832,
+        0.00957412924617529
+      ],
+      "splits": {
+        "calibration": {
+          "full_y_mse": {
+            "first_quarter": 2.4746081829071045,
+            "early": 2.4182214736938477,
+            "late": 0.9091132879257202,
+            "all_times": 1.6540882587432861
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0008933485951274633,
+                "early": -0.003945358097553253,
+                "late": 0.00022294637165032327,
+                "all_times": -0.0018347464501857758
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.475501298904419,
+                "early": 2.414275884628296,
+                "late": 0.9093362092971802,
+                "all_times": 1.6522533893585205
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 9.100326133193448e-05,
+                "early": -0.000446666672360152,
+                "late": -0.00013173531624488533,
+                "all_times": -0.0002872018958441913
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.474699020385742,
+                "early": 2.4177746772766113,
+                "late": 0.908981442451477,
+                "all_times": 1.6538007259368896
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.000978550873696804,
+                "early": -0.0043791308999061584,
+                "late": 3.795304291998036e-05,
+                "all_times": -0.002142550889402628
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.475586414337158,
+                "early": 2.41384220123291,
+                "late": 0.9091511964797974,
+                "all_times": 1.6519454717636108
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                0,
+                5,
+                12,
+                19,
+                10,
+                2,
+                31,
+                20,
+                6,
+                9,
+                27,
+                3,
+                26,
+                22,
+                30,
+                16,
+                4,
+                8,
+                18,
+                14,
+                13,
+                21,
+                25,
+                24,
+                11,
+                28,
+                17,
+                1,
+                23,
+                29,
+                15,
+                7
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.003411361714825034,
+                "early": 0.0015603856882080436,
+                "late": 8.314485603477806e-05,
+                "all_times": 0.0008123880252242088
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4711966514587402,
+                "early": 2.4197821617126465,
+                "late": 0.9091963171958923,
+                "all_times": 1.654900312423706
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                28
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0014280953910201788,
+                "early": 0.002304775407537818,
+                "late": -0.0015559017192572355,
+                "all_times": 0.00034993101144209504
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.476036310195923,
+                "early": 2.4205265045166016,
+                "late": 0.9075572490692139,
+                "all_times": 1.6544378995895386
+              }
+            },
+            "admm_support": {
+              "dropped_original_columns": [
+                5,
+                22,
+                18,
+                13,
+                24
+              ],
+              "delta_y_mse": {
+                "first_quarter": 6.792844942538068e-05,
+                "early": 9.531337127555162e-05,
+                "late": 4.809437450603582e-05,
+                "all_times": 7.140414527384564e-05
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4746758937835693,
+                "early": 2.4183168411254883,
+                "late": 0.9091613292694092,
+                "all_times": 1.6541595458984375
+              }
+            }
+          }
+        },
+        "heldout": {
+          "full_y_mse": {
+            "first_quarter": 2.438840389251709,
+            "early": 2.3553872108459473,
+            "late": 0.7145938873291016,
+            "all_times": 1.5460437536239624
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0002539344714023173,
+                "early": -0.003120770212262869,
+                "late": -0.0029080300591886044,
+                "all_times": -0.00301583344116807
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.439094066619873,
+                "early": 2.352266550064087,
+                "late": 0.7116857767105103,
+                "all_times": 1.5430279970169067
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -4.242312934366055e-05,
+                "early": -0.0002709347172640264,
+                "late": 0.00010423341882415116,
+                "all_times": -8.587796037318185e-05
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.438798189163208,
+                "early": 2.355116367340088,
+                "late": 0.7146981358528137,
+                "all_times": 1.5459576845169067
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.00020694373233709484,
+                "early": -0.0034239059314131737,
+                "late": -0.002821595873683691,
+                "all_times": -0.003126808675006032
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.439047336578369,
+                "early": 2.3519632816314697,
+                "late": 0.7117722630500793,
+                "all_times": 1.542917013168335
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                0,
+                5,
+                12,
+                19,
+                10,
+                2,
+                31,
+                20,
+                6,
+                9,
+                27,
+                3,
+                26,
+                22,
+                30,
+                16,
+                4,
+                8,
+                18,
+                14,
+                13,
+                21,
+                25,
+                24,
+                11,
+                28,
+                17,
+                1,
+                23,
+                29,
+                15,
+                7
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.005095722619444132,
+                "early": -0.013264750130474567,
+                "late": -0.01777910813689232,
+                "all_times": -0.015491518191993237
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.433744430541992,
+                "early": 2.3421223163604736,
+                "late": 0.696814775466919,
+                "all_times": 1.5305521488189697
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                28
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0003819599805865437,
+                "early": 0.0028871879912912846,
+                "late": -0.00414492329582572,
+                "all_times": -0.0005814953474327922
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4392223358154297,
+                "early": 2.358274459838867,
+                "late": 0.7104489207267761,
+                "all_times": 1.5454622507095337
+              }
+            },
+            "admm_support": {
+              "dropped_original_columns": [
+                5,
+                22,
+                18,
+                13,
+                24
+              ],
+              "delta_y_mse": {
+                "first_quarter": -2.695198418223299e-05,
+                "early": -6.30754730082117e-05,
+                "late": -9.609961125534028e-05,
+                "all_times": -7.936509064165875e-05
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4388134479522705,
+                "early": 2.3553240299224854,
+                "late": 0.7144978046417236,
+                "all_times": 1.5459643602371216
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "data_seed": 4,
+      "fit": "no_admm",
+      "agate_truth_ranks": [
+        1,
+        2
+      ],
+      "admm_retained_original_columns": null,
+      "truth_gate_abs": [
+        1.2661796808242798,
+        1.2796356678009033
+      ],
+      "splits": {
+        "calibration": {
+          "full_y_mse": {
+            "first_quarter": 2.465632677078247,
+            "early": 2.401949882507324,
+            "late": 0.9065136313438416,
+            "all_times": 1.6447392702102661
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0009168123360723257,
+                "early": 0.02320147305727005,
+                "late": 0.0629369467496872,
+                "all_times": 0.04332144558429718
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4647159576416016,
+                "early": 2.4251513481140137,
+                "late": 0.9694506525993347,
+                "all_times": 1.6880607604980469
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0029296670109033585,
+                "early": 0.03918540105223656,
+                "late": 0.08869341760873795,
+                "all_times": 0.06425366550683975
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.468562602996826,
+                "early": 2.4411354064941406,
+                "late": 0.9952070116996765,
+                "all_times": 1.7089929580688477
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0008007193682715297,
+                "early": 0.03090805746614933,
+                "late": 0.06014278158545494,
+                "all_times": 0.04571098834276199
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4664337635040283,
+                "early": 2.4328579902648926,
+                "late": 0.9666564464569092,
+                "all_times": 1.6904503107070923
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                1,
+                12,
+                0,
+                25,
+                18,
+                16,
+                23,
+                17,
+                20,
+                31,
+                15,
+                3,
+                29,
+                8,
+                13,
+                11,
+                27,
+                2,
+                26,
+                30,
+                4,
+                10,
+                21,
+                22,
+                14,
+                19,
+                24,
+                7,
+                6,
+                28,
+                9,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.01789417862892151,
+                "early": -0.0005714819999411702,
+                "late": 0.04251938685774803,
+                "all_times": 0.02124748006463051
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4477386474609375,
+                "early": 2.401378631591797,
+                "late": 0.9490330815315247,
+                "all_times": 1.6659867763519287
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                18
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0002306544192833826,
+                "early": 0.006102181505411863,
+                "late": 0.013655814342200756,
+                "all_times": 0.00992694590240717
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4658637046813965,
+                "early": 2.4080522060394287,
+                "late": 0.920169472694397,
+                "all_times": 1.6546664237976074
+              }
+            }
+          }
+        },
+        "heldout": {
+          "full_y_mse": {
+            "first_quarter": 2.5389561653137207,
+            "early": 2.40647029876709,
+            "late": 0.7970619797706604,
+            "all_times": 1.6126080751419067
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.005195935722440481,
+                "early": 0.00840578880161047,
+                "late": 0.053116243332624435,
+                "all_times": 0.030459821224212646
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5337600708007812,
+                "early": 2.4148762226104736,
+                "late": 0.8501782417297363,
+                "all_times": 1.6430680751800537
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.004957959055900574,
+                "early": 0.004435012117028236,
+                "late": 0.05373304337263107,
+                "all_times": 0.028751932084560394
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5339980125427246,
+                "early": 2.410905599594116,
+                "late": 0.8507950901985168,
+                "all_times": 1.6413599252700806
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.010276531800627708,
+                "early": 0.003535300260409713,
+                "late": 0.044283755123615265,
+                "all_times": 0.023635027930140495
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.528679370880127,
+                "early": 2.410005807876587,
+                "late": 0.8413457274436951,
+                "all_times": 1.6362431049346924
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                1,
+                12,
+                0,
+                25,
+                18,
+                16,
+                23,
+                17,
+                20,
+                31,
+                15,
+                3,
+                29,
+                8,
+                13,
+                11,
+                27,
+                2,
+                26,
+                30,
+                4,
+                10,
+                21,
+                22,
+                14,
+                19,
+                24,
+                7,
+                6,
+                28,
+                9,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.03418724238872528,
+                "early": 0.007705769967287779,
+                "late": 0.04089367017149925,
+                "all_times": 0.02407616190612316
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5047686100006104,
+                "early": 2.4141764640808105,
+                "late": 0.8379555344581604,
+                "all_times": 1.6366844177246094
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                18
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.00029098420054651797,
+                "early": 0.0009213983430527151,
+                "late": -0.0038699854630976915,
+                "all_times": -0.0014420157531276345
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5386648178100586,
+                "early": 2.4073920249938965,
+                "late": 0.7931919693946838,
+                "all_times": 1.611166000366211
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "data_seed": 4,
+      "fit": "auto_admm",
+      "agate_truth_ranks": [
+        1,
+        2
+      ],
+      "admm_retained_original_columns": [
+        1,
+        0
+      ],
+      "truth_gate_abs": [
+        1.0004291534423828,
+        0.9679867625236511
+      ],
+      "splits": {
+        "calibration": {
+          "full_y_mse": {
+            "first_quarter": 2.4511101245880127,
+            "early": 2.376588821411133,
+            "late": 0.8597643375396729,
+            "all_times": 1.6085482835769653
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.00041259865975007415,
+                "early": 0.03133657947182655,
+                "late": 0.07438082247972488,
+                "all_times": 0.05313193053007126
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4515228271484375,
+                "early": 2.4079251289367676,
+                "late": 0.9341452121734619,
+                "all_times": 1.6616803407669067
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0028662183322012424,
+                "early": 0.03436209261417389,
+                "late": 0.07741457968950272,
+                "all_times": 0.05616161972284317
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4539763927459717,
+                "early": 2.4109506607055664,
+                "late": 0.9371790289878845,
+                "all_times": 1.6647099256515503
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.002185606397688389,
+                "early": 0.033313773572444916,
+                "late": 0.07547339797019958,
+                "all_times": 0.05466119945049286
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4532957077026367,
+                "early": 2.4099020957946777,
+                "late": 0.9352378249168396,
+                "all_times": 1.6632094383239746
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                1,
+                12,
+                0,
+                25,
+                18,
+                16,
+                23,
+                17,
+                20,
+                31,
+                15,
+                3,
+                29,
+                8,
+                13,
+                11,
+                27,
+                2,
+                26,
+                30,
+                4,
+                10,
+                21,
+                22,
+                14,
+                19,
+                24,
+                7,
+                6,
+                28,
+                9,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0021776719950139523,
+                "early": 0.033358603715896606,
+                "late": 0.07568596303462982,
+                "all_times": 0.054790958762168884
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4532880783081055,
+                "early": 2.409947156906128,
+                "late": 0.9354504346847534,
+                "all_times": 1.6633392572402954
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                16
+              ],
+              "delta_y_mse": {
+                "first_quarter": -7.5659322646970395e-06,
+                "early": -4.070136128575541e-05,
+                "late": 2.6592260837787762e-05,
+                "all_times": -6.627389666391537e-06
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4511024951934814,
+                "early": 2.3765478134155273,
+                "late": 0.8597910404205322,
+                "all_times": 1.60854172706604
+              }
+            },
+            "admm_support": {
+              "dropped_original_columns": [
+                12,
+                25,
+                18,
+                16,
+                23,
+                17,
+                20,
+                31,
+                15,
+                3,
+                29,
+                8,
+                13,
+                11,
+                27,
+                2,
+                26,
+                30,
+                4,
+                10,
+                21,
+                22,
+                14,
+                19,
+                24,
+                7,
+                6,
+                28,
+                9,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": 1.8979910237248987e-05,
+                "early": 3.293289410066791e-05,
+                "late": 0.00013634414062835276,
+                "all_times": 8.529494516551495e-05
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4511289596557617,
+                "early": 2.3766214847564697,
+                "late": 0.859900712966919,
+                "all_times": 1.6086335182189941
+              }
+            }
+          }
+        },
+        "heldout": {
+          "full_y_mse": {
+            "first_quarter": 2.5109376907348633,
+            "early": 2.4038562774658203,
+            "late": 0.76386958360672,
+            "all_times": 1.594910740852356
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0007110611186362803,
+                "early": 0.01208342146128416,
+                "late": 0.06184633821249008,
+                "all_times": 0.03662964701652527
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5102264881134033,
+                "early": 2.4159395694732666,
+                "late": 0.8257158994674683,
+                "all_times": 1.631540298461914
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.00013961241347715259,
+                "early": 0.007987665012478828,
+                "late": 0.06005170941352844,
+                "all_times": 0.03366895392537117
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5110771656036377,
+                "early": 2.411843776702881,
+                "late": 0.823921263217926,
+                "all_times": 1.6285797357559204
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0017443540273234248,
+                "early": 0.008610614575445652,
+                "late": 0.06211152672767639,
+                "all_times": 0.03500065952539444
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5091934204101562,
+                "early": 2.4124667644500732,
+                "late": 0.825981080532074,
+                "all_times": 1.6299113035202026
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                1,
+                12,
+                0,
+                25,
+                18,
+                16,
+                23,
+                17,
+                20,
+                31,
+                15,
+                3,
+                29,
+                8,
+                13,
+                11,
+                27,
+                2,
+                26,
+                30,
+                4,
+                10,
+                21,
+                22,
+                14,
+                19,
+                24,
+                7,
+                6,
+                28,
+                9,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0017128066392615438,
+                "early": 0.008589324541389942,
+                "late": 0.06220351159572601,
+                "all_times": 0.03503524884581566
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5092248916625977,
+                "early": 2.412445545196533,
+                "late": 0.8260730504989624,
+                "all_times": 1.629945993423462
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                16
+              ],
+              "delta_y_mse": {
+                "first_quarter": 1.9141742086503655e-05,
+                "early": 4.189798346487805e-05,
+                "late": 2.57043448073091e-05,
+                "all_times": 3.391024802112952e-05
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.5109567642211914,
+                "early": 2.403898000717163,
+                "late": 0.7638952732086182,
+                "all_times": 1.5949445962905884
+              }
+            },
+            "admm_support": {
+              "dropped_original_columns": [
+                12,
+                25,
+                18,
+                16,
+                23,
+                17,
+                20,
+                31,
+                15,
+                3,
+                29,
+                8,
+                13,
+                11,
+                27,
+                2,
+                26,
+                30,
+                4,
+                10,
+                21,
+                22,
+                14,
+                19,
+                24,
+                7,
+                6,
+                28,
+                9,
+                5
+              ],
+              "delta_y_mse": {
+                "first_quarter": 6.10599818173796e-05,
+                "early": 1.0163188562728465e-05,
+                "late": 0.00019910502305720001,
+                "all_times": 0.00010336129344068468
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.510998487472534,
+                "early": 2.4038662910461426,
+                "late": 0.7640686631202698,
+                "all_times": 1.595013976097107
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "data_seed": 5,
+      "fit": "no_admm",
+      "agate_truth_ranks": [
+        1,
+        2
+      ],
+      "admm_retained_original_columns": null,
+      "truth_gate_abs": [
+        1.406913161277771,
+        1.4143253564834595
+      ],
+      "splits": {
+        "calibration": {
+          "full_y_mse": {
+            "first_quarter": 2.464538097381592,
+            "early": 2.354193687438965,
+            "late": 0.8322780728340149,
+            "all_times": 1.5835753679275513
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.005558811128139496,
+                "early": 0.02556179277598858,
+                "late": 0.06359472870826721,
+                "all_times": 0.044819679111242294
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4700965881347656,
+                "early": 2.379755735397339,
+                "late": 0.8958727121353149,
+                "all_times": 1.6283950805664062
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.009636315517127514,
+                "early": 0.017901042476296425,
+                "late": 0.05131835490465164,
+                "all_times": 0.03482181578874588
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4741744995117188,
+                "early": 2.3720948696136475,
+                "late": 0.8835963606834412,
+                "all_times": 1.6183972358703613
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.013416408561170101,
+                "early": 0.028791874647140503,
+                "late": 0.04197624698281288,
+                "all_times": 0.03546775132417679
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.477954387664795,
+                "early": 2.382985830307007,
+                "late": 0.8742542862892151,
+                "all_times": 1.619043231010437
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                0,
+                5,
+                12,
+                19,
+                10,
+                2,
+                31,
+                20,
+                6,
+                9,
+                27,
+                3,
+                26,
+                22,
+                30,
+                16,
+                4,
+                8,
+                18,
+                14,
+                13,
+                21,
+                25,
+                24,
+                11,
+                28,
+                17,
+                1,
+                23,
+                29,
+                15,
+                7
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.001144702429883182,
+                "early": 0.02540864609181881,
+                "late": 0.0036398570518940687,
+                "all_times": 0.014386072754859924
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4656829833984375,
+                "early": 2.3796026706695557,
+                "late": 0.8359178900718689,
+                "all_times": 1.5979615449905396
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                14
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.002128151711076498,
+                "early": 0.0005646889912895858,
+                "late": -0.008526294492185116,
+                "all_times": -0.004038509447127581
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4666662216186523,
+                "early": 2.3547585010528564,
+                "late": 0.82375168800354,
+                "all_times": 1.5795369148254395
+              }
+            }
+          }
+        },
+        "heldout": {
+          "full_y_mse": {
+            "first_quarter": 2.481645107269287,
+            "early": 2.4782698154449463,
+            "late": 0.7513538599014282,
+            "all_times": 1.6264452934265137
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.006906360387802124,
+                "early": -0.0001859756448538974,
+                "late": 0.037621255964040756,
+                "all_times": 0.018462954089045525
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.474738836288452,
+                "early": 2.478083848953247,
+                "late": 0.7889750599861145,
+                "all_times": 1.6449081897735596
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.010124466381967068,
+                "early": -0.0002304211666341871,
+                "late": 0.03141959011554718,
+                "all_times": 0.015381373465061188
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4715206623077393,
+                "early": 2.478039503097534,
+                "late": 0.782773494720459,
+                "all_times": 1.6418267488479614
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.011993175372481346,
+                "early": -0.00443035876378417,
+                "late": 0.02775030955672264,
+                "all_times": 0.011443191207945347
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.469651937484741,
+                "early": 2.473839521408081,
+                "late": 0.7791042327880859,
+                "all_times": 1.6378884315490723
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                0,
+                5,
+                12,
+                19,
+                10,
+                2,
+                31,
+                20,
+                6,
+                9,
+                27,
+                3,
+                26,
+                22,
+                30,
+                16,
+                4,
+                8,
+                18,
+                14,
+                13,
+                21,
+                25,
+                24,
+                11,
+                28,
+                17,
+                1,
+                23,
+                29,
+                15,
+                7
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0015724494587630033,
+                "early": -0.006389029324054718,
+                "late": 0.027560770511627197,
+                "all_times": 0.01035717036575079
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4800729751586914,
+                "early": 2.4718806743621826,
+                "late": 0.7789146304130554,
+                "all_times": 1.6368024349212646
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                14
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0005296642775647342,
+                "early": -0.0003846683830488473,
+                "late": 0.003035257337614894,
+                "all_times": 0.00130225601606071
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4811155796051025,
+                "early": 2.4778854846954346,
+                "late": 0.7543890476226807,
+                "all_times": 1.6277475357055664
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "data_seed": 5,
+      "fit": "auto_admm",
+      "agate_truth_ranks": [
+        1,
+        2
+      ],
+      "admm_retained_original_columns": [
+        0,
+        5,
+        12,
+        2,
+        27,
+        26,
+        22,
+        30,
+        16,
+        4,
+        8,
+        14,
+        13,
+        21,
+        11,
+        28,
+        17,
+        1,
+        23,
+        29,
+        15,
+        7
+      ],
+      "truth_gate_abs": [
+        1.330615520477295,
+        1.3269537687301636
+      ],
+      "splits": {
+        "calibration": {
+          "full_y_mse": {
+            "first_quarter": 2.4563686847686768,
+            "early": 2.35209584236145,
+            "late": 0.8116097450256348,
+            "all_times": 1.572074294090271
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.009610176086425781,
+                "early": 0.02897537313401699,
+                "late": 0.05511422082781792,
+                "all_times": 0.042210716754198074
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4659788608551025,
+                "early": 2.381071090698242,
+                "late": 0.866723895072937,
+                "all_times": 1.6142849922180176
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.014439825899899006,
+                "early": 0.021828938275575638,
+                "late": 0.04654332250356674,
+                "all_times": 0.03434300422668457
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.470808744430542,
+                "early": 2.373924732208252,
+                "late": 0.8581529855728149,
+                "all_times": 1.6064172983169556
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.01937459595501423,
+                "early": 0.032957181334495544,
+                "late": 0.03956058248877525,
+                "all_times": 0.03630079701542854
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.475743293762207,
+                "early": 2.3850529193878174,
+                "late": 0.8511701822280884,
+                "all_times": 1.608375072479248
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                0,
+                5,
+                12,
+                19,
+                10,
+                2,
+                31,
+                20,
+                6,
+                9,
+                27,
+                3,
+                26,
+                22,
+                30,
+                16,
+                4,
+                8,
+                18,
+                14,
+                13,
+                21,
+                25,
+                24,
+                11,
+                28,
+                17,
+                1,
+                23,
+                29,
+                15,
+                7
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.015722891315817833,
+                "early": 0.03557763248682022,
+                "late": 0.02513713762164116,
+                "all_times": 0.030291110277175903
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4720914363861084,
+                "early": 2.3876736164093018,
+                "late": 0.8367467522621155,
+                "all_times": 1.6023653745651245
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                2
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.0003745498543139547,
+                "early": 0.0019850574899464846,
+                "late": -0.010291063226759434,
+                "all_times": -0.004230927675962448
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.455994129180908,
+                "early": 2.3540806770324707,
+                "late": 0.8013185858726501,
+                "all_times": 1.5678431987762451
+              }
+            },
+            "admm_support": {
+              "dropped_original_columns": [
+                19,
+                10,
+                31,
+                20,
+                6,
+                9,
+                3,
+                18,
+                25,
+                24
+              ],
+              "delta_y_mse": {
+                "first_quarter": 3.0048502594581805e-05,
+                "early": -6.13599331700243e-05,
+                "late": 0.00017299965838901699,
+                "all_times": 5.73075121792499e-05
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4563987255096436,
+                "early": 2.352034330368042,
+                "late": 0.8117826581001282,
+                "all_times": 1.572131633758545
+              }
+            }
+          }
+        },
+        "heldout": {
+          "full_y_mse": {
+            "first_quarter": 2.486840009689331,
+            "early": 2.4668548107147217,
+            "late": 0.7404442429542542,
+            "all_times": 1.6152795553207397
+          },
+          "masks": {
+            "truth_x1": {
+              "dropped_original_columns": [
+                0
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.006037132348865271,
+                "early": 0.003064994467422366,
+                "late": 0.034980274736881256,
+                "all_times": 0.018807636573910713
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4808027744293213,
+                "early": 2.4699199199676514,
+                "late": 0.7754245400428772,
+                "all_times": 1.634087324142456
+              }
+            },
+            "truth_x2": {
+              "dropped_original_columns": [
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.00996180810034275,
+                "early": 0.002189007820561528,
+                "late": 0.022606035694479942,
+                "all_times": 0.01225997880101204
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4768784046173096,
+                "early": 2.469043731689453,
+                "late": 0.7630502581596375,
+                "all_times": 1.6275395154953003
+              }
+            },
+            "both_true": {
+              "dropped_original_columns": [
+                0,
+                1
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.011296672746539116,
+                "early": 0.0019812225364148617,
+                "late": 0.02215627208352089,
+                "all_times": 0.011932839639484882
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.47554349899292,
+                "early": 2.4688363075256348,
+                "late": 0.7626005411148071,
+                "all_times": 1.6272122859954834
+              }
+            },
+            "all_x": {
+              "dropped_original_columns": [
+                0,
+                5,
+                12,
+                19,
+                10,
+                2,
+                31,
+                20,
+                6,
+                9,
+                27,
+                3,
+                26,
+                22,
+                30,
+                16,
+                4,
+                8,
+                18,
+                14,
+                13,
+                21,
+                25,
+                24,
+                11,
+                28,
+                17,
+                1,
+                23,
+                29,
+                15,
+                7
+              ],
+              "delta_y_mse": {
+                "first_quarter": -0.007044109050184488,
+                "early": 0.003565995953977108,
+                "late": 0.02681177854537964,
+                "all_times": 0.015032288618385792
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.4797959327697754,
+                "early": 2.4704208374023438,
+                "late": 0.7672560811042786,
+                "all_times": 1.6303118467330933
+              }
+            },
+            "top_ranked_noise": {
+              "dropped_original_columns": [
+                2
+              ],
+              "delta_y_mse": {
+                "first_quarter": 0.0022745938040316105,
+                "early": 0.0010378658771514893,
+                "late": -0.00044503124081529677,
+                "all_times": 0.00030640713521279395
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.489114999771118,
+                "early": 2.4678924083709717,
+                "late": 0.7399992942810059,
+                "all_times": 1.6155859231948853
+              }
+            },
+            "admm_support": {
+              "dropped_original_columns": [
+                19,
+                10,
+                31,
+                20,
+                6,
+                9,
+                3,
+                18,
+                25,
+                24
+              ],
+              "delta_y_mse": {
+                "first_quarter": 2.8358206691336818e-05,
+                "early": 2.2608042854699306e-05,
+                "late": -4.12528206652496e-05,
+                "all_times": -8.892189725884236e-06
+              },
+              "masked_y_mse": {
+                "first_quarter": 2.486868381500244,
+                "early": 2.4668772220611572,
+                "late": 0.7404031157493591,
+                "all_times": 1.6152706146240234
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "data_seed": 3,
+  "fold": 0,
+  "steps": 9000,
+  "fit_rows": 705,
+  "test_rows": 167,
+  "device": "NVIDIA GeForce RTX 5090 D v2",
+  "torch": "2.11.0+cu130",
+  "dimensions_requested": [
+    2,
+    8,
+    32,
+    128
+  ],
+  "admm": false,
+  "train_gate": false,
+  "target": "Full empirical class-conditional joint velocity, mean squared over all output columns",
+  "source_columns": "Nested original columns beginning with the two benchmark truth columns",
+  "noise_per_label": 4096,
+  "ode_midpoint_steps": 256,
+  "results": [
+    {
+      "x_dimension": 2,
+      "labels": [
+        {
+          "radial_class_agreement": 0.939697265625,
+          "in_support": 0.892578125,
+          "outside_square": 0.047119140625,
+          "sliced_wasserstein": 0.07392485801508933,
+          "radial_wasserstein": 0.05895501527372492
+        },
+        {
+          "radial_class_agreement": 0.9462890625,
+          "in_support": 0.9462890625,
+          "outside_square": 0.000244140625,
+          "sliced_wasserstein": 0.05157557806154609,
+          "radial_wasserstein": 0.027813054787751992
+        }
+      ],
+      "both_correct_same_noise": 0.86083984375
+    },
+    {
+      "x_dimension": 8,
+      "labels": [
+        {
+          "radial_class_agreement": 0.65625,
+          "in_support": 0.567626953125,
+          "outside_square": 0.088623046875,
+          "sliced_wasserstein": 0.08428719250091618,
+          "radial_wasserstein": 0.09508588329980425
+        },
+        {
+          "radial_class_agreement": 0.888427734375,
+          "in_support": 0.888427734375,
+          "outside_square": 0.003173828125,
+          "sliced_wasserstein": 0.05482374390538702,
+          "radial_wasserstein": 0.04268532665359699
+        }
+      ],
+      "both_correct_same_noise": 0.499755859375
+    },
+    {
+      "x_dimension": 32,
+      "labels": [
+        {
+          "radial_class_agreement": 0.553955078125,
+          "in_support": 0.388427734375,
+          "outside_square": 0.16552734375,
+          "sliced_wasserstein": 0.09298138354571403,
+          "radial_wasserstein": 0.12648893157867666
+        },
+        {
+          "radial_class_agreement": 0.477294921875,
+          "in_support": 0.477294921875,
+          "outside_square": 0.0849609375,
+          "sliced_wasserstein": 0.1194727168551919,
+          "radial_wasserstein": 0.21035632617583355
+        }
+      ],
+      "both_correct_same_noise": 0.128662109375
+    },
+    {
+      "x_dimension": 128,
+      "labels": [
+        {
+          "radial_class_agreement": 0.6259765625,
+          "in_support": 0.32763671875,
+          "outside_square": 0.29833984375,
+          "sliced_wasserstein": 0.1174614391252391,
+          "radial_wasserstein": 0.18672249002474278
+        },
+        {
+          "radial_class_agreement": 0.37841796875,
+          "in_support": 0.37841796875,
+          "outside_square": 0.302490234375,
+          "sliced_wasserstein": 0.14720495181675075,
+          "radial_wasserstein": 0.28224397397086487
+        }
+      ],
+      "both_correct_same_noise": 0.05517578125
+    }
+  ]
+}

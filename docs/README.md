@@ -27,5 +27,6 @@ Research evidence and reproducibility notes. Consult the retained research index
 - [mRMR 修复、LassoFlexNet 本地实现与512维版本复核](<研究记录 Research Record/2026年11月28日 Baseline 修复与512维复核.md>)
 - [保持方法的有效 gate 512维 ranking 对照](<研究记录 Research Record/2026年11月28日 有效 gate 的512维 Ranking 对照.md>)
 - [候选二至四配对排名与复跑入口](ranking-dashboard/candidate-followups/README.md)
+- [只扩散 Y 的条件生成、特征排名与 XOR 两列对照](<研究记录 Research Record/2026-11-30 Ring 条件生成维数对照.md>)
 
 此前已完成 mRMR、本地 LassoFlexNet 数值二分类实现，以及512维 XOR/Ring 的固定设置比较。随后按报告恢复有效 gate 参照，并扩展到512维四任务全部既定方法。最新覆盖与结果见当前看板。10月原驱动及11月 A—L 源码仍未取得，下游实验尚未执行。
