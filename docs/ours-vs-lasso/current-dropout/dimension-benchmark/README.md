@@ -1,16 +1,35 @@
-# 当前方法加 dropout 与 benchmark 的维度对照
+# 开关 dropout 后，四种任务的特征恢复率如何随维度变化
 
-在这一批结果中，当前方法在 128 维同时找回 XOR 和 Ring 的全部真特征。512 维时 Ring 仍有 91.67%，XOR 为 25.00%，两种混合任务低于图中三条外部基线。作为兼顾两种单任务的取舍有依据，高维混合任务的代价也较大。
+在同一有效 gate 上，dropout 的收益取决于任务。1024 和 2048 维时，打开 dropout 都能提高 Ring 的恢复率，也都会降低 Ring+XOR 的恢复率。XOR 在 1024 维只多找回 1 个真特征（六折共 12 次命中机会），到 2048 维两版六折均为 0。现有结果支持把 dropout 保留为可选配置，高维 XOR 的排名仍待解决。
 
-![四种方法在四个任务上的维度与恢复率](dimension-recovery.png)
+![四种合成任务的维度与特征恢复率，绿线为开 dropout，红色虚线为关 dropout，灰线为 benchmark](dimension-recovery.png)
 
-| 四任务等权平均 Recall@K | 128 维 | 512 维 |
-|---|---:|---:|
-| 当前方法 + dropout | 79.17% | 41.32% |
-| Random Forest | 78.47% | 63.89% |
-| LassoNet | 51.39% | 45.14% |
-| TreeSHAP | 73.61% | 52.08% |
+**图怎么读**。每个点是六折平均 Recall@K，即排名前 K 的特征找回了多少比例的真特征。K 等于各任务的真特征数。绿色空心圆为当前方法开 dropout，红色叉号为同一方法关 dropout。三个具名灰色参照分别是 Random Forest、LassoNet 和 TreeSHAP，另外 18 种以浅灰色细线显示。两种有效 gate 在 256 维都没有测量点，穿过该位置的连线仅连接 128 和 512 维。[全部图点](points.json)
 
-每个点均为 1000 样本下的六折平均。K 依次为 2、2、4、6。当前方法仅在 128 和 512 维有测量点；空心圆标出实际维度。不同维度独立生成数据。三条外部曲线延续 DAG 图的参照方法，直接读取原 benchmark 的 bestK 历史结果。它们与当前方法的输入文件及拟合过程没有逐折配对，不能由均值差异判断显著性。
+## 四任务等权平均
 
-来源：[当前方法逐折结果](../results.jsonl) · [固定 benchmark 的原始结果目录](https://github.com/DreamSoul-AI/Deep-Regularization/tree/555ba11e8872bd6618cd721bd3b08f7128db9e6b/Feature-Selection-Benchmark/results) · [四个任务的完整图点](points.json) · [绘图脚本](../../../../experiments/ours_vs_lasso/plot_dimension_recovery.py)。图中 60 个外部点与仓内已归档的逐点记录核对，8 个当前方法的点从保存的选中特征重算。
+| 方法 | 128 维 | 256 维 | 512 维 | 1024 维 | 2048 维 |
+|---|---:|---:|---:|---:|---:|
+| 当前方法，开 dropout | 79.17% | — | 41.32% | 44.44% | 42.71% |
+| 当前方法，关 dropout | 59.72% | — | 52.43% | 50.69% | 41.67% |
+| Random Forest | 78.47% | 60.42% | 63.89% | 60.76% | 56.25% |
+| TreeSHAP | 73.61% | 56.25% | 52.08% | 50.69% | 49.65% |
+| LassoNet | 51.39% | 54.17% | 45.14% | 13.19% | 8.33% |
+
+在两个新增维度上，两种有效 gate 的四任务均值都高于历史 LassoNet，低于历史 Random Forest。外部方法直接采用原 benchmark 的 bestK 成绩，四个任务、样本数和特征预算对应，但输入文件与拟合过程没有和本轮逐折配对。均值差可用于定位值得研究的任务，无法据此确定方法间的显著性。[固定版本的 benchmark 原表](https://github.com/DreamSoul-AI/Deep-Regularization/tree/555ba11e8872bd6618cd721bd3b08f7128db9e6b/Feature-Selection-Benchmark/results)
+
+## 新增高维配对结果
+
+| 任务 | 1024 维关 | 1024 维开 | 开 − 关（百分点） | 2048 维关 | 2048 维开 | 开 − 关（百分点） |
+|---|---:|---:|---:|---:|---:|---:|
+| XOR，K=2 | 0.00% | 8.33% | +8.33 | 0.00% | 0.00% | 0.00 |
+| Ring，K=2 | 91.67% | 100.00% | +8.33 | 75.00% | 91.67% | +16.67 |
+| Ring+XOR，K=4 | 58.33% | 25.00% | −33.33 | 41.67% | 29.17% | −12.50 |
+| Ring+XOR+Sum，K=6 | 52.78% | 44.44% | −8.33 | 50.00% | 50.00% | 0.00 |
+| **等权平均** | **50.69%** | **44.44%** | **−6.25** | **41.67%** | **42.71%** | **+1.04** |
+
+每个任务、每档维度独立生成 1000 个样本，数据种子为 0。开关 dropout 在同一折共享训练数据、初始化和批次顺序，均使用 ReLU、240 轮全程 ADMM 和零 weight decay。每档只有一个数据实例，六折共享该实例。各档独立生成数据，跨维度的变化还可能包含样本差异。[当前方法配置](../PROTOCOL.md) · [高维实验协议](../highdim/PROTOCOL.md)
+
+两档共新增 96 次拟合。已重载检查点核对分数，又根据每折选中特征与真实特征的交集重新计算恢复率。48 对高维结果全部通过核验，最终 Top-K 边界并列为 0。128、512 维的两版均复用已有结果。21 种灰线方法的 420 个点逐点核对了固定版本中的 84 份原始文件。团队另有本地复现的 LassoFlexNet，在 128、512 维的结果见实验看板。[高维逐折结果](../highdim/results.jsonl) · [高维汇总](../highdim/summary.json) · [核验回执](../highdim/verification.json) · [128、512 维逐折结果](../results.jsonl) · [实验看板](<../../../实验看板 Deep Regularization.md>)
+
+[实验入口](../../../../experiments/ours_vs_lasso/validate_highdim_dropout.py) · [环境与源码版本](../highdim/manifest.json) · [汇总脚本](../highdim/summarize.py) · [绘图脚本](../../../../experiments/ours_vs_lasso/plot_dimension_recovery.py)

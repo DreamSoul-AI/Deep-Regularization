@@ -1,0 +1,43 @@
+{
+  "dimensions": [
+    1024,
+    2048
+  ],
+  "tasks": {
+    "xor": 2,
+    "ring": 2,
+    "ring+xor": 4,
+    "ring+xor+sum": 6
+  },
+  "config": {
+    "epochs": 240,
+    "batch_size": 64,
+    "hidden_size": 32,
+    "penalty": 0.003172,
+    "rho": 0.18857,
+    "learning_rate": 0.002084
+  },
+  "dropout": {
+    "activation": "relu",
+    "feature_dropout": 0.6,
+    "dropout": 0.04308691548552568,
+    "weight_decay": 0.0,
+    "dropout_seed": 1000003
+  },
+  "seed": 0,
+  "threads_per_fit": 1,
+  "device": "cpu",
+  "torch": "2.5.1+cu121",
+  "numpy": "2.2.6",
+  "python": "3.10.7",
+  "sources": {
+    "experiments/ours_vs_lasso/validate_highdim_dropout.py": "d6930f5d8aa831ec919a0aecfdeec1292eb09cc0dda503e37064e273e89c421a",
+    "docs/ours-vs-lasso/current-dropout/highdim/PROTOCOL.md": "7dd2c81e6135b6eef4dc32188d044f136ab42350d07f568a87a7803625bc2b52",
+    "src/effective_gate.py": "7220beee8ddfa55c0488beb3a1ae925a24d99463db433cb44812d56e2fd91486",
+    "src/feature_selection_data.py": "e676fa774f4b7194ae599e0508b2d2feb553ef4c76de9ea64fd9865388cdfb24",
+    "experiments/ours_vs_lasso/current_method.py": "49e9127edcd89190aaf47f3256f2d28dea89e791f5630e93a10f48e79150607a",
+    "experiments/ours_vs_lasso/effective_gate_warmup.py": "9ef5b8c311ba3108d81ec1897c264f7a2374fe5a2a344237b52c5752abbdad3b",
+    "experiments/ours_vs_lasso/effective_gate_legacy_recipe.py": "cfa3849c489987ea5c5a799d3c2aff463bb217f65a0fae6e0082a2d8727aa9cc",
+    "experiments/ours_vs_lasso/validate_current_dropout.py": "e763ee35db2bde3332b663297988cef9f24e4be25f281ee7742f19a55536cb57"
+  }
+}

@@ -1,6 +1,4 @@
-"""Four synthetic tasks: verified current dropout scores and original benchmark curves."""
-import csv
-import io
+"""Plot verified paired dropout results against the 21 external benchmark methods."""
 import json
 from pathlib import Path
 import subprocess
@@ -8,89 +6,129 @@ import subprocess
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
 
 ROOT = Path(__file__).resolve().parents[2]
-DOC = ROOT/'docs/ours-vs-lasso/current-dropout'
-HIST = ROOT/'docs/research/20260920-xor-ring-thread/sources/fefedf0d9c39bbd7f591.json'
+DOC = ROOT / 'docs/ours-vs-lasso/current-dropout'
+HIST = ROOT / 'docs/research/20260920-xor-ring-thread/sources/fefedf0d9c39bbd7f591.json'
 REV = '555ba11e8872bd6618cd721bd3b08f7128db9e6b'
-TASKS = {'xor':'XOR', 'ring':'Ring', 'ring+xor':'Ring + XOR', 'ring+xor+sum':'Ring + XOR + Sum'}
-DIMS = [128,256,512,1024,2048]
-STYLES = {'rf':('Random Forest','#b75b1a','^','--'), 'treeshap':('TreeSHAP','#2471a3','d',':'),
-          'lassonet':('LassoNet','#85589a','s','--'), 'on':('Ours + dropout','#00745c','o','-')}
+TASKS = {'xor': ('XOR', 2), 'ring': ('Ring', 2), 'ring+xor': ('Ring + XOR', 4),
+         'ring+xor+sum': ('Ring + XOR + Sum', 6)}
+DIMS = [128, 256, 512, 1024, 2048]
+STYLES = {
+    'on': ('Ours + dropout', '#007560', 'o', '-'),
+    'off': ('Ours without dropout', '#ae3254', 'x', '--'),
+    'rf': ('Random Forest', '#43484f', '^', '-.'),
+    'lassonet': ('LassoNet', '#676b72', 's', '--'),
+    'treeshap': ('TreeSHAP', '#80868b', 'd', ':'),
+}
 
 
-def points():
-    old = json.loads(HIST.read_bytes())['plot_rows']
-    current = json.loads((DOC/'summary.json').read_bytes())
-    rows = [json.loads(s) for s in (DOC/'results.jsonl').read_bytes().splitlines()]
+def benchmark_points():
+    archived = json.loads(HIST.read_bytes())['plot_rows']
+    groups = {}
+    for row in archived:
+        if row.get('family') in ('attribution', 'embedded_or_filter') and row['origin'] == 'historical_unpaired':
+            groups.setdefault(row['source_file'], []).append(row)
+    assert len(groups) == 84
     values = {}
-    sources = set()
-    for task in TASKS:
-        for method in ('rf','lassonet','treeshap'):
-            source = f'Feature-Selection-Benchmark/results/{method}-{task}-1000.txt'
-            raw = subprocess.check_output(['git','show',REV+':'+source],cwd=ROOT).decode()
-            records = {r['Dataset']:r for r in csv.DictReader(io.StringIO(raw),delimiter='\t')}
-            sources.add(source)
-            for dim in DIMS:
-                r, = [r for r in old if r['task']==task.replace('+','_') and r['method']==method and r['p']==dim]
-                row_id = f'{task}_{dim}_1000'
-                assert r['source_file']==source and r['source_row']==row_id and r['source_column'].endswith('_bestK')
-                v = float(records[row_id][r['source_column']])
-                assert abs(r['recall']-v)<1e-12
-                values[task,method,dim] = v
-        for dim in (128,512):
-            summary, = [r for r in current['table'] if r['dimension']==dim and r['task']==task]
-            folds = [r for r in rows if (r['dimension'],r['arm'],r['task'])==(dim,'on',task)]
-            assert sorted(r['fold'] for r in folds)==list(range(6))
-            k = summary['k']
-            hits = sum(len(set(r['metrics']['support']['selected']) & set(r['metrics']['support']['truth'])) for r in folds)
-            v = hits/(6*k)
-            assert abs(summary['recall']['on']-v)<1e-12
-            values[task,'on',dim] = v
-    assert len(values)==68 and len(sources)==12
+    for source, rows in groups.items():
+        raw = subprocess.check_output(['git', 'show', REV + ':' + source], cwd=ROOT).decode()
+        lines = [line for line in raw.splitlines() if line.strip()]
+        header = lines[0].split('\t')
+        records = {fields[0]: fields for fields in (line.split() for line in lines[1:])}
+        for row in rows:
+            task, method, dim = row['task'].replace('_', '+'), row['method'], row['p']
+            row_id, column = row['source_row'], row['source_column']
+            assert source == f'Feature-Selection-Benchmark/results/{method}-{task}-1000.txt'
+            assert row_id == f'{task}_{dim}_1000' and column.endswith('_bestK')
+            value = float(records[row_id][header.index(column)])
+            assert abs(value - row['recall']) < 1e-12 and 0 <= value <= 1
+            key = (task, method, dim)
+            assert key not in values
+            values[key] = value
+    methods = {m for _, m, _ in values}
+    assert len(methods) == 21 and {'rf','lassonet','treeshap'} <= methods
+    assert set(values) == {(t, m, d) for t in TASKS for m in methods for d in DIMS}
+    return values
+
+
+def ours_points(folder, dimensions):
+    summary = json.loads((folder / 'summary.json').read_bytes())
+    assert json.loads((folder / 'verification.json').read_bytes())['status'] == 'passed'
+    rows = [json.loads(line) for line in (folder / 'results.jsonl').read_bytes().splitlines()]
+    values = {}
+    for dim in dimensions:
+        for task, (_, k) in TASKS.items():
+            target, = [r for r in summary['table'] if (r['dimension'], r['task']) == (dim, task)]
+            rows_here = [r for r in rows if (r['dimension'], r['task']) == (dim, task)]
+            assert len(rows_here) == 12 and k == target['k']
+            index = {(r['arm'], r['fold']): r for r in rows_here}
+            for arm in ('on', 'off'):
+                hits = []
+                for fold in range(6):
+                    row = index[arm, fold]
+                    control = index['off', fold]
+                    assert row['case_sha256'] == control['case_sha256']
+                    support = row['metrics']['support']
+                    assert support['truth'] == control['metrics']['support']['truth'] and support['k'] == k
+                    count = len(set(support['selected']).intersection(support['truth']))
+                    assert count == support['hits']
+                    hits.append(count)
+                value = sum(hits) / (6 * k)
+                assert hits == target['fold_hits'][arm] and abs(value - target['recall'][arm]) < 1e-12
+                values[task, arm, dim] = value
     return values
 
 
 def draw(values, path):
-    fig, axes = plt.subplots(2,2,figsize=(10.3,6.85),sharex=True,sharey=True)
-    fig.subplots_adjust(left=.083,right=.975,top=.82,bottom=.215,hspace=.35,wspace=.16)
-    fig.text(.083,.944,'Feature recovery across input dimensions',size=19,weight='bold',color='#192f3a')
-    fig.text(.083,.89,'1,000 samples per task   /   Six-fold mean recall at the true feature count',size=11,color='#405564')
-    for (task,title),ax in zip(TASKS.items(),axes.flat):
-        for method,(label,color,marker,style) in STYLES.items():
-            ds = [p for p in DIMS if (task,method,p) in values]
-            current = method == 'on'
-            ax.plot(ds,[100*values[task,method,p] for p in ds],color=color,ls=style,
-                    marker=marker,ms=9 if current else 5,lw=2.8 if method=='on' else 1.6,
-                    markerfacecolor='none' if current else color,markeredgewidth=2 if current else 1,
-                    zorder=4 if current else 2)
-        ax.set_xscale('log',base=2)
-        ax.set(xticks=DIMS,xticklabels=DIMS,xlim=(110,2420),ylim=(-6,106),yticks=[0,25,50,75,100])
-        ax.tick_params(length=0,pad=5,labelbottom=True)
-        ax.grid(axis='y',color='#e0e6e9')
+    fig, axes = plt.subplots(2, 2, figsize=(11.4, 7.75), sharex=True, sharey=True)
+    fig.subplots_adjust(left=.083, right=.975, top=.81, bottom=.15, hspace=.45, wspace=.16)
+    fig.text(.083, .946, 'Feature recovery across input dimensions', size=20, weight='bold', color='#192f3a')
+    fig.text(.083, .902, '1,000 samples per task   /   Six-fold mean recall at the true feature count',
+             size=11, color='#405564')
+    background = sorted({m for _, m, _ in values} - STYLES.keys())
+    handles = {}
+    for (task, (title, k)), ax in zip(TASKS.items(), axes.flat):
+        for method in background:
+            line, = ax.plot(DIMS, [100 * values[task, method, d] for d in DIMS],
+                            color='#aeb6bf', lw=.85, alpha=.58, marker='.', ms=3, zorder=1)
+            handles['others'] = line
+        for method, (_, color, marker, style) in reversed(STYLES.items()):
+            ds = [d for d in DIMS if (task, method, d) in values]
+            ours = method in ('on', 'off')
+            line, = ax.plot(ds, [100 * values[task, method, d] for d in ds],
+                            color=color, ls=style, marker=marker, ms=9 if ours else 5,
+                            lw=2.5 if ours else 1.55, markeredgewidth=1.9 if ours else .9,
+                            markerfacecolor='none' if ours or method == 'rf' else color,
+                            zorder=4 if ours else 2)
+            handles[method] = line
+        ax.set_xscale('log', base=2)
+        ax.set(xticks=DIMS, xticklabels=DIMS, xlim=(110, 2420), ylim=(-6, 106), yticks=[0, 25, 50, 75, 100])
+        ax.tick_params(length=0, pad=5, labelbottom=True)
+        ax.grid(axis='y', color='#e8ecee')
         ax.set_axisbelow(True)
-        ax.spines[['top','left','right']].set_visible(False)
+        ax.spines[['top', 'left', 'right']].set_visible(False)
         ax.spines['bottom'].set_color('#aebbc3')
-        ax.set_title(f'{title}   ·   Top {dict(xor=2,ring=2).get(task,4 if task=="ring+xor" else 6)}',
-                     loc='left',size=12,weight='bold',color='#233842')
-    for ax in axes[:,0]:
+        ax.set_title(f'{title}   ·   Top {k}', loc='left', size=12, weight='bold', color='#233842')
+    for ax in axes[:, 0]:
         ax.set_ylabel('Recovery (%)')
-    fig.text(.535,.135,'Input dimensions',ha='center',fontsize=10)
-    handles = [Line2D([],[],label=STYLES[m][0],color=STYLES[m][1],marker=STYLES[m][2],ls=STYLES[m][3],
-                      markerfacecolor='none' if m=='on' else STYLES[m][1],lw=2)
-               for m in ('on','rf','lassonet','treeshap')]
-    fig.legend(handles=handles,loc='lower center',bbox_to_anchor=(.5,.062),ncol=4,frameon=False,fontsize=9)
-    fig.text(.083,.035,'Markers show measured dimensions. Ours: 128 and 512 only. External curves: historical benchmark runs.',
-             size=9,color='#405564')
-    fig.savefig(path,dpi=170,facecolor='white')
+    fig.text(.53, .076, 'Input dimensions', ha='center', fontsize=10)
+    keys = [*STYLES, 'others']
+    labels = [style[0] for style in STYLES.values()] + [f'{len(background)} other baselines']
+    fig.legend([handles[key] for key in keys], labels, loc='center', bbox_to_anchor=(.53, .855),
+               ncol=6, frameon=False, fontsize=9, columnspacing=1.45)
+    fig.text(.083, .035, 'Ours measured at 128, 512, 1024 and 2048. External baselines are historical, unpaired runs.',
+             size=9, color='#405564')
+    fig.savefig(path, dpi=170, facecolor='white')
     plt.close(fig)
 
 
-if __name__=='__main__':
-    dest = DOC/'dimension-benchmark'
-    dest.mkdir(exist_ok=True)
-    values = points()
-    draw(values,dest/'dimension-recovery.png')
-    data = [dict(task=t,method=m,dimension=d,recall=v) for (t,m,d),v in sorted(values.items())]
-    (dest/'points.json').write_text(json.dumps(data,indent=2)+'\n',encoding='utf-8')
+if __name__ == '__main__':
+    dest = DOC / 'dimension-benchmark'
+    values = benchmark_points()
+    values.update(ours_points(DOC, (128, 512)))
+    values.update(ours_points(DOC / 'highdim', (1024, 2048)))
+    assert len(values) == 452
+    draw(values, dest / 'dimension-recovery.png')
+    data = [dict(task=t, method=m, dimension=d, recall=v) for (t, m, d), v in sorted(values.items())]
+    (dest / 'points.json').write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')

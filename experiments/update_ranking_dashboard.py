@@ -130,6 +130,7 @@ def main():
       '[11月30日XOR512恢复旧版训练设置](<研究记录 Research Record/2026年11月30日 XOR512旧版训练设置对照.md>)：保留有效gate，恢复Mish、dropout和weight decay；新增12次拟合，复用上轮12份对照。全程ADMM从0%升至25%，预热后ADMM从0%升至16.67%，有局部改善但尚不稳定。此批次与旧主表分开，不重跑已有baseline。','',
       'XOR512 三因素消融已完成。单开 dropout，全程和预热后 ADMM 的六折 Recall@2 都为 25%。关掉 dropout 的四种组合全为 0%。复用 24 份端点，新增 72 次拟合。[11月30日 XOR512 三因素消融](<研究记录 Research Record/2026年11月30日 XOR512三因素消融.md>)','',
       '当前配方仅加入 dropout。128 维四任务平均 59.72% → 79.17%，512 维 52.43% → 41.32%，DAG 的 Top-7 和 Top-81 均小幅提高。[当前方法加 dropout 跨任务验证](<研究记录 Research Record/2026年11月30日 当前方法加dropout跨任务验证.md>)','',
+      '[维度与特征恢复率对照](ours-vs-lasso/current-dropout/dimension-benchmark/README.md)汇总 128 至 2048 维四个任务的 dropout 开关配对结果，以及原 benchmark 的 21 条基线。','',
       '## 当前判断','',
       '主表默认按阈值评分从高到低排。关闭软阈值时使用同一评分公式。分数在每折训练终点计算：原列范数方案按 A 排，梯度组按各自的梯度分排，乘 A 的组按乘积排。共用阈值的仅 gate 组按 |s| 排。各外部 baseline 保留自己的评分。','',
       ('512维四任务平均为原仓库默认 '+percent(summary['public_512_defaults_rho200']['macro_recall'])+'%、一阶 '+percent(summary['raw_snapshot_taylor_first']['macro_recall'])+'%、一阶＋二阶 '+percent(summary['raw_snapshot_taylor_fisher']['macro_recall'])+'%。' if all(summary[m]['status']=='complete' for m in ['public_512_defaults_rho200','raw_snapshot_taylor_first','raw_snapshot_taylor_fisher']) else '完整结论等待对应四任务齐全。'),'',

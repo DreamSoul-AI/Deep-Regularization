@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "fits": 96,
+  "paired_folds": 48,
+  "started_utc": "2026-11-30T15:37:41.783485+00:00",
+  "finished_utc": "2026-11-30T15:59:54.754957+00:00",
+  "workers": 6,
+  "boundary_ties": 0,
+  "results_sha256": "0b9850d7e39da16a4239985190c2c5fe5890c246ded09b93a912441e9a2b7faf"
+}

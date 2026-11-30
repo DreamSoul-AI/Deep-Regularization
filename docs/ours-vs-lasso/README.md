@@ -16,7 +16,7 @@
 
 ## 当前工作
 
-[当前方法 + dropout 与三条 benchmark 的维度折线图](current-dropout/dimension-benchmark/README.md)展示四个任务的 Recall@K，当前方法实测 128、512 维。
+[开关 dropout 的维度折线图与配对结果](current-dropout/dimension-benchmark/README.md)覆盖 128、512、1024 和 2048 维。四个任务分别比较同一有效 gate 的两种设置，灰线给出原 benchmark 的 21 种方法。
 
 当前 dropout 版本的 DAG 两档特征预算与 benchmark 原表 21 种方法已汇总。[折线图与全表](current-dropout/dag-benchmark/README.md)
 

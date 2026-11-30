@@ -126,3 +126,5 @@ The original research workspace keeps retained research under `research/legacy-m
 用户随后确认进行 Mish、dropout、weight decay 三因素消融。[配对协议](docs/ours-vs-lasso/recipe-ablation-20261130/PROTOCOL.md)沿用同一批六折输入、有效 gate 与两种日程，全开和全关的 24 份端点直接复用，补齐六种缺失组合，按最终 Recall@2 比较单项收益与组合效应。
 
 用户根据消融结果确认[当前有效 gate 配方](docs/ours-vs-lasso/current-dropout/PROTOCOL.md)采用 ReLU、旧版两类 dropout、240 轮全程 ADMM、零 weight decay。128/512 维四个任务及既有 DAG 的两套标注按六折与关闭 dropout 配对验证。512 维 XOR 直接复用。
+
+用户要求将同一配方的 dropout 开关对照延伸至更高维度。[高维协议](docs/ours-vs-lasso/current-dropout/highdim/PROTOCOL.md)覆盖 1024、2048 维的四个合成任务，每档每任务一个数据种子、配对六折。[维度折线图与结果](docs/ours-vs-lasso/current-dropout/dimension-benchmark/README.md)复用 128、512 维两组结果和 21 种外部方法的历史成绩。
