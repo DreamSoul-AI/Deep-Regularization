@@ -16,11 +16,11 @@
 
 ## 当前工作
 
-[交互式特征选择图谱](current-dropout/dimension-benchmark/benchmark-explorer.html)覆盖合成、DAG 与真实数据任务，支持点击曲线查看方法框架。Ring+XOR 在 512 至 2048 维最强的历史基线为 Random Forest。
+[交互式特征选择图谱](current-dropout/dimension-benchmark/benchmark-explorer.html)覆盖合成、DAG 与真实数据任务，支持点击曲线查看方法框架。图中只比较神经选择器与神经网络归因。
 
-[开关 dropout 的维度折线图与配对结果](current-dropout/dimension-benchmark/README.md)覆盖 128、512、1024 和 2048 维。四个任务分别比较同一有效 gate 的两种设置，灰线给出原 benchmark 的 21 种方法。
+[开关 dropout 的维度折线图与配对结果](current-dropout/dimension-benchmark/README.md)覆盖 128、512、1024 和 2048 维。四个任务分别比较同一有效 gate 的两种设置，灰线给出原 benchmark 的 16 种神经方法，并标出 LassoFlexNet 的本地结果。
 
-当前 dropout 版本的 DAG 两档特征预算与 benchmark 原表 21 种方法已汇总。[折线图与全表](current-dropout/dag-benchmark/README.md)
+当前 dropout 版本的 DAG 两档特征预算与 benchmark 的 16 种神经方法已汇总。[折线图与全表](current-dropout/dag-benchmark/README.md)
 
 当前配方仅加入 dropout。128 维四任务平均 59.72% → 79.17%，512 维 52.43% → 41.32%，DAG 的 Top-7 和 Top-81 均小幅提高。[逐任务报告](<../研究记录 Research Record/2026年11月30日 当前方法加dropout跨任务验证.md>)
 

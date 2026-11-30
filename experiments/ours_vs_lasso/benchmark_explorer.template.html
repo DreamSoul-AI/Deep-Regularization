@@ -2,14 +2,14 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>特征选择实验图谱 · Deep Regularization</title>
+<title>神经网络特征选择图谱 · Deep Regularization</title>
 <style>
 :root{color-scheme:light;--ink:#182d36;--muted:#4e626c;--line:#dbe4e4;--paper:#f5f7f5;--green:#006c59;--red:#a23d51;--picked:#365779}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 'Inter','Microsoft YaHei UI','PingFang SC',sans-serif}main,header>div{width:min(1320px,94%);margin:auto}header{background:#132c32;color:#effaf7;border-bottom:4px solid #87d7b5}header>div{display:flex;align-items:center;justify-content:space-between;padding:15px 0}.brand{font-weight:680;letter-spacing:.025em}.mark{display:inline-block;color:#a5eac9;margin-right:9px;font:700 19px monospace}header a{color:#c3e5d8;text-decoration:none;font-size:13px}main{padding:29px 0 48px}h1{font-size:clamp(27px,3vw,43px);letter-spacing:-.045em;line-height:1.2;margin:0}p{margin:.45em 0}.muted,.hint{color:var(--muted);font-size:13px}.toolbar{display:flex;gap:17px;align-items:center;flex-wrap:wrap;margin:21px 0 15px}.segments{display:flex;background:#e5edeb;border-radius:9px;padding:4px;gap:3px}.segments button{background:transparent;border:0;border-radius:6px;color:#384e58;padding:8px 13px;font:inherit;font-size:14px;cursor:pointer}.segments button[aria-pressed=true]{background:white;color:var(--green);box-shadow:0 1px 4px #173a3321;font-weight:700}select{background:white;border:1px solid #bbccc8;border-radius:6px;padding:7px 24px 7px 9px;color:var(--ink);font:inherit}.toolbar label{display:flex;align-items:center;gap:8px;font-size:13px}.layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(285px,1fr);gap:15px;align-items:stretch}.panel{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden}.chartbox,.method{padding:21px 23px}.titleline{display:flex;align-items:baseline;gap:10px;justify-content:space-between}h2,h3{line-height:1.3;margin:0}.titleline h2{letter-spacing:-.035em;font-size:clamp(21px,2.5vw,31px)}.small{font:550 12px/1.4 'IBM Plex Mono',Consolas,monospace;color:var(--muted)}.chart-scroll{width:100%;margin:9px 0 4px}svg{width:100%;height:auto;display:block;overflow:visible}.legend{display:flex;gap:11px;flex-wrap:wrap;font-size:12px;align-items:center;color:var(--muted)}.swatch{display:inline-block;width:23px;border-top:3px solid;vertical-align:middle;margin:0 6px 2px 0}.method{background:#f8fcfa;border-top:3px solid var(--green);display:flex;flex-direction:column}.method h3{font-size:23px}.caption{font-size:12px;color:#52645e;margin:0 0 6px}.flow{display:flex;flex-direction:column;align-items:center;margin:12px 0 9px}.layer{display:flex;justify-content:center;gap:5px;width:100%;position:relative}.layer span{background:white;border:1px solid #b3c9c0;border-radius:6px;padding:6px 10px;text-align:center;font-size:13px;line-height:1.35}.layer:first-child span{background:#eaf4ee}.layer:last-child span{background:#e0f2e7;color:#144b38;font-weight:650}.arrow{height:16px;font-size:14px;line-height:16px;color:#548370}.method a,.foot a{color:var(--green);text-underline-offset:3px}.method a{margin-top:auto;font-size:13px}.method p.desc{font-size:13px;color:#435751;margin:3px 0 12px}.list{margin-top:15px;padding:18px 23px}.list h2{font-size:19px}.tablewrap{overflow:auto;max-height:360px;margin-top:10px}table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;font-variant-numeric:tabular-nums}th{position:sticky;top:0;background:#edf3f0;color:#3f5357;z-index:1;font-weight:600}th,td{border-bottom:1px solid #e5ebea;text-align:right;padding:6px 11px;white-space:nowrap}th:first-child,td:first-child{text-align:left}tr.pick td{background:#eaf2f6}tr:hover td{background:#f1f5f3}td button{border:0;background:none;text-align:left;color:inherit;font:inherit;font-weight:600;cursor:pointer;padding:3px 0}.curve{cursor:pointer}.curve:focus{outline:none}.curve:focus .stroke{stroke:#151b40;stroke-width:3.4}.foot{font-size:13px;color:var(--muted);margin:12px 0}.foot a{margin-right:12px}:focus-visible{outline:3px solid #d48824;outline-offset:2px}.rowNote{margin-top:9px;font-size:13px;color:var(--muted)}.legend b{font-weight:500}.axis{font:12px 'Inter','Microsoft YaHei',sans-serif;fill:#51636c}.grid{stroke:#e2e9e9}.scoreline{font-size:13px;font-variant-numeric:tabular-nums}button,select{touch-action:manipulation}
 @media(max-width:800px){.layout{grid-template-columns:1fr}.chartbox,.method,.list{padding:16px}.toolbar{gap:8px}.method{display:grid;grid-template-columns:1fr 1.15fr;column-gap:16px}.method .caption,.method h3,.method .desc,.method a{grid-column:1}.method .flow{grid-column:2;grid-row:1/span 4;margin:0}.method a{align-self:end}.segments button{padding:7px 9px}main{padding-top:20px}.small{font-size:11px}}@media(max-width:480px){.method{display:block}.method .flow{margin:10px 0}.chartbox,.method,.list{padding:13px}.axis{font-size:14px}.titleline{align-items:center}.titleline h2{font-size:22px}.toolbar{align-items:flex-start}.chart-scroll{margin-top:4px}.segments button{font-size:13px}}
 </style></head>
 <body><header><div><span class="brand"><span class="mark" aria-hidden="true">∿</span>Deep Regularization</span><a href="https://github.com/AntoinePassemiers/Feature-Selection-Benchmark">原始 benchmark ↗</a></div></header>
-<main><h1>特征选择实验图谱</h1><p class="muted">点击曲线或方法名，查看该方法如何给特征打分。</p>
+<main><h1>神经网络特征选择图谱</h1><p class="muted">点击曲线或方法名，查看该方法如何给特征打分。</p>
 <div class="toolbar"><nav class="segments" aria-label="实验类型"></nav><label>任务<select id="task"></select></label></div>
 <div class="layout"><section class="panel chartbox" aria-labelledby="title"><div class="titleline"><h2 id="title"></h2><span class="small" id="metric"></span></div><p id="conditions" class="hint"></p><div class="chart-scroll"><svg id="chart" viewBox="0 0 720 330" role="group" aria-labelledby="chartTitle"></svg></div><div id="legend" class="legend"></div><p class="rowNote" id="finding"></p></section>
 <aside aria-live="polite" class="panel method" id="detail"><div class="caption">所选方法 · 框架图</div><h3 id="name"></h3><div id="flow" class="flow"></div><p class="desc" id="desc"></p><a id="impl" target="_blank" rel="noopener">查看对应实现 ↗</a></aside></div>
@@ -25,12 +25,7 @@ const local=repo+'/blob/ee904ee9831598866fd88dad8dcfb02864ab3f4b/';
 const currentImpl=local+'experiments/ours_vs_lasso/current_method.py';
 const catalog={};
 function method(id,name,layers,desc,src=code){catalog[id]={name,layers,desc,src};}
-method('rf','Random Forest',[['训练样本与标签'],['决策树 1','决策树 2','… 500 棵树'],['按特征汇总分裂带来的不纯度下降'],['森林平均重要性 → 排名']],'500 棵分类树在重采样数据和随机候选特征上分裂。某列带来的加权不纯度下降越大，最终排名越高。',code+'#L109-L115');
-method('treeshap','TreeSHAP',[['500 棵树的随机森林'],['TreeExplainer · 树路径归因'],['样本 × 特征的类别 1 贡献'],['按列平均绝对贡献']],'使用同类森林骨干，读出每列对类别 1 输出的 SHAP 值。benchmark 在训练与测试输入的拼接上聚合。');
 method('lassonet','LassoNet',[['输入特征'],['线性 skip','32 × 32 MLP'],['层级约束 + 递增正则路径'],['沿路径的特征重要性']],'skip 系数限制对应非线性输入。benchmark 沿稀疏路径取库的 feature_importances_。');
-method('mrmr','mRMR',[['特征与标签'],['与标签的相关性','已选列间的冗余'],['逐步选择特征'],['返回预算内的支持集']],'兼顾与目标的关联和特征间冗余。历史实现分别请求 K 和 2K 个特征。');
-method('mi','Mutual information',[['单列输入与标签'],['逐列估计互信息'],['互信息降序排名']],'评估每一列独立提供的标签信息。');
-method('relief','Relief',[['训练样本与标签'],['同类最近邻','异类最近邻'],['逐列累加归一化距离差'],['按权重排名']],'对每个样本，邻近异类的列差异增加权重，邻近同类的列差异减少权重。',bench+'src/relief.py');
 method('fsnet','FSNet',[['逐列分布表示'],['可学习特征选择层'],['分类目标','输入重建目标'],['读出选择器的重要性']],'联合拟合分类与重建。历史实现将选择槽数设为 min(2K, 输入维度)。',bench+'src/fsnet.py');
 method('cae','Concrete Autoencoder',[['输入列'],['退火 Concrete 选择层'],['所选特征 → 监督预测网络'],['选择器支持集']],'这里的 Concrete 选择器用标签监督训练，按给定预算提取输入列。');
 for(const [id,act] of [['canceloutsigmoid','sigmoid'],['canceloutsoftmax','softmax']]){
@@ -50,7 +45,6 @@ attr('ShapleyValueSampling','Shapley Value Sampling','沿随机特征加入顺�
 for(const [id,label] of [['on','开 dropout'],['off','关 dropout']]){
  method(id,'Ours · '+label,[['线性输入','中心化平方输入'],[id==='on'?'共享特征门 + dropout':'共享特征门'],['32 × 32 ReLU · 240 轮 ADMM'],['按有效幅度绝对值排名']],id==='on'?'特征 dropout 为 0.6，层 dropout 约为 0.043。线性与平方支路共享特征掩码。':'关闭特征和层 dropout，保留相同有效 gate、平方支路及全程 ADMM。',id==='on'?currentImpl:local+'experiments/ours_vs_lasso/validate_current_dropout.py');}
 method('flex','LassoFlexNet · 本地复现',[['逐特征分箱与嵌入'],['共享 skip 系数','受层级约束的 Mixer'],['稠密预训练 → 稀疏路径'],['验证集选模型 → |skip| 排名']],'团队的数值二分类实现，使用顺序可行近端。在合成任务只复用 128、512 维已完成的六折。',local+'src/lassoflexnet.py');
-method('random','Random',[['输入列'],['为每列生成随机分数'],['按预算选列']],'真实数据集的随机选择对照。');
 const $=s=>document.querySelector(s);
 const svgNS='http://www.w3.org/2000/svg';
 function node(tag,props={},txt=null){
@@ -62,7 +56,7 @@ function node(tag,props={},txt=null){
 function el(tag,txt){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n;}
 const groups={dim:'合成任务',dag:'DAG',roc:'真实数据'};
 const colors={on:'#00735e',off:'#ad4159',picked:'#345777',base:'#aab6bb'};
-let task=tasks[0], selected='rf';
+let task=tasks[0], selected='lassonet';
 const last=a=>a[a.length-1];
 const pct=v=>v===null?'—':v.toFixed(2)+'%';
 const color=id=>id==='on'||id==='off'?colors[id]:id===selected?colors.picked:colors.base;
@@ -75,7 +69,7 @@ function sourceURL(){
 }
 function updateTask(id){
  task=tasks.find(t=>t.id===id);
- if(!Object.hasOwn(task.series,selected))selected=Object.hasOwn(task.series,'rf')?'rf':sorted()[0];
+ if(!Object.hasOwn(task.series,selected))selected=Object.hasOwn(task.series,'lassonet')?'lassonet':sorted()[0];
  for(const b of document.querySelectorAll('.segments button'))b.setAttribute('aria-pressed',String(b.dataset.kind===task.kind));
  const select=$('#task');select.replaceChildren();
  for(const t of tasks.filter(t=>t.kind===task.kind)){const o=el('option',t.name);o.value=t.id;select.append(o);}
@@ -84,13 +78,13 @@ function updateTask(id){
  $('#metric').textContent=task.kind==='roc'?'ROC':('Recall@'+(task.kind==='dag'?'预算':task.k));
  $('#conditions').textContent=task.kind==='dim'?'1,000 个样本 · 六折平均 · 前 '+task.k+' 名的真特征恢复率':
  task.kind==='dag'?'2,000 维 · 1,000 个样本 · '+task.k+' 个标注特征 · 两档选择预算':
- '原 benchmark 保存的预测 · 各选择器选列后统一训练 500 棵树的随机森林';
- $('#finding').textContent=task.id==='ring+xor'?'Random Forest 在五档维度均列第一，128 和 256 维与 TreeSHAP 并列。':
+ '只比较神经网络选择器与神经网络归因 · 原协议统一用 500 棵树的随机森林评测所选特征';
+ $('#finding').textContent=task.id==='ring+xor'?'512 维历史 LassoNet 为 33.33%。在 1024、2048 维，历史神经网络对照最高均为 4.17%，当前开 dropout 分别为 25.00% 和 29.17%。':
  task.kind==='roc'?'表中 AUROC 从原始预测核对。多分类曲线按类别做一对其余，再等权平均。':
  task.kind==='dag'?'两个点分别使用一倍和两倍特征预算，恢复率的分母保持为 '+task.k+'。':'圆点标记实测维度，缺失的维度在表内以横杠表示。';
  $('#note').textContent=task.kind==='roc'?'每个选择器只显示已有预测的任务。ROC 采用等距假阳性率网格绘制；AUROC 使用原始预测精度。该协议与 NeurIPS 2023 下游表格实验分别统计。':
  task.kind==='dag'?'外部方法来自原表，保留一位小数。Ours 从同批六折检查点读出；外部历史结果的预处理与列置换不同。':
- '原 benchmark 的 21 种方法来自历史实验。Ours 两版逐折配对；LassoFlexNet 本地复现沿用团队已有结果。跨来源的均值差仅供参照。';
+ '原 benchmark 的 16 种神经网络方法含 6 种神经选择器与 10 种神经网络归因。Ours 两版逐折配对；LassoFlexNet 本地复现沿用团队已有结果。跨来源的均值差仅供参照。';
  $('#source').href=sourceURL();
  render();
 }

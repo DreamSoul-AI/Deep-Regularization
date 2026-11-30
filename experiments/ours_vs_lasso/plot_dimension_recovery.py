@@ -1,4 +1,4 @@
-"""Plot verified paired dropout results against the 21 external benchmark methods."""
+"""Plot verified paired dropout results against neural feature-selection baselines."""
 import json
 from pathlib import Path
 import subprocess
@@ -6,6 +6,10 @@ import subprocess
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+if __package__:
+    from .neural_baselines import NEURAL_METHODS, local_flex_points
+else:
+    from neural_baselines import NEURAL_METHODS, local_flex_points
 
 ROOT = Path(__file__).resolve().parents[2]
 DOC = ROOT / 'docs/ours-vs-lasso/current-dropout'
@@ -17,9 +21,8 @@ DIMS = [128, 256, 512, 1024, 2048]
 STYLES = {
     'on': ('Ours + dropout', '#007560', 'o', '-'),
     'off': ('Ours without dropout', '#ae3254', 'x', '--'),
-    'rf': ('Random Forest', '#43484f', '^', '-.'),
     'lassonet': ('LassoNet', '#676b72', 's', '--'),
-    'treeshap': ('TreeSHAP', '#80868b', 'd', ':'),
+    'flex': ('LassoFlexNet (local)', '#80868b', 'd', ':'),
 }
 
 
@@ -86,7 +89,7 @@ def draw(values, path):
     fig.text(.083, .946, 'Feature recovery across input dimensions', size=20, weight='bold', color='#192f3a')
     fig.text(.083, .902, '1,000 samples per task   /   Six-fold mean recall at the true feature count',
              size=11, color='#405564')
-    background = sorted({m for _, m, _ in values} - STYLES.keys())
+    background = sorted(NEURAL_METHODS.keys() - STYLES.keys())
     handles = {}
     for (task, (title, k)), ax in zip(TASKS.items(), axes.flat):
         for method in background:
@@ -99,7 +102,7 @@ def draw(values, path):
             line, = ax.plot(ds, [100 * values[task, method, d] for d in ds],
                             color=color, ls=style, marker=marker, ms=9 if ours else 5,
                             lw=2.5 if ours else 1.55, markeredgewidth=1.9 if ours else .9,
-                            markerfacecolor='none' if ours or method == 'rf' else color,
+                            markerfacecolor='none' if ours else color,
                             zorder=4 if ours else 2)
             handles[method] = line
         ax.set_xscale('log', base=2)
@@ -114,7 +117,7 @@ def draw(values, path):
         ax.set_ylabel('Recovery (%)')
     fig.text(.53, .076, 'Input dimensions', ha='center', fontsize=10)
     keys = [*STYLES, 'others']
-    labels = [style[0] for style in STYLES.values()] + [f'{len(background)} other baselines']
+    labels = [style[0] for style in STYLES.values()] + [f'{len(background)} other neural baselines']
     fig.legend([handles[key] for key in keys], labels, loc='center', bbox_to_anchor=(.53, .855),
                ncol=6, frameon=False, fontsize=9, columnspacing=1.45)
     fig.text(.083, .035, 'Ours measured at 128, 512, 1024 and 2048. External baselines are historical, unpaired runs.',
@@ -129,6 +132,6 @@ if __name__ == '__main__':
     values.update(ours_points(DOC, (128, 512)))
     values.update(ours_points(DOC / 'highdim', (1024, 2048)))
     assert len(values) == 452
-    draw(values, dest / 'dimension-recovery.png')
+    draw({**values, **local_flex_points(ROOT)}, dest / 'dimension-recovery.png')
     data = [dict(task=t, method=m, dimension=d, recall=v) for (t, m, d), v in sorted(values.items())]
     (dest / 'points.json').write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')

@@ -7,6 +7,7 @@ import numpy as np
 from sklearn.metrics import roc_auc_score, roc_curve
 
 from experiments.ours_vs_lasso.plot_dag_benchmark import DOC, REV, checked_means
+from experiments.ours_vs_lasso.neural_baselines import NEURAL_METHODS, local_flex_points
 
 ROOT = Path(__file__).resolve().parents[2]
 DEST = DOC / 'dimension-benchmark'
@@ -14,13 +15,6 @@ GIT_RESULTS = 'Feature-Selection-Benchmark/results/external-data'
 DIMS = [128, 256, 512, 1024, 2048]
 TASKS = {'ring+xor': ('Ring + XOR', 4), 'xor': ('XOR', 2), 'ring': ('Ring', 2),
          'ring+xor+sum': ('Ring + XOR + Sum', 6)}
-DAG_IDS = {'Saliency maps': 'Saliency', 'Integrated gradient': 'IG_noMul', 'Input × Gradient': 'InputXGradient',
-           'Guided backpropagation': 'GuidedBackprop', 'Feature ablation': 'FeatureAblation',
-           'Feature permutation': 'FeaturePermutation', 'Shapley value sampling': 'ShapleyValueSampling',
-           'Mutual information': 'mi', 'mRMR': 'mrmr', 'LassoNet': 'lassonet', 'Relief': 'relief',
-           'Concrete Autoencoder': 'cae', 'FSNet': 'fsnet', 'CancelOut (softmax)': 'canceloutsoftmax',
-           'CancelOut (sigmoid)': 'canceloutsigmoid', 'DeepPINK': 'deeppink', 'Random Forest': 'rf',
-           'TreeSHAP': 'treeshap'}
 REAL_NAMES = {'arcene': 'Arcene', 'coil20': 'COIL-20', 'dexter': 'Dexter', 'dorothea': 'Dorothea',
               'fashion': 'Fashion-MNIST', 'gisette': 'Gisette', 'har': 'HAR', 'isolet': 'ISOLET',
               'madelon': 'Madelon', 'mice': 'Mice', 'mnist': 'MNIST'}
@@ -33,23 +27,20 @@ def read(path):
 def dimension_tasks():
     points = read(DEST / 'points.json')
     assert len(points) == 452
+    flex = local_flex_points(ROOT)
+    visible = set(NEURAL_METHODS) | {'on', 'off'}
     result = []
     for task, (name, k) in TASKS.items():
         series = {}
         for row in points:
-            if row['task'] == task:
+            if row['task'] == task and row['method'] in visible:
                 values = series.setdefault(row['method'], {'v': [None] * len(DIMS)})['v']
                 idx = DIMS.index(row['dimension'])
                 assert values[idx] is None
                 values[idx] = round(row['recall'] * 100, 6)
-        assert len(series) == 23
-        flex = [None] * len(DIMS)
-        for dim, folder in [(128, ROOT/'docs/研究记录 Research Record/20261128-baseline-repairs/128'),
-                            (512, ROOT/'docs/ranking-dashboard/512')]:
-            cell = read(folder / 'summary.json')['lassoflexnet_reimpl_sequential_feasible']['tasks'][task]
-            assert cell['n'] == 6
-            flex[DIMS.index(dim)] = round(100 * cell['recall_at_k'], 6)
-        series['flex'] = {'v': flex}
+        assert series.keys() == visible
+        series['flex'] = {'v': [round(100 * flex[task,'flex',d], 6) if (task,'flex',d) in flex else None
+                                for d in DIMS]}
         result.append(dict(id=task, name=name, kind='dim', k=k, x=DIMS, series=series))
     return result
 
@@ -57,8 +48,7 @@ def dimension_tasks():
 def dag_tasks():
     data = read(DOC / 'dag-benchmark/plot-data.json')
     assert data['benchmark_commit'] == REV
-    methods = {DAG_IDS.get(label, label): vals for label, vals in data['benchmark_percent'].items()}
-    assert len(methods) == 21
+    methods = {key: data['benchmark_percent'][label] for key, label in NEURAL_METHODS.items()}
     methods.update(on=checked_means(data['current_folds']), off=checked_means(data['off_folds']))
     output = []
     for i, (task, label, k) in enumerate([('chain','DAG · Chain',7), ('fork','DAG · Chain + Fork',81)]):
@@ -74,6 +64,8 @@ def real_tasks():
     result = {t: dict(id=t, name=n, kind='roc', x=[0, *range(101)], series={}) for t,n in REAL_NAMES.items()}
     for filename in files:
         task, method = Path(filename).stem.split('-', 1)
+        if method not in NEURAL_METHODS:
+            continue
         raw = json.loads(subprocess.check_output(['git','show',tree+'/'+filename], cwd=ROOT))
         y, score = np.asarray(raw['y']), np.asarray(raw['y-hat'])
         auc = roc_auc_score(y, score, multi_class='ovr')

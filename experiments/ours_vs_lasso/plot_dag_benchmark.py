@@ -4,6 +4,10 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+if __package__:
+    from .neural_baselines import NEURAL_METHODS
+else:
+    from neural_baselines import NEURAL_METHODS
 
 ROOT = Path(__file__).resolve().parents[2]
 DOC = ROOT / 'docs/ours-vs-lasso/current-dropout'
@@ -11,8 +15,8 @@ DEST = DOC / 'dag-benchmark'
 REV = '555ba11e8872bd6618cd721bd3b08f7128db9e6b'
 TABLE = 'Feature-Selection-Benchmark/tables/table-dag-1000.tex'
 OURS = 'Ours + dropout'
-FEATURED = {'LassoNet': ('#6c4786','s','--'), 'Random Forest': ('#bc661e','^','--'),
-            'TreeSHAP': ('#3571a4','D','-.'), OURS: ('#006657','o','-')}
+FEATURED = {'LassoNet': ('#696c72','s','--'), 'CancelOut (softmax)': ('#85919b','D',':'),
+            'CancelOut (sigmoid)': ('#454f58','^','-.'), OURS: ('#006657','o','-')}
 
 
 def benchmark_table():
@@ -71,7 +75,7 @@ def plot(data):
     from matplotlib.lines import Line2D
     from matplotlib.ticker import PercentFormatter
 
-    methods = data['benchmark_percent']
+    methods = {label: data['benchmark_percent'][label] for label in NEURAL_METHODS.values()}
     own = checked_means(data['current_folds'])
     fig, axes = plt.subplots(1,2,figsize=(9.4,4.5),sharey=True)
     fig.subplots_adjust(left=.085,right=.97,top=.77,bottom=.23,wspace=.13)
@@ -102,7 +106,7 @@ def plot(data):
     axes[0].set_ylabel('Labeled features recovered')
     handles = [Line2D([],[],color=c,marker=m,ls=s,linewidth=2,label=name)
                for name,(c,m,s) in reversed(list(FEATURED.items()))]
-    handles.append(Line2D([],[],color='#b5bfc6',label='Other 18 baselines'))
+    handles.append(Line2D([],[],color='#b5bfc6',label='Other 13 neural baselines'))
     fig.legend(handles=handles,ncol=5,loc='lower center',bbox_to_anchor=(.5,.085),
                frameon=False,fontsize=9,columnspacing=1.4)
     fig.text(.085,.044,'Published benchmark values; preprocessing and feature permutations differ from ours.',

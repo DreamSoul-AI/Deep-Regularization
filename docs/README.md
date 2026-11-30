@@ -15,7 +15,7 @@ Research evidence and reproducibility notes. Consult the retained research index
 
 ## Ours vs Lasso 探索
 
-[维度与特征恢复率对照](ours-vs-lasso/current-dropout/dimension-benchmark/README.md)汇总 128 至 2048 维四个任务的 dropout 开关配对结果，以及原 benchmark 的 21 条基线。
+[维度与特征恢复率对照](ours-vs-lasso/current-dropout/dimension-benchmark/README.md)汇总 128 至 2048 维四个任务的 dropout 开关配对结果，以及原 benchmark 的 16 种神经网络基线。
 
 当前配方仅加入 dropout。128 维四任务平均 59.72% → 79.17%，512 维 52.43% → 41.32%，DAG 的 Top-7 和 Top-81 均小幅提高。[当前方法加 dropout 跨任务验证](<研究记录 Research Record/2026年11月30日 当前方法加dropout跨任务验证.md>)
 
