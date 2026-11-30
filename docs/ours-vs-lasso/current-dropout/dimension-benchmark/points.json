@@ -1,0 +1,410 @@
+[
+  {
+    "task": "ring",
+    "method": "lassonet",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "lassonet",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "lassonet",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "lassonet",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "lassonet",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring",
+    "method": "on",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "on",
+    "dimension": 512,
+    "recall": 0.9166666666666666
+  },
+  {
+    "task": "ring",
+    "method": "rf",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "rf",
+    "dimension": 256,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "rf",
+    "dimension": 512,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "rf",
+    "dimension": 1024,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "rf",
+    "dimension": 2048,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "treeshap",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "treeshap",
+    "dimension": 256,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "treeshap",
+    "dimension": 512,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "treeshap",
+    "dimension": 1024,
+    "recall": 1.0
+  },
+  {
+    "task": "ring",
+    "method": "treeshap",
+    "dimension": 2048,
+    "recall": 1.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "lassonet",
+    "dimension": 128,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor",
+    "method": "lassonet",
+    "dimension": 256,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor",
+    "method": "lassonet",
+    "dimension": 512,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor",
+    "method": "lassonet",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "lassonet",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "on",
+    "dimension": 128,
+    "recall": 0.6666666666666666
+  },
+  {
+    "task": "ring+xor",
+    "method": "on",
+    "dimension": 512,
+    "recall": 0.20833333333333334
+  },
+  {
+    "task": "ring+xor",
+    "method": "rf",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "rf",
+    "dimension": 256,
+    "recall": 0.75
+  },
+  {
+    "task": "ring+xor",
+    "method": "rf",
+    "dimension": 512,
+    "recall": 0.75
+  },
+  {
+    "task": "ring+xor",
+    "method": "rf",
+    "dimension": 1024,
+    "recall": 0.7083333333333334
+  },
+  {
+    "task": "ring+xor",
+    "method": "rf",
+    "dimension": 2048,
+    "recall": 0.6666666666666666
+  },
+  {
+    "task": "ring+xor",
+    "method": "treeshap",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "ring+xor",
+    "method": "treeshap",
+    "dimension": 256,
+    "recall": 0.75
+  },
+  {
+    "task": "ring+xor",
+    "method": "treeshap",
+    "dimension": 512,
+    "recall": 0.5833333333333334
+  },
+  {
+    "task": "ring+xor",
+    "method": "treeshap",
+    "dimension": 1024,
+    "recall": 0.4166666666666667
+  },
+  {
+    "task": "ring+xor",
+    "method": "treeshap",
+    "dimension": 2048,
+    "recall": 0.5416666666666666
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "lassonet",
+    "dimension": 128,
+    "recall": 0.5555555555555555
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "lassonet",
+    "dimension": 256,
+    "recall": 0.6666666666666666
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "lassonet",
+    "dimension": 512,
+    "recall": 0.47222222222222215
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "lassonet",
+    "dimension": 1024,
+    "recall": 0.5277777777777778
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "lassonet",
+    "dimension": 2048,
+    "recall": 0.3333333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "on",
+    "dimension": 128,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "on",
+    "dimension": 512,
+    "recall": 0.2777777777777778
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "rf",
+    "dimension": 128,
+    "recall": 0.9722222222222223
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "rf",
+    "dimension": 256,
+    "recall": 0.6666666666666666
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "rf",
+    "dimension": 512,
+    "recall": 0.6388888888888888
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "rf",
+    "dimension": 1024,
+    "recall": 0.7222222222222222
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "rf",
+    "dimension": 2048,
+    "recall": 0.5833333333333333
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "treeshap",
+    "dimension": 128,
+    "recall": 0.9444444444444445
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "treeshap",
+    "dimension": 256,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "treeshap",
+    "dimension": 512,
+    "recall": 0.5
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "treeshap",
+    "dimension": 1024,
+    "recall": 0.611111111111111
+  },
+  {
+    "task": "ring+xor+sum",
+    "method": "treeshap",
+    "dimension": 2048,
+    "recall": 0.4444444444444444
+  },
+  {
+    "task": "xor",
+    "method": "lassonet",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "xor",
+    "method": "lassonet",
+    "dimension": 256,
+    "recall": 1.0
+  },
+  {
+    "task": "xor",
+    "method": "lassonet",
+    "dimension": 512,
+    "recall": 1.0
+  },
+  {
+    "task": "xor",
+    "method": "lassonet",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "lassonet",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "on",
+    "dimension": 128,
+    "recall": 1.0
+  },
+  {
+    "task": "xor",
+    "method": "on",
+    "dimension": 512,
+    "recall": 0.25
+  },
+  {
+    "task": "xor",
+    "method": "rf",
+    "dimension": 128,
+    "recall": 0.16666666666666666
+  },
+  {
+    "task": "xor",
+    "method": "rf",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "rf",
+    "dimension": 512,
+    "recall": 0.16666666666666666
+  },
+  {
+    "task": "xor",
+    "method": "rf",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "rf",
+    "dimension": 2048,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "treeshap",
+    "dimension": 128,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "treeshap",
+    "dimension": 256,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "treeshap",
+    "dimension": 512,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "treeshap",
+    "dimension": 1024,
+    "recall": 0.0
+  },
+  {
+    "task": "xor",
+    "method": "treeshap",
+    "dimension": 2048,
+    "recall": 0.0
+  }
+]

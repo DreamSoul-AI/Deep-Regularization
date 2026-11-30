@@ -16,6 +16,8 @@
 
 ## 当前工作
 
+[当前方法 + dropout 与三条 benchmark 的维度折线图](current-dropout/dimension-benchmark/README.md)展示四个任务的 Recall@K，当前方法实测 128、512 维。
+
 当前 dropout 版本的 DAG 两档特征预算与 benchmark 原表 21 种方法已汇总。[折线图与全表](current-dropout/dag-benchmark/README.md)
 
 当前配方仅加入 dropout。128 维四任务平均 59.72% → 79.17%，512 维 52.43% → 41.32%，DAG 的 Top-7 和 Top-81 均小幅提高。[逐任务报告](<../研究记录 Research Record/2026年11月30日 当前方法加dropout跨任务验证.md>)
