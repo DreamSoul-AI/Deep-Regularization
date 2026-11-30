@@ -17,6 +17,8 @@ Research evidence and reproducibility notes. Consult the retained research index
 
 [独立研究目录](ours-vs-lasso/README.md)收录一帆侧的既有探索、候选4更新稳定性工作和本地 LassoFlexNet 复用入口。它与上述四任务六折结果的口径不同，不合成同一张胜负表。
 
+[2026年11月30日：512维探索进展整理](<研究记录 Research Record/2026年11月30日 512维探索进展整理.md>)按实现版本汇总已确认收益、失败对照、远端状态和待验证问题；本次整理没有新增训练。
+
 ## Deep Regularization 研究计划
 
 - [研究计划与实验协议](<研究计划 Research Plan Deep Regularization.md>)
