@@ -19,6 +19,8 @@ Research evidence and reproducibility notes. Consult the retained research index
 
 [2026年11月30日：512维探索进展整理](<研究记录 Research Record/2026年11月30日 512维探索进展整理.md>)按实现版本汇总已确认收益、失败对照、远端状态和待验证问题；本次整理没有新增训练。
 
+[2026年11月30日：XOR旧版与有效 gate 审计](<研究记录 Research Record/2026年11月30日 XOR共享gate与有效gate代码结果审计.md>)核对同批六折排名、坐标续训证据与训练机制，区分已排除的解释和仍未隔离的因果因素；无新实验。
+
 ## Deep Regularization 研究计划
 
 - [研究计划与实验协议](<研究计划 Research Plan Deep Regularization.md>)

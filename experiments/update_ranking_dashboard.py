@@ -125,6 +125,7 @@ def main():
       '128维也已完成36条方法线、864个逐折结果。下方并列保留两张完整表；方法名只写名称，实现和参数差异统一放在表后。有效 gate 重建参照尚未跑128维，不用旧报告数字填入本轮表。','',
       '[Ours vs Lasso 专题](ours-vs-lasso/README.md)：有效 gate、LassoNet 组件与候选4的独立探索；包含不同数据和读出，请按各轮冻结口径阅读。LassoFlexNet 直接复用本看板已有24折，不重复训练。','',
       '[11月30日512维进展整理](<研究记录 Research Record/2026年11月30日 512维探索进展整理.md>)：按实现版本汇总已确认收益、失败对照、远端状态和待验证问题。本次仅整理已有证据，下面数据的更新时间不变。','',
+      '[XOR旧版与有效 gate 审计](<研究记录 Research Record/2026年11月30日 XOR共享gate与有效gate代码结果审计.md>)：同批100%对0%的差距成立；有效幅度续训可以保留旧版100%的排名，训练配方与求解器仍有混杂。只读既有证据，没有新实验。','',
       '## 当前判断','',
       '主表默认按阈值评分从高到低排。关闭软阈值时使用同一评分公式。分数在每折训练终点计算：原列范数方案按 A 排，梯度组按各自的梯度分排，乘 A 的组按乘积排。共用阈值的仅 gate 组按 |s| 排。各外部 baseline 保留自己的评分。','',
       ('512维四任务平均为原仓库默认 '+percent(summary['public_512_defaults_rho200']['macro_recall'])+'%、一阶 '+percent(summary['raw_snapshot_taylor_first']['macro_recall'])+'%、一阶＋二阶 '+percent(summary['raw_snapshot_taylor_fisher']['macro_recall'])+'%。' if all(summary[m]['status']=='complete' for m in ['public_512_defaults_rho200','raw_snapshot_taylor_first','raw_snapshot_taylor_fisher']) else '完整结论等待对应四任务齐全。'),'',
