@@ -1,0 +1,201 @@
+{
+  "benchmark_commit": "555ba11e8872bd6618cd721bd3b08f7128db9e6b",
+  "benchmark_table": "Feature-Selection-Benchmark/tables/table-dag-1000.tex",
+  "benchmark_sha256": "ba241f66bbbb668e6572304a141277e85682c89f1509b470eeeaae9affc8897d",
+  "columns": [
+    "chain_top7",
+    "chain_top14",
+    "chain_fork_top81",
+    "chain_fork_top162"
+  ],
+  "benchmark_percent": {
+    "Saliency maps": [
+      14.3,
+      14.3,
+      9.9,
+      13.0
+    ],
+    "Integrated gradient": [
+      14.3,
+      16.7,
+      9.7,
+      13.8
+    ],
+    "DeepLift": [
+      14.3,
+      16.7,
+      9.7,
+      13.8
+    ],
+    "Input × Gradient": [
+      14.3,
+      14.3,
+      9.1,
+      13.4
+    ],
+    "SmoothGrad": [
+      14.3,
+      14.3,
+      9.7,
+      13.6
+    ],
+    "Guided backpropagation": [
+      14.3,
+      14.3,
+      9.9,
+      13.0
+    ],
+    "Deconvolution": [
+      14.3,
+      14.3,
+      9.9,
+      13.0
+    ],
+    "Feature ablation": [
+      14.3,
+      14.3,
+      9.1,
+      13.6
+    ],
+    "Feature permutation": [
+      11.9,
+      16.7,
+      9.3,
+      14.2
+    ],
+    "Shapley value sampling": [
+      14.3,
+      16.7,
+      9.1,
+      13.6
+    ],
+    "Mutual information": [
+      14.3,
+      14.3,
+      7.0,
+      10.3
+    ],
+    "mRMR": [
+      16.7,
+      19.0,
+      6.6,
+      11.5
+    ],
+    "LassoNet": [
+      14.3,
+      14.3,
+      6.8,
+      11.1
+    ],
+    "Relief": [
+      14.3,
+      14.3,
+      6.8,
+      9.5
+    ],
+    "Concrete Autoencoder": [
+      2.4,
+      11.9,
+      4.9,
+      8.0
+    ],
+    "FSNet": [
+      0.0,
+      0.0,
+      3.9,
+      9.3
+    ],
+    "CancelOut (softmax)": [
+      9.5,
+      23.8,
+      7.0,
+      12.1
+    ],
+    "CancelOut (sigmoid)": [
+      16.7,
+      19.0,
+      9.7,
+      14.8
+    ],
+    "DeepPINK": [
+      14.3,
+      14.3,
+      8.4,
+      12.3
+    ],
+    "Random Forest": [
+      21.4,
+      40.5,
+      12.8,
+      17.9
+    ],
+    "TreeSHAP": [
+      28.6,
+      42.9,
+      13.4,
+      17.3
+    ]
+  },
+  "current_folds": [
+    {
+      "fold": 0,
+      "checkpoint_sha256": "f3fe74f11745dbd995de044804842d8cc0236a854b0cd95c0fbda3511b6c158f",
+      "hits": [
+        1,
+        1,
+        11,
+        13
+      ]
+    },
+    {
+      "fold": 1,
+      "checkpoint_sha256": "87d6deeb3d6416b198fca4909a79813fef4a00f99061d92b0b6d38671230b565",
+      "hits": [
+        1,
+        1,
+        9,
+        14
+      ]
+    },
+    {
+      "fold": 2,
+      "checkpoint_sha256": "2e4459f1442dbdaf7ffa3e4b32feda5ee871d8edcd6311b6fb8e5261829247ed",
+      "hits": [
+        1,
+        2,
+        10,
+        16
+      ]
+    },
+    {
+      "fold": 3,
+      "checkpoint_sha256": "4079dcaf7ba50b152203d7c101cab05b42adf54c1d512c73dc01d439ca0d460d",
+      "hits": [
+        1,
+        1,
+        9,
+        14
+      ]
+    },
+    {
+      "fold": 4,
+      "checkpoint_sha256": "e775d8728477e5cbc4a1477ae18b5fa20fd0f88e5bd8ca65ea3e92a36097675e",
+      "hits": [
+        1,
+        2,
+        8,
+        10
+      ]
+    },
+    {
+      "fold": 5,
+      "checkpoint_sha256": "0e171fba25265945647b50f061ddd59322b951f292155608cfd3ec0912c7c067",
+      "hits": [
+        2,
+        2,
+        12,
+        19
+      ]
+    }
+  ]
+}
