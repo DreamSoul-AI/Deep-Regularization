@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "new": 96,
+  "reused": 12,
+  "workers": 6,
+  "started": "2026-11-30T13:21:28.296304+00:00",
+  "ended": "2026-11-30T13:30:02.016725+00:00",
+  "results_sha256": "4607471dcfe5cc2d421adc43bb1ee806d59ba862715587140b73ce1538f032fb"
+}
