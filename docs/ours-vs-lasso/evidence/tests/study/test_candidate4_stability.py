@@ -100,9 +100,20 @@ def test_separate_process_followup_validates_against_both_preserved_controls(tmp
     (tmp_path/"inputs").mkdir(); (tmp_path/"jobs").mkdir()
     import shutil
     shutil.copy2(path,tmp_path/"inputs"/path.name)
-    for arm in ("native","admm_l1"):
-        old_job=dict(j,arm=arm,job_id=f"xor512_i1_{arm}")
-        old.run_job(path,parent/"jobs"/old_job["job_id"],old_job,time.time()+90)
+    # The suite may already have initialized CUDA. Production CPU controls were
+    # saved in fresh workers; reproduce that process boundary for every arm,
+    # without dropping CUDA RNG fields or weakening exact state equality.
+    if torch.cuda.is_available():
+        torch.cuda.init()
+    (parent/"inputs").mkdir()
+    shutil.copy2(path,parent/"inputs"/path.name)
+    old_jobs=[dict(j,arm=arm,job_id=f"xor512_i1_{arm}") for arm in ("native","admm_l1")]
+    s.write_json(parent/"study.json",dict(jobs=old_jobs))
+    for old_job in old_jobs:
+        done=subprocess.run([sys.executable,"-B",str(Path(s.base.__file__)),"worker","--root",str(parent),
+            "--job",old_job["job_id"],"--deadline",str(time.time()+90)],cwd=s.SOURCE_ROOT,
+            env={**os.environ,"OMP_NUM_THREADS":"1","MKL_NUM_THREADS":"1"},capture_output=True,text=True,timeout=90)
+        assert done.returncode==0,done.stdout+done.stderr
     s.write_json(tmp_path/"parent_inventory.json",dict(root=str(parent)))
     s.write_json(tmp_path/"study.json",dict(jobs=[j]))
     done=subprocess.run([sys.executable,"-B",str(Path(s.__file__)),"worker","--root",str(tmp_path),

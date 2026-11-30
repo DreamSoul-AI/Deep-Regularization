@@ -1532,8 +1532,8 @@
       "bytes": 8311
     },
     "tests/study/test_candidate4_stability.py": {
-      "sha256": "594fda5e453cf20b5c752236bd072f9ce6c4fae3dd7a03e34a9cf2c36230d73f",
-      "bytes": 5507
+      "sha256": "352d9a7917f2108369dba8d660d6305e4bd39363e95263b64e479548c667b953",
+      "bytes": 6250
     },
     "pyproject.toml": {
       "sha256": "00b67cad8305a92f7c08d32676e590ec6b83ba137f2d1a9b2efe343754fb08a7",
@@ -2336,6 +2336,6 @@
     "evidence/src/deep_regularization/training/common.py": "97dfd4cb432bebd7cfbdd837203bad77a4d2f82d4c237febd54f34b04792575c",
     "evidence/src/deep_regularization/training/supervised.py": "d3e9f6f2c061077810153666e44785568dd3e96389436d26598c774b88d99e3c",
     "evidence/tests/study/test_candidate4.py": "45db4c0c9f95f89eca0a81497c944bdfaeb121d91a5d64b3ed7b359e2e92349b",
-    "evidence/tests/study/test_candidate4_stability.py": "594fda5e453cf20b5c752236bd072f9ce6c4fae3dd7a03e34a9cf2c36230d73f"
+    "evidence/tests/study/test_candidate4_stability.py": "352d9a7917f2108369dba8d660d6305e4bd39363e95263b64e479548c667b953"
   }
 }
