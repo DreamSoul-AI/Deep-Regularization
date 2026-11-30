@@ -44,13 +44,20 @@ def reuse_completed(repo_root, method="lassoflexnet_reimpl_sequential_feasible")
     keys=[(r["task"],r["fold"]) for r in rows]
     if len(keys)!=len(set(keys)) or set(keys)!=expected:
         raise ValueError("Completed unique four-task/six-fold evidence required; no partial macro")
+    hashed_rows=0
     for row in rows:
         case=cases[f"{row['task']}-fold{row['fold']}"]
         scores=row["scores"]; support=set(case["support"]); k=len(support)
-        if (row["status"]!="ok" or row["dimensions"]!=512 or case["dimensions"]!=512
-                or row["data_sha256"]!=case["sha256"] or len(scores)!=512
+        if (row["status"]!="ok" or row.get("dimensions",512)!=512 or case["dimensions"]!=512
+                or len(scores)!=512
                 or not all(math.isfinite(s) for s in scores)):
             raise ValueError("Saved case, shape or score identity differs")
+        if "data_sha256" in row:
+            if row["data_sha256"]!=case["sha256"]:
+                raise ValueError("Saved record data hash differs")
+            hashed_rows+=1
+        elif method=="lassoflexnet_reimpl_sequential_feasible":
+            raise ValueError("Local LassoFlexNet requires each saved record's data hash")
         if not support or any(not isinstance(j,int) or not 0<=j<512 for j in support):
             raise ValueError("Invalid saved support metadata")
         order=sorted(range(512),key=lambda j:-scores[j])[:k]
@@ -66,6 +73,9 @@ def reuse_completed(repo_root, method="lassoflexnet_reimpl_sequential_feasible")
     return dict(method=method,definition=REGISTRY[method],status="reused_verified_scores",
         cohort="maoge_seed0_p512_four_tasks_six_folds",new_trainings=0,reused_folds=24,
         matched_to_candidate4_inputs=False,task_recall=recalls,macro_recall=macro,
+        identity_verification=dict(record_data_hashes_checked=hashed_rows,
+            shared_case_manifest_only=len(rows)-hashed_rows,
+            note="Older native records omit per-record hashes; their case association uses the existing cohort manifest"),
         source_hashes={str(p.relative_to(root)).replace("\\","/"):sha(p) for p in (source,case_path,summary_path)},
         implementation_hashes={name:sha(root/name) for key,name in REGISTRY[method].items()
             if key in ("model_source","training_source")},

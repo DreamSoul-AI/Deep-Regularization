@@ -63,5 +63,9 @@ python experiments/ours_vs_lasso/baselines.py --list
 python experiments/ours_vs_lasso/baselines.py --method lassoflexnet_reimpl_sequential_feasible
 ```
 
+同一入口还支持 `--method lassonet` 和 `--method rf`，只读取同批旧成绩。
+这两种旧记录没有逐行数据哈希，入口明确标为依据共享数据清单关联；
+不会冒充 LassoFlexNet 已完成的24条逐记录哈希核对。
+
 这个入口默认只复用已完成证据。只有需要新的、尚未做过的配对条件时，才另行固定协议，
 调用已有训练入口。不能把本地版的17.01%当作官方充分调参后的结论。

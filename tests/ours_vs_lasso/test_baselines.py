@@ -43,3 +43,27 @@ def test_bad_saved_evidence_is_rejected(tmp_path,damage):
         path=folder/"summary.json"; v=json.loads(path.read_text()); v["lassonet"]["macro_recall"]=0.; path.write_text(json.dumps(v))
     write(folder,rows)
     with pytest.raises(ValueError): reuse_completed(tmp_path,"lassonet")
+
+
+def test_legacy_native_rows_disclose_manifest_only_identity(tmp_path):
+    folder,rows=data(tmp_path)
+    for row in rows:
+        del row["dimensions"]
+        del row["data_sha256"]
+    write(folder,rows)
+    result=reuse_completed(tmp_path,"lassonet")
+    assert result["identity_verification"]["record_data_hashes_checked"]==0
+    assert result["identity_verification"]["shared_case_manifest_only"]==24
+
+
+def test_local_flex_does_not_accept_missing_record_hash(tmp_path):
+    folder,rows=data(tmp_path)
+    method="lassoflexnet_reimpl_sequential_feasible"
+    for row in rows:
+        row["method"]=method
+    del rows[0]["data_sha256"]
+    path=folder/"summary.json"; summary=json.loads(path.read_text())
+    path.write_text(json.dumps({method:summary["lassonet"]}))
+    write(folder,rows)
+    with pytest.raises(ValueError,match="requires each"):
+        reuse_completed(tmp_path,method)

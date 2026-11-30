@@ -22,6 +22,11 @@
     "ring+xor+sum": 0.3055555555555555
   },
   "macro_recall": 0.1701388888888889,
+  "identity_verification": {
+    "record_data_hashes_checked": 24,
+    "shared_case_manifest_only": 0,
+    "note": "Older native records omit per-record hashes; their case association uses the existing cohort manifest"
+  },
   "source_hashes": {
     "docs/ranking-dashboard/512/verified_results.jsonl": "a846055b6324d071e5a2e0255a5edd4ca44511778176e45254af5dd1d1e27207",
     "docs/ranking-dashboard/512/cases.json": "6ca9be3dc12c1f34b745b86e31daf902199a7c0ad5172e08b147f6a3d958bd39",
