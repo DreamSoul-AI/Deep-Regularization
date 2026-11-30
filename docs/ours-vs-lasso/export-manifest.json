@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "lightweight research evidence; not full training archive",
-  "studies": 22,
+  "studies": 23,
   "source_copies": {
     "results/studies/adaptive_alpha_20261108_v1/completion.json": {
       "sha256": "ac7b8548d8530ca47918505551be2816c8c9600ecb6613c644ce4adda50236f4",
@@ -66,6 +66,14 @@
     "results/studies/candidate4_20261129_v1/figures/recall.png": {
       "sha256": "031a33e4163cc6b775277160c2bdc05b0791e5adb1f85b33a0a74033d001c583",
       "bytes": 46296
+    },
+    "results/studies/candidate4_stability_20261130_v1/run_status.json": {
+      "sha256": "e6fc55bb2cbd2660ca9708852f4acd75bb998d46146d97c574ed5ba269554cd4",
+      "bytes": 412
+    },
+    "results/studies/candidate4_stability_20261130_v1/freeze.json": {
+      "sha256": "36bcecb03a5d9276f1ded8956ef15da805d49981c7617101ad3bc1abbb008d97",
+      "bytes": 15773
     },
     "results/studies/dense_grid_20261029_v1/completion.json": {
       "sha256": "afea99740cf38de17ab2ec7c9e4806c2ee88c74ce80f617dfd48275724a77a2c",
@@ -2074,6 +2082,8 @@
     "evidence/results/studies/candidate4_20261129_v1/stage_decision.json": "998070350492358c6a48838d832c866b5f1dca6a56928ddaaad825a3721a2952",
     "evidence/results/studies/candidate4_20261129_v1/summary.json": "49199bea6066a2fed400dde304ddd84e6061524a57e3757beeea9aef495d2d8e",
     "evidence/results/studies/candidate4_20261129_v1/SUMMARY.md": "01dee9414a64344ad15f961afd90f55658bded00ae1d345e5f3e3b55fe2f6484",
+    "evidence/results/studies/candidate4_stability_20261130_v1/freeze.json": "36bcecb03a5d9276f1ded8956ef15da805d49981c7617101ad3bc1abbb008d97",
+    "evidence/results/studies/candidate4_stability_20261130_v1/run_status.json": "e6fc55bb2cbd2660ca9708852f4acd75bb998d46146d97c574ed5ba269554cd4",
     "evidence/results/studies/dense_grid_20261029_v1/completion.json": "afea99740cf38de17ab2ec7c9e4806c2ee88c74ce80f617dfd48275724a77a2c",
     "evidence/results/studies/dense_grid_20261029_v1/configuration.json": "66eb5d1e4d7f1c43145fc5346865b608d28b847bd20b2b3558b9d04f5723d590",
     "evidence/results/studies/dense_grid_20261029_v1/figures/ring_auc_by_C.pdf": "40af47e618310a62e453371449e6cf523b999cc8eadeb8d8ca81665699be6e15",

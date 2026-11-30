@@ -7,6 +7,7 @@
 |---|---|---|
 | adaptive_alpha_20261108_v1 | complete | [报告或状态](evidence/results/studies/adaptive_alpha_20261108_v1/SUMMARY.md) |
 | candidate4_20261129_v1 | complete_stage1 | [报告或状态](evidence/results/studies/candidate4_20261129_v1/SUMMARY.md) |
+| candidate4_stability_20261130_v1 | running | [报告或状态](evidence/results/studies/candidate4_stability_20261130_v1/run_status.json) |
 | dense_grid_20261029_v1 | complete | [报告或状态](evidence/results/studies/dense_grid_20261029_v1/SUMMARY.md) |
 | grid_skip_20261029_v1 | complete | [报告或状态](evidence/results/studies/grid_skip_20261029_v1/SUMMARY.md) |
 | harder_alpha_20261109_v1 | complete | [报告或状态](evidence/results/studies/harder_alpha_20261109_v1/SUMMARY.md) |

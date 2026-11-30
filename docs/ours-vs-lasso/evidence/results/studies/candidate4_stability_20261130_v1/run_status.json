@@ -1,0 +1,13 @@
+{
+  "status": "running",
+  "controller_pid": 75576,
+  "started_wall": 1796003373.867884,
+  "work_deadline_wall": 1796010273.867884,
+  "total_jobs": 2,
+  "completed_jobs": 0,
+  "reused_controls": 4,
+  "freeze_sha256": "36bcecb03a5d9276f1ded8956ef15da805d49981c7617101ad3bc1abbb008d97",
+  "current_job": "xor512_i1_admm_l1_no_momentum",
+  "updated_utc": "2026-11-30T01:49:40.573400+00:00",
+  "worker_pid": 75248
+}

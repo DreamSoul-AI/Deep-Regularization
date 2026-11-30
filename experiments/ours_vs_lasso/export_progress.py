@@ -35,7 +35,10 @@ def export(source_root, output):
         status=json.loads(status_path.read_text(encoding="utf-8"))
         # Running evidence is published only as a status/protocol, never as a completed report.
         if status.get("status") in ("running","prepared"):
-            records.append(dict(study=study.name,status=status["status"],complete_report=False))
+            copy(status_path)
+            if (study/"freeze.json").exists(): copy(study/"freeze.json")
+            records.append(dict(study=study.name,status=status["status"],complete_report=False,
+                report=f"evidence/results/studies/{study.name}/run_status.json"))
             continue
         selected={"SUMMARY.md","summary.json","completion.json","freeze.json","run_status.json",
                   "budget_supervisor.json","stage_decision.json"}

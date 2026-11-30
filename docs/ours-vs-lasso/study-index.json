@@ -18,6 +18,12 @@
     "report": "evidence/results/studies/candidate4_20261129_v1/SUMMARY.md"
   },
   {
+    "study": "candidate4_stability_20261130_v1",
+    "status": "running",
+    "complete_report": false,
+    "report": "evidence/results/studies/candidate4_stability_20261130_v1/run_status.json"
+  },
+  {
     "study": "dense_grid_20261029_v1",
     "status": "complete",
     "complete_report": true,
