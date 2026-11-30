@@ -1,5 +1,7 @@
 # Deep Regularization 实验看板
 
+[512 维 XOR 逐步收紧输入预算](ours-vs-lasso/current-dropout/xor-budget/README.md)列出了两列真特征在六折中的退出轮次及翻转后的预测变化。
+
 [纯 XOR 的排名与预测诊断](ours-vs-lasso/current-dropout/xor-diagnosis.md)比较了固定模型翻转真列、替换噪声及仅用真列训练的结果。
 
 [Ours vs Lasso 专题](ours-vs-lasso/README.md)：有效 gate、LassoNet 组件与候选4的独立探索；包含不同数据和读出，请按各轮冻结口径阅读。LassoFlexNet 直接复用本看板已有24折，不重复训练。

@@ -16,6 +16,8 @@
 
 ## 当前工作
 
+[512 维 XOR 输入 gate 预算对照](current-dropout/xor-budget/README.md)复用了全输入六折。最终 Recall@2 从 25.00% 升至 33.33%，首轮减半时四折各退出一列真特征。
+
 [纯 XOR 诊断](current-dropout/xor-diagnosis.md)追踪 512 维有效 gate 在训练中如何使用真列和噪声列。屏蔽两列真特征后，最终模型在原训练折仍全部判对，独立 XOR 准确率约为 50%。
 
 [交互式特征选择图谱](current-dropout/dimension-benchmark/benchmark-explorer.html)覆盖合成、DAG 与真实数据任务，支持点击曲线查看方法框架。主比较为神经选择器与神经网络归因，图中同时保留非 NN 参照。
