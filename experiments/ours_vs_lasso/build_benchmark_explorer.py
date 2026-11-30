@@ -7,14 +7,14 @@ import numpy as np
 from sklearn.metrics import roc_auc_score, roc_curve
 
 from experiments.ours_vs_lasso.plot_dag_benchmark import DOC, REV, checked_means
-from experiments.ours_vs_lasso.neural_baselines import NEURAL_METHODS, local_flex_points
+from experiments.ours_vs_lasso.neural_baselines import (
+    NEURAL_METHODS, REFERENCE_METHODS, SYNTHETIC_TASKS, local_flex_points,
+)
 
 ROOT = Path(__file__).resolve().parents[2]
 DEST = DOC / 'dimension-benchmark'
 GIT_RESULTS = 'Feature-Selection-Benchmark/results/external-data'
 DIMS = [128, 256, 512, 1024, 2048]
-TASKS = {'ring+xor': ('Ring + XOR', 4), 'xor': ('XOR', 2), 'ring': ('Ring', 2),
-         'ring+xor+sum': ('Ring + XOR + Sum', 6)}
 REAL_NAMES = {'arcene': 'Arcene', 'coil20': 'COIL-20', 'dexter': 'Dexter', 'dorothea': 'Dorothea',
               'fashion': 'Fashion-MNIST', 'gisette': 'Gisette', 'har': 'HAR', 'isolet': 'ISOLET',
               'madelon': 'Madelon', 'mice': 'Mice', 'mnist': 'MNIST'}
@@ -28,9 +28,9 @@ def dimension_tasks():
     points = read(DEST / 'points.json')
     assert len(points) == 452
     flex = local_flex_points(ROOT)
-    visible = set(NEURAL_METHODS) | {'on', 'off'}
+    visible = set(NEURAL_METHODS) | set(REFERENCE_METHODS) | {'on', 'off'}
     result = []
-    for task, (name, k) in TASKS.items():
+    for task, (name, k) in SYNTHETIC_TASKS.items():
         series = {}
         for row in points:
             if row['task'] == task and row['method'] in visible:
@@ -48,7 +48,7 @@ def dimension_tasks():
 def dag_tasks():
     data = read(DOC / 'dag-benchmark/plot-data.json')
     assert data['benchmark_commit'] == REV
-    methods = {key: data['benchmark_percent'][label] for key, label in NEURAL_METHODS.items()}
+    methods = {key: data['benchmark_percent'][label] for key, label in (NEURAL_METHODS | REFERENCE_METHODS).items()}
     methods.update(on=checked_means(data['current_folds']), off=checked_means(data['off_folds']))
     output = []
     for i, (task, label, k) in enumerate([('chain','DAG · Chain',7), ('fork','DAG · Chain + Fork',81)]):
@@ -64,8 +64,6 @@ def real_tasks():
     result = {t: dict(id=t, name=n, kind='roc', x=[0, *range(101)], series={}) for t,n in REAL_NAMES.items()}
     for filename in files:
         task, method = Path(filename).stem.split('-', 1)
-        if method not in NEURAL_METHODS:
-            continue
         raw = json.loads(subprocess.check_output(['git','show',tree+'/'+filename], cwd=ROOT))
         y, score = np.asarray(raw['y']), np.asarray(raw['y-hat'])
         auc = roc_auc_score(y, score, multi_class='ovr')

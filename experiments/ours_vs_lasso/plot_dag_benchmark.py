@@ -5,9 +5,9 @@ import json
 from pathlib import Path
 import subprocess
 if __package__:
-    from .neural_baselines import NEURAL_METHODS
+    from .neural_baselines import REFERENCE_METHODS
 else:
-    from neural_baselines import NEURAL_METHODS
+    from neural_baselines import REFERENCE_METHODS
 
 ROOT = Path(__file__).resolve().parents[2]
 DOC = ROOT / 'docs/ours-vs-lasso/current-dropout'
@@ -75,7 +75,7 @@ def plot(data):
     from matplotlib.lines import Line2D
     from matplotlib.ticker import PercentFormatter
 
-    methods = {label: data['benchmark_percent'][label] for label in NEURAL_METHODS.values()}
+    methods = data['benchmark_percent']
     own = checked_means(data['current_folds'])
     fig, axes = plt.subplots(1,2,figsize=(9.4,4.5),sharey=True)
     fig.subplots_adjust(left=.085,right=.97,top=.77,bottom=.23,wspace=.13)
@@ -86,7 +86,9 @@ def plot(data):
         sl = slice(2*index,2*index+2)
         for name,values in methods.items():
             if name not in FEATURED:
-                ax.plot([0,1],values[sl],color='#c3cbd0',linewidth=1,marker='.',markersize=5,zorder=1)
+                ref = name in REFERENCE_METHODS.values()
+                ax.plot([0,1],values[sl],color='#939ea9' if ref else '#c3cbd0',
+                        ls='--' if ref else '-',linewidth=1,marker='.',markersize=5,zorder=1)
         for name,(color,marker,style) in FEATURED.items():
             ys = own[sl] if name==OURS else methods[name][sl]
             ax.plot([0,1],ys,label=name,color=color,linestyle=style,marker=marker,
@@ -107,8 +109,9 @@ def plot(data):
     handles = [Line2D([],[],color=c,marker=m,ls=s,linewidth=2,label=name)
                for name,(c,m,s) in reversed(list(FEATURED.items()))]
     handles.append(Line2D([],[],color='#b5bfc6',label='Other 13 neural baselines'))
-    fig.legend(handles=handles,ncol=5,loc='lower center',bbox_to_anchor=(.5,.085),
-               frameon=False,fontsize=9,columnspacing=1.4)
+    handles.append(Line2D([],[],color='#939ea9',ls='--',label='5 non-NN references'))
+    fig.legend(handles=handles,ncol=3,loc='lower center',bbox_to_anchor=(.5,.065),
+               frameon=False,fontsize=8,columnspacing=1.4)
     fig.text(.085,.044,'Published benchmark values; preprocessing and feature permutations differ from ours.',
              fontsize=9,color='#45575e')
     fig.savefig(DEST/'dag-recovery.png',dpi=190,facecolor='white')

@@ -14,6 +14,14 @@ NEURAL_METHODS = {
 }
 
 
+REFERENCE_METHODS = {
+    'rf': 'Random Forest', 'treeshap': 'TreeSHAP', 'mrmr': 'mRMR',
+    'mi': 'Mutual information', 'relief': 'Relief',
+}
+SYNTHETIC_TASKS = {'xor': ('XOR', 2), 'ring': ('RING', 2), 'ring+xor': ('XOR+RING', 4),
+                   'ring+xor+sum': ('XOR+RING+SUM', 6)}
+
+
 def local_flex_points(root):
     values = {}
     for dim, folder in [(128, root/'docs/研究记录 Research Record/20261128-baseline-repairs/128'),

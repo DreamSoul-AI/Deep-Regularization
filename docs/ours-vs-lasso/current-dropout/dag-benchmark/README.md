@@ -4,7 +4,7 @@
 
 ![DAG 的两档特征预算与六折平均恢复率](dag-recovery.png)
 
-横轴是允许选入排名的特征数。左图的分母始终是 7 个 chain 标注特征，右图始终是 81 个 chain+fork 标注特征。每条线连接同一方法在两个已评价预算下的六折平均恢复率。浅灰线显示其余 13 种神经网络方法，有些数值重合。
+横轴是允许选入排名的特征数。左图的分母始终是 7 个 chain 标注特征，右图始终是 81 个 chain+fork 标注特征。每条线连接同一方法在两个已评价预算下的六折平均恢复率。浅灰实线显示其余 13 种神经网络方法，灰色虚线保留 5 种非 NN 参照，有些数值重合。
 
 | 方法 | chain Top-7 | chain Top-14 | chain+fork Top-81 | chain+fork Top-162 |
 |---|---:|---:|---:|---:|
@@ -25,6 +25,11 @@
 | CancelOut (softmax) | 9.5% | 23.8% | 7.0% | 12.1% |
 | CancelOut (sigmoid) | 16.7% | 19.0% | 9.7% | 14.8% |
 | DeepPINK | 14.3% | 14.3% | 8.4% | 12.3% |
+| Random Forest（非 NN 参照） | 21.4% | 40.5% | 12.8% | 17.9% |
+| TreeSHAP（非 NN 参照） | 28.6% | 42.9% | 13.4% | 17.3% |
+| mRMR（非 NN 参照） | 16.7% | 19.0% | 6.6% | 11.5% |
+| Mutual information（非 NN 参照） | 14.3% | 14.3% | 7.0% | 10.3% |
+| Relief（非 NN 参照） | 14.3% | 14.3% | 6.8% | 9.5% |
 
 **数据来源与可比性**。16 种外部神经网络方法直接取自固定版本的 DAG 结果表，保留表中一位小数。benchmark 在全数据上做标准化、每折重新置换特征；当前方法用训练折标准化并沿用历史 DAG 的一次固定列置换。两边都使用普通六折，表中差异适合作为历史参照。benchmark 的双倍预算使用其保存的第二组评分，部分方法可随预算给出不同的分数。[benchmark 原表](https://github.com/DreamSoul-AI/Deep-Regularization/blob/555ba11e8872bd6618cd721bd3b08f7128db9e6b/Feature-Selection-Benchmark/tables/table-dag-1000.tex) · [评测实现](https://github.com/DreamSoul-AI/Deep-Regularization/blob/555ba11e8872bd6618cd721bd3b08f7128db9e6b/Feature-Selection-Benchmark/main-benchmark.py)
 

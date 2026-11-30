@@ -7,16 +7,14 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 if __package__:
-    from .neural_baselines import NEURAL_METHODS, local_flex_points
+    from .neural_baselines import REFERENCE_METHODS, SYNTHETIC_TASKS as TASKS, local_flex_points
 else:
-    from neural_baselines import NEURAL_METHODS, local_flex_points
+    from neural_baselines import REFERENCE_METHODS, SYNTHETIC_TASKS as TASKS, local_flex_points
 
 ROOT = Path(__file__).resolve().parents[2]
 DOC = ROOT / 'docs/ours-vs-lasso/current-dropout'
 HIST = ROOT / 'docs/research/20260920-xor-ring-thread/sources/fefedf0d9c39bbd7f591.json'
 REV = '555ba11e8872bd6618cd721bd3b08f7128db9e6b'
-TASKS = {'xor': ('XOR', 2), 'ring': ('Ring', 2), 'ring+xor': ('Ring + XOR', 4),
-         'ring+xor+sum': ('Ring + XOR + Sum', 6)}
 DIMS = [128, 256, 512, 1024, 2048]
 STYLES = {
     'on': ('Ours + dropout', '#007560', 'o', '-'),
@@ -89,13 +87,15 @@ def draw(values, path):
     fig.text(.083, .946, 'Feature recovery across input dimensions', size=20, weight='bold', color='#192f3a')
     fig.text(.083, .902, '1,000 samples per task   /   Six-fold mean recall at the true feature count',
              size=11, color='#405564')
-    background = sorted(NEURAL_METHODS.keys() - STYLES.keys())
+    background = sorted({m for _, m, _ in values} - STYLES.keys())
     handles = {}
     for (task, (title, k)), ax in zip(TASKS.items(), axes.flat):
         for method in background:
             line, = ax.plot(DIMS, [100 * values[task, method, d] for d in DIMS],
-                            color='#aeb6bf', lw=.85, alpha=.58, marker='.', ms=3, zorder=1)
-            handles['others'] = line
+                            color='#89939e' if method in REFERENCE_METHODS else '#b0b9c3',
+                            ls='--' if method in REFERENCE_METHODS else '-', lw=1.05,
+                            alpha=.72, marker='.', ms=3, zorder=1)
+            handles['reference' if method in REFERENCE_METHODS else 'others'] = line
         for method, (_, color, marker, style) in reversed(STYLES.items()):
             ds = [d for d in DIMS if (task, method, d) in values]
             ours = method in ('on', 'off')
@@ -116,10 +116,10 @@ def draw(values, path):
     for ax in axes[:, 0]:
         ax.set_ylabel('Recovery (%)')
     fig.text(.53, .076, 'Input dimensions', ha='center', fontsize=10)
-    keys = [*STYLES, 'others']
-    labels = [style[0] for style in STYLES.values()] + [f'{len(background)} other neural baselines']
+    keys = [*STYLES, 'others', 'reference']
+    labels = [style[0] for style in STYLES.values()] + ['15 other neural methods', '5 non-NN references']
     fig.legend([handles[key] for key in keys], labels, loc='center', bbox_to_anchor=(.53, .855),
-               ncol=6, frameon=False, fontsize=9, columnspacing=1.45)
+               ncol=6, frameon=False, fontsize=8, columnspacing=1.0)
     fig.text(.083, .035, 'Ours measured at 128, 512, 1024 and 2048. External baselines are historical, unpaired runs.',
              size=9, color='#405564')
     fig.savefig(path, dpi=170, facecolor='white')
