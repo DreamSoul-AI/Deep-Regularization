@@ -16,6 +16,8 @@
 
 ## 当前工作
 
+[纯 XOR 诊断](current-dropout/xor-diagnosis.md)追踪 512 维有效 gate 在训练中如何使用真列和噪声列。屏蔽两列真特征后，最终模型在原训练折仍全部判对，独立 XOR 准确率约为 50%。
+
 [交互式特征选择图谱](current-dropout/dimension-benchmark/benchmark-explorer.html)覆盖合成、DAG 与真实数据任务，支持点击曲线查看方法框架。主比较为神经选择器与神经网络归因，图中同时保留非 NN 参照。
 
 [开关 dropout 的维度折线图与配对结果](current-dropout/dimension-benchmark/README.md)覆盖 128、512、1024 和 2048 维。四个任务分别比较同一有效 gate 的两种设置，灰线给出原 benchmark 的 16 种神经方法及 5 种非 NN 参照，并标出 LassoFlexNet 的本地结果。

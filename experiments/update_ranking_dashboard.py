@@ -123,6 +123,7 @@ def main():
     head=['# Deep Regularization 实验看板','',f'以下既有基线主表更新时间：{now}（北京时间）。这是当前唯一汇总入口；旧日期记录只作方法与证据追溯。','',
       f'512维全量任务：**{complete}/{len(planned)}条方法线完成**，已核验{len(records)}/{len(planned)*24}个逐折结果。范围为 XOR、Ring、Ring+XOR、Ring+XOR+Sum，各1000样本、普通六折，只做ranking，不调参或下游重训。全量指本轮声明的方法清单，不扩到原CLI的attr-t、10模型bootstrap attr-b、普通NN预测或DAG2000维。','',
       '128维也已完成36条方法线、864个逐折结果。下方并列保留两张完整表；方法名只写名称，实现和参数差异统一放在表后。有效 gate 重建参照尚未跑128维，不用旧报告数字填入本轮表。','',
+      '[纯 XOR 的排名与预测诊断](ours-vs-lasso/current-dropout/xor-diagnosis.md)比较了固定模型翻转真列、替换噪声及仅用真列训练的结果。','',
       '[Ours vs Lasso 专题](ours-vs-lasso/README.md)：有效 gate、LassoNet 组件与候选4的独立探索；包含不同数据和读出，请按各轮冻结口径阅读。LassoFlexNet 直接复用本看板已有24折，不重复训练。','',
       '[11月30日512维进展整理](<研究记录 Research Record/2026年11月30日 512维探索进展整理.md>)：按实现版本汇总已确认收益、失败对照、远端状态和待验证问题。本次仅整理已有证据，下面数据的更新时间不变。','',
       '[XOR旧版与有效 gate 审计](<研究记录 Research Record/2026年11月30日 XOR共享gate与有效gate代码结果审计.md>)：同批100%对0%的差距成立；有效幅度续训可以保留旧版100%的排名，训练配方与求解器仍有混杂。只读既有证据，没有新实验。','',
