@@ -16,6 +16,8 @@
 
 ## 当前工作
 
+[XOR 结构对标与可借鉴部件](<../调研 Search/文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md#十六xor-的结构对标与可借鉴部件>)对照 LassoNet、LassoFlexNet、NODE、TabNet 的输入表示、混合方式与选择约束，复用历史结构消融。当前先核对结构依据；固定轮次裁切保留为诊断，双层验证损失方案未被采用。本次没有新训练或模型修改。
+
 [512 维 XOR 每轮有效 gate 硬阈值与软阈值](current-dropout/xor-epoch-threshold/README.md)使用同一 ε 对照两种永久锁零规则，提供逐折逐轮列数、真列退出及最终翻转预测。
 
 [512 维 XOR 首裁推迟到第 36 轮](current-dropout/xor-budget-first36/README.md)复用第 24 轮六折对照。原先失败的四折仍在首裁各退出一列真特征，最终找全两列由两折减为一折。

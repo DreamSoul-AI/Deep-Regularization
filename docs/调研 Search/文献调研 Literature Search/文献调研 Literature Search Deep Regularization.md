@@ -451,6 +451,67 @@ LassoNet 的原生处理是正则路径：先训练 λ=0 的稠密模型，再�
 因此，本项目当前主结果先报告 ranking 与已知真值的一致性；需要下游结果时，再单独固定 budget 曲线或验证集选预算的完整流程，测试集只作最终评价。不能因为这种预算选择较复杂，就把预测结果与排序质量视为同一个问题。
 
 
+## 十六、XOR 的结构对标与可借鉴部件
+
+2026年12月1日定向核对。当前研究先比较已有强方法的输入表示、特征混合和选择约束，再决定具体修改。固定轮次裁切保留为机制诊断；双层验证损失方案未被采用。本节只读论文、代码与既有结果，没有训练、模型推理或修改当前配方。
+
+### 已有证据决定从哪里开始
+
+原 benchmark 的512维 XOR，六种神经选择器中 LassoNet 的 Recall@2 为100%，Concrete Autoencoder、FSNet、DeepPINK、CancelOut sigmoid、CancelOut softmax 均为0%。当前有效 gate 加 dropout 为25%。外部方法与当前六折没有建立逐行配对，不能由此把差距归因于某个组件。数值复用[图点存档](../../ours-vs-lasso/current-dropout/dimension-benchmark/points.json)与[比较条件](../../ours-vs-lasso/current-dropout/dimension-benchmark/README.md)。LassoNet 是本任务已有正面证据的首要结构参照。
+
+另外两份历史输入上的[11月23日结构消融](../../ours-vs-lasso/evidence/results/studies/xor_structural_20261123_continuation_v1/SUMMARY.md)提供了更具体的限制：
+
+| 历史对照 | 输入1 / 输入2的原生 Recall@2 | 可以支持的判断 |
+|---|---|---|
+| LassoNet 原生结构 | 100% / 100% | 该实现与训练配置能够恢复两列 |
+| 关闭 LassoNet 的加性 skip 预测，保留选择系数与 hierarchy | 100% / 100% | 加性线性预测分支不是这两个成功实例的必要条件 |
+| LassoNet 加入平方支路，并将其纳入同一原始特征约束 | 0% / 0% | 额外表示会改变学习结果，增加表达能力没有自动带来收益 |
+| 当前家族分别加入 skip、hierarchy 或路径 | 均为0% / 0% | 单独移植这些部件未建立收益 |
+
+这些历史训练使用720条训练样本、24,000次更新，当前实验使用另一批六折数据和240轮，不能拼成同一配对表。LassoNet 的主读出是首次删除路径，当前家族是最终非零范数。表中前三行没有 Top-2 边界歧义；原报告中若干其他消融的100%带有0–100%并列范围，不能作为稳定成功证据。[冻结配置](../../ours-vs-lasso/evidence/results/studies/xor_structural_20261123_continuation_v1/configuration.json) · [结构实现](../../ours-vs-lasso/evidence/experiments/deep_regularization/xor_structural_worker.py)
+
+### 当前网络的结构位置
+
+当前前向先对每列提供原始值与中心化平方值，两条通路共用一个 gate，然后在第一隐藏层相加。第一层每个隐藏单元都能接收全部原始特征的信息。后续 ReLU 网络学习交互。有效幅度把 gate 与两条输入权重列范数绑定，解决的是原始特征组的尺度与评分问题，没有另行要求每个隐藏单元只接收少数特征。[模型](../../../src/effective_gate.py) · [dropout 前向](../../../experiments/ours_vs_lasso/effective_gate_legacy_recipe.py)
+
+```mermaid
+flowchart LR
+    X[各原始特征] --> R[原值与逐列平方表示]
+    R --> G[按原始特征共享 gate]
+    G --> D[全连接混合所有输入列]
+    D --> N[ReLU 网络学习交互]
+    N --> Y[预测]
+```
+
+这说明应检查噪声进入交互模块的方式。它还不能证明全连接结构就是唯一原因，LassoNet 也使用全连接骨干，且[已知真列对照](../../ours-vs-lasso/current-dropout/xor-diagnosis.md)表明当前网络具有表达与学习 XOR 的能力。
+
+### 结构参照与适用边界
+
+| 参照 | 已核对的结构机制 | 对本项目可借鉴的部件 | 证据与限制 |
+|---|---|---|---|
+| LassoNet | skip 选择系数约束第一隐藏层对应特征的全部出边；近端步骤联合更新两者 | 直接约束真实输入通路，并核对约束如何影响梯度与支持集 | 本任务有强结果；加性 skip 的作用不能代替 hierarchy 与路径的整体作用，已有单部件移植未成功 |
+| LassoFlexNet | 逐特征 PLE/PFE、无可学习仿射参数的嵌入归一化、按原始特征绑定完整嵌入通路，再接 Mixer | 保留特征身份、控制表征尺度，并让所有输入通路经过同一选择约束 | 论文有表格预测和抗额外特征结果；团队本地版 XOR512 为0%，不代表官方实现成绩 |
+| NODE | 每棵可微树的每个深度学习稀疏选列，再用阈值判断的乘积组合得到叶子响应 | 每个计算单元使用少量特征，并显式组合这些局部判断 | 已有公开论文与官方实现；本项目尚无 NODE 的配对恢复成绩，不能宣称已解决 XOR512 |
+| TabNet | 每个决策步骤根据前一步表示生成逐样本 sparsemax mask，再处理选出的输入并汇总输出 | 学习多个局部特征组合，以及组合之间的信息传递 | 局部 mask 不等于全局删除；原始输入仍参与 mask 生成，需核对所有信息通路 |
+
+LassoNet 的选择系数通过约束关联深层权重，并不作为乘法 gate 直接乘在深层输入上。官方 `forward` 与 `prox` 分开实现预测和联合约束；本项目则在普通前向使用乘法 gate，在有效幅度坐标上作 ADMM 一致性更新。这里存在实际的参数化与梯度差异，不能用“都有 gate”概括。哪一项解释恢复差距仍待核对。[LassoNet 论文](https://jmlr.org/papers/v22/20-848.html) · [官方 model.py](https://github.com/lasso-net/lassonet/blob/master/lassonet/model.py)
+
+LassoFlexNet 最值得参考的是按原始特征组织表示与约束。其首个 feature-mixing 子层承担输入瓶颈，避免输入绕过层级限制；这一点在引入编码、归一化、残差时尤其需要核对。当前模型已经让原值和平方值共享 gate，并没有证据表明存在相同的绕行缺陷。[论文 §4、附录 B](https://arxiv.org/html/2603.20631v1#S4) · [本地实现与差异](../../ours-vs-lasso/LASSOFLEXNET.md)
+
+对标准平衡 XOR，有一个结构上的边界：单独任一真列与标签独立，所以对该列作任意固定逐列变换，仍有 P(Y=1 | φ(X_j))=1/2。这是本报告依据任务定义的推导。逐列编码可以帮助表示阈值，却不能单独产生 XOR 的预测信号；真正的收益必须经过交互模块。因此，不能直接照搬以单特征预测贡献为主要依据的筛选偏好，也不能把 PLE/PFE 的表格预测收益当作纯交互恢复证据。
+
+NODE 提供了更直接的局部交互结构。论文使用 entmax 选列，官方 ODST 类允许配置选择函数，类默认是 sparsemax；前向先得到稀疏选择加权的输入，再形成阈值分支的乘积。若两个深度选中 XOR 两列并学到符号边界，四个叶子即可表示四个象限的标签。这说明表示结构匹配，仍不保证优化能从512列中找到这两列。选择分布也可能尚未稀疏，深度增加会带来指数增长的叶子数。[NODE §3.1](https://arxiv.org/html/1909.06312v2#S3.SS1) · [官方 ODST 实现](https://github.com/Qwicen/node/blob/master/lib/odst.py)
+
+TabNet 的决策步骤是网络内部结构，不是训练到某一轮才裁切。作者实现使用 sparsemax 得到样本级 mask，并累积各步骤的预测贡献。它适合对照共享全局 gate 与局部选择的区别，但不能将 mask 总和直接解释为某列已经从整个模型中移除。[TabNet 论文](https://arxiv.org/html/1908.07442v5) · [作者实现](https://github.com/google-research/google-research/blob/master/tabnet/tabnet_model.py)
+
+### 当前判断与后续判读
+
+LassoNet 优先作为已有成功证据的完整参照，NODE 优先作为局部稀疏交互单元的结构参照，LassoFlexNet 用于核对逐列表示和完整特征组约束，TabNet 用于核对逐样本、多步骤选择。这个次序依据任务匹配与已核验材料，不是性能排名，也没有选定需要立即移植的最终结构。
+
+下一步结构设计必须明确每个部件解决什么问题，并复用上述负结果。尤其需要区分全局特征稀疏和单个隐藏单元的输入稀疏、逐列变换和跨列交互、路径排名和单个模型权重。不能再把单独加 skip、去平方、增加 warm-up 或修改裁切轮次作为未经历史核对的新方向。若后续进入实验，应先保持数据、训练预算与评价读出可比，额外搜索和下游重训分别记账。
+
+本轮阅读范围为 LassoNet 方法与官方模型源码、LassoFlexNet §4和附录B及本地实现、NODE §3和官方 ODST、TabNet 结构章节和作者实现。未审计这些论文的全部证明或重跑其基准。截至本次读取，LassoFlexNet [官方仓库](https://github.com/BorealisAI/lassoflexnet)仍只有 code coming soon。远端 dev 已读取到 d2b54eeae，条件标签 diffusion 研究单独保留，未混入本节的结构收益判断。
+
 ## 沟通与同步入口
 
 [AI 沟通流程](https://dreamsoul.feishu.cn/docx/BXz0dmV0QoNkjyxcO6Ec6ijencm) 保留讨论和决定的演进。完整沟通原件、用户配置、工具回执及论文 PDF 不随此文档提交。
