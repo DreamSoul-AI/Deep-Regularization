@@ -4,6 +4,7 @@
 
 ## Research notes
 
+- [512 维 Ring 与 XOR 的 ADMM 学习率复核](<docs/研究记录 Research Record/2026-12-02 512维 Ring 与 XOR 的 ADMM 学习率复核.md>)
 - [XOR / Ring 研究线程总结（2026-09-20）](docs/research/20260920-xor-ring-thread/README.md)
 - [会议汇报：承接 09/06 讨论](docs/research/20260920-xor-ring-thread/MEETING_REPORT.md)
 - [128 维全部 baseline 对照](docs/research/20260920-xor-ring-thread/baseline_128_table.md)
