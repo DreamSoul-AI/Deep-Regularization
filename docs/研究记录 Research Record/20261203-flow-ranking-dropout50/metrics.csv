@@ -1,0 +1,9 @@
+recipe,task,folds,recall_at_2,both_ranked,both_in_z,both_ranked_and_in_z,exact_z,median_active_z
+wide_warmup_dropout,xor,12,0.9166666666666666,10,12,10,0,14.0
+wide_warmup_dropout,ring,12,1.0,12,12,12,0,33.5
+mlp_warmup_dropout50,xor,12,0.875,9,12,9,0,13.5
+mlp_warmup_dropout50,ring,12,1.0,12,12,12,0,33.0
+constant_all,xor,12,0.5416666666666666,6,9,6,0,72.5
+constant_all,ring,12,1.0,12,12,12,0,154.0
+resnet_warmup_dropout50,xor,12,0.875,10,11,10,0,14.0
+resnet_warmup_dropout50,ring,12,1.0,12,12,12,0,36.0

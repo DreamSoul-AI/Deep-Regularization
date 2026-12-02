@@ -1,12 +1,35 @@
 # Deep Regularization 实验看板
 
-更新时间：2026-11-29 03:16（北京时间）。这是当前唯一汇总入口；旧日期记录只作方法与证据追溯。
+更新时间：2026-12-03（北京时间）。这是当前唯一汇总入口；旧日期记录只作方法与证据追溯。
 
 512维全量任务：**38/38条方法线完成**，已核验912/912个逐折结果。范围为 XOR、Ring、Ring+XOR、Ring+XOR+Sum，各1000样本、普通六折，只做ranking，不调参或下游重训。全量指本轮声明的方法清单，不扩到原CLI的attr-t、10模型bootstrap attr-b、普通NN预测或DAG2000维。
 
 512维新增 score 对照6条方法线，已核验144个逐折结果，合计44条方法线。
 
 128维也已完成36条方法线、864个逐折结果。下方并列保留两张完整表；方法名只写名称，实现和参数差异统一放在表后。有效 gate 重建参照尚未跑128维，不用旧报告数字填入本轮表。
+
+## 512 维 Flow Matching 完整复跑
+
+**MLP 的 $Y$ 预热只训练 gate。** 种子 7、8、9，每任务 18 个 Fold。只训 gate 时，50% feature dropout 的 XOR/Ring 为 2/18、0/18，无 dropout 两项均为 0/18。相同 Fold 的联合预热，50% 组两项均为 18/18，无 dropout 组是 11/18、17/18。 [预热冻结对照](<研究记录 Research Record/2026-12-03 512维 Flow Matching 骨干配对实验.md#y-预热只训练-gate>)
+
+**MLP 与 ResNet 的训练对齐。** 种子 7、8、9，同数据、学习率、预热和 ADMM。预热 50% dropout 时，MLP 和 ResNet 的 XOR 分别为 18/18、12/18，Ring 都是 18/18。全程无 dropout 时，XOR 分别为 11/18、8/18，Ring 分别为 17/18、16/18。 [骨干配对报告和图](<研究记录 Research Record/2026-12-03 512维 Flow Matching 骨干配对实验.md>)
+
+**新增数据种子 7、8、9。** 每任务各 18 个 Fold，旧 32 通道 MLP（预热 60% dropout）在 XOR/Ring 为 14/18、18/18，ResNet（预热 50%）为 12/18、18/18。原始列小 MLP 为 18/18、3/18。无 dropout ResNet 从 6,000 步续到 12,000 步后，XOR 保持 8/18，Ring 从 16/18 到 18/18。 [新增种子配对报告](<研究记录 Research Record/2026-12-03 512维 Flow Matching 新种子配对对照.md>)
+
+**50% 预热 feature dropout 复核。** 同一批 Fold，恒定学习率的 ResNet 在 XOR 从 6/12 到 10/12，Ring 保持 12/12。MLP 从 60% 改为 50% 后 XOR 为 9/12，Ring 仍为 12/12。两个 50% 配方都在进入 ADMM 时关闭 dropout。 [50% 的逐 Fold 结果](<研究记录 Research Record/2026-12-03 512维 Ring 与 XOR Flow Matching 完整复跑.md#50-预热-feature-dropout>)
+
+**XOR 种子 4、Fold 2 的后段诊断。** 无 dropout 的 ResNet 从 6,000 续训到 12,000 步 ADMM，真值从第 59、9 到第 30、9。另从同一预热状态只在 ADMM 阶段启用 50% 列 dropout，曾到前二，终点第 5、4。把 AG 直接放进训练软阈值左侧没有复现排名收益。 [续训、后段 dropout 与阈值核对](<研究记录 Research Record/2026-12-02 512维 Ring 与 XOR 的 ADMM 学习率复核.md#xor-fold-2-的后段续训与软阈值复核2026-12-03>)
+
+Ring 与 XOR 各用种子 4、5 的完整 six-fold cross-validation。比较四个既有配方，每项任务各 12 个 Fold，从头训练并对齐数据划分。
+
+| 配方 | XOR 两列都进前二 | Ring 两列都进前二 |
+| --- | ---: | ---: |
+| 32 通道 MLP，仅预热启用列 dropout | 10/12 | 12/12 |
+| 32 通道 ResNet，恒定学习率 | 6/12 | 12/12 |
+| 32 通道 ResNet，余弦学习率 | 4/12 | 12/12 |
+| 原始列 MLP，延迟软阈值 | 11/12 | 0/12 |
+
+两项任务共用时，32 通道 MLP 仅在预热使用 60% 列 dropout 的配方最好。两项任务的所有 Fold 均在终点 $Z$ 保留两列真值。原始列 MLP 的 XOR 单项前二命中最高。[逐 Fold 结果、图和复跑命令](<研究记录 Research Record/2026-12-03 512维 Ring 与 XOR Flow Matching 完整复跑.md>)
 
 ## 512维 Ring 的平方特征对照
 

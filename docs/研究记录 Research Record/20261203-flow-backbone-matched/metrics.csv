@@ -1,0 +1,9 @@
+recipe,task,folds,recall_at_2,both_ranked,both_in_z,both_ranked_and_in_z,exact_z,median_active_z
+mlp_50,xor,18,1.0,18,18,18,0,11.0
+mlp_50,ring,18,1.0,18,18,18,0,46.0
+resnet_50,xor,18,0.75,12,15,12,0,12.0
+resnet_50,ring,18,1.0,18,18,18,0,41.5
+mlp_0,xor,18,0.6388888888888888,11,13,11,0,18.0
+mlp_0,ring,18,0.9722222222222222,17,18,17,0,74.0
+resnet_0,xor,18,0.4444444444444444,8,11,8,0,134.5
+resnet_0,ring,18,0.9444444444444444,16,18,16,0,150.0

@@ -5,6 +5,7 @@ from copy import deepcopy
 import json
 import math
 from pathlib import Path
+from time import sleep
 
 import torch
 import numpy as np
@@ -41,7 +42,7 @@ def constant(optimizer):
     return torch.optim.lr_scheduler.ConstantLR(optimizer,factor=1.,total_iters=BUDGET)
 
 
-def fit(initial_weights, x, y, heldout_x, heldout_y, c):
+def fit(initial_weights, x, y, heldout_x, heldout_y, c, *, confirm_constant=False):
     model = make_model(512,"resnet",128).cuda()
     model.load_state_dict(initial_weights)
     optimizer = cuda_optimizer(model.parameters())
@@ -77,14 +78,18 @@ def fit(initial_weights, x, y, heldout_x, heldout_y, c):
             return schedule
         return cosine
 
-    for name in ("original_cosine","higher_floor","constant_admm","constant_all"):
+    names = (("original_cosine", "constant_all") if confirm_constant else
+             ("original_cosine", "higher_floor", "constant_admm", "constant_all"))
+    for name in names:
         start = dict(warmup)
         schedule = continuation(name,start)
         history = []
         init_lr = float(optimizer.param_groups[0]["lr"])
+        previous_support = None
         print(name, "ADMM start LR",init_lr,flush=True)
 
         def record(step,z,dual,previous_z,previous_dual):
+            nonlocal previous_support
             row = measure(model,z,WARMUP+step)
             if step != STEPS_PER_CANDIDATE:
                 row.pop("scores")
@@ -93,6 +98,11 @@ def fit(initial_weights, x, y, heldout_x, heldout_y, c):
             row["truth_z"] = z[:2].tolist()
             row["primal_max"] = (model.gate.detach()-z).abs().max().item()
             row["truth_primal_abs"] = (model.gate[:2].detach()-z[:2]).abs().tolist()
+            if confirm_constant:
+                support = z.ne(0)
+                row["support_flips"] = (None if previous_support is None else
+                                        (support != previous_support).count_nonzero().item())
+                previous_support = support
             if step in (3008,4992,5504,5760,5984,STEPS_PER_CANDIDATE):
                 row["heldout"] = probe(model,heldout_x,heldout_y,93)
             history.append(row)
@@ -167,8 +177,21 @@ def run(args):
     args.out.parent.mkdir(parents=True,exist_ok=True)
     receipt = dict(x_steps=X_STEPS,y_warmup_steps=WARMUP,y_admm_steps=STEPS_PER_CANDIDATE,
                    C=previous["C"],tail_only=args.tail_only,runs=[])
-    if args.out.exists():
-        receipt = json.loads(args.out.read_text(encoding="utf-8"))
+    if args.confirm_constant:
+        receipt.update(confirm_constant=True, seeds=list(args.seeds), folds=list(args.folds), torch=torch.__version__,
+                       gpu=torch.cuda.get_device_name())
+    pending = args.out.with_suffix(".partial")
+    recovery = pending if args.confirm_constant and pending.is_file() else args.out
+    if recovery.exists():
+        saved = json.loads(recovery.read_text(encoding="utf-8"))
+        if args.confirm_constant and {key: value for key, value in saved.items() if key != "runs"} != {
+            key: value for key, value in receipt.items() if key != "runs"
+        }:
+            raise ValueError("Output already contains a different experiment configuration")
+        receipt = saved
+    if args.confirm_constant:
+        confirm(args, previous, receipt, pending)
+        return
     done = {(row["task"],row["seed"]) for row in receipt["runs"]}
     for seed in args.seeds:
         cases={task:next(generate_cases(seed,task,512)) for task in ("xor","ring")}
@@ -202,10 +225,66 @@ def run(args):
             args.out.write_text(json.dumps(receipt,allow_nan=False,separators=(",", ":"))+"\n",encoding="utf-8")
 
 
+def confirm(args, previous, receipt, pending):
+    done = {(row["task"], row["seed"], row["fold"]) for row in receipt["runs"]}
+    reference_cases = {(row["task"], row["seed"], row.get("fold", previous["fold"])) for row in previous["runs"]}
+    for seed in args.seeds:
+        # Each generator seeds NumPy globally. Materialize one before starting the other.
+        xor_cases = list(generate_cases(seed, "xor", 512))
+        ring_cases = list(generate_cases(seed, "ring", 512))
+        for fold in args.folds:
+            cases = {"xor": xor_cases[fold], "ring": ring_cases[fold]}
+            anchor = cases["xor"]
+            for key in ("x", "train", "test"):
+                np.testing.assert_array_equal(anchor[key], cases["ring"][key])
+            if any((task, seed, fold) in reference_cases for task in cases):
+                raise ValueError(f"Seed {seed}, fold {fold} already appears in the reference")
+            if all((task, seed, fold) in done for task in cases):
+                continue
+            fit_rows = np.random.default_rng(15).permutation(anchor["train"])[128:]
+            test = anchor["test"]
+            assert not np.intersect1d(fit_rows, test).size
+            x = torch.as_tensor(anchor["x"], dtype=torch.float32, device="cuda")
+            pretrained = make_model(512, "resnet", 128).cuda()
+            print(f"seed={seed} fold={fold}: shared X pretraining", flush=True)
+            pretrain_x(pretrained, x[fit_rows], x[test])
+            for task, case in cases.items():
+                if (task, seed, fold) in done:
+                    continue
+                print(f"{task} seed={seed} fold={fold}", flush=True)
+                y = torch.as_tensor(2 * case["y"] - 1, dtype=torch.float32, device="cuda")[:, None]
+                arms = fit(pretrained.state_dict(), x[fit_rows], y[fit_rows], x[test], y[test],
+                           receipt["C"][task], confirm_constant=True)
+                constant_arm = arms["constant_all"]
+                assert abs(constant_arm["start_lr"] - BASE_LR) < 1e-9
+                assert all(row["lr_next"] == constant_arm["start_lr"] for row in constant_arm["history"])
+                receipt["runs"].append(dict(task=task, seed=seed, fold=fold, data_sha256=digest(case),
+                                            train_rows=len(fit_rows), test_rows=len(test), arms=arms))
+                pending.write_text(json.dumps(receipt, allow_nan=False, separators=(",", ":"))+"\n",
+                                   encoding="utf-8")
+                publish_receipt(pending, args.out)
+    if pending.is_file():
+        publish_receipt(pending, args.out)
+
+
+def publish_receipt(pending, output):
+    for attempt in range(6):
+        try:
+            pending.replace(output)
+            return
+        except PermissionError:
+            if attempt == 5:
+                raise
+            sleep(.15)
+
+
 if __name__ == "__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--reference",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--seeds",type=int,nargs="+",default=(4,5))
-    parser.add_argument("--tail-only",action="store_true")
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--tail-only",action="store_true")
+    modes.add_argument("--confirm-constant",action="store_true")
+    parser.add_argument("--folds", type=int, nargs="+", choices=range(6), default=(2, 3))
     run(parser.parse_args())
