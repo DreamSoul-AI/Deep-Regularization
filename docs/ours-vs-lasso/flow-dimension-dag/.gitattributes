@@ -1,0 +1,4 @@
+source/** -text -whitespace
+PROTOCOL.md -text
+freeze.json -text whitespace=cr-at-eol
+*.csv text eol=lf

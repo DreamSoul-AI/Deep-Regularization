@@ -1,0 +1,25 @@
+﻿method,chain_top7_percent,chain_top14_percent,chain_fork_top81_percent,chain_fork_top162_percent
+Saliency maps,14.3,14.3,9.9,13.0
+Integrated gradient,14.3,16.7,9.7,13.8
+DeepLift,14.3,16.7,9.7,13.8
+Input × Gradient,14.3,14.3,9.1,13.4
+SmoothGrad,14.3,14.3,9.7,13.6
+Guided backpropagation,14.3,14.3,9.9,13.0
+Deconvolution,14.3,14.3,9.9,13.0
+Feature ablation,14.3,14.3,9.1,13.6
+Feature permutation,11.9,16.7,9.3,14.2
+Shapley value sampling,14.3,16.7,9.1,13.6
+Mutual information,14.3,14.3,7.0,10.3
+mRMR,16.7,19.0,6.6,11.5
+LassoNet,14.3,14.3,6.8,11.1
+Relief,14.3,14.3,6.8,9.5
+Concrete Autoencoder,2.4,11.9,4.9,8.0
+FSNet,0.0,0.0,3.9,9.3
+CancelOut (softmax),9.5,23.8,7.0,12.1
+CancelOut (sigmoid),16.7,19.0,9.7,14.8
+DeepPINK,14.3,14.3,8.4,12.3
+Random Forest,21.4,40.5,12.8,17.9
+TreeSHAP,28.6,42.9,13.4,17.3
+Flow Matching,14.285714285714286,14.285714285714286,6.995884773662552,12.757201646090536
+旧监督 · 开 dropout,16.666666666666668,21.428571428571427,12.139917695473251,17.695473251028808
+旧监督 · 关 dropout,14.285714285714286,19.047619047619044,10.699588477366255,14.814814814814815

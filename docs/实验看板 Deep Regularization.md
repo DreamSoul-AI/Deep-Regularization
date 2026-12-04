@@ -1,5 +1,7 @@
 # Deep Regularization 实验看板
 
+[条件标签去噪选列的五档维度与 DAG 对照](ours-vs-lasso/flow-dimension-dag/README.md)汇总 114 个本地拟合和茂哥在 512 维的 36 个逐折结果。内含基线折线图、DAG 两档预算、逐折命中与重绘入口。
+
 [512 维 XOR 每轮硬、软阈值对照](ours-vs-lasso/current-dropout/xor-epoch-threshold/README.md)列出有效 gate 永久锁零后剩余的特征数、真列退出轮次与翻转表现。
 
 [512 维 XOR 首裁时机对照](ours-vs-lasso/current-dropout/xor-budget-first36/README.md)报告第 24 与第 36 轮首裁的逐折真列退出、Recall@2 及翻转预测。
