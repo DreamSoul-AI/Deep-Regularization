@@ -1,0 +1,11 @@
+{
+  "freeze_sha256": "12a1fc7a38e847273f485ff2cc82603a217b5a53fc58c453762904d6612549f5",
+  "frozen_files": 15,
+  "dataset_instances": 9,
+  "data_seeds_per_dimension": 3,
+  "common_pretrains": 54,
+  "verified_endpoints": 108,
+  "paired_folds": 54,
+  "fold_boundary_ties": 0,
+  "summary_rows": 12
+}

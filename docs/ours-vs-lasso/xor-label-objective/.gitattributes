@@ -1,0 +1,4 @@
+runner.py -text -whitespace
+PROTOCOL.md -text whitespace=cr-at-eol
+freeze.json -text whitespace=cr-at-eol
+*.csv text eol=lf

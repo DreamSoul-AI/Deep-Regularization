@@ -1,5 +1,7 @@
 # Deep Regularization 实验看板
 
+[高维 XOR 新种子配对对照](ours-vs-lasso/xor-label-objective/README.md)。512 维直接预测与标签去噪均 18/18 折找齐；1024 维分别为 7/18 与 5/18；2048 维均为 1/18。
+
 [条件标签去噪选列的五档维度与 DAG 对照](ours-vs-lasso/flow-dimension-dag/README.md)汇总 114 个本地拟合和茂哥在 512 维的 36 个逐折结果。内含基线折线图、DAG 两档预算、逐折命中与重绘入口。
 
 [512 维 XOR 每轮硬、软阈值对照](ours-vs-lasso/current-dropout/xor-epoch-threshold/README.md)列出有效 gate 永久锁零后剩余的特征数、真列退出轮次与翻转表现。
