@@ -1,5 +1,7 @@
 # Deep Regularization 实验看板
 
+2026 年 12 月 8 日补充。[ARCENE 和 DEXTER 调参与诊断](ours-vs-lasso/binary-main/wide-refine/README.md)保持 Flow + gate + ADMM 不变。原随机森林种子下，ARCENE 从第 13 升至第 3，DEXTER 仍为第 17。五个评估种子下两者的平均改善都不到 0.001，原表与补充结果分别列出。
+
 2026 年 12 月 8 日更新。[三张主表与运行记录](ours-vs-lasso/binary-main/README.md)固定 Flow + gate + ADMM 二分类方法，分别报告[合成恢复](ours-vs-lasso/binary-main/table1.md)、[原划分随机森林](ours-vs-lasso/binary-main/table2.md)和[Higgs 扩列预测](ours-vs-lasso/binary-main/table3.md)。多分类与回归保留外部结果。[配对重采样](ours-vs-lasso/binary-main/uncertainty.md)说明原数据表的小幅分差有多稳定。下方保留此前结果。
 
 [两套基准与三张主表](<研究计划 Research Plan Deep Regularization.md#两套基准与三张主表>)列出合成信号恢复、原数据随机森林评价及 NeurIPS 2023 扩列表格预测的范围、现有结果与待补项目。DAG、TabZilla 和 TabReD 暂缓。

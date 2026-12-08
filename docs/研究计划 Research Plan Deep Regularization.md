@@ -6,6 +6,8 @@
 
 ### 两套基准与三张主表
 
+[表 2 的补充验证](ours-vs-lasso/binary-main/wide-refine/README.md)显示，ARCENE 的名次对随机森林种子和列序敏感，DEXTER 的留出分数没有随内部验证分数改善。后续判断稳定性时需分开报告选择器重训与下游评估波动。此次五个种子仅覆盖下游评估。
+
 | 主表 | 回答的问题 | 建议覆盖范围 | 已有结果与缺口 |
 |---|---|---|---|
 | 1　Feature-Selection-Benchmark 合成任务 | 非线性信号淹没在大量无关列中时，能否找齐真实列 | XOR、Ring、Ring+XOR、Ring+XOR+Sum，各取 128、256、512、1024、2048 维 | [统一六折结果](ours-vs-lasso/binary-main/table1.md)使用完整外层训练折，开发与评测分开。每格只有一个生成种子，泛化到更多实例仍需验证 |
