@@ -1,5 +1,15 @@
 # Deep Regularization 实验看板
 
+2026 年 12 月 8 日更新。[三张主表与运行记录](ours-vs-lasso/binary-main/README.md)固定 Flow + gate + ADMM 二分类方法，分别报告[合成恢复](ours-vs-lasso/binary-main/table1.md)、[原划分随机森林](ours-vs-lasso/binary-main/table2.md)和[Higgs 扩列预测](ours-vs-lasso/binary-main/table3.md)。多分类与回归保留外部结果。[配对重采样](ours-vs-lasso/binary-main/uncertainty.md)说明原数据表的小幅分差有多稳定。下方保留此前结果。
+
+[两套基准与三张主表](<研究计划 Research Plan Deep Regularization.md#两套基准与三张主表>)列出合成信号恢复、原数据随机森林评价及 NeurIPS 2023 扩列表格预测的范围、现有结果与待补项目。DAG、TabZilla 和 TabReD 暂缓。
+
+[Higgs 98k 等预算联合搜索](ours-vs-lasso/neurips23-higgs/TUNED.md)完成六种输入下的全列与选列管线比较，每条管线各搜索 100 次后用 10 个种子复评。选 28 列的测试 AUROC 在 60 次配对中均高于调参后的全列 MLP。按 AUROC 解读，六组均值仍略低于各自的 NeurIPS 最佳 MLP 报告值。[主比较与交叉对照图](ours-vs-lasso/neurips23-higgs/tuned-comparison.png) · [研究计划第六节](<研究计划 Research Plan Deep Regularization.md>)
+
+Feature-Selection-Benchmark 的五个二分类数据集按原始验证集的随机森林表现比较 Flow + gate + ADMM、LassoFlexNet 本地复现及原仓库基线。表内同时给出归档基线和相同训练预算的 RF 选列对照。[真实数据比较表](ours-vs-lasso/real-benchmark/README.md) · [分数与排名折线图](ours-vs-lasso/real-benchmark/comparison.png)
+
+[Higgs 98k 与论文报告值的直接比较](ours-vs-lasso/neurips23-higgs/CLAIMS.md)用 NeurIPS 公开评分函数复算六种输入下的预测，列出 LassoFlexNet 表 8 两种解释下的差值。[原表和早期本地复现](ours-vs-lasso/neurips23-higgs/COMPARISON.md)保留四种扩列设置下的全列 MLP、单变量 F 检验、条件去噪、LassoFlexNet 选 28 列和端到端预测。[最初三种方案的试跑](ours-vs-lasso/neurips23-higgs/README.md)
+
 [高维 XOR 新种子配对对照](ours-vs-lasso/xor-label-objective/README.md)。512 维直接预测与标签去噪均 18/18 折找齐；1024 维分别为 7/18 与 5/18；2048 维均为 1/18。
 
 [条件标签去噪选列的五档维度与 DAG 对照](ours-vs-lasso/flow-dimension-dag/README.md)汇总 114 个本地拟合和茂哥在 512 维的 36 个逐折结果。内含基线折线图、DAG 两档预算、逐折命中与重绘入口。

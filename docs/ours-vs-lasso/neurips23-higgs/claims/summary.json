@@ -1,0 +1,276 @@
+{
+  "upstream": "a02a7ee6989549738ec5924ec006839007342771",
+  "scorer_sha256": "ca032426976b3946305e1b64cc4825b585a8e7b05dc7f2cace362060f2050ac8",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "mappings": {
+    "corrupted_feats": {
+      "cases": [
+        "random_feats-50",
+        "random_feats-75",
+        "corrupted_feats-50",
+        "corrupted_feats-75"
+      ],
+      "paper_mean": 0.8142499999999999,
+      "local_auc": 0.8059649268701586,
+      "mean_delta_auc": -0.008285073129841392,
+      "mean_delta_accuracy_pp": -8.852715451300345,
+      "higher_auc": 0,
+      "higher_accuracy": 0
+    },
+    "secondorder_feats": {
+      "cases": [
+        "random_feats-50",
+        "random_feats-75",
+        "secondorder_feats-50",
+        "secondorder_feats-75"
+      ],
+      "paper_mean": 0.8142499999999999,
+      "local_auc": 0.8098191313175112,
+      "mean_delta_auc": -0.004430868682488848,
+      "mean_delta_accuracy_pp": -8.50965068842427,
+      "higher_auc": 1,
+      "higher_accuracy": 0
+    }
+  },
+  "prediction_arrays": 120,
+  "test_rows": 19610,
+  "results": [
+    {
+      "case": "random_feats-50",
+      "label": "独立高斯 50%",
+      "table": 7,
+      "printed": 0.819,
+      "flow": {
+        "accuracy_pct": 72.53187149413564,
+        "auroc": 0.8057923055630128,
+        "accuracy_sd_pp": 0.12512402041996212,
+        "auroc_sd": 0.0008744483869249835,
+        "kept": 19,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "3c82a43b6d8f195b5dbfc75905a78bbef50b6c7f8193e941ed94646e77a9c5fd"
+      },
+      "full": {
+        "accuracy_pct": 71.10912799592045,
+        "auroc": 0.7870304757894452,
+        "accuracy_sd_pp": 0.18560292542163664,
+        "auroc_sd": 0.0012896416230974402,
+        "kept": 28,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "cb34ea2a15380711d69b29ad5a6dd39783c4a2edba7b318e9f8fe3fcd2aedc3c"
+      },
+      "delta_if_auc": -0.013207694436987105,
+      "delta_if_accuracy_pp": -9.368128505864348,
+      "local_gain_auc": 0.018761829773567627,
+      "local_gain_pp": 1.4227434982151947,
+      "local_wins_auc": 10,
+      "local_wins_accuracy": 10,
+      "best_paper_mlp": 0.814,
+      "best_methods": [
+        "RF + MLP",
+        "Deep Lasso + MLP"
+      ],
+      "delta_best_mlp_if_auc": -0.0082076944369871,
+      "no_fs_paper": 0.798,
+      "deep_lasso": 0.814
+    },
+    {
+      "case": "random_feats-75",
+      "label": "独立高斯 75%",
+      "table": 7,
+      "printed": 0.81,
+      "flow": {
+        "accuracy_pct": 72.63131055583887,
+        "auroc": 0.8062725343773259,
+        "accuracy_sd_pp": 0.1718745491723879,
+        "auroc_sd": 0.0008556946449988341,
+        "kept": 18,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "103ef75b658666b2f9348ace4bf76bc095596b62a15192de920785f1e4da7ca4"
+      },
+      "full": {
+        "accuracy_pct": 69.2080571137175,
+        "auroc": 0.7614484897770063,
+        "accuracy_sd_pp": 0.20056425102478184,
+        "auroc_sd": 0.0013482045651359315,
+        "kept": 28,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "dffd42ad2c0b14c179967f8f7b8730b654176837b9e5da0562a01a827e1bfdb9"
+      },
+      "delta_if_auc": -0.00372746562267412,
+      "delta_if_accuracy_pp": -8.368689444161134,
+      "local_gain_auc": 0.044824044600319815,
+      "local_gain_pp": 3.4232534421213656,
+      "local_wins_auc": 10,
+      "local_wins_accuracy": 10,
+      "best_paper_mlp": 0.814,
+      "best_methods": [
+        "RF + MLP",
+        "Deep Lasso + MLP"
+      ],
+      "delta_best_mlp_if_auc": -0.007727465622674012,
+      "no_fs_paper": 0.778,
+      "deep_lasso": 0.814
+    },
+    {
+      "case": "corrupted_feats-50",
+      "label": "加噪副本 50%",
+      "table": 8,
+      "printed": 0.817,
+      "flow": {
+        "accuracy_pct": 72.63335033146356,
+        "auroc": 0.8066108353898288,
+        "accuracy_sd_pp": 0.1647363508678738,
+        "auroc_sd": 0.001288449053248303,
+        "kept": 17,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "c4bdd335a3894947a08e56bec3fe944c7dc3f2c014b96396e1bf1b11c868812f"
+      },
+      "full": {
+        "accuracy_pct": 71.69964303926568,
+        "auroc": 0.7958673182750641,
+        "accuracy_sd_pp": 0.13767541093644717,
+        "auroc_sd": 0.0012491423201767661,
+        "kept": 28,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "bc7a07f3963bddff49606704e09ac1fb5ad4ccb2ffdf8bbb5ed323d85d1966fa"
+      },
+      "delta_if_auc": -0.010389164610171142,
+      "delta_if_accuracy_pp": -9.066649668536428,
+      "local_gain_auc": 0.01074351711476491,
+      "local_gain_pp": 0.9337072921978589,
+      "local_wins_auc": 10,
+      "local_wins_accuracy": 10,
+      "best_paper_mlp": 0.815,
+      "best_methods": [
+        "XGBoost + MLP",
+        "Deep Lasso + MLP"
+      ],
+      "delta_best_mlp_if_auc": -0.00838916461017114,
+      "no_fs_paper": 0.802,
+      "deep_lasso": 0.815
+    },
+    {
+      "case": "corrupted_feats-75",
+      "label": "加噪副本 75%",
+      "table": 8,
+      "printed": 0.811,
+      "flow": {
+        "accuracy_pct": 72.49260581336054,
+        "auroc": 0.8051840321504669,
+        "accuracy_sd_pp": 0.15794181100238103,
+        "auroc_sd": 0.001109055684680229,
+        "kept": 15,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "1740ee8eda13e34daf9cfaa562aca675159125c064ea0a67f270bdbf2c9e9026"
+      },
+      "full": {
+        "accuracy_pct": 70.41662417134114,
+        "auroc": 0.7785673490866237,
+        "accuracy_sd_pp": 0.11306120741116546,
+        "auroc_sd": 0.0020600185708378608,
+        "kept": 28,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "c7e705d120a913fd8cac1f26d3c615a36429b9d0a71446ca2b019ec70fe47f36"
+      },
+      "delta_if_auc": -0.005815967849533199,
+      "delta_if_accuracy_pp": -8.607394186639468,
+      "local_gain_auc": 0.026616683063843093,
+      "local_gain_pp": 2.0759816420193786,
+      "local_wins_auc": 10,
+      "local_wins_accuracy": 10,
+      "best_paper_mlp": 0.813,
+      "best_methods": [
+        "Deep Lasso + MLP"
+      ],
+      "delta_best_mlp_if_auc": -0.00781596784953309,
+      "no_fs_paper": 0.788,
+      "deep_lasso": 0.813
+    },
+    {
+      "case": "secondorder_feats-50",
+      "label": "二阶乘积 50%",
+      "table": 8,
+      "printed": 0.817,
+      "flow": {
+        "accuracy_pct": 73.03365629780725,
+        "auroc": 0.8117675723073736,
+        "accuracy_sd_pp": 0.19076491942618884,
+        "auroc_sd": 0.0009553286930205904,
+        "kept": 17,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "a6c14f267a3af695d949d4839f9c4247fe604a85676703c592094b5722cfad3a"
+      },
+      "full": {
+        "accuracy_pct": 72.69862315145333,
+        "auroc": 0.8063515471133794,
+        "accuracy_sd_pp": 0.2062847588570757,
+        "auroc_sd": 0.0017873803649727656,
+        "kept": 28,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "5d86cd197811b00ea69bd8dca76fd462d6064f32979cee7fa3f3e7121ca1a6c1"
+      },
+      "delta_if_auc": -0.005232427692626329,
+      "delta_if_accuracy_pp": -8.666343702192734,
+      "local_gain_auc": 0.005416025193994156,
+      "local_gain_pp": 0.33503314635390635,
+      "local_wins_auc": 10,
+      "local_wins_accuracy": 9,
+      "best_paper_mlp": 0.819,
+      "best_methods": [
+        "AM + MLP"
+      ],
+      "delta_best_mlp_if_auc": -0.007232427692626331,
+      "no_fs_paper": 0.811,
+      "deep_lasso": 0.815
+    },
+    {
+      "case": "secondorder_feats-75",
+      "label": "二阶乘积 75%",
+      "table": 8,
+      "printed": 0.811,
+      "flow": {
+        "accuracy_pct": 73.46455889852115,
+        "auroc": 0.8154441130223322,
+        "accuracy_sd_pp": 0.15055008918394003,
+        "auroc_sd": 0.0010690718460516914,
+        "kept": 12,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "185b94556b57edc2221f36426f898b4e1e6be7c2bb34fa69ec605950faa53374"
+      },
+      "full": {
+        "accuracy_pct": 72.11320754716981,
+        "auroc": 0.8002586610877133,
+        "accuracy_sd_pp": 0.1523244928237147,
+        "auroc_sd": 0.0011703215640658548,
+        "kept": 28,
+        "max_scorer_error": 0.0,
+        "predictions_sha256": "84ae561169711d8acc6074e8fae3d75e7fcbeb8dcbd3050dd9f82bab29258c4e"
+      },
+      "delta_if_auc": 0.004444113022332163,
+      "delta_if_accuracy_pp": -7.635441101478861,
+      "local_gain_auc": 0.015185451934618965,
+      "local_gain_pp": 1.3513513513513515,
+      "local_wins_auc": 10,
+      "local_wins_accuracy": 10,
+      "best_paper_mlp": 0.821,
+      "best_methods": [
+        "XGBoost + MLP",
+        "Deep Lasso + MLP"
+      ],
+      "delta_best_mlp_if_auc": -0.005555886977667734,
+      "no_fs_paper": 0.808,
+      "deep_lasso": 0.821
+    }
+  ]
+}

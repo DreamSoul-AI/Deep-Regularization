@@ -1,0 +1,8047 @@
+{
+  "points": [
+    {
+      "method": "chosen",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 2,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.5833333333333334,
+      "sd": 0.2041241452319315,
+      "all_true": 1,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.8333333333333334,
+      "sd": 0.408248290463863,
+      "all_true": 5,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.5,
+      "sd": 0.31622776601683794,
+      "all_true": 1,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.75,
+      "sd": 0.4183300132670378,
+      "all_true": 4,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 1,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.16666666666666666,
+      "sd": 0.408248290463863,
+      "all_true": 1,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.5833333333333334,
+      "sd": 0.3763863263545405,
+      "all_true": 2,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 4,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.16666666666666666,
+      "sd": 0.25819888974716115,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 2,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring",
+      "dimension": 128,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.5833333333333334,
+      "sd": 0.3763863263545405,
+      "all_true": 2,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring",
+      "dimension": 256,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.25,
+      "sd": 0.27386127875258304,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring",
+      "dimension": 512,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.16666666666666666,
+      "sd": 0.25819888974716115,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring",
+      "dimension": 1024,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.8333333333333334,
+      "sd": 0.25819888974716115,
+      "all_true": 4,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.16666666666666666,
+      "sd": 0.25819888974716115,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring",
+      "dimension": 2048,
+      "mean": 0.9166666666666666,
+      "sd": 0.2041241452319315,
+      "all_true": 5,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.16666666666666666,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 2,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.12909944487358058,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 8,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.12909944487358058,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 8,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.041666666666666664,
+      "sd": 0.10206207261596575,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.041666666666666664,
+      "sd": 0.10206207261596575,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.5,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.2916666666666667,
+      "sd": 0.18819316317727025,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.3333333333333333,
+      "sd": 0.12909944487358058,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.875,
+      "sd": 0.13693063937629152,
+      "all_true": 3,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor",
+      "dimension": 128,
+      "mean": 0.6666666666666666,
+      "sd": 0.2041241452319315,
+      "all_true": 1,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 1.0,
+      "sd": 0.0,
+      "all_true": 6,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.25,
+      "sd": 0.22360679774997896,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.041666666666666664,
+      "sd": 0.10206207261596575,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 9,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.08333333333333333,
+      "sd": 0.12909944487358058,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 8,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.5,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.16666666666666666,
+      "sd": 0.12909944487358058,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 10,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.16666666666666666,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.9166666666666666,
+      "sd": 0.12909944487358055,
+      "all_true": 4,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor",
+      "dimension": 256,
+      "mean": 0.7083333333333334,
+      "sd": 0.10206207261596575,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.8333333333333334,
+      "sd": 0.2041241452319315,
+      "all_true": 3,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.125,
+      "sd": 0.13693063937629152,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.041666666666666664,
+      "sd": 0.10206207261596575,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.041666666666666664,
+      "sd": 0.10206207261596575,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 2,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.041666666666666664,
+      "sd": 0.10206207261596575,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.16666666666666666,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 1,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.041666666666666664,
+      "sd": 0.10206207261596575,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.20833333333333334,
+      "sd": 0.24579802006254375,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.75,
+      "sd": 0.15811388300841897,
+      "all_true": 1,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor",
+      "dimension": 512,
+      "mean": 0.4583333333333333,
+      "sd": 0.18819316317727025,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.625,
+      "sd": 0.2091650066335189,
+      "all_true": 1,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.08333333333333333,
+      "sd": 0.12909944487358058,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.08333333333333333,
+      "sd": 0.2041241452319315,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.08333333333333333,
+      "sd": 0.12909944487358058,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.5833333333333334,
+      "sd": 0.12909944487358055,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor",
+      "dimension": 1024,
+      "mean": 0.5833333333333334,
+      "sd": 0.12909944487358055,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.375,
+      "sd": 0.2622022120425379,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.16666666666666666,
+      "sd": 0.12909944487358058,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.5833333333333334,
+      "sd": 0.12909944487358055,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor",
+      "dimension": 2048,
+      "mean": 0.5,
+      "sd": 0.22360679774997896,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.7222222222222222,
+      "sd": 0.13608276348795437,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.4166666666666666,
+      "sd": 0.17480147469502527,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397718,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397718,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3333333333333333,
+      "sd": 0.10540925533894598,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3611111111111111,
+      "sd": 0.12546210878484684,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397718,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3055555555555555,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 15,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3333333333333333,
+      "sd": 0.10540925533894598,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397718,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3055555555555555,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 15,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397718,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.1111111111111111,
+      "sd": 0.13608276348795434,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 20,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.16666666666666666,
+      "sd": 0.10540925533894598,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 19,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.08333333333333333,
+      "sd": 0.09128709291752769,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 21,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.05555555555555555,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 22,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.027777777777777776,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 23,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.6666666666666666,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.2222222222222222,
+      "sd": 0.17213259316477408,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 18,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 12,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.3055555555555555,
+      "sd": 0.16386534670836253,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 15,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.8611111111111112,
+      "sd": 0.06804138174397714,
+      "all_true": 1,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor+sum",
+      "dimension": 128,
+      "mean": 0.7777777777777778,
+      "sd": 0.08606629658238708,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.8055555555555555,
+      "sd": 0.12546210878484684,
+      "all_true": 1,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3611111111111111,
+      "sd": 0.12546210878484684,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3055555555555555,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 13,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3055555555555555,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 13,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.27777777777777773,
+      "sd": 0.08606629658238703,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 17,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3055555555555555,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 13,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3055555555555555,
+      "sd": 0.06804138174397716,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 13,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.16666666666666666,
+      "sd": 0.10540925533894598,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 1,
+      "rank": 18,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.05555555555555555,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 22,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.1111111111111111,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 20,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.08333333333333333,
+      "sd": 0.09128709291752769,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 21,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.05555555555555555,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 22,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.611111111111111,
+      "sd": 0.13608276348795434,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.13888888888888887,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 19,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397718,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.7222222222222222,
+      "sd": 0.08606629658238707,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor+sum",
+      "dimension": 256,
+      "mean": 0.611111111111111,
+      "sd": 0.08606629658238703,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.6388888888888887,
+      "sd": 0.06804138174397716,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.3055555555555555,
+      "sd": 0.06804138174397716,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 6,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.05555555555555555,
+      "sd": 0.13608276348795434,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.05555555555555555,
+      "sd": 0.13608276348795434,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.027777777777777776,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 18,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 23,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.05555555555555555,
+      "sd": 0.13608276348795434,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.027777777777777776,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 18,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.027777777777777776,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 18,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.05555555555555555,
+      "sd": 0.13608276348795434,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.05555555555555555,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.05555555555555555,
+      "sd": 0.13608276348795434,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.1111111111111111,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 1,
+      "rank": 7,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.08333333333333333,
+      "sd": 0.09128709291752769,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 8,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.08333333333333333,
+      "sd": 0.09128709291752769,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 8,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.027777777777777776,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 18,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.027777777777777776,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 18,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.08333333333333333,
+      "sd": 0.09128709291752769,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 8,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 5,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.05555555555555555,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 11,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.75,
+      "sd": 0.1394433377556793,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor+sum",
+      "dimension": 512,
+      "mean": 0.6944444444444445,
+      "sd": 0.12546210878484684,
+      "all_true": 0,
+      "source": "dashboard512",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.7222222222222222,
+      "sd": 0.08606629658238707,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.2222222222222222,
+      "sd": 0.22771001702132443,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 17,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3611111111111111,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.16666666666666666,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 19,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.2777777777777778,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 16,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.05555555555555555,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 20,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 21,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 21,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 21,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 14,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.2222222222222222,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 17,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.5555555555555555,
+      "sd": 0.08606629658238703,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor+sum",
+      "dimension": 1024,
+      "mean": 0.5555555555555555,
+      "sd": 0.08606629658238703,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "chosen",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.6944444444444445,
+      "sd": 0.12546210878484684,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 1,
+      "n": 23
+    },
+    {
+      "method": "flex",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.1111111111111111,
+      "sd": 0.13608276348795434,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 18,
+      "n": 23
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.16666666666666666,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 2,
+      "rank": 17,
+      "n": 23
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.05555555555555555,
+      "sd": 0.13608276348795434,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 19,
+      "n": 23
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.05555555555555555,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 19,
+      "n": 23
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.0,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 23,
+      "n": 23
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.027777777777777776,
+      "sd": 0.06804138174397717,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 22,
+      "n": 23
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.3333333333333333,
+      "sd": 0.0,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 4,
+      "n": 23
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.05555555555555555,
+      "sd": 0.08606629658238704,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 19,
+      "n": 23
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.5,
+      "sd": 0.10540925533894598,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 2,
+      "n": 23
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor+sum",
+      "dimension": 2048,
+      "mean": 0.4444444444444444,
+      "sd": 0.13608276348795434,
+      "all_true": 0,
+      "source": "fresh",
+      "tie_sensitive": 0,
+      "rank": 3,
+      "n": 23
+    }
+  ],
+  "missing": [],
+  "official": [
+    {
+      "method": "Deconvolution",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.3611111111111111
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.25
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "Deconvolution",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "Deconvolution",
+      "task": "xor",
+      "d": 128,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "Deconvolution",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "Deconvolution",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring",
+      "d": 128,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.3611111111111111
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.25
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "DeepLift",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "DeepLift",
+      "task": "xor",
+      "d": 128,
+      "value": 0.25
+    },
+    {
+      "method": "DeepLift",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "DeepLift",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "DeepLift",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "DeepLift",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.38888888888888884
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.25
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.27777777777777773
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "xor",
+      "d": 128,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "FeatureAblation",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.3611111111111111
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.25
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.27777777777777773
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "xor",
+      "d": 128,
+      "value": 0.25
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "xor",
+      "d": 256,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "FeaturePermutation",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.3611111111111111
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.25
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "xor",
+      "d": 128,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "GuidedBackprop",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring",
+      "d": 128,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.3611111111111111
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.25
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "IG_noMul",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "IG_noMul",
+      "task": "xor",
+      "d": 128,
+      "value": 0.25
+    },
+    {
+      "method": "IG_noMul",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "IG_noMul",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "IG_noMul",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "IG_noMul",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring",
+      "d": 128,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.3611111111111111
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.27777777777777773
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "InputXGradient",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "InputXGradient",
+      "task": "xor",
+      "d": 128,
+      "value": 0.25
+    },
+    {
+      "method": "InputXGradient",
+      "task": "xor",
+      "d": 256,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "InputXGradient",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "InputXGradient",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "InputXGradient",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.3611111111111111
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.25
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "Saliency",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "Saliency",
+      "task": "xor",
+      "d": 128,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "Saliency",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "Saliency",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring",
+      "d": 128,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.38888888888888884
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.25
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.2777777777777778
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "xor",
+      "d": 128,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "ShapleyValueSampling",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring",
+      "d": 128,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.38888888888888884
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.25
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.2777777777777778
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "xor",
+      "d": 128,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "SmoothGrad",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.027777777777777776
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.05555555555555555
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.027777777777777776
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.05555555555555555
+    },
+    {
+      "method": "cae",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "xor",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "cae",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.25
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.47222222222222215
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.27777777777777773
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.25
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "xor",
+      "d": 128,
+      "value": 0.6666666666666666
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "xor",
+      "d": 256,
+      "value": 0.16666666666666666
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsigmoid",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring",
+      "d": 512,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.16666666666666666
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.16666666666666666
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.13888888888888887
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.13888888888888887
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.16666666666666666
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "xor",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "canceloutsoftmax",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.4166666666666667
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "deeppink",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.27777777777777773
+    },
+    {
+      "method": "deeppink",
+      "task": "xor",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "xor",
+      "d": 256,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "deeppink",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "deeppink",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.041666666666666664
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.027777777777777776
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "xor",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "fsnet",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.08333333333333333
+    },
+    {
+      "method": "lassonet",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "lassonet",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "lassonet",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "lassonet",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "lassonet",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.5
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.5
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.5555555555555555
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.6666666666666666
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.47222222222222215
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.5277777777777778
+    },
+    {
+      "method": "lassonet",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "lassonet",
+      "task": "xor",
+      "d": 128,
+      "value": 1.0
+    },
+    {
+      "method": "lassonet",
+      "task": "xor",
+      "d": 256,
+      "value": 1.0
+    },
+    {
+      "method": "lassonet",
+      "task": "xor",
+      "d": 512,
+      "value": 1.0
+    },
+    {
+      "method": "lassonet",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "lassonet",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "mi",
+      "task": "ring",
+      "d": 128,
+      "value": 0.8333333333333334
+    },
+    {
+      "method": "mi",
+      "task": "ring",
+      "d": 256,
+      "value": 1.0
+    },
+    {
+      "method": "mi",
+      "task": "ring",
+      "d": 512,
+      "value": 1.0
+    },
+    {
+      "method": "mi",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.5
+    },
+    {
+      "method": "mi",
+      "task": "ring",
+      "d": 2048,
+      "value": 1.0
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.20833333333333334
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.125
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.2222222222222222
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.2222222222222222
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.13888888888888887
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.19444444444444442
+    },
+    {
+      "method": "mi",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.027777777777777776
+    },
+    {
+      "method": "mi",
+      "task": "xor",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "mi",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "mi",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "mi",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "mi",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "mrmr",
+      "task": "ring",
+      "d": 128,
+      "value": 1.0
+    },
+    {
+      "method": "mrmr",
+      "task": "ring",
+      "d": 256,
+      "value": 1.0
+    },
+    {
+      "method": "mrmr",
+      "task": "ring",
+      "d": 512,
+      "value": 1.0
+    },
+    {
+      "method": "mrmr",
+      "task": "ring",
+      "d": 1024,
+      "value": 1.0
+    },
+    {
+      "method": "mrmr",
+      "task": "ring",
+      "d": 2048,
+      "value": 1.0
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.7916666666666666
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.7083333333333334
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.7083333333333334
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.625
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.5
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.7222222222222222
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.611111111111111
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.5555555555555555
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.5833333333333334
+    },
+    {
+      "method": "mrmr",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.47222222222222215
+    },
+    {
+      "method": "mrmr",
+      "task": "xor",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "mrmr",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "mrmr",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "mrmr",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "mrmr",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 0.2916666666666667
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.3055555555555555
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.3333333333333333
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.05555555555555555
+    },
+    {
+      "method": "relief",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.1111111111111111
+    },
+    {
+      "method": "relief",
+      "task": "xor",
+      "d": 128,
+      "value": 0.8333333333333334
+    },
+    {
+      "method": "relief",
+      "task": "xor",
+      "d": 256,
+      "value": 1.0
+    },
+    {
+      "method": "relief",
+      "task": "xor",
+      "d": 512,
+      "value": 0.16666666666666666
+    },
+    {
+      "method": "relief",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "relief",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "rf",
+      "task": "ring",
+      "d": 128,
+      "value": 1.0
+    },
+    {
+      "method": "rf",
+      "task": "ring",
+      "d": 256,
+      "value": 1.0
+    },
+    {
+      "method": "rf",
+      "task": "ring",
+      "d": 512,
+      "value": 1.0
+    },
+    {
+      "method": "rf",
+      "task": "ring",
+      "d": 1024,
+      "value": 1.0
+    },
+    {
+      "method": "rf",
+      "task": "ring",
+      "d": 2048,
+      "value": 1.0
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 1.0
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.75
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.75
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.7083333333333334
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.6666666666666666
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.9722222222222223
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.6666666666666666
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.6388888888888888
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.7222222222222222
+    },
+    {
+      "method": "rf",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.5833333333333333
+    },
+    {
+      "method": "rf",
+      "task": "xor",
+      "d": 128,
+      "value": 0.16666666666666666
+    },
+    {
+      "method": "rf",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "rf",
+      "task": "xor",
+      "d": 512,
+      "value": 0.16666666666666666
+    },
+    {
+      "method": "rf",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "rf",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    },
+    {
+      "method": "treeshap",
+      "task": "ring",
+      "d": 128,
+      "value": 1.0
+    },
+    {
+      "method": "treeshap",
+      "task": "ring",
+      "d": 256,
+      "value": 1.0
+    },
+    {
+      "method": "treeshap",
+      "task": "ring",
+      "d": 512,
+      "value": 1.0
+    },
+    {
+      "method": "treeshap",
+      "task": "ring",
+      "d": 1024,
+      "value": 1.0
+    },
+    {
+      "method": "treeshap",
+      "task": "ring",
+      "d": 2048,
+      "value": 1.0
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor",
+      "d": 128,
+      "value": 1.0
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor",
+      "d": 256,
+      "value": 0.75
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor",
+      "d": 512,
+      "value": 0.5833333333333334
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor",
+      "d": 1024,
+      "value": 0.4166666666666667
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor",
+      "d": 2048,
+      "value": 0.5416666666666666
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor+sum",
+      "d": 128,
+      "value": 0.9444444444444445
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor+sum",
+      "d": 256,
+      "value": 0.5
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor+sum",
+      "d": 512,
+      "value": 0.5
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor+sum",
+      "d": 1024,
+      "value": 0.611111111111111
+    },
+    {
+      "method": "treeshap",
+      "task": "ring+xor+sum",
+      "d": 2048,
+      "value": 0.4444444444444444
+    },
+    {
+      "method": "treeshap",
+      "task": "xor",
+      "d": 128,
+      "value": 0.0
+    },
+    {
+      "method": "treeshap",
+      "task": "xor",
+      "d": 256,
+      "value": 0.0
+    },
+    {
+      "method": "treeshap",
+      "task": "xor",
+      "d": 512,
+      "value": 0.0
+    },
+    {
+      "method": "treeshap",
+      "task": "xor",
+      "d": 1024,
+      "value": 0.0
+    },
+    {
+      "method": "treeshap",
+      "task": "xor",
+      "d": 2048,
+      "value": 0.0
+    }
+  ]
+}

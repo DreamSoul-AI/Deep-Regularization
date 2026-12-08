@@ -1,0 +1,153 @@
+{
+  "case": "random_feats-50",
+  "upstream": "a02a7ee6989549738ec5924ec006839007342771",
+  "phase": "fit",
+  "input_sha256": "2d6f6ffafb42fbfba0c771680b0d6cc088039420f878ba1c8a15d36e48a6965d",
+  "split_seed": 0,
+  "n_inputs": 56,
+  "config": {
+    "seed": 1,
+    "pretrain_epochs": 200,
+    "path_epochs": 100,
+    "patience": 20,
+    "batch_size": 512,
+    "path_size": 12,
+    "lambda_start": 1e-07,
+    "lambda_multiplier": 10000.0,
+    "path_power": 0.5,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "ema_decay": 0.99,
+    "mode": "sequential_feasible",
+    "validation_batch_size": 512
+  },
+  "torch": "2.5.1+cu121",
+  "history": [
+    {
+      "penalty": 0.0,
+      "epochs": 42,
+      "validation_bce": 0.5523516535758972,
+      "active": 56,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.230086088180542
+    },
+    {
+      "penalty": 1e-07,
+      "epochs": 31,
+      "validation_bce": 0.5515024065971375,
+      "active": 56,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.00030151135965333047,
+      "epochs": 22,
+      "validation_bce": 0.5514652132987976,
+      "active": 56,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.000426401442305253,
+      "epochs": 42,
+      "validation_bce": 0.5502815246582031,
+      "active": 53,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0005222329748301997,
+      "epochs": 25,
+      "validation_bce": 0.5527873635292053,
+      "active": 53,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0006030226944319757,
+      "epochs": 34,
+      "validation_bce": 0.5525281429290771,
+      "active": 53,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0006741998665084412,
+      "epochs": 21,
+      "validation_bce": 0.5544715523719788,
+      "active": 52,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0007385489489532837,
+      "epochs": 25,
+      "validation_bce": 0.554115891456604,
+      "active": 51,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0007977240374966772,
+      "epochs": 22,
+      "validation_bce": 0.5540106296539307,
+      "active": 51,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0008528028670214471,
+      "epochs": 26,
+      "validation_bce": 0.5535216331481934,
+      "active": 51,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0009045340347383287,
+      "epochs": 30,
+      "validation_bce": 0.5552948117256165,
+      "active": 49,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0009534625897223236,
+      "epochs": 39,
+      "validation_bce": 0.5576137900352478,
+      "active": 48,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.001,
+      "epochs": 27,
+      "validation_bce": 0.5583969354629517,
+      "active": 46,
+      "max_update_hierarchy_violation": 0.0,
+      "selected_hierarchy_violation": 0.0
+    }
+  ],
+  "selected_lambda": 0.000426401442305253,
+  "selected_validation_bce": 0.5502815246582031,
+  "architecture_revision": "figure8-feature-bottleneck-channel-residual-v2",
+  "selected_hierarchy_violation": 0.0,
+  "architecture": {
+    "bins": 8,
+    "pfe_width": 8,
+    "pfe_layers": 2,
+    "embedding": 8,
+    "mixer_hidden": 64,
+    "mixer_blocks": 2,
+    "dropout": 0.1,
+    "tau": 0.1,
+    "hierarchy": 10.0
+  },
+  "active": 53,
+  "accuracy": 0.720550739418664,
+  "auroc": 0.7990744739663191,
+  "device": "cuda",
+  "checkpoint_sha256": "d0605fbe365a96ba62bd88f45c703e9055a9347626eb9c7cd83f0c8e80ff1659",
+  "sha256": "c1c63cfbcf4a834d9ff60e9d40f31206372bdfacb6af34088905c6b018506384",
+  "seconds": 506.24
+}

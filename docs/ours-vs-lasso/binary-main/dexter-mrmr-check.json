@@ -1,0 +1,32 @@
+{
+  "dataset": "dexter",
+  "rows": 300,
+  "columns": 20000,
+  "k": 10000,
+  "training_hash": "00f4f92f93dce126c4d472bd749a52369f3b2951492255a0d421713d371a539f",
+  "all_zero_after_scaling": 12249,
+  "upper_bound": 7751,
+  "probes": [
+    {
+      "d": 24,
+      "k": 12,
+      "nonzero": 8,
+      "target_fallbacks": 4,
+      "error": "invalid literal for int() with base 10: ''"
+    },
+    {
+      "d": 48,
+      "k": 24,
+      "nonzero": 17,
+      "target_fallbacks": 7,
+      "error": "invalid literal for int() with base 10: ''"
+    },
+    {
+      "d": 95,
+      "k": 47,
+      "nonzero": 40,
+      "target_fallbacks": 7,
+      "error": "invalid literal for int() with base 10: ''"
+    }
+  ]
+}

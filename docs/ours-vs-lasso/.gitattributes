@@ -1,2 +1,9 @@
 # Evidence copies retain their original byte hashes on every platform.
 evidence/** -text -whitespace
+binary-main/**/*.json -text whitespace=cr-at-eol
+neurips23-higgs/**/*.json -text whitespace=cr-at-eol
+real-benchmark/**/*.json -text whitespace=cr-at-eol
+binary-main/**/*.csv -text whitespace=cr-at-eol
+neurips23-higgs/**/*.csv -text whitespace=cr-at-eol
+real-benchmark/**/*.csv -text whitespace=cr-at-eol
+*.npz binary

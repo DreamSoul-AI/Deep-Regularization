@@ -2,14 +2,26 @@
 
 ## 一、研究目标与实验分工
 
-研究问题是：在已有网络上接入输入 gate，以 PQI / ADMM 形成重要性分数，能否改善 feature ranking，以及这些排名用于特征选择后能否带来更好的下游预测效果。保留四个方法候选，通过两块正式实验分别回答这两个问题。
+2026 年 12 月 8 日范围更新。当前论文聚焦 Flow + gate + ADMM 的选列能力。两套基准组织为[三张主表](ours-vs-lasso/binary-main/README.md)，本轮固定数值二分类实现，多分类与回归只保留已有对照。去噪、gate 和 ADMM 各自的贡献放在机制消融中。后文保留早期候选与历史记录。
+
+### 两套基准与三张主表
+
+| 主表 | 回答的问题 | 建议覆盖范围 | 已有结果与缺口 |
+|---|---|---|---|
+| 1　Feature-Selection-Benchmark 合成任务 | 非线性信号淹没在大量无关列中时，能否找齐真实列 | XOR、Ring、Ring+XOR、Ring+XOR+Sum，各取 128、256、512、1024、2048 维 | [统一六折结果](ours-vs-lasso/binary-main/table1.md)使用完整外层训练折，开发与评测分开。每格只有一个生成种子，泛化到更多实例仍需验证 |
+| 2　Feature-Selection-Benchmark 原数据分类 | 选出的列交给随机森林后，能否保留预测信息 | 跟踪[原表 11 项](https://github.com/AntoinePassemiers/Feature-Selection-Benchmark/blob/8bebfde4cf51554393cda904e088e3f64ad3e350/make-real-benchmark-table.py)，9 项核实原划分后排名、2 项单列 | [全量结果](ours-vs-lasso/binary-main/table2.md)包括 5 项二分类的 Flow 与本地 LassoFlexNet。6 项多分类只列基线，Mice Protein 与 COIL-20 不排跨划分名次 |
+| 3　LassoFlexNet §7.1 沿用的 NeurIPS 2023 | 给真实表格添加额外特征后，选列能否改善预测 | 12 个数据集 × 3 种新增特征 × 2 档比例，MLP 共 72 种输入条件 | [Higgs 98k](ours-vs-lasso/binary-main/table3.md)完成 6 种输入的等预算搜索及固定 MLP 对照。其他 11 项只列[原论文基线](ours-vs-lasso/binary-main/published.md) |
+
+两份清单[按名称、来源和任务核对](ours-vs-lasso/LASSOFLEXNET.md)没有交集，合计 23 个不同的表内任务。MADELON 按原仓库列入第二张表，数据本身为人工构造。Higgs 的六组输入只算一个数据集。每张表单独汇总，保留各项名次、与最强可比基线的差距、共同覆盖数及失败项。
+
+### 实验分工
 
 | **实验块** | **数据与任务** | **主要评价** | **保留个数的处理** |
 |---|---|---|---|
 | A：Feature ranking | 原有 Feature-Selection-Benchmark 的 XOR、Ring 与混合任务，已知真实支持集 | recall@k 为主，补充完整排名 AP / 恢复 AUROC、稳定性和成本 | 方法输出分数，评测端用真值 k 计算命中，不要求方法自动发现 k |
-| B：下游预测 | 按 LassoFlexNet §7.1 及其引用的十二真实数据集 benchmark | 选定特征后训练统一的 MLP / FT-Transformer，分类 accuracy、回归 RMSE | 主比较按原协议固定 k；正则参数按验证集选，自动选 k 另列扩展 |
+| B：下游预测 | NeurIPS 2023 的十二个数据集及 Feature-Selection-Benchmark 真实数据 | 跟随各基准的评估器和指标，区分联合调参与固定评估器 | 各基准内固定同一 k，正则参数仅按训练或内部验证信息选择 |
 
-两块分别给结果表和结论。真实支持恢复、对指定旧模型的忠实性、重训后的预测价值不互相替代。TabZilla 与 TabReD 是 B 的后续扩展，不增加第三块主任务，也不替代 A 的相关特征真值。
+表 1 属于实验 A，表 2 和表 3 属于实验 B。当前暂放 DAG、TabZilla、TabReD 和自动选择 k。LassoFlexNet 本轮只对标其特征选择实验。
 
 本计划于2026年11月27日整理。当时已完成文献定向阅读、已有代码及历史结果定位、数据和选模协议核对。科学贡献与性能收益均为待检验主张，正式比较前需冻结第九章列出的参数和接口。
 
@@ -98,7 +110,9 @@ $$\min_{B,W}\ \mathcal L(Bx+f_W(x),y)+\lambda\sum_j\lVert B_{:,j}\rVert_2\quad\m
 | Ring+XOR | 4 | 4、8、16、32、64、128、256、512、1024、2048 |
 | Ring+XOR+Sum | 6 | 6、8、16、32、64、128、256、512、1024、2048 |
 
-先用128维完成小规模接口与读出检查，再按上表形成完整维度结果。250/500样本等历史设置不自动混入N=1000主表。DAG 沿原入口保留为单列扩展：原调用含2000维，但 loader 会返回实际 k/k2，数据文件、两个支持定义和样本数未核对前不凭调用字面写成固定真值6。
+按[上游脚本](https://github.com/AntoinePassemiers/Feature-Selection-Benchmark/blob/8bebfde4cf51554393cda904e088e3f64ad3e350/main-benchmark.py)共有 40 个非 DAG 的任务与维度组合。建议主图统一比较五档高维，其余 20 个点放附录。d=k 时全部列都会入选，只作流程检查。每格建议至少三个预先登记的独立数据种子，每个种子六折。统一样本行、特征置换和训练预算。250 或 500 样本的历史设置单列。
+
+[新种子的 XOR 对照](https://github.com/diaoenmao/Deep-Regularization/blob/2c376cbf3d009ca5c660ea90db4f50028864bde6/docs/ours-vs-lasso/xor-label-objective/README.md)中，标签去噪在 512、1024、2048 维的 Recall@2 分别为 100%、27.78%、5.56%。主图保留高维失效区间。直接预测和去噪在 512 维都能找齐，不能据这一格认定去噪有效。两者差值进入消融表。
 
 每次数据生成保留真值、置换与划分。相关特征的位置先置换，避免按原始列顺序或平局规则获得有利结果。训练所需预处理只在允许的训练数据拟合，若为历史精确复核保留不同预处理，单独标记，不把两种协议混用。历史21个外部方法的结果与后续 Base/Five 不是完整配对，本计划新比较必须使用同批数据。
 
@@ -112,9 +126,21 @@ A 的参数先采用可核实的原版配置作为参照。新增参数若需调
 
 报告各任务、维度的平均及波动，跨四任务采用等权宏平均。区分数据生成 seed、模型初始化和折，不能将同一实例的多个初始化视作完全独立证据。主表不要求训练下游模型来定义排名好坏。
 
-## 四、实验 B：按 LassoFlexNet 协议评价下游效果
+## 四、实验 B：两套基准的下游预测
 
-### （一）主数据集与额外特征
+### 主表 2　Feature-Selection-Benchmark 原数据分类
+
+按[运行程序](https://github.com/AntoinePassemiers/Feature-Selection-Benchmark/blob/8bebfde4cf51554393cda904e088e3f64ad3e350/real-data-benchmark.py)先选列，再训练 500 棵树的随机森林，以 AUROC 与平均精确率的几何平均值评分。多分类使用一对其余的 AUROC 和类别平均 AP。二分类原 valid 集承担最终评估，不参与调参。
+
+| 阶段 | 数据集 | 列预算及结果使用 |
+|---|---|---|
+| 本轮二分类 | ARCENE、MADELON、DEXTER、DOROTHEA、GISETTE | 依次选 7,000、20、10,000、50,000、3,500 列。[全量结果](ours-vs-lasso/binary-main/table2.md)中 Flow 和本地 LassoFlexNet 各完成 5 项，含默认配置和训练集内选参记录。[此前的 75% 选列结果](ours-vs-lasso/real-benchmark/README.md)单列 |
+| 多分类接口就绪后 | Fashion-MNIST、MNIST、ISOLET、UCI HAR | 按原规则保留约一半列。核对训练和测试样本身份与行序后纳入排名 |
+| 留出样本不一致 | Mice Protein、COIL-20 | 原仓库不同方法的留出集不一致。只列成绩和限制，无法核实原划分就不排名，不另造新划分补名次 |
+
+### 主表 3　LassoFlexNet §7.1 与 NeurIPS 2023
+
+#### 主数据集与额外特征
 
 承接 [NeurIPS 2023 十二数据集特征选择 benchmark](https://github.com/vcherepanova/tabular-feature-selection) 与 LassoFlexNet §7.1、C.2–C.3 的对应设置。以下为扩展前的数值特征维度和原数据规模，实际样本与预处理以所固定数据包为准。
 
@@ -135,15 +161,17 @@ A 的参数先采用可核实的原版配置作为参照。新增参数若需调
 
 Microsoft 原 benchmark 实验限制为500,000样本，不能按原表全量120万宣称训练规模。House 的命名与文件身份按配置 house 及原 Appendix B 核对。数据从上游 [2021数据包入口](https://github.com/Yura52/tabular-dl-revisiting-models#33-data) 和 [2022数据包入口](https://github.com/Yura52/tabular-dl-num-embeddings#data) 获取。它与 A 的项目不是同一个 benchmark。
 
-主对标使用 random_feats 与 secondorder_feats，各取50%和75%额外特征比例，共48个数据设置。上游提供的 corrupted_feats 另列扩展，共增加24个设置。比例p按扩展后的数值列数定义，新增列数为 floor(d·p/(1−p))，50%与75%对应约2倍、4倍总维度。原始列和二阶额外列不能简单解释成“真实相关与完全无关”的划分。
+建议按 [NeurIPS 2023 表 1–3](https://proceedings.neurips.cc/paper_files/paper/2023/file/82f39c7409155b74d15d73b048f06771-Paper-Datasets_and_Benchmarks.pdf#page=7)完整覆盖独立高斯、加噪副本和二阶乘积，各占扩列后总输入的 50% 或 75%。原始维数为 d，扩列后有 2d 或 4d 列，统一选 d 列。加噪副本和乘积列可能有预测信息，保留原始列的比例仅作诊断。
 
-先接 California Housing、House 16H、Eye Movements、Gesture、Higgs 98k、Jannis 六个数据集检验回归、二分类、多分类接口，随后补齐12个主表。先行子集不代替完整对标。数据划分采用原协议0.65/0.15/0.20，落实具体 seed、文件与样本索引，不以同名数据的另一个下载版本替换。
+[LassoFlexNet 定稿](https://proceedings.mlr.press/v306/lui26a.html)的表 7 对应独立高斯。表 8 的标题与正文对特征构造的描述不一致。[跨表核对](ours-vs-lasso/neurips23-higgs/CLAIMS.md)发现共同基线中 297/348 格与加噪副本一致，19/348 格与二阶乘积一致。原生 LassoFlexNet 每个数据集只有四个报告值。表 8 的两种解读单列，不能将同一对数值作为两次独立实验，也不按哪种解释对我们有利来选择条件。
 
-### （二）固定预算的主比较
+本轮只训练 Higgs 98k，按数据包实际索引使用 62,752 / 15,688 / 19,610 行，即 64% / 16% / 20%。剩余 11 项只列原文成绩。若后续扩展任务，可先用 Eye Movements 和 California Housing 检验多分类与回归，再按各数据包核对实际划分。
 
-为与该特征选择 benchmark 对齐，令 k=d_original，即加入额外特征前的原始列数。每个选择器提交训练数据产生的全局排名，从扩展后的全部输入列中取前k列，不能预先排除新增列或只在原始列中排序。选择单位是输入feature而非embedding坐标。随后分别训练相同协议的 MLP 与 FT-Transformer。最终报告独立测试集上的分类 accuracy、回归 RMSE，按数据集与下游骨干分表。Top-k 只是统一选择预算，不主张算法自动发现了最优个数。
+#### 固定预算的主比较
 
-覆盖范围也按原表对齐：MLP覆盖50%和75%，FT-Transformer的原主表重点覆盖50%。不能把48个数据设置默认都乘上两个骨干，再称为原论文完整复现。FT-Transformer的75%设置若新增，另标本项目扩展；缺少对应作者结果的格子只报告自行运行值。
+为与该特征选择 benchmark 对齐，令 k=d_original，即加入额外特征前的原始列数。每个选择器提交训练数据产生的全局排名，从扩展后的全部输入列中取前k列，不能预先排除新增列或只在原始列中排序。选择单位是输入feature而非embedding坐标。随后分别训练相同协议的 MLP 与 FT-Transformer。按[公开神经网络评分函数](https://github.com/vcherepanova/tabular-feature-selection/blob/a02a7ee6989549738ec5924ec006839007342771/deep_tabular/utils/testing.py#L33-L48)，二分类主报 AUROC，补报准确率，多分类主报准确率，回归报 RMSE。原表对分类统一写作 accuracy，外部报告值保留原标注和条件解释。Top-k 只是统一选择预算，不主张算法自动发现了最优个数。
+
+MLP 主表覆盖 72 个输入条件。按原表范围，FT-Transformer 只在 50% 档覆盖 12 × 3 = 36 个条件，作为跨骨干验证。每个方法每个条件的 100 次搜索同时包含选择器与下游参数。Higgs 已完成本地 Flow 和全列 MLP 的各 6 个条件。两条管线补齐余下条件需 13,200 次验证候选和 1,320 次最终复评，未计新增基线和 FT-Transformer。此为工作量估算。
 
 设置 No-FS 的同一下游骨干作为参照。下游模型从所选列重新训练，与“在旧模型中置零或删除输入但不训练”分开。候选三和 Localized Lasso 按训练样本聚合得排名，下游验证和测试不拟合带标签的局部参数。归因 baseline 在训练选择器阶段产生排名，不使用最终测试标签挑特征。
 
@@ -151,7 +179,7 @@ Microsoft 原 benchmark 实验限制为500,000样本，不能按原表全量120�
 
 分类与回归的数字不直接平均。跨数据集的总体比较采用各任务内一致方向的平均秩等预先固定方式，保留每数据集明细及失败数。原论文用负RMSE统一展示方向时，可作为展示转换，但最终结果仍能回溯原单位。
 
-### （三）后续扩展数据
+### 暂缓的综合预测基准
 
 TabZilla 使用 [官方36个hard task名单及OpenML ID](https://github.com/naszilla/tabzilla/blob/main/scripts/HARD_DATASETS_BENCHMARK.sh)，按数值/混合类型、任务与可用实现记录筛选。LassoFlexNet 自述35个任务，所读 Table 10 实际有33个命名行，故不自行拼出所谓完全相同的35任务复现。
 
@@ -181,13 +209,27 @@ TabReD 采用 [官方预处理版本和划分](https://github.com/yandex-researc
 
 固定预算时，各方法使用同一个k。选择器正则、ρ、优化参数和下游模型的配置只用训练/验证信息选择；选定配置后才计算测试指标。相同的是选择准则与可比预算，不要求不同方法采用相同数值的λ或同一范围。测试分数不用于选择checkpoint、路径位置、score公式或保留数。
 
-B主协议沿十二数据集benchmark和LassoFlexNet C.2：以验证集下游accuracy或RMSE等预先固定的任务指标选择配置，以每个“数据设置×选择器×下游骨干”单元100次Optuna搜索为对标预算口径，选定后报告10个初始化seed的测试表现。先行接口检查不冒充完成这个全预算实验，完整批次的总算力另行安排。优先复用上游具体搜索空间、数据与骨干配置，记录实际试验数及早停；若原文对某些大数据模型使用默认参数或缺少相应表格格子，如实保留，不补造成完全统一的作者实验。
+### （二）方法论文的主比较与受控对照
+
+主表回答在原评测规则和相同调参预算下，哪种方法的表现更好。跨基准固定我们的方法定义、每列一个 gate、列分数、训练阶段和预先声明的候选范围。每套基准内部固定可见数据、划分、列预算、预处理规则、指标、种子、下游模型类别与搜索空间。允许各方法用自己的验证结果确定最终数值。一次完整管线拟合算一次候选，同样的候选次数未必意味着相同计算成本，另报训练时间和实际拟合次数。
+
+| 基准与问题 | 主评估 | 参数选择与限制 |
+|---|---|---|
+| XOR、Ring 及混合任务能否恢复真实列 | 同一数据和折上的 Recall@k、找齐真列的折数 | 独立开发实例定参数，冻结后评价新种子。测试真值只用于评分，不用下游准确率替代恢复率 |
+| [Feature-Selection-Benchmark 真实数据](ours-vs-lasso/real-benchmark/PROTOCOL.md)能否保留预测信息 | 沿用原随机森林、各数据集的 k 及原评分。五个二分类任务使用 AUROC 和平均精确率的几何平均 | 官方 valid 是最后的评价集。调参仅在 train 内再划分。缩量选列与完整训练集选列分列，无法核实同一划分时不合排名 |
+| [NeurIPS 2023](https://proceedings.neurips.cc/paper_files/paper/2023/file/82f39c7409155b74d15d73b048f06771-Paper-Datasets_and_Benchmarks.pdf#page=16)扩列后能否改善预测 | 按输入条件和下游骨干分别比较，同一组的选择器都保留原始维数对应的 k | 每种输入、方法、骨干合计 100 次 Optuna 验证试验。按[原代码](https://github.com/vcherepanova/tabular-feature-selection/blob/a02a7ee6989549738ec5924ec006839007342771/tune_full_pipeline.py#L116-L172)联合搜索选择器与下游参数；全列只搜索下游。锁定配置后用 10 个种子重训完整管线 |
+
+固定评估器对照回答哪些列本身更有用。每个数据设置使用同一预先给定的下游配置、训练日程和随机种子，每种方法按各自的排名取同样多的列后从头训练。优先沿用上游默认值，禁止挑对某个方法最有利的下游配置。若以联合调参所得排名做交叉检验，另标其选择过程。端到端 LassoFlexNet 只能直接回答整套管线的预测表现，导出排名后再训统一评估器的结果才能加入固定列预算的选择器比较。
+
+机制消融另表回答增益来自哪里。对照直接预测 Y 和从带噪标签预测 Y 时保留同样的 X 预训练；移除 X 预训练单独比较。去掉 ADMM 时保留 gate 和读出以隔离稀疏约束。固定 gate 为 1 时用列权重范数排名，与无 ADMM 的可训练 gate 对照，避免把失去 gate 后一并失效的 ADMM 归为 gate 的贡献。共享划分、训练预算和下游配置，报告对应任务的配对差值。
+
+同一数据集的多个噪声条件先在数据集内部汇总，再按数据集等权汇总名次。不同指标和不同评测器分表，标明共同覆盖范围、缺失项和失败项。Higgs 已用来开发方法和检查代码，后续结论还需在未据此改动方法的其他数据集上确认。[Higgs 实验协议](ours-vs-lasso/neurips23-higgs/PROTOCOL.md)记录本次限定范围。
 
 原论文LassoFlexNet采用最多200轮预训练、每个λ最多100轮，两个阶段patience为20。其λ起点搜索区间为10⁻⁸至10⁻⁶，终点倍率为10³至10⁵，使用幂间隔路径；这些是作者设置，不能直接当作我们PQI的搜索范围。M、路径长度、EMA和具体骨干配置在获得可核实实现后冻结，不能凭缺失信息补成“官方默认”。TabZilla/TabReD所述40次搜索、ASHA与额外划分是另一协议，不替代B主实验的100次设置。
 
 B主表不让每个方法自行选择不同k。若后续单列自动选预算实验，则所有方法在同一验证目标下选择支持数，并计入逐支持重训成本；该扩展不改变固定k主结果。
 
-### （二）不同方法的正则选择
+### （三）不同方法的正则选择
 
 | **方法** | **需要选择的稀疏参数** | **本计划如何选择** |
 |---|---|---|
@@ -214,10 +256,10 @@ A与B都固定数据身份、划分、随机性和任务定义。报告原始分
 
 ## 八、执行顺序与交付
 
-1. 冻结代码、数据身份和参数注册表，先校验所有baseline入口、任务输出形状、score、Top-k与平局规则。现有根src与嵌套benchmark不同，不能依赖偶然的Python导入顺序
-2. 在A的128维完成接口检查和配对比较，再扩到原维度网格。保留原方案，四候选分别登记，候选四按ADMM-Lasso到PQI顺序推进
-3. 接通B的六数据集先行子集，再补齐12数据集与48个主设置。用固定k和统一下游验证选模，保留LassoFlexNet原生整模型行
-4. 汇总A与B的独立确认结果、资源与失败，必要时做少量机制诊断。自动预算、corrupted、TabZilla、TabReD只按标记扩展
+1. 先核实四个合成任务五档高维的同种子、同折和相同训练行，复用匹配结果。原数据补 DOROTHEA 全量 Flow，并补齐本地 LassoFlexNet 的同预算缺口。
+2. 再扩多分类和回归。用 Eye Movements 和 California Housing 核对损失、输出维数、每原始列一个分数及评分方向。多分类实现同时服务于第一套基准的四项固定划分数据。
+3. 完成先行 6 项后，补齐 12 项的 72 个 MLP 条件。优先比较全列、单变量、RF、Lasso、LassoNet、Deep Lasso、XGBoost 选列及本方法。作者报告、本地同条件重跑、原生端到端和固定 k 适配分开标明。
+4. 主表稳定后补 FT-Transformer 的 36 个条件、合成低维附录及机制消融。完整保留不利结果、缺失格与计算成本。当前不展开 DAG、TabZilla、TabReD。
 
 正式成果包括两块主结果表、逐数据集/任务明细、搜索与选模依据、参数及数据版本、独立确认结果和必要诊断。完整计划的负责人、执行期限及全批总预算尚未分配，不编造承诺。计划初次交付时尚未启动训练；11月27日至28日用户进一步授权候选一及128维 ranking baseline 的代码实现与配对实验，实际状态见下方实施记录，不扩展为全部候选或下游实验已经开展。
 
@@ -230,7 +272,7 @@ A与B都固定数据身份、划分、随机性和任务定义。报告原始分
 - 实际起跑的gate基线分支、快照与配置。main普通MLP、feature-selection入口和后续有效gate研究版本不同，不把任意一个旧版本自动提升为当前实验默认
 - score 的绝对值位置、局部到全局聚合、非负scaling映射与刷新频率，保证开发和确认使用同一读出
 - PQI实际目标、零点定义、维度归一化、c进入目标的位置及对应求解器，不能把L1软阈值当成完整比值近端
-- 各方法A/B数值搜索范围、路径长度、原版停止设置与公平预算，B的100次搜索和10次初始化须转为实际配置并核对缺失格子
+- 各方法 A/B 的搜索范围、路径长度、停止设置与公平预算。B 中 [Higgs 的六种输入](ours-vs-lasso/neurips23-higgs/TUNED.md)已完成 Flow 与全列 MLP 各 100 次搜索和 10 次整套初始化。其他数据集、方法和骨干仍需按协议核对覆盖范围
 - Localized Lasso的任务适配和全局读出，STG/E2E-FS入口、DeepPINK输入依赖，候选三全局状态及批量缩放
 - LassoFlexNet当前实现缺失、印刷算法2与hierarchy的待核一致性、TabZilla表格任务清单差异。保留方法必比身份，但代码未取得前记为待复现，不伪造结果
 

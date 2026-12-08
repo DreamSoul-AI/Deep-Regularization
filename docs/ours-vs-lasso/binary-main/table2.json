@@ -1,0 +1,2063 @@
+[
+  {
+    "method": "Flow",
+    "dataset": "arcene",
+    "score": 0.8775503635406494,
+    "source": "local",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 13,
+    "n": 23
+  },
+  {
+    "method": "LassoFlexNet",
+    "dataset": "arcene",
+    "score": 0.8770347833633423,
+    "source": "local",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 15,
+    "n": 23
+  },
+  {
+    "method": "cae",
+    "dataset": "arcene",
+    "score": 0.866394579410553,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 23,
+    "n": 23
+  },
+  {
+    "method": "fsnet",
+    "dataset": "arcene",
+    "score": 0.8885948061943054,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 4,
+    "n": 23
+  },
+  {
+    "method": "mrmr",
+    "dataset": "arcene",
+    "score": 0.8733443021774292,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 19,
+    "n": 23
+  },
+  {
+    "method": "treeshap",
+    "dataset": "arcene",
+    "score": 0.8932949304580688,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 2,
+    "n": 23
+  },
+  {
+    "method": "deeppink",
+    "dataset": "arcene",
+    "score": 0.8774653673171997,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 14,
+    "n": 23
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "arcene",
+    "score": 0.8810312151908875,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 10,
+    "n": 23
+  },
+  {
+    "method": "Deconvolution",
+    "dataset": "arcene",
+    "score": 0.870374858379364,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 20,
+    "n": 23
+  },
+  {
+    "method": "GuidedBackprop",
+    "dataset": "arcene",
+    "score": 0.870374858379364,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 20,
+    "n": 23
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "arcene",
+    "score": 0.8871527910232544,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 6,
+    "n": 23
+  },
+  {
+    "method": "Saliency",
+    "dataset": "arcene",
+    "score": 0.870374858379364,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 20,
+    "n": 23
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "arcene",
+    "score": 0.8765484690666199,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 17,
+    "n": 23
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "arcene",
+    "score": 0.8902788162231445,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 3,
+    "n": 23
+  },
+  {
+    "method": "SmoothGrad",
+    "dataset": "arcene",
+    "score": 0.8851665258407593,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 7,
+    "n": 23
+  },
+  {
+    "method": "mi",
+    "dataset": "arcene",
+    "score": 0.8762239217758179,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 18,
+    "n": 23
+  },
+  {
+    "method": "relief",
+    "dataset": "arcene",
+    "score": 0.8835956454277039,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 8,
+    "n": 23
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "arcene",
+    "score": 0.8818675875663757,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 9,
+    "n": 23
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "arcene",
+    "score": 0.8765838742256165,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 16,
+    "n": 23
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "arcene",
+    "score": 0.8788706660270691,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 11,
+    "n": 23
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "arcene",
+    "score": 0.8875764012336731,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 5,
+    "n": 23
+  },
+  {
+    "method": "lassonet",
+    "dataset": "arcene",
+    "score": 0.8788319230079651,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 12,
+    "n": 23
+  },
+  {
+    "method": "rf",
+    "dataset": "arcene",
+    "score": 0.8993717432022095,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 1,
+    "n": 23
+  },
+  {
+    "method": "Flow",
+    "dataset": "madelon",
+    "score": 0.9634152054786682,
+    "source": "local",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 3,
+    "n": 23
+  },
+  {
+    "method": "LassoFlexNet",
+    "dataset": "madelon",
+    "score": 0.8987597227096558,
+    "source": "local",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 6,
+    "n": 23
+  },
+  {
+    "method": "cae",
+    "dataset": "madelon",
+    "score": 0.7121067643165588,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 11,
+    "n": 23
+  },
+  {
+    "method": "fsnet",
+    "dataset": "madelon",
+    "score": 0.760857343673706,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 8,
+    "n": 23
+  },
+  {
+    "method": "mrmr",
+    "dataset": "madelon",
+    "score": 0.6430887579917908,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 15,
+    "n": 23
+  },
+  {
+    "method": "treeshap",
+    "dataset": "madelon",
+    "score": 0.9645535349845886,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 2,
+    "n": 23
+  },
+  {
+    "method": "deeppink",
+    "dataset": "madelon",
+    "score": 0.7546713948249817,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 9,
+    "n": 23
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "madelon",
+    "score": 0.7417281270027161,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 10,
+    "n": 23
+  },
+  {
+    "method": "Deconvolution",
+    "dataset": "madelon",
+    "score": 0.6126934289932251,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 20,
+    "n": 23
+  },
+  {
+    "method": "GuidedBackprop",
+    "dataset": "madelon",
+    "score": 0.6126934289932251,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 20,
+    "n": 23
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "madelon",
+    "score": 0.6061315536499023,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 23,
+    "n": 23
+  },
+  {
+    "method": "Saliency",
+    "dataset": "madelon",
+    "score": 0.6126934289932251,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 20,
+    "n": 23
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "madelon",
+    "score": 0.6175767183303833,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 18,
+    "n": 23
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "madelon",
+    "score": 0.6146789193153381,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 19,
+    "n": 23
+  },
+  {
+    "method": "SmoothGrad",
+    "dataset": "madelon",
+    "score": 0.6218382120132446,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 16,
+    "n": 23
+  },
+  {
+    "method": "mi",
+    "dataset": "madelon",
+    "score": 0.832158625125885,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 7,
+    "n": 23
+  },
+  {
+    "method": "relief",
+    "dataset": "madelon",
+    "score": 0.9428240060806274,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 5,
+    "n": 23
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "madelon",
+    "score": 0.6203665137290955,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 17,
+    "n": 23
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "madelon",
+    "score": 0.6966193914413452,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 12,
+    "n": 23
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "madelon",
+    "score": 0.650967001914978,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 14,
+    "n": 23
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "madelon",
+    "score": 0.6534709930419922,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 13,
+    "n": 23
+  },
+  {
+    "method": "lassonet",
+    "dataset": "madelon",
+    "score": 0.950305163860321,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 4,
+    "n": 23
+  },
+  {
+    "method": "rf",
+    "dataset": "madelon",
+    "score": 0.9650349617004395,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 1,
+    "n": 23
+  },
+  {
+    "method": "Flow",
+    "dataset": "dexter",
+    "score": 0.9746526479721069,
+    "source": "local",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 17,
+    "n": 22
+  },
+  {
+    "method": "LassoFlexNet",
+    "dataset": "dexter",
+    "score": 0.972610592842102,
+    "source": "local",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 18,
+    "n": 22
+  },
+  {
+    "method": "cae",
+    "dataset": "dexter",
+    "score": 0.9786461591720581,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 10,
+    "n": 22
+  },
+  {
+    "method": "fsnet",
+    "dataset": "dexter",
+    "score": 0.905516505241394,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 22,
+    "n": 22
+  },
+  {
+    "method": "treeshap",
+    "dataset": "dexter",
+    "score": 0.978007435798645,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 11,
+    "n": 22
+  },
+  {
+    "method": "deeppink",
+    "dataset": "dexter",
+    "score": 0.9718849062919617,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 20,
+    "n": 22
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "dexter",
+    "score": 0.9507904648780823,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 21,
+    "n": 22
+  },
+  {
+    "method": "Deconvolution",
+    "dataset": "dexter",
+    "score": 0.9792815446853638,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 6,
+    "n": 22
+  },
+  {
+    "method": "GuidedBackprop",
+    "dataset": "dexter",
+    "score": 0.9792815446853638,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 6,
+    "n": 22
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "dexter",
+    "score": 0.9805281758308411,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 4,
+    "n": 22
+  },
+  {
+    "method": "Saliency",
+    "dataset": "dexter",
+    "score": 0.9792815446853638,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 6,
+    "n": 22
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "dexter",
+    "score": 0.980442225933075,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 5,
+    "n": 22
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "dexter",
+    "score": 0.9750708937644958,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 15,
+    "n": 22
+  },
+  {
+    "method": "SmoothGrad",
+    "dataset": "dexter",
+    "score": 0.9767491221427917,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 14,
+    "n": 22
+  },
+  {
+    "method": "mi",
+    "dataset": "dexter",
+    "score": 0.9810764193534851,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 2,
+    "n": 22
+  },
+  {
+    "method": "relief",
+    "dataset": "dexter",
+    "score": 0.9724327325820923,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 19,
+    "n": 22
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "dexter",
+    "score": 0.9789018034934998,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 9,
+    "n": 22
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "dexter",
+    "score": 0.9770582318305969,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 13,
+    "n": 22
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "dexter",
+    "score": 0.9808498024940491,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 3,
+    "n": 22
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "dexter",
+    "score": 0.9813520312309265,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 1,
+    "n": 22
+  },
+  {
+    "method": "lassonet",
+    "dataset": "dexter",
+    "score": 0.9770614504814148,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 12,
+    "n": 22
+  },
+  {
+    "method": "rf",
+    "dataset": "dexter",
+    "score": 0.9749433398246765,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 16,
+    "n": 22
+  },
+  {
+    "method": "Flow",
+    "dataset": "dorothea",
+    "score": 0.8419837951660156,
+    "source": "local",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 2,
+    "n": 19
+  },
+  {
+    "method": "LassoFlexNet",
+    "dataset": "dorothea",
+    "score": 0.8231322765350342,
+    "source": "local",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 14,
+    "n": 19
+  },
+  {
+    "method": "treeshap",
+    "dataset": "dorothea",
+    "score": 0.21863873302936554,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 19,
+    "n": 19
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "dorothea",
+    "score": 0.8243312835693359,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 13,
+    "n": 19
+  },
+  {
+    "method": "Deconvolution",
+    "dataset": "dorothea",
+    "score": 0.8134356141090393,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 16,
+    "n": 19
+  },
+  {
+    "method": "GuidedBackprop",
+    "dataset": "dorothea",
+    "score": 0.8134356141090393,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 16,
+    "n": 19
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "dorothea",
+    "score": 0.8148722052574158,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 15,
+    "n": 19
+  },
+  {
+    "method": "Saliency",
+    "dataset": "dorothea",
+    "score": 0.8134356141090393,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 16,
+    "n": 19
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "dorothea",
+    "score": 0.8410231471061707,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 3,
+    "n": 19
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "dorothea",
+    "score": 0.8304144144058228,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 10,
+    "n": 19
+  },
+  {
+    "method": "SmoothGrad",
+    "dataset": "dorothea",
+    "score": 0.8273106217384338,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 12,
+    "n": 19
+  },
+  {
+    "method": "mi",
+    "dataset": "dorothea",
+    "score": 0.836322546005249,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 6,
+    "n": 19
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "dorothea",
+    "score": 0.834749162197113,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 8,
+    "n": 19
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "dorothea",
+    "score": 0.8428831100463867,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 1,
+    "n": 19
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "dorothea",
+    "score": 0.8329195380210876,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 9,
+    "n": 19
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "dorothea",
+    "score": 0.8400463461875916,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 4,
+    "n": 19
+  },
+  {
+    "method": "lassonet",
+    "dataset": "dorothea",
+    "score": 0.8355686068534851,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 7,
+    "n": 19
+  },
+  {
+    "method": "rf",
+    "dataset": "dorothea",
+    "score": 0.839605450630188,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 5,
+    "n": 19
+  },
+  {
+    "method": "Flow",
+    "dataset": "gisette",
+    "score": 0.9950488209724426,
+    "source": "local",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 5,
+    "n": 23
+  },
+  {
+    "method": "LassoFlexNet",
+    "dataset": "gisette",
+    "score": 0.9951782822608948,
+    "source": "local",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 3,
+    "n": 23
+  },
+  {
+    "method": "cae",
+    "dataset": "gisette",
+    "score": 0.9949991703033447,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 6,
+    "n": 23
+  },
+  {
+    "method": "fsnet",
+    "dataset": "gisette",
+    "score": 0.9942982792854309,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 22,
+    "n": 23
+  },
+  {
+    "method": "mrmr",
+    "dataset": "gisette",
+    "score": 0.9947641491889954,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 14,
+    "n": 23
+  },
+  {
+    "method": "treeshap",
+    "dataset": "gisette",
+    "score": 0.994658887386322,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 20,
+    "n": 23
+  },
+  {
+    "method": "deeppink",
+    "dataset": "gisette",
+    "score": 0.9946393370628357,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 21,
+    "n": 23
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "gisette",
+    "score": 0.9941099882125854,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 23,
+    "n": 23
+  },
+  {
+    "method": "Deconvolution",
+    "dataset": "gisette",
+    "score": 0.9947545528411865,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 15,
+    "n": 23
+  },
+  {
+    "method": "GuidedBackprop",
+    "dataset": "gisette",
+    "score": 0.9947545528411865,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 15,
+    "n": 23
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "gisette",
+    "score": 0.9948785305023193,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 11,
+    "n": 23
+  },
+  {
+    "method": "Saliency",
+    "dataset": "gisette",
+    "score": 0.9947545528411865,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 15,
+    "n": 23
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "gisette",
+    "score": 0.9948459267616272,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 13,
+    "n": 23
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "gisette",
+    "score": 0.9947028756141663,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 18,
+    "n": 23
+  },
+  {
+    "method": "SmoothGrad",
+    "dataset": "gisette",
+    "score": 0.9948955774307251,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 9,
+    "n": 23
+  },
+  {
+    "method": "mi",
+    "dataset": "gisette",
+    "score": 0.9947007298469543,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 19,
+    "n": 23
+  },
+  {
+    "method": "relief",
+    "dataset": "gisette",
+    "score": 0.9952751994132996,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 2,
+    "n": 23
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "gisette",
+    "score": 0.9948810338973999,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 10,
+    "n": 23
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "gisette",
+    "score": 0.9949002265930176,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 8,
+    "n": 23
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "gisette",
+    "score": 0.9953681826591492,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 1,
+    "n": 23
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "gisette",
+    "score": 0.9948503971099854,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 12,
+    "n": 23
+  },
+  {
+    "method": "lassonet",
+    "dataset": "gisette",
+    "score": 0.9951459169387817,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 4,
+    "n": 23
+  },
+  {
+    "method": "rf",
+    "dataset": "gisette",
+    "score": 0.9949294328689575,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 7,
+    "n": 23
+  },
+  {
+    "method": "cae",
+    "dataset": "fashion",
+    "score": 0.9522314071655273,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 19,
+    "n": 20
+  },
+  {
+    "method": "fsnet",
+    "dataset": "fashion",
+    "score": 0.9440783262252808,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 20,
+    "n": 20
+  },
+  {
+    "method": "mrmr",
+    "dataset": "fashion",
+    "score": 0.9582143425941467,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 18,
+    "n": 20
+  },
+  {
+    "method": "deeppink",
+    "dataset": "fashion",
+    "score": 0.9621602892875671,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 8,
+    "n": 20
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "fashion",
+    "score": 0.9609761238098145,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 14,
+    "n": 20
+  },
+  {
+    "method": "Deconvolution",
+    "dataset": "fashion",
+    "score": 0.9623326063156128,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 3,
+    "n": 20
+  },
+  {
+    "method": "GuidedBackprop",
+    "dataset": "fashion",
+    "score": 0.9623326063156128,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 3,
+    "n": 20
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "fashion",
+    "score": 0.961388111114502,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 13,
+    "n": 20
+  },
+  {
+    "method": "Saliency",
+    "dataset": "fashion",
+    "score": 0.9623326063156128,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 3,
+    "n": 20
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "fashion",
+    "score": 0.9622463583946228,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 7,
+    "n": 20
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "fashion",
+    "score": 0.9623104333877563,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 6,
+    "n": 20
+  },
+  {
+    "method": "SmoothGrad",
+    "dataset": "fashion",
+    "score": 0.9624664187431335,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 2,
+    "n": 20
+  },
+  {
+    "method": "mi",
+    "dataset": "fashion",
+    "score": 0.9597631096839905,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 16,
+    "n": 20
+  },
+  {
+    "method": "relief",
+    "dataset": "fashion",
+    "score": 0.9582232236862183,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 17,
+    "n": 20
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "fashion",
+    "score": 0.9619722366333008,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 9,
+    "n": 20
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "fashion",
+    "score": 0.9625265002250671,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 1,
+    "n": 20
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "fashion",
+    "score": 0.9619267582893372,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 11,
+    "n": 20
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "fashion",
+    "score": 0.9618446826934814,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 12,
+    "n": 20
+  },
+  {
+    "method": "lassonet",
+    "dataset": "fashion",
+    "score": 0.961941123008728,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 10,
+    "n": 20
+  },
+  {
+    "method": "rf",
+    "dataset": "fashion",
+    "score": 0.9598191380500793,
+    "source": "upstream",
+    "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+    "rank": 15,
+    "n": 20
+  },
+  {
+    "method": "fsnet",
+    "dataset": "isolet",
+    "score": 0.9672236442565918,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 20,
+    "n": 20
+  },
+  {
+    "method": "mrmr",
+    "dataset": "isolet",
+    "score": 0.9748297929763794,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 19,
+    "n": 20
+  },
+  {
+    "method": "treeshap",
+    "dataset": "isolet",
+    "score": 0.9889103770256042,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 4,
+    "n": 20
+  },
+  {
+    "method": "deeppink",
+    "dataset": "isolet",
+    "score": 0.9885033369064331,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 11,
+    "n": 20
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "isolet",
+    "score": 0.9860285520553589,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 18,
+    "n": 20
+  },
+  {
+    "method": "Deconvolution",
+    "dataset": "isolet",
+    "score": 0.9887444972991943,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 6,
+    "n": 20
+  },
+  {
+    "method": "GuidedBackprop",
+    "dataset": "isolet",
+    "score": 0.9887444972991943,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 6,
+    "n": 20
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "isolet",
+    "score": 0.9879549741744995,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 16,
+    "n": 20
+  },
+  {
+    "method": "Saliency",
+    "dataset": "isolet",
+    "score": 0.9887444972991943,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 6,
+    "n": 20
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "isolet",
+    "score": 0.9885005354881287,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 12,
+    "n": 20
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "isolet",
+    "score": 0.9882908463478088,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 15,
+    "n": 20
+  },
+  {
+    "method": "SmoothGrad",
+    "dataset": "isolet",
+    "score": 0.9886684417724609,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 9,
+    "n": 20
+  },
+  {
+    "method": "mi",
+    "dataset": "isolet",
+    "score": 0.986950159072876,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 17,
+    "n": 20
+  },
+  {
+    "method": "relief",
+    "dataset": "isolet",
+    "score": 0.9888447523117065,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 5,
+    "n": 20
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "isolet",
+    "score": 0.9883054494857788,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 14,
+    "n": 20
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "isolet",
+    "score": 0.9892324805259705,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 3,
+    "n": 20
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "isolet",
+    "score": 0.988314688205719,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 13,
+    "n": 20
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "isolet",
+    "score": 0.9886226654052734,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 10,
+    "n": 20
+  },
+  {
+    "method": "lassonet",
+    "dataset": "isolet",
+    "score": 0.9892781972885132,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 2,
+    "n": 20
+  },
+  {
+    "method": "rf",
+    "dataset": "isolet",
+    "score": 0.9895353317260742,
+    "source": "upstream",
+    "split": "c8471b9c4ee4ebf461d490e721ef5dafbb8e5ce0fcd997392f23bd0bfa2a1c45",
+    "rank": 1,
+    "n": 20
+  },
+  {
+    "method": "cae",
+    "dataset": "mice",
+    "score": 0.9979702830314636,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "fsnet",
+    "dataset": "mice",
+    "score": 0.9982917308807373,
+    "source": "upstream",
+    "split": "701422e9a97f78d1d60ab9188cbe69866d9a29f5bd141d2896c01378f2099ce0",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "mrmr",
+    "dataset": "mice",
+    "score": 0.9996297359466553,
+    "source": "upstream",
+    "split": "701422e9a97f78d1d60ab9188cbe69866d9a29f5bd141d2896c01378f2099ce0",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "treeshap",
+    "dataset": "mice",
+    "score": 0.9703297019004822,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "deeppink",
+    "dataset": "mice",
+    "score": 0.9992994666099548,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "mice",
+    "score": 0.9990024566650391,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "Deconvolution",
+    "dataset": "mice",
+    "score": 0.9993099570274353,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "GuidedBackprop",
+    "dataset": "mice",
+    "score": 0.999103844165802,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "mice",
+    "score": 0.9994174242019653,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "Saliency",
+    "dataset": "mice",
+    "score": 0.9993099570274353,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "mice",
+    "score": 0.9989397525787354,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "mice",
+    "score": 0.999638020992279,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "SmoothGrad",
+    "dataset": "mice",
+    "score": 0.9994224905967712,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "mi",
+    "dataset": "mice",
+    "score": 0.9997364282608032,
+    "source": "upstream",
+    "split": "0aa39fe616ae6c02a72852e38698f5cbda2680b8b0820ba99d55d60d821c76dc",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "relief",
+    "dataset": "mice",
+    "score": 0.9997174143791199,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "mice",
+    "score": 0.9992710947990417,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "mice",
+    "score": 0.9988883137702942,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "mice",
+    "score": 0.9993471503257751,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "mice",
+    "score": 0.9994837641716003,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "lassonet",
+    "dataset": "mice",
+    "score": 0.9987946152687073,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "rf",
+    "dataset": "mice",
+    "score": 0.9992204904556274,
+    "source": "upstream",
+    "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+    "rank": null,
+    "n": 21
+  },
+  {
+    "method": "cae",
+    "dataset": "har",
+    "score": 0.9817451238632202,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 18,
+    "n": 21
+  },
+  {
+    "method": "fsnet",
+    "dataset": "har",
+    "score": 0.9672097563743591,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 20,
+    "n": 21
+  },
+  {
+    "method": "mrmr",
+    "dataset": "har",
+    "score": 0.981086790561676,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 19,
+    "n": 21
+  },
+  {
+    "method": "treeshap",
+    "dataset": "har",
+    "score": 0.8223072290420532,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 21,
+    "n": 21
+  },
+  {
+    "method": "deeppink",
+    "dataset": "har",
+    "score": 0.9828752279281616,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 12,
+    "n": 21
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "har",
+    "score": 0.9839861392974854,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 6,
+    "n": 21
+  },
+  {
+    "method": "Deconvolution",
+    "dataset": "har",
+    "score": 0.98378986120224,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 8,
+    "n": 21
+  },
+  {
+    "method": "GuidedBackprop",
+    "dataset": "har",
+    "score": 0.9825912714004517,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 15,
+    "n": 21
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "har",
+    "score": 0.9828510284423828,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 13,
+    "n": 21
+  },
+  {
+    "method": "Saliency",
+    "dataset": "har",
+    "score": 0.9825912714004517,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 15,
+    "n": 21
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "har",
+    "score": 0.9833486676216125,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 10,
+    "n": 21
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "har",
+    "score": 0.9835091829299927,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 9,
+    "n": 21
+  },
+  {
+    "method": "SmoothGrad",
+    "dataset": "har",
+    "score": 0.9832100868225098,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 11,
+    "n": 21
+  },
+  {
+    "method": "mi",
+    "dataset": "har",
+    "score": 0.9821850061416626,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 17,
+    "n": 21
+  },
+  {
+    "method": "relief",
+    "dataset": "har",
+    "score": 0.9844430685043335,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 3,
+    "n": 21
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "har",
+    "score": 0.9839519262313843,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 7,
+    "n": 21
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "har",
+    "score": 0.9826478362083435,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 14,
+    "n": 21
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "har",
+    "score": 0.9840102791786194,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 5,
+    "n": 21
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "har",
+    "score": 0.9841808676719666,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 4,
+    "n": 21
+  },
+  {
+    "method": "lassonet",
+    "dataset": "har",
+    "score": 0.9860609173774719,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 1,
+    "n": 21
+  },
+  {
+    "method": "rf",
+    "dataset": "har",
+    "score": 0.9855242967605591,
+    "source": "upstream",
+    "split": "666cd1b00a531b008992aeba2caad9d543c603131d2c5999fc50bc1836ac55a3",
+    "rank": 2,
+    "n": 21
+  },
+  {
+    "method": "fsnet",
+    "dataset": "mnist",
+    "score": 0.9918310046195984,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 18,
+    "n": 18
+  },
+  {
+    "method": "mrmr",
+    "dataset": "mnist",
+    "score": 0.9943310618400574,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 17,
+    "n": 18
+  },
+  {
+    "method": "deeppink",
+    "dataset": "mnist",
+    "score": 0.9963968992233276,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 16,
+    "n": 18
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "mnist",
+    "score": 0.9966090321540833,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 15,
+    "n": 18
+  },
+  {
+    "method": "GuidedBackprop",
+    "dataset": "mnist",
+    "score": 0.9969589114189148,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 4,
+    "n": 18
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "mnist",
+    "score": 0.9969384670257568,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 7,
+    "n": 18
+  },
+  {
+    "method": "Saliency",
+    "dataset": "mnist",
+    "score": 0.9968426823616028,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 12,
+    "n": 18
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "mnist",
+    "score": 0.9968569278717041,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 11,
+    "n": 18
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "mnist",
+    "score": 0.9968187808990479,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 13,
+    "n": 18
+  },
+  {
+    "method": "SmoothGrad",
+    "dataset": "mnist",
+    "score": 0.9968780875205994,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 10,
+    "n": 18
+  },
+  {
+    "method": "mi",
+    "dataset": "mnist",
+    "score": 0.9969325065612793,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 8,
+    "n": 18
+  },
+  {
+    "method": "relief",
+    "dataset": "mnist",
+    "score": 0.9968116879463196,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 14,
+    "n": 18
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "mnist",
+    "score": 0.9970307350158691,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 1,
+    "n": 18
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "mnist",
+    "score": 0.9969481229782104,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 6,
+    "n": 18
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "mnist",
+    "score": 0.9969940185546875,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 3,
+    "n": 18
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "mnist",
+    "score": 0.9969313740730286,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 9,
+    "n": 18
+  },
+  {
+    "method": "lassonet",
+    "dataset": "mnist",
+    "score": 0.9970139861106873,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 2,
+    "n": 18
+  },
+  {
+    "method": "rf",
+    "dataset": "mnist",
+    "score": 0.9969543814659119,
+    "source": "upstream",
+    "split": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243",
+    "rank": 5,
+    "n": 18
+  },
+  {
+    "method": "cae",
+    "dataset": "coil20",
+    "score": 0.9990309476852417,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "fsnet",
+    "dataset": "coil20",
+    "score": 0.9995794296264648,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "mrmr",
+    "dataset": "coil20",
+    "score": 1.0,
+    "source": "upstream",
+    "split": "26afcde36dd6741d3fd02d952395b71a261f0e38ec65c4ebb02b0cab40241a3e",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "treeshap",
+    "dataset": "coil20",
+    "score": 0.2720170021057129,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "deeppink",
+    "dataset": "coil20",
+    "score": 0.9994703531265259,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "canceloutsoftmax",
+    "dataset": "coil20",
+    "score": 0.9999209642410278,
+    "source": "upstream",
+    "split": "0635dc9f7365af237e1376a7382ced1897138b6c8c856cdfa6ffd77bab75eb9c",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "Deconvolution",
+    "dataset": "coil20",
+    "score": 0.9987809062004089,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "FeaturePermutation",
+    "dataset": "coil20",
+    "score": 0.9989420771598816,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "Saliency",
+    "dataset": "coil20",
+    "score": 0.9995325803756714,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "DeepLift",
+    "dataset": "coil20",
+    "score": 0.9993962645530701,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "IG_noMul",
+    "dataset": "coil20",
+    "score": 0.9994688034057617,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "mi",
+    "dataset": "coil20",
+    "score": 0.9997457265853882,
+    "source": "upstream",
+    "split": "54993319afbc07fb562450384a83330d47177b50706fd46ef486963b99755483",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "relief",
+    "dataset": "coil20",
+    "score": 0.9992429614067078,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "ShapleyValueSampling",
+    "dataset": "coil20",
+    "score": 0.9997026920318604,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "canceloutsigmoid",
+    "dataset": "coil20",
+    "score": 1.0,
+    "source": "upstream",
+    "split": "0635dc9f7365af237e1376a7382ced1897138b6c8c856cdfa6ffd77bab75eb9c",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "FeatureAblation",
+    "dataset": "coil20",
+    "score": 0.9995171427726746,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "InputXGradient",
+    "dataset": "coil20",
+    "score": 0.9994121789932251,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "lassonet",
+    "dataset": "coil20",
+    "score": 0.9994863867759705,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "rf",
+    "dataset": "coil20",
+    "score": 0.9996863007545471,
+    "source": "upstream",
+    "split": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+    "rank": null,
+    "n": 19
+  },
+  {
+    "method": "relief",
+    "dataset": "dorothea",
+    "score": 0.8290789127349854,
+    "source": "supplement",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 11,
+    "n": 19
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "benchmark_commit": "8bebfde4cf51554393cda904e088e3f64ad3e350",
+  "benchmark": "https://github.com/AntoinePassemiers/Feature-Selection-Benchmark",
+  "flow": "2c376cbf3d009ca5c660ea90db4f50028864bde6",
+  "flex_files": {
+    "experiments/ranking_lassoflexnet.py": "653ba85d4a2b0b61cbf07b2b937a6ea990401f83df3f16e82465f16345943efe",
+    "src/lassoflexnet.py": "25fab08569fba2aae660282f247797fa695e001d1b00e8dfb855761add724059"
+  },
+  "data_sha256": {
+    "arcene": {
+      "ARCENE/arcene_train.data": "0427dc237d8103810e3861e77ba7b16c3d10c8c526ae83bafdc2a660c5c608f0",
+      "ARCENE/arcene_valid.data": "7f8792b3cfb083c3b722e31b37a0c40604506bdece1d2db621e00d862da1c549",
+      "ARCENE/arcene_train.labels": "434bb813ff7e69d182eeed347f77bd4981917d6233efedd01b5f6d916c282fbe",
+      "arcene_valid.labels": "b591228155de082dd39b2e85b12b75a55bd8ca057b7e1c0d7f54683d0a594fc3"
+    },
+    "madelon": {
+      "MADELON/madelon_train.data": "0b6e37711efdc7ab74250c51e7d6966bffd9f8f2b0e9971e882c3a7a380c2314",
+      "MADELON/madelon_valid.data": "cb9a46475147de1a58d9f15ef4c318e5b85de344e0f9ab92626fa446aa815dc9",
+      "MADELON/madelon_train.labels": "10bffcc3b017467cb810d326b931951adcbde2b4870faf981da2991993b48689",
+      "madelon_valid.labels": "fbac32fa87fac41ab731994a1c824e7b25396069bff6df242c01fe240fcb34dc"
+    },
+    "dexter": {
+      "DEXTER/dexter_train.data": "19f6a64c41bedd198f61b919f8b8bca98ee1173ca60db45f3aa980f1294d1fd0",
+      "DEXTER/dexter_valid.data": "5c105202f7e870130d168f04932ed8ba7be511e73723fd9895984344f600a7f9",
+      "DEXTER/dexter_train.labels": "903477b77d8a81cc56828bb25626cd05a7fc95e3b67b6358faeee7cbdd85dbbc",
+      "dexter_valid.labels": "fe7c62dbf436183511b7d745dc356e91ccea33d1855913dd0185944da2a673c5"
+    },
+    "dorothea": {
+      "DOROTHEA/dorothea_train.data": "81623c6d3cbf7047332049c5400cdceafd57bb97ce0055f3bf6d502b68aed4b0",
+      "DOROTHEA/dorothea_valid.data": "dfa3bf047974f1e3a2d59aca1c2715b2ce9153806e92709f11e0288311370f02",
+      "DOROTHEA/dorothea_train.labels": "bd6e76671eea59e152cf8dbce1046b8e7ec745561c1dcd02218d8740e23b7c4e",
+      "dorothea_valid.labels": "8af3b491a0b1ee57d1ca9fd5d800e22bff4b84d94020892d1919897e726b6db1"
+    },
+    "gisette": {
+      "GISETTE/gisette_train.data": "6d4c5e998afe67937b9e77a3334e03c85e545ebc65a6eb1333ffc14125cfc389",
+      "GISETTE/gisette_valid.data": "5cea897956dd172a006132738254a27a8f61ecc1ceb6f5b20639c281d2942254",
+      "GISETTE/gisette_train.labels": "42bd681fe51b161f033df773df14a0116e492676555ab14616c1b72edc054075",
+      "gisette_valid.labels": "a6b857a0448023f033c4dda2ef848714b4be2ae45ce598d088fb3efb406e08c5"
+    }
+  },
+  "dorothea_url": "https://archive.ics.uci.edu/static/public/169/dorothea.zip",
+  "dorothea_zip_sha256": "e12e0401e0cf9a5eb7f5a43cf1a0b261be6663db6b441080e1cdd8368753732e",
+  "environment": {
+    "python": "3.10.7",
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti"
+  },
+  "split": "original train and valid files; data order preserved",
+  "rf_seed": 51966,
+  "trees": 500,
+  "evaluation_environment": {
+    "numpy": "1.24.4",
+    "scipy": "1.10.1",
+    "sklearn": "1.3.2"
+  },
+  "reduced_profile": {
+    "selector_training_fraction": 0.75,
+    "stratified_seed": 51966,
+    "train_batch": 64,
+    "dorothea_batch": 16,
+    "rf_training_fraction": 1.0,
+    "validation_fraction_of_original": 1.0
+  },
+  "reduced_flex_fitter_sha256": [
+    "e45bbf8b3a9e666c638aba5939845d321e38c2575e34d26555eae376a7e27432",
+    "de66aab089240e47cf924c7dc1b88f441e256790e9dcc91f1ee1a1274ecd3fa6"
+  ],
+  "reduced_flex_validation": "Both revisions use fixed inference statistics, identical numpy.array_split chunks and one global validation BCE. The latter revision also rejects nonpositive validation batch sizes."
+}

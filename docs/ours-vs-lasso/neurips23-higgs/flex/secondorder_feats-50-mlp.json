@@ -1,0 +1,93 @@
+{
+  "case": "secondorder_feats-50",
+  "upstream": "a02a7ee6989549738ec5924ec006839007342771",
+  "phase": "mlp",
+  "input_sha256": "ae01bd08b3025efb4f36b0b750f0e5e756602f32683b1c3e4bf89ef91b73c203",
+  "split_seed": 0,
+  "n_inputs": 56,
+  "config": {
+    "seed": 1,
+    "pretrain_epochs": 200,
+    "path_epochs": 100,
+    "patience": 20,
+    "batch_size": 512,
+    "path_size": 12,
+    "lambda_start": 1e-07,
+    "lambda_multiplier": 10000.0,
+    "path_power": 0.5,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "ema_decay": 0.99,
+    "mode": "sequential_feasible",
+    "validation_batch_size": 512
+  },
+  "torch": "2.5.1+cu121",
+  "results": [
+    {
+      "seed": 0,
+      "best_epoch": 44,
+      "epochs": 65,
+      "val_auroc": 0.8017720127789458,
+      "accuracy": 0.7252932177460479,
+      "auroc": 0.8080910529857079
+    },
+    {
+      "seed": 1,
+      "best_epoch": 73,
+      "epochs": 94,
+      "val_auroc": 0.8034523697244977,
+      "accuracy": 0.7287098419173891,
+      "auroc": 0.809677428275724
+    },
+    {
+      "seed": 2,
+      "best_epoch": 79,
+      "epochs": 100,
+      "val_auroc": 0.7998765270314121,
+      "accuracy": 0.7272819989801121,
+      "auroc": 0.8076419034082385
+    }
+  ],
+  "device": "cpu",
+  "mlp": {
+    "dropout": 0.1,
+    "name": "mlp",
+    "d_embedding": 100,
+    "model_path": null,
+    "d_layers": [
+      100,
+      100
+    ]
+  },
+  "hyp": {
+    "epochs": 200,
+    "lr": 0.001,
+    "lr_decay": "step",
+    "lr_factor": 0.1,
+    "lr_schedule": [
+      40,
+      80
+    ],
+    "optimizer": "adamw",
+    "patience": 20,
+    "save_period": -1,
+    "seed": 1,
+    "test_batch_size": 512,
+    "train_batch_size": 512,
+    "use_patience": true,
+    "val_period": 20,
+    "warmup_period": 5,
+    "weight_decay": "2e-4",
+    "momentum": 0.9,
+    "warmup_type": "linear",
+    "regularization": null,
+    "reg_weight": null,
+    "add_noise": null,
+    "noise_percent": null
+  },
+  "n_selected": 28,
+  "original_kept": 15,
+  "parent": "9cdface24de0cd4eb2def7f573d28e13338b2702ce679d1f38d2abb98bd551f5",
+  "sha256": "5a3d816bf0245e7594f4a13e6cbe850128e44f86b9f9408ea8a09aeaf7fa4900",
+  "seconds": 90.52
+}

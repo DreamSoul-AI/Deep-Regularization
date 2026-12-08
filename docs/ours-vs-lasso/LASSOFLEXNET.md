@@ -13,6 +13,29 @@
 [训练入口](https://github.com/DreamSoul-AI/Deep-Regularization/blob/453935af4a477966bd1e4af3a7e465a28fc222a2/experiments/ranking_lassoflexnet.py)，
 保留源码哈希和原始记录，不另写一套近似模型。
 
+## 与 Feature-Selection-Benchmark 的真实数据集交集
+
+2026 年 12 月 5 日核对。Passemiers 等人（Scientific Reports 2024）的 `Feature-Selection-Benchmark` 真实数据结果表包含下列 11 项。逐项对照 LassoFlexNet 的三组实验，按公开的数据集名称、来源和任务，能确认的共同数据集为 **0 个**。[作者的制表清单](https://github.com/AntoinePassemiers/Feature-Selection-Benchmark/blob/main/make-real-benchmark-table.py) · [LassoFlexNet 定稿](https://proceedings.mlr.press/v306/lui26a.html)
+
+| Feature-Selection-Benchmark 数据来源 | 数据集 | 选列与评价 |
+|---|---|---|
+| NIPS 2003 Feature Selection Challenge | ARCENE、DEXTER、DOROTHEA、GISETTE、MADELON | 分别保留 7,000、10,000、50,000、3,500、20 列，在挑战赛的验证划分上评估。MADELON 是人工构造的数据，计入原仓库这张表。 |
+| 其他公开分类任务 | MNIST、Fashion-MNIST、ISOLET、COIL-20、Mice Protein、UCI HAR | 保留约一半输入列。图像、语音、蛋白表达及人体活动的具体数据版本与划分见加载脚本。 |
+
+这 11 项均在所选特征上训练 500 棵树的随机森林，按测试或验证集的 AUROC 与平均精确率（AP）的几何平均值排名。运行入口当前默认只启用 DEXTER，制表入口列出全部 11 项。[运行入口](https://github.com/AntoinePassemiers/Feature-Selection-Benchmark/blob/main/real-data-benchmark.py) · [论文的真实数据评价](https://doi.org/10.1038/s41598-024-82583-5) · [挑战赛对数据来源的说明](https://proceedings.neurips.cc/paper_files/paper/2004/file/5e751896e527c862bf67251a474b3819-Paper.pdf)
+
+| LassoFlexNet 实验 | 对照的公开数据清单 | 与上述 11 项的交集 |
+|---|---|---|
+| §7.1 特征选择，12 项 | ALOI、California Housing、Covertype、Eye Movements、Gesture Phase、Helena、Higgs 98k、House 16H、Jannis、Microsoft、Otto、Year | 0。Gesture Phase 和手机活动识别 UCI HAR 是不同任务。 |
+| §7.2 TabZilla，35 项 | 作者从 TabZilla 的 36 个 hard 分类任务中取 35 项。核对原始 36 项清单即可覆盖该子集。 | 0。以作者选用的 hard 子集为准。 |
+| §7.3 TabReD，8 项 | ecom-offers、homecredit-default、homesite-insurance、cooking-time、delivery-eta、maps-routing、sberbank-housing、weather | 0。 |
+
+§7.1 直接沿用 Cherepanova 等人的 **NeurIPS 2023** 特征选择 benchmark，与该文共享全部 12 项。上述 11 项出自另一套 benchmark。LassoFlexNet 的原表没有这 11 项的成绩；若把它加入 Passemiers 的真实数据主表，需要在相同划分与选列预算下产生排名，再交给同一随机森林评价。单独标明使用的 LassoFlexNet 实现即可区分作者成绩和团队复现。[12 项清单及数据版本，附录 B.1](https://proceedings.neurips.cc/paper_files/paper/2023/file/82f39c7409155b74d15d73b048f06771-Paper-Datasets_and_Benchmarks.pdf#page=15) · [TabZilla 官方 hard 任务清单](https://github.com/naszilla/tabzilla/blob/main/scripts/HARD_DATASETS_BENCHMARK.sh) · [LassoFlexNet 定稿，TabReD 表 3](https://raw.githubusercontent.com/mlresearch/v306/main/assets/lui26a/lui26a.pdf#page=9)
+
+在 Passemiers 的五个二分类任务上，本次重新训练两种选列器，并在相同的下游随机森林上评价。[真实数据分数与名次](real-benchmark/README.md) · [折线图](real-benchmark/comparison.png)
+
+2026 年 12 月 6 日补充了 [NeurIPS 2023 的 Higgs 98k 二分类试跑](neurips23-higgs/README.md)。[论文与本地复现对照](neurips23-higgs/COMPARISON.md)分别列出端到端和取前 28 列后重训 MLP 的结果。ICML 表 8 同时出现加噪副本和二阶特征两种描述，保留表号及原数，避免直接跨表排名。
+
 ## “后训练”指什么
 
 2026 年 12 月 1 日复核。LassoFlexNet §7.1 直接沿用 Cherepanova 等人的 NeurIPS 2023 性能导向特征选择 benchmark。两者共享 12 个真实表格数据集。LassoFlexNet 主比较涵盖随机噪声和二阶额外特征，各占扩展后输入的 50% 或 75%。NeurIPS 原作还包含 corrupted features；LassoFlexNet 论文的 TabZilla、TabReD 则属于另两套实验。当前 XOR、Ring 和 DAG 所用的是 Passemiers 等人的合成特征恢复 benchmark。[LassoFlexNet §7.1](https://arxiv.org/html/2603.20631v1#S7.SS1) · [NeurIPS 2023 原文](https://proceedings.neurips.cc/paper_files/paper/2023/hash/82f39c7409155b74d15d73b048f06771-Abstract-Datasets_and_Benchmarks.html) · [合成 benchmark 原文](https://www.nature.com/articles/s41598-024-82583-5)
@@ -21,7 +44,7 @@
 
 这里有两种不同过程。LassoFlexNet 自己先稠密预训练，再沿 lambda 路径继续稀疏训练；
 论文中的部分比较方法先筛选特征，再训练下游 MLP / FT-Transformer。
-该论文主要比较测试预测指标。我们现在只评估 Top-K 真特征恢复，不执行下游再训练。
+该论文主要比较测试预测指标。下表记录的 XOR512 合成实验用 Top-K 评价已知真特征的恢复率。
 参见 [论文 §7.1、附录 A.2 与 B.2](https://arxiv.org/html/2603.20631v1#S7.SS1)。
 
 | 项目 | 论文设置 | 我们当前 ADMM 对照 |

@@ -1,0 +1,47 @@
+{
+  "numpy": "1.24.4",
+  "scipy": "1.10.1",
+  "sklearn": "1.3.2",
+  "datasets": {
+    "arcene": {
+      "replayed_score": 0.8993717134532041,
+      "archived_score": 0.8993717134532041,
+      "identical_probabilities": true,
+      "max_probability_difference": 0.0,
+      "number_of_different_predictions": 0,
+      "selected_k": 7000
+    },
+    "madelon": {
+      "replayed_score": 0.9650349770791536,
+      "archived_score": 0.9650349770791535,
+      "identical_probabilities": true,
+      "max_probability_difference": 0.0,
+      "number_of_different_predictions": 0,
+      "selected_k": 20
+    },
+    "dexter": {
+      "replayed_score": 0.9749433351841109,
+      "archived_score": 0.9749433351841109,
+      "identical_probabilities": true,
+      "max_probability_difference": 0.0,
+      "number_of_different_predictions": 0,
+      "selected_k": 10000
+    },
+    "gisette": {
+      "replayed_score": 0.9949294795645296,
+      "archived_score": 0.9949294795645296,
+      "identical_probabilities": true,
+      "max_probability_difference": 0.0,
+      "number_of_different_predictions": 0,
+      "selected_k": 3500
+    },
+    "dorothea": {
+      "replayed_score": 0.8396054192532945,
+      "archived_score": 0.8396054192532945,
+      "identical_probabilities": true,
+      "max_probability_difference": 0.0,
+      "number_of_different_predictions": 0,
+      "selected_k": 50000
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "config": {
+    "number": 86,
+    "params": {
+      "n_layers_downstream": 3,
+      "d_first_downstream": 182,
+      "d_middle_downstream": 508,
+      "d_last_downstream": 68,
+      "d_embedding_downstream": 504,
+      "dropout_downstream": 0.40170990988436084,
+      "optional_dropout_downstream": true,
+      "lr_downstream": 0.001118419726248709,
+      "weight_decay_downstream": 0.0005681973914938411,
+      "optional_weight_decay_downstream": false
+    },
+    "factor": null,
+    "model": {
+      "d_embedding": 504,
+      "d_layers": [
+        182,
+        508,
+        68
+      ],
+      "dropout": 0.40170990988436084
+    },
+    "train": {
+      "lr": 0.001118419726248709,
+      "weight_decay": 0.0
+    }
+  },
+  "val_auroc": 0.8045710339294472,
+  "ledger_sha256": "5a2889b2a7bd1fe093aa818c849156ebf09c427e955df220b6fc983fcb285407"
+}
