@@ -30,3 +30,10 @@ Research evidence and reproducibility notes. Consult the retained research index
 - [只扩散 Y 的条件生成、特征排名与 XOR 两列对照](<研究记录 Research Record/2026-11-30 Ring 条件生成维数对照.md>)
 
 此前已完成 mRMR、本地 LassoFlexNet 数值二分类实现，以及512维 XOR/Ring 的固定设置比较。随后按报告恢复有效 gate 参照，并扩展到512维四任务全部既定方法。最新覆盖与结果见当前看板。10月原驱动及11月 A—L 源码仍未取得，下游实验尚未执行。
+
+## 条件生成研究分篇
+
+- [2026-11-30 Ring 条件生成与维数对照](<研究记录 Research Record/2026-11-30 Ring 条件生成与维数对照.md>)
+- [2026-12-01 Ring 与 XOR 条件生成及 gate 对照](<研究记录 Research Record/2026-12-01 Ring 与 XOR 条件生成及 gate 对照.md>)
+- [2026-12-02 XOR 监督对照与 ADMM 排名轨迹](<研究记录 Research Record/2026-12-02 XOR 监督对照与 ADMM 排名轨迹.md>)
+- [2026-12-02 512维延迟软阈值与排名稳定性](<研究记录 Research Record/2026-12-02 512维延迟软阈值与排名稳定性.md>)
