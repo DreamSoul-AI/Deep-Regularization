@@ -299,4 +299,3 @@ XOR 的三个种子在 \(t=0\) 的分离余量分别为 −0.043、−0.119、�
 | 512 | XOR | 6 | 75、193 | 67、151 | 89、46 |
 
 128 维 XOR 在关闭 ADMM、允许 gate 学习时已同时找回两列。加 Auto ADMM 后名次仍在前二，标签端点准确率由 54.2% 升到 89.9%。512 维 Ring 的三种训练条件在三个种子均命中 2/2，已有的前二区分度在不加 ADMM 的组也存在。512 维 XOR 在关闭 ADMM 时已经失去前二信号，三个种子的四档 ADMM 检查点也均无前二命中。真值仅用于读取结果，选档仍沿用校准误差。 [逐列分数、真值名次与四档 ADMM 回执](20261130-ring-conditional-dimensions/conditional-label-diffusion-agate-ranking.json)
-

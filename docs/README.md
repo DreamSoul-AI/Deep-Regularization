@@ -8,9 +8,6 @@ Research evidence and reproducibility notes. Consult the retained research index
 | --- | --- |
 | 项目说明与使用 | [README.md](../README.md) |
 | 仓库专用工作约定 | [REPO.md](../REPO.md) |
-| 查训练流程、评分和关键变量 | [代码架构设计](<开发 Development/代码架构设计 Code Architecture Design Deep Regularization.md>) |
-| 查源码、实验入口和证据格式 | [代码结构设计](<开发 Development/代码结构设计 Code Structure Design Deep Regularization.md>) |
-| 特征排序命令 | [特征排序实验入口](../studies/feature_ranking/README.md) |
 | 调研与证据 | [调研与证据](<调研 Search/README.md>) |
 | 开发与验证 | [开发与验证](<开发 Development/README.md>) |
 
@@ -30,14 +27,13 @@ Research evidence and reproducibility notes. Consult the retained research index
 - [mRMR 修复、LassoFlexNet 本地实现与512维版本复核](<研究记录 Research Record/2026年11月28日 Baseline 修复与512维复核.md>)
 - [保持方法的有效 gate 512维 ranking 对照](<研究记录 Research Record/2026年11月28日 有效 gate 的512维 Ranking 对照.md>)
 - [候选二至四配对排名与复跑入口](ranking-dashboard/candidate-followups/README.md)
-- [512 维 Auto Poly 排名对照](<研究记录 Research Record/2026-11-29 512维 Auto Poly 排名.md>)
-- [512 维 Auto Poly 直接排名补跑](<研究记录 Research Record/2026-11-29 512维 Auto Poly 直接排名补跑.md>)
-- [512 维 Ring 排名复核与 LassoFlexNet 对照](<研究记录 Research Record/2026-11-29 512维 Ring LassoFlexNet 配对排名.md>)
-- [512 维残差后端、显式平方衰减与 LassoFlexNet 编码先导](<研究记录 Research Record/2026-11-30 512维 残差与显式分支先导.md>)
-- [512 维原始输入 gate 的 warm-up dropout 与渐进 C](<研究记录 Research Record/2026-11-30 512维 原始输入 gate 训练对照.md>)
-- [生成式特征排名文献调研](<调研 Search/文献调研 Literature Search/文献调研 Literature Search Deep Regularization 生成式特征排名.md>)
-- [512 维原数据的 VAE 特征选择](<研究记录 Research Record/2026-11-30 512维 VAE 特征选择.md>)
-- [真实 MNIST 上的 TorchCFM 无标签生成复跑](<研究记录 Research Record/2026-11-30 真实 MNIST TorchCFM 复跑.md>)
-- [Ring 条件生成的 2 至 128 列维数对照](<研究记录 Research Record/2026-11-30 Ring 条件生成维数对照.md>)
+- [只扩散 Y 的条件生成、特征排名与 XOR 两列对照](<研究记录 Research Record/2026-11-30 Ring 条件生成维数对照.md>)
 
 此前已完成 mRMR、本地 LassoFlexNet 数值二分类实现，以及512维 XOR/Ring 的固定设置比较。随后按报告恢复有效 gate 参照，并扩展到512维四任务全部既定方法。最新覆盖与结果见当前看板。10月原驱动及11月 A—L 源码仍未取得，下游实验尚未执行。
+
+## 条件生成研究分篇
+
+- [2026-11-30 Ring 条件生成与维数对照](<研究记录 Research Record/2026-11-30 Ring 条件生成与维数对照.md>)
+- [2026-12-01 Ring 与 XOR 条件生成及 gate 对照](<研究记录 Research Record/2026-12-01 Ring 与 XOR 条件生成及 gate 对照.md>)
+- [2026-12-02 XOR 监督对照与 ADMM 排名轨迹](<研究记录 Research Record/2026-12-02 XOR 监督对照与 ADMM 排名轨迹.md>)
+- [2026-12-02 512维延迟软阈值与排名稳定性](<研究记录 Research Record/2026-12-02 512维延迟软阈值与排名稳定性.md>)
