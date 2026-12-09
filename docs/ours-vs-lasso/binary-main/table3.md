@@ -1,6 +1,6 @@
 # 表 3 · Higgs 98k 加入额外特征后的测试 AUROC
 
-[七个多分类任务](../multiclass/table3.md)使用测试准确率，采用固定配置和单次训练。两组指标、搜索预算不同，分别汇总。
+[七个多分类任务](../multiclass/paired/table3.md)使用测试准确率，双方各试五个配置并按验证集选优。与 Higgs 的指标、搜索预算不同。两组均有[按 NeurIPS 与 ICML 定稿转录的文献对照](../multiclass/paired/paper-report/README.md)，分别汇总。
 
 训练、验证、测试划分和输入生成固定。每种输入下，Flow 选 28 列与全列 MLP 各做 100 次验证搜索，再按种子 0–9 训练，报告均值和样本标准差。六种输入来自同一数据集。
 

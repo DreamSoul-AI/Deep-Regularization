@@ -4,6 +4,7 @@ from statistics import mean
 import numpy as np
 from check_multiclass_mlp_search import NAMES, ROOT, MC, KINDS, read, stats
 from report_multiclass import DISPLAY, LABELS
+from paper_table3 import main_section
 
 
 def compare(rows, suffix):
@@ -27,7 +28,7 @@ def mlp(rows):
     lines=['# 表 3 · 多分类的配对结果与验证集选优','',
            '每组按原始维度选列。两侧使用同一组数据与相同的 5 套 MLP 参数，分别按验证准确率选优。固定结果只使用默认配置。数值为测试准确率，差值为 Flow 减去全列的百分点。胜平负按未舍入的结果统计。六种输入共用一个数据划分。','',
            *table(by_ds+[('总体',rows)]),'','## 按额外特征汇总','',*table(by_kind),'',
-           '## 逐组结果','',
+           *main_section(),'','## 逐组结果','',
            '配置栏的两个编号依次为 Flow 和全列的胜出配置，编号从 0 起，见[配置表](RUN.md)。固定两列用完全相同的默认 MLP。选优后两列允许不同的获胜配置。每行的输入链接指向两侧完整的验证曲线。','',
            '| 数据集 | 额外特征 | 固定 Flow | 固定全列 | 差值 | 配置 | C 倍数 | 选优 Flow | 选优全列 | 差值 | 论文最佳 MLP |',
            '|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|']

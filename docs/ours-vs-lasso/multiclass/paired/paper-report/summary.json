@@ -1,0 +1,975 @@
+{
+  "pdfs": {
+    "neurips23": "7ae7eda16ef0ee0aaf99c9f0c3f9ce2aebc9473a385c5d1a379c1d70b546a36d",
+    "icml26": "727a7dddb6317f2e3afbfb24d5c0e29b1633a7349995aee642c4b8f7bc86700b"
+  },
+  "primary": {
+    "No FS + MLP": {
+      "n": 42,
+      "flow": 0.6914149323673255,
+      "paper": 0.6898571428571428,
+      "delta_pp": 0.15577895101827294,
+      "win": 23,
+      "tie": 0,
+      "loss": 19
+    },
+    "Univariate + MLP": {
+      "n": 42,
+      "flow": 0.6914149323673255,
+      "paper": 0.6844047619047618,
+      "delta_pp": 0.7010170462563686,
+      "win": 16,
+      "tie": 1,
+      "loss": 25
+    },
+    "Lasso + MLP": {
+      "n": 42,
+      "flow": 0.6914149323673255,
+      "paper": 0.6997619047619048,
+      "delta_pp": -0.8346972394579173,
+      "win": 10,
+      "tie": 1,
+      "loss": 31
+    },
+    "1L Lasso + MLP": {
+      "n": 42,
+      "flow": 0.6914149323673255,
+      "paper": 0.7033095238095238,
+      "delta_pp": -1.189459144219822,
+      "win": 5,
+      "tie": 2,
+      "loss": 35
+    },
+    "AGL + MLP": {
+      "n": 42,
+      "flow": 0.6914149323673255,
+      "paper": 0.7043333333333334,
+      "delta_pp": -1.2918400966007746,
+      "win": 4,
+      "tie": 1,
+      "loss": 37
+    },
+    "LassoNet + MLP": {
+      "n": 42,
+      "flow": 0.6914149323673255,
+      "paper": 0.7044523809523809,
+      "delta_pp": -1.3037448585055365,
+      "win": 9,
+      "tie": 2,
+      "loss": 31
+    },
+    "AM + MLP": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.7084761904761905,
+      "delta_pp": -1.6636817597423077,
+      "win": 3,
+      "tie": 0,
+      "loss": 18
+    },
+    "RF + MLP": {
+      "n": 42,
+      "flow": 0.6914149323673255,
+      "paper": 0.7122380952380952,
+      "delta_pp": -2.0823162870769645,
+      "win": 5,
+      "tie": 2,
+      "loss": 35
+    },
+    "XGBoost + MLP": {
+      "n": 42,
+      "flow": 0.6914149323673255,
+      "paper": 0.6968809523809524,
+      "delta_pp": -0.5466020013626792,
+      "win": 6,
+      "tie": 0,
+      "loss": 36
+    },
+    "Deep Lasso + MLP": {
+      "n": 42,
+      "flow": 0.6914149323673255,
+      "paper": 0.7093571428571428,
+      "delta_pp": -1.7942210489817267,
+      "win": 2,
+      "tie": 1,
+      "loss": 39
+    }
+  },
+  "condition_ranks": [
+    {
+      "dataset": "aloi",
+      "case": "random_feats-50",
+      "table": 1,
+      "pct": 50,
+      "flow": 0.9365277777777777,
+      "rank": 11,
+      "n": 11,
+      "best": 0.96,
+      "best_methods": [
+        "Univariate + MLP"
+      ]
+    },
+    {
+      "dataset": "aloi",
+      "case": "random_feats-75",
+      "table": 1,
+      "pct": 75,
+      "flow": 0.9389814814814815,
+      "rank": 9,
+      "n": 10,
+      "best": 0.96,
+      "best_methods": [
+        "Univariate + MLP"
+      ]
+    },
+    {
+      "dataset": "aloi",
+      "case": "corrupted_feats-50",
+      "table": 2,
+      "pct": 50,
+      "flow": 0.9396296296296296,
+      "rank": 11,
+      "n": 11,
+      "best": 0.955,
+      "best_methods": [
+        "Univariate + MLP",
+        "Lasso + MLP",
+        "1L Lasso + MLP",
+        "LassoNet + MLP",
+        "AM + MLP",
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "aloi",
+      "case": "corrupted_feats-75",
+      "table": 2,
+      "pct": 75,
+      "flow": 0.9368055555555556,
+      "rank": 8,
+      "n": 10,
+      "best": 0.959,
+      "best_methods": [
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "aloi",
+      "case": "secondorder_feats-50",
+      "table": 3,
+      "pct": 50,
+      "flow": 0.9521296296296297,
+      "rank": 10,
+      "n": 11,
+      "best": 0.961,
+      "best_methods": [
+        "Univariate + MLP",
+        "AGL + MLP",
+        "AM + MLP",
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "aloi",
+      "case": "secondorder_feats-75",
+      "table": 3,
+      "pct": 75,
+      "flow": 0.9506018518518519,
+      "rank": 9,
+      "n": 10,
+      "best": 0.96,
+      "best_methods": [
+        "Univariate + MLP",
+        "Lasso + MLP",
+        "1L Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "covtype",
+      "case": "random_feats-50",
+      "table": 1,
+      "pct": 50,
+      "flow": 0.9452337719335989,
+      "rank": 11,
+      "n": 11,
+      "best": 0.97,
+      "best_methods": [
+        "Univariate + MLP"
+      ]
+    },
+    {
+      "dataset": "covtype",
+      "case": "random_feats-75",
+      "table": 1,
+      "pct": 75,
+      "flow": 0.943701969828662,
+      "rank": 10,
+      "n": 10,
+      "best": 0.97,
+      "best_methods": [
+        "Univariate + MLP"
+      ]
+    },
+    {
+      "dataset": "covtype",
+      "case": "corrupted_feats-50",
+      "table": 2,
+      "pct": 50,
+      "flow": 0.9456210252747347,
+      "rank": 11,
+      "n": 11,
+      "best": 0.969,
+      "best_methods": [
+        "LassoNet + MLP",
+        "XGBoost + MLP"
+      ]
+    },
+    {
+      "dataset": "covtype",
+      "case": "corrupted_feats-75",
+      "table": 2,
+      "pct": 75,
+      "flow": 0.9403888023545003,
+      "rank": 10,
+      "n": 10,
+      "best": 0.969,
+      "best_methods": [
+        "LassoNet + MLP"
+      ]
+    },
+    {
+      "dataset": "covtype",
+      "case": "secondorder_feats-50",
+      "table": 3,
+      "pct": 50,
+      "flow": 0.9459996729860675,
+      "rank": 11,
+      "n": 11,
+      "best": 0.97,
+      "best_methods": [
+        "XGBoost + MLP"
+      ]
+    },
+    {
+      "dataset": "covtype",
+      "case": "secondorder_feats-75",
+      "table": 3,
+      "pct": 75,
+      "flow": 0.9447088285156149,
+      "rank": 9,
+      "n": 10,
+      "best": 0.969,
+      "best_methods": [
+        "No FS + MLP",
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "eye",
+      "case": "random_feats-50",
+      "table": 1,
+      "pct": 50,
+      "flow": 0.5347349177330896,
+      "rank": 11,
+      "n": 11,
+      "best": 0.59,
+      "best_methods": [
+        "XGBoost + MLP"
+      ]
+    },
+    {
+      "dataset": "eye",
+      "case": "random_feats-75",
+      "table": 1,
+      "pct": 75,
+      "flow": 0.5301645338208409,
+      "rank": 8,
+      "n": 10,
+      "best": 0.584,
+      "best_methods": [
+        "RF + MLP"
+      ]
+    },
+    {
+      "dataset": "eye",
+      "case": "corrupted_feats-50",
+      "table": 2,
+      "pct": 50,
+      "flow": 0.5388482632541134,
+      "rank": 11,
+      "n": 11,
+      "best": 0.588,
+      "best_methods": [
+        "AGL + MLP"
+      ]
+    },
+    {
+      "dataset": "eye",
+      "case": "corrupted_feats-75",
+      "table": 2,
+      "pct": 75,
+      "flow": 0.5342778793418648,
+      "rank": 8,
+      "n": 10,
+      "best": 0.571,
+      "best_methods": [
+        "XGBoost + MLP"
+      ]
+    },
+    {
+      "dataset": "eye",
+      "case": "secondorder_feats-50",
+      "table": 3,
+      "pct": 50,
+      "flow": 0.6188299817184644,
+      "rank": 9,
+      "n": 11,
+      "best": 0.648,
+      "best_methods": [
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "eye",
+      "case": "secondorder_feats-75",
+      "table": 3,
+      "pct": 75,
+      "flow": 0.6380255941499086,
+      "rank": 4,
+      "n": 10,
+      "best": 0.654,
+      "best_methods": [
+        "1L Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "gesture",
+      "case": "random_feats-50",
+      "table": 1,
+      "pct": 50,
+      "flow": 0.44455696202531647,
+      "rank": 11,
+      "n": 11,
+      "best": 0.594,
+      "best_methods": [
+        "RF + MLP"
+      ]
+    },
+    {
+      "dataset": "gesture",
+      "case": "random_feats-75",
+      "table": 1,
+      "pct": 75,
+      "flow": 0.4511392405063291,
+      "rank": 7,
+      "n": 10,
+      "best": 0.61,
+      "best_methods": [
+        "RF + MLP"
+      ]
+    },
+    {
+      "dataset": "gesture",
+      "case": "corrupted_feats-50",
+      "table": 2,
+      "pct": 50,
+      "flow": 0.5336708860759494,
+      "rank": 4,
+      "n": 11,
+      "best": 0.568,
+      "best_methods": [
+        "RF + MLP"
+      ]
+    },
+    {
+      "dataset": "gesture",
+      "case": "corrupted_feats-75",
+      "table": 2,
+      "pct": 75,
+      "flow": 0.5154430379746835,
+      "rank": 5,
+      "n": 10,
+      "best": 0.533,
+      "best_methods": [
+        "LassoNet + MLP",
+        "RF + MLP"
+      ]
+    },
+    {
+      "dataset": "gesture",
+      "case": "secondorder_feats-50",
+      "table": 3,
+      "pct": 50,
+      "flow": 0.5356962025316455,
+      "rank": 11,
+      "n": 11,
+      "best": 0.619,
+      "best_methods": [
+        "RF + MLP"
+      ]
+    },
+    {
+      "dataset": "gesture",
+      "case": "secondorder_feats-75",
+      "table": 3,
+      "pct": 75,
+      "flow": 0.5412658227848102,
+      "rank": 8,
+      "n": 10,
+      "best": 0.615,
+      "best_methods": [
+        "LassoNet + MLP"
+      ]
+    },
+    {
+      "dataset": "helena",
+      "case": "random_feats-50",
+      "table": 1,
+      "pct": 50,
+      "flow": 0.38266871165644173,
+      "rank": 5,
+      "n": 11,
+      "best": 0.386,
+      "best_methods": [
+        "AGL + MLP",
+        "RF + MLP"
+      ]
+    },
+    {
+      "dataset": "helena",
+      "case": "random_feats-75",
+      "table": 1,
+      "pct": 75,
+      "flow": 0.37607361963190183,
+      "rank": 9,
+      "n": 10,
+      "best": 0.387,
+      "best_methods": [
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "helena",
+      "case": "corrupted_feats-50",
+      "table": 2,
+      "pct": 50,
+      "flow": 0.3820552147239264,
+      "rank": 5,
+      "n": 11,
+      "best": 0.388,
+      "best_methods": [
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "helena",
+      "case": "corrupted_feats-75",
+      "table": 2,
+      "pct": 75,
+      "flow": 0.37791411042944784,
+      "rank": 6,
+      "n": 10,
+      "best": 0.386,
+      "best_methods": [
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "helena",
+      "case": "secondorder_feats-50",
+      "table": 3,
+      "pct": 50,
+      "flow": 0.3802914110429448,
+      "rank": 5,
+      "n": 11,
+      "best": 0.384,
+      "best_methods": [
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "helena",
+      "case": "secondorder_feats-75",
+      "table": 3,
+      "pct": 75,
+      "flow": 0.378680981595092,
+      "rank": 3,
+      "n": 10,
+      "best": 0.388,
+      "best_methods": [
+        "No FS + MLP"
+      ]
+    },
+    {
+      "dataset": "jannis",
+      "case": "random_feats-50",
+      "table": 1,
+      "pct": 50,
+      "flow": 0.706872872753329,
+      "rank": 10,
+      "n": 11,
+      "best": 0.722,
+      "best_methods": [
+        "AM + MLP"
+      ]
+    },
+    {
+      "dataset": "jannis",
+      "case": "random_feats-75",
+      "table": 1,
+      "pct": 75,
+      "flow": 0.7106347405505463,
+      "rank": 8,
+      "n": 10,
+      "best": 0.721,
+      "best_methods": [
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "jannis",
+      "case": "corrupted_feats-50",
+      "table": 2,
+      "pct": 50,
+      "flow": 0.7167253836508032,
+      "rank": 8,
+      "n": 11,
+      "best": 0.724,
+      "best_methods": [
+        "RF + MLP"
+      ]
+    },
+    {
+      "dataset": "jannis",
+      "case": "corrupted_feats-75",
+      "table": 2,
+      "pct": 75,
+      "flow": 0.7139189108497044,
+      "rank": 6,
+      "n": 10,
+      "best": 0.721,
+      "best_methods": [
+        "XGBoost + MLP"
+      ]
+    },
+    {
+      "dataset": "jannis",
+      "case": "secondorder_feats-50",
+      "table": 3,
+      "pct": 50,
+      "flow": 0.7220994805039709,
+      "rank": 10,
+      "n": 11,
+      "best": 0.735,
+      "best_methods": [
+        "RF + MLP"
+      ]
+    },
+    {
+      "dataset": "jannis",
+      "case": "secondorder_feats-75",
+      "table": 3,
+      "pct": 75,
+      "flow": 0.7272944407953663,
+      "rank": 7,
+      "n": 10,
+      "best": 0.741,
+      "best_methods": [
+        "1L Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "otto",
+      "case": "random_feats-50",
+      "table": 1,
+      "pct": 50,
+      "flow": 0.782563025210084,
+      "rank": 9,
+      "n": 11,
+      "best": 0.808,
+      "best_methods": [
+        "Univariate + MLP"
+      ]
+    },
+    {
+      "dataset": "otto",
+      "case": "random_feats-75",
+      "table": 1,
+      "pct": 75,
+      "flow": 0.7809469941822883,
+      "rank": 7,
+      "n": 10,
+      "best": 0.808,
+      "best_methods": [
+        "RF + MLP"
+      ]
+    },
+    {
+      "dataset": "otto",
+      "case": "corrupted_feats-50",
+      "table": 2,
+      "pct": 50,
+      "flow": 0.7878151260504201,
+      "rank": 9,
+      "n": 11,
+      "best": 0.803,
+      "best_methods": [
+        "XGBoost + MLP"
+      ]
+    },
+    {
+      "dataset": "otto",
+      "case": "corrupted_feats-75",
+      "table": 2,
+      "pct": 75,
+      "flow": 0.7860374919198448,
+      "rank": 7,
+      "n": 10,
+      "best": 0.804,
+      "best_methods": [
+        "Deep Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "otto",
+      "case": "secondorder_feats-50",
+      "table": 3,
+      "pct": 50,
+      "flow": 0.7960568842921784,
+      "rank": 11,
+      "n": 11,
+      "best": 0.808,
+      "best_methods": [
+        "1L Lasso + MLP"
+      ]
+    },
+    {
+      "dataset": "otto",
+      "case": "secondorder_feats-75",
+      "table": 3,
+      "pct": 75,
+      "flow": 0.7937944408532643,
+      "rank": 6,
+      "n": 10,
+      "best": 0.807,
+      "best_methods": [
+        "Lasso + MLP"
+      ]
+    }
+  ],
+  "ft_reference": {
+    "No FS + FT": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.7286666666666667,
+      "delta_pp": -3.6827293787899262,
+      "win": 0,
+      "tie": 0,
+      "loss": 21
+    },
+    "Univariate + FT": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.7213333333333333,
+      "delta_pp": -2.9493960454565924,
+      "win": 4,
+      "tie": 0,
+      "loss": 17
+    },
+    "Lasso + FT": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.7250952380952381,
+      "delta_pp": -3.32558652164707,
+      "win": 1,
+      "tie": 0,
+      "loss": 20
+    },
+    "1L Lasso + FT": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.7361904761904762,
+      "delta_pp": -4.435110331170877,
+      "win": 1,
+      "tie": 0,
+      "loss": 20
+    },
+    "AGL + FT": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.7240952380952381,
+      "delta_pp": -3.225586521647069,
+      "win": 3,
+      "tie": 0,
+      "loss": 18
+    },
+    "LassoNet + FT": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.7316666666666667,
+      "delta_pp": -3.9827293787899265,
+      "win": 1,
+      "tie": 0,
+      "loss": 20
+    },
+    "AM + FT": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.7308571428571429,
+      "delta_pp": -3.901776997837545,
+      "win": 0,
+      "tie": 0,
+      "loss": 21
+    },
+    "RF + FT": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.741095238095238,
+      "delta_pp": -4.925586521647069,
+      "win": 1,
+      "tie": 0,
+      "loss": 20
+    },
+    "XGBoost + FT": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.7339047619047618,
+      "delta_pp": -4.2065389025994495,
+      "win": 2,
+      "tie": 0,
+      "loss": 19
+    },
+    "Deep Lasso + FT": {
+      "n": 21,
+      "flow": 0.6918393728787674,
+      "paper": 0.7362380952380952,
+      "delta_pp": -4.439872235932783,
+      "win": 0,
+      "tie": 0,
+      "loss": 21
+    }
+  },
+  "native_xgb": {
+    "XGBoost Baseline": {
+      "n": 42,
+      "flow": 0.6914149323673255,
+      "paper": 0.7159285714285715,
+      "delta_pp": -2.4513639061245835,
+      "win": 15,
+      "tie": 1,
+      "loss": 26
+    }
+  },
+  "icml7": {
+    "No FS + MLP": {
+      "n": 14,
+      "flow": 0.6760571870779777,
+      "paper": 0.6653571428571429,
+      "delta_pp": 1.070004422083482,
+      "win": 9,
+      "tie": 0,
+      "loss": 5
+    },
+    "Univariate + MLP": {
+      "n": 14,
+      "flow": 0.6760571870779777,
+      "paper": 0.7020714285714286,
+      "delta_pp": -2.601424149345089,
+      "win": 1,
+      "tie": 0,
+      "loss": 13
+    },
+    "Lasso + MLP": {
+      "n": 14,
+      "flow": 0.6760571870779777,
+      "paper": 0.6914285714285714,
+      "delta_pp": -1.5371384350593755,
+      "win": 1,
+      "tie": 0,
+      "loss": 13
+    },
+    "1L Lasso + MLP": {
+      "n": 14,
+      "flow": 0.6760571870779777,
+      "paper": 0.6897857142857142,
+      "delta_pp": -1.3728527207736605,
+      "win": 2,
+      "tie": 0,
+      "loss": 12
+    },
+    "AGL + MLP": {
+      "n": 14,
+      "flow": 0.6760571870779777,
+      "paper": 0.691,
+      "delta_pp": -1.494281292202232,
+      "win": 2,
+      "tie": 0,
+      "loss": 12
+    },
+    "LassoNet + MLP": {
+      "n": 14,
+      "flow": 0.6760571870779777,
+      "paper": 0.6755714285714286,
+      "delta_pp": 0.0485758506549111,
+      "win": 6,
+      "tie": 1,
+      "loss": 7
+    },
+    "AM + MLP": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.6968571428571428,
+      "delta_pp": -2.0691708701480365,
+      "win": 1,
+      "tie": 0,
+      "loss": 6
+    },
+    "RF + MLP": {
+      "n": 14,
+      "flow": 0.6760571870779777,
+      "paper": 0.7074285714285714,
+      "delta_pp": -3.137138435059375,
+      "win": 1,
+      "tie": 0,
+      "loss": 13
+    },
+    "XGBoost + MLP": {
+      "n": 14,
+      "flow": 0.6760571870779777,
+      "paper": 0.7081428571428572,
+      "delta_pp": -3.208567006487946,
+      "win": 0,
+      "tie": 0,
+      "loss": 14
+    },
+    "Deep Lasso + MLP": {
+      "n": 14,
+      "flow": 0.6760571870779777,
+      "paper": 0.698,
+      "delta_pp": -2.1942812922022314,
+      "win": 0,
+      "tie": 1,
+      "loss": 13
+    },
+    "No FS + FT": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.7178571428571429,
+      "delta_pp": -4.169170870148036,
+      "win": 0,
+      "tie": 0,
+      "loss": 7
+    },
+    "Univariate + FT": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.7275714285714285,
+      "delta_pp": -5.140599441576605,
+      "win": 0,
+      "tie": 0,
+      "loss": 7
+    },
+    "Lasso + FT": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.724,
+      "delta_pp": -4.783456584433749,
+      "win": 0,
+      "tie": 0,
+      "loss": 7
+    },
+    "1L Lasso + FT": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.7261428571428571,
+      "delta_pp": -4.997742298719463,
+      "win": 0,
+      "tie": 0,
+      "loss": 7
+    },
+    "AGL + FT": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.7117142857142857,
+      "delta_pp": -3.5548851558623205,
+      "win": 1,
+      "tie": 0,
+      "loss": 6
+    },
+    "LassoNet + FT": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.7195714285714285,
+      "delta_pp": -4.340599441576607,
+      "win": 0,
+      "tie": 0,
+      "loss": 7
+    },
+    "AM + FT": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.7264285714285714,
+      "delta_pp": -5.0263137272908915,
+      "win": 0,
+      "tie": 0,
+      "loss": 7
+    },
+    "RF + FT": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.7414285714285714,
+      "delta_pp": -6.5263137272908915,
+      "win": 0,
+      "tie": 0,
+      "loss": 7
+    },
+    "XGBoost + FT": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.7405714285714285,
+      "delta_pp": -6.440599441576605,
+      "win": 0,
+      "tie": 0,
+      "loss": 7
+    },
+    "Deep Lasso + FT": {
+      "n": 7,
+      "flow": 0.6761654341556624,
+      "paper": 0.7257142857142856,
+      "delta_pp": -4.95488515586232,
+      "win": 0,
+      "tie": 0,
+      "loss": 7
+    },
+    "LassoFlexNet": {
+      "n": 14,
+      "flow": 0.6760571870779777,
+      "paper": 0.7365714285714285,
+      "delta_pp": -6.051424149345089,
+      "win": 0,
+      "tie": 0,
+      "loss": 14
+    }
+  },
+  "icml8_alternatives": {
+    "加噪副本": {
+      "n": 14,
+      "flow": 0.6892250940775128,
+      "paper": 0.7317142857142858,
+      "delta_pp": -4.2489191636773,
+      "win": 0,
+      "tie": 0,
+      "loss": 14
+    },
+    "二阶乘积": {
+      "n": 14,
+      "flow": 0.7089625159464864,
+      "paper": 0.7317142857142858,
+      "delta_pp": -2.2751769767799335,
+      "win": 1,
+      "tie": 0,
+      "loss": 13
+    }
+  },
+  "rounded_rule": "1 + number strictly above at 0.001 precision"
+}

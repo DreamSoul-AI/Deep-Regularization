@@ -32,6 +32,8 @@
 
 ## 复算与运行
 
+[原论文对照](paper-report/README.md)使用 NeurIPS 2023 表 1–3、13–15 和 ICML 2026 表 7、8。数字按数据集、输入和预测器匹配。表中本地分数来自既有测试预测，此次文献比较没有重新训练。运行 `python experiments/ours_vs_lasso/paper_table3.py` 可重建文献附表，`--pdfs` 选项用于独立核对两份原始 PDF。
+
 从工作区根目录执行。解释器和 `$base` 的含义见[首轮环境说明](../RUN.md)。训练使用 PyTorch 2.5.1+cu121，图形由 Matplotlib 绘制。原版随机森林及其复核使用 NumPy 1.24.4 和 scikit-learn 1.3.2。原始文件不在报告中复制。
 
 ```powershell
