@@ -1,0 +1,12 @@
+{
+  "dataset": "covtype",
+  "case": "random_feats-75",
+  "winners": {
+    "full": 4,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.9023605242549676,
+    "flow": 0.943701969828662
+  }
+}

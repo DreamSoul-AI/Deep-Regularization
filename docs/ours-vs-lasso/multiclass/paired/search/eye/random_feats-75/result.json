@@ -1,0 +1,12 @@
+{
+  "dataset": "eye",
+  "case": "random_feats-75",
+  "winners": {
+    "full": 4,
+    "flow": 1
+  },
+  "accuracy": {
+    "full": 0.4977148080438757,
+    "flow": 0.5301645338208409
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "dataset": "gesture",
+  "case": "secondorder_feats-50",
+  "winners": {
+    "full": 4,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.5448101265822785,
+    "flow": 0.5356962025316455
+  }
+}

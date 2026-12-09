@@ -1,0 +1,12 @@
+{
+  "dataset": "covtype",
+  "case": "corrupted_feats-75",
+  "winners": {
+    "full": 4,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.9099592953710317,
+    "flow": 0.9403888023545003
+  }
+}

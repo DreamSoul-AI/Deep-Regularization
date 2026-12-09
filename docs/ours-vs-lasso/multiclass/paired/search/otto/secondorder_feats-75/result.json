@@ -1,0 +1,12 @@
+{
+  "dataset": "otto",
+  "case": "secondorder_feats-75",
+  "winners": {
+    "full": 2,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.7876535229476406,
+    "flow": 0.7937944408532643
+  }
+}

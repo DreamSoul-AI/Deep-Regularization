@@ -1,0 +1,12 @@
+{
+  "dataset": "gesture",
+  "case": "corrupted_feats-50",
+  "winners": {
+    "full": 4,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.5240506329113924,
+    "flow": 0.5336708860759494
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "dataset": "helena",
+  "case": "random_feats-50",
+  "winners": {
+    "full": 2,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.35644171779141104,
+    "flow": 0.38266871165644173
+  }
+}

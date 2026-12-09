@@ -1,5 +1,7 @@
 # Ours vs Lasso：特征排名探索
 
+[多分类配对与调参](multiclass/paired/README.md)包括[固定划分的最新名次](multiclass/paired/table2.md)、[两项文献参考名次](multiclass/paired/splits.md)和 [42 组扩列配对](multiclass/paired/table3.md)。另附[首轮多分类结果](multiclass/README.md)。
+
 [三张主表与运行记录](binary-main/README.md)覆盖[合成特征恢复](binary-main/table1.md)、[原始划分随机森林评估](binary-main/table2.md)和 [Higgs 98k](binary-main/table3.md)。
 
 [高维 XOR 新种子配对对照](xor-label-objective/README.md)。512 维直接预测与标签去噪均 18/18 折找齐；1024 维分别为 7/18 与 5/18；2048 维均为 1/18。

@@ -1,0 +1,12 @@
+{
+  "dataset": "otto",
+  "case": "corrupted_feats-75",
+  "winners": {
+    "full": 2,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.7593729799612152,
+    "flow": 0.7860374919198448
+  }
+}

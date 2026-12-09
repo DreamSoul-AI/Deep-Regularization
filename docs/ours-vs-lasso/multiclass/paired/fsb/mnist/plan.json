@@ -1,0 +1,19 @@
+{
+  "dataset": "mnist",
+  "factors": [
+    1.0,
+    0.25,
+    4.0
+  ],
+  "seed": 51966,
+  "tr_y": "e474323ac02fc156161b0bbb1f8c9cfeb327a74bcd9f9680a8385269a24f566c",
+  "val_trees": 128,
+  "trees": 500,
+  "k": 392,
+  "selector_seed": 0,
+  "steps": [
+    1500,
+    3000,
+    6000
+  ]
+}

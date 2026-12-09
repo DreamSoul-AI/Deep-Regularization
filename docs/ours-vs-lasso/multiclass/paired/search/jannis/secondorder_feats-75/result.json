@@ -1,0 +1,12 @@
+{
+  "dataset": "jannis",
+  "case": "secondorder_feats-75",
+  "winners": {
+    "full": 0,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.7123663939810115,
+    "flow": 0.7272944407953663
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "dataset": "aloi",
+  "case": "random_feats-50",
+  "winners": {
+    "full": 4,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.9238425925925926,
+    "flow": 0.9365277777777777
+  }
+}

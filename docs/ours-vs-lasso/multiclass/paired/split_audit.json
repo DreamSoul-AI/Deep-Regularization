@@ -1,0 +1,269 @@
+{
+  "mice": {
+    "groups": [
+      {
+        "methods": [
+          "cae",
+          "treeshap",
+          "deeppink",
+          "canceloutsoftmax",
+          "Deconvolution",
+          "GuidedBackprop",
+          "FeaturePermutation",
+          "Saliency",
+          "DeepLift",
+          "IG_noMul",
+          "SmoothGrad",
+          "relief",
+          "ShapleyValueSampling",
+          "canceloutsigmoid",
+          "FeatureAblation",
+          "InputXGradient",
+          "lassonet",
+          "rf"
+        ],
+        "counts": [
+          42,
+          37,
+          47,
+          40,
+          47,
+          28,
+          43,
+          40
+        ],
+        "label_sha256": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+        "labels_match_local": true
+      },
+      {
+        "methods": [
+          "fsnet",
+          "mrmr"
+        ],
+        "counts": [
+          46,
+          40,
+          41,
+          46,
+          36,
+          30,
+          40,
+          45
+        ],
+        "label_sha256": "701422e9a97f78d1d60ab9188cbe69866d9a29f5bd141d2896c01378f2099ce0",
+        "labels_match_local": false
+      },
+      {
+        "methods": [
+          "mi"
+        ],
+        "counts": [
+          40,
+          33,
+          41,
+          44,
+          44,
+          34,
+          44,
+          44
+        ],
+        "label_sha256": "0aa39fe616ae6c02a72852e38698f5cbda2680b8b0820ba99d55d60d821c76dc",
+        "labels_match_local": false
+      }
+    ],
+    "n": 22,
+    "flow": 0.9999030828475952,
+    "baseline_scores": {
+      "cae": 0.9979702830314636,
+      "fsnet": 0.9982917308807373,
+      "mrmr": 0.9996297359466553,
+      "treeshap": 0.9703297019004822,
+      "deeppink": 0.9992994666099548,
+      "canceloutsoftmax": 0.9990024566650391,
+      "Deconvolution": 0.9993099570274353,
+      "GuidedBackprop": 0.999103844165802,
+      "FeaturePermutation": 0.9994174242019653,
+      "Saliency": 0.9993099570274353,
+      "DeepLift": 0.9989397525787354,
+      "IG_noMul": 0.999638020992279,
+      "SmoothGrad": 0.9994224905967712,
+      "mi": 0.9997364282608032,
+      "relief": 0.9997174143791199,
+      "ShapleyValueSampling": 0.9992710947990417,
+      "canceloutsigmoid": 0.9988883137702942,
+      "FeatureAblation": 0.9993471503257751,
+      "InputXGradient": 0.9994837641716003,
+      "lassonet": 0.9987946152687073,
+      "rf": 0.9992204904556274
+    },
+    "rank": 1,
+    "tied": [],
+    "best": 0.9997364282608032,
+    "matching": 18
+  },
+  "coil20": {
+    "groups": [
+      {
+        "methods": [
+          "cae",
+          "fsnet",
+          "treeshap",
+          "deeppink",
+          "Deconvolution",
+          "FeaturePermutation",
+          "Saliency",
+          "DeepLift",
+          "IG_noMul",
+          "relief",
+          "ShapleyValueSampling",
+          "FeatureAblation",
+          "InputXGradient",
+          "lassonet",
+          "rf"
+        ],
+        "counts": [
+          25,
+          26,
+          24,
+          22,
+          20,
+          20,
+          22,
+          17,
+          21,
+          22,
+          24,
+          18,
+          19,
+          22,
+          24,
+          22,
+          23,
+          17,
+          22,
+          22
+        ],
+        "label_sha256": "ef78a0c39dedc79238c73f4873aed294ef9b37fc3ac1f2482ae40fabc3362357",
+        "labels_match_local": false
+      },
+      {
+        "methods": [
+          "mrmr"
+        ],
+        "counts": [
+          22,
+          25,
+          20,
+          23,
+          28,
+          23,
+          19,
+          19,
+          17,
+          23,
+          20,
+          23,
+          10,
+          24,
+          18,
+          18,
+          24,
+          21,
+          32,
+          23
+        ],
+        "label_sha256": "26afcde36dd6741d3fd02d952395b71a261f0e38ec65c4ebb02b0cab40241a3e",
+        "labels_match_local": false
+      },
+      {
+        "methods": [
+          "canceloutsoftmax",
+          "canceloutsigmoid"
+        ],
+        "counts": [
+          24,
+          18,
+          20,
+          20,
+          28,
+          25,
+          17,
+          23,
+          32,
+          18,
+          18,
+          22,
+          15,
+          20,
+          18,
+          26,
+          20,
+          23,
+          26,
+          19
+        ],
+        "label_sha256": "0635dc9f7365af237e1376a7382ced1897138b6c8c856cdfa6ffd77bab75eb9c",
+        "labels_match_local": true
+      },
+      {
+        "methods": [
+          "mi"
+        ],
+        "counts": [
+          22,
+          13,
+          21,
+          20,
+          17,
+          26,
+          20,
+          18,
+          23,
+          25,
+          18,
+          28,
+          22,
+          30,
+          26,
+          19,
+          20,
+          19,
+          22,
+          23
+        ],
+        "label_sha256": "54993319afbc07fb562450384a83330d47177b50706fd46ef486963b99755483",
+        "labels_match_local": false
+      }
+    ],
+    "n": 20,
+    "flow": 1.0,
+    "baseline_scores": {
+      "cae": 0.9990309476852417,
+      "fsnet": 0.9995794296264648,
+      "mrmr": 1.0,
+      "treeshap": 0.2720170021057129,
+      "deeppink": 0.9994703531265259,
+      "canceloutsoftmax": 0.9999209642410278,
+      "Deconvolution": 0.9987809062004089,
+      "FeaturePermutation": 0.9989420771598816,
+      "Saliency": 0.9995325803756714,
+      "DeepLift": 0.9993962645530701,
+      "IG_noMul": 0.9994688034057617,
+      "mi": 0.9997457265853882,
+      "relief": 0.9992429614067078,
+      "ShapleyValueSampling": 0.9997026920318604,
+      "canceloutsigmoid": 1.0,
+      "FeatureAblation": 0.9995171427726746,
+      "InputXGradient": 0.9994121789932251,
+      "lassonet": 0.9994863867759705,
+      "rf": 0.9996863007545471
+    },
+    "rank": 1,
+    "tied": [
+      "mrmr",
+      "canceloutsigmoid"
+    ],
+    "best": 1.0,
+    "matching": 2
+  }
+}

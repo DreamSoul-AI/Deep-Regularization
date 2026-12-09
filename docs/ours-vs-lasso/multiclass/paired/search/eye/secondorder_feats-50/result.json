@@ -1,0 +1,12 @@
+{
+  "dataset": "eye",
+  "case": "secondorder_feats-50",
+  "winners": {
+    "full": 4,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.6206581352833638,
+    "flow": 0.6188299817184644
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "dataset": "gesture",
+  "case": "random_feats-50",
+  "winners": {
+    "full": 0,
+    "flow": 1
+  },
+  "accuracy": {
+    "full": 0.45164556962025315,
+    "flow": 0.44455696202531647
+  }
+}

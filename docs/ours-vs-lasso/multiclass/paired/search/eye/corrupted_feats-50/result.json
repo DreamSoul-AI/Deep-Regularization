@@ -1,0 +1,12 @@
+{
+  "dataset": "eye",
+  "case": "corrupted_feats-50",
+  "winners": {
+    "full": 4,
+    "flow": 1
+  },
+  "accuracy": {
+    "full": 0.5603290676416819,
+    "flow": 0.5388482632541134
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "dataset": "fashion",
+  "rows": [
+    60000,
+    10000
+  ],
+  "classes": 10,
+  "dimension": 784,
+  "k": 392,
+  "split": "d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae",
+  "training": "43b9156aec0950e269d6ce1deb2e788e6b2e3e09ca36f11896d6828231e1d893",
+  "training_y": "e3245b63f7c40d1c8b652835f19744d970c1613b40ddac6bcfc87b9c46e16a0b",
+  "evaluation": "93220600923f140d2ccfd4c4631f506cfbcacb64219b4a8eb1ddba208de7e26a",
+  "original": true,
+  "rf_seed": 51966,
+  "trees": 500,
+  "score": 0.9615311622619629,
+  "auc": 0.9899197944444446,
+  "ap": 0.9339566935451098,
+  "rank": 13,
+  "n": 21,
+  "leader": "canceloutsigmoid",
+  "best": 0.9625265002250671,
+  "selector": {
+    "seed": 0,
+    "penalty": 0.021935347467660904,
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "encoding": "simplex",
+    "batch": 256,
+    "steps": [
+      1500,
+      3000,
+      6000
+    ],
+    "rho": 0.03,
+    "prox_interval": 32,
+    "final_losses": [
+      0.3214011490345001,
+      0.18405944108963013,
+      0.08419129252433777
+    ],
+    "torch": "2.5.1+cu121"
+  },
+  "fit_seconds": 61.89100000000326,
+  "numpy": "1.24.4",
+  "sklearn": "1.3.2",
+  "rf_seconds": 134.51600000000326
+}

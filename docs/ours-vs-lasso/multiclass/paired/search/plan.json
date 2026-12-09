@@ -1,0 +1,71 @@
+{
+  "candidates": [
+    {
+      "layers": [
+        100,
+        100
+      ],
+      "dropout": 0.1,
+      "lr": 0.001,
+      "weight_decay": 0.0002,
+      "flow_C": 1.0
+    },
+    {
+      "layers": [
+        256,
+        128
+      ],
+      "dropout": 0.1,
+      "lr": 0.003,
+      "weight_decay": 1e-05,
+      "flow_C": 1.0
+    },
+    {
+      "layers": [
+        512,
+        256,
+        128
+      ],
+      "dropout": 0.2,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "flow_C": 1.0
+    },
+    {
+      "layers": [
+        128,
+        128
+      ],
+      "dropout": 0.0,
+      "lr": 0.0015,
+      "weight_decay": 0.0001,
+      "flow_C": 0.25
+    },
+    {
+      "layers": [
+        384,
+        256,
+        128
+      ],
+      "dropout": 0.15,
+      "lr": 0.002,
+      "weight_decay": 1e-05,
+      "flow_C": 0.25
+    }
+  ],
+  "seed": 1,
+  "selector_seed": 0,
+  "base_C": 0.021935347467660904,
+  "tie": "first maximum",
+  "metric": "validation accuracy",
+  "arms": [
+    "full",
+    "flow"
+  ],
+  "version": "a02a7ee6989549738ec5924ec006839007342771",
+  "training_steps": [
+    1500,
+    3000,
+    6000
+  ]
+}

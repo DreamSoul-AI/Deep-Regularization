@@ -1,0 +1,12 @@
+{
+  "dataset": "aloi",
+  "case": "corrupted_feats-75",
+  "winners": {
+    "full": 2,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.8991203703703704,
+    "flow": 0.9368055555555556
+  }
+}

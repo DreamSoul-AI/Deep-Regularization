@@ -1,0 +1,12 @@
+{
+  "dataset": "aloi",
+  "case": "secondorder_feats-75",
+  "winners": {
+    "full": 1,
+    "flow": 1
+  },
+  "accuracy": {
+    "full": 0.9524537037037037,
+    "flow": 0.9506018518518519
+  }
+}

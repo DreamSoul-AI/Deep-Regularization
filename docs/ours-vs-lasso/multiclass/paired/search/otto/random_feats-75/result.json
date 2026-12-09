@@ -1,0 +1,12 @@
+{
+  "dataset": "otto",
+  "case": "random_feats-75",
+  "winners": {
+    "full": 0,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.7411118293471235,
+    "flow": 0.7809469941822883
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "dataset": "mice",
+  "rows": [
+    756,
+    324
+  ],
+  "classes": 8,
+  "dimension": 77,
+  "k": 38,
+  "split": "07aa5df68b9f050d01f6107462f098c67a74a5c490e182fa4d27fb97ea219341",
+  "training": "99ca802eca6c7c5c04cecf437ed60e8d6b0ea043f5a54e0d3299a80d9133da36",
+  "training_y": "6b8f90f3dfbff48534b357c451859eda31bb7263949d3bf272ab691732cb90ad",
+  "evaluation": "ad23724edfcc0f967f0ef05d53002065f7e4e4f04eb9c902d65245aa28c9e965",
+  "original": false,
+  "rf_seed": 51966,
+  "trees": 500,
+  "score": 0.9999030828475952,
+  "auc": 0.9999759966203241,
+  "ap": 0.9998301886715085,
+  "selector": {
+    "seed": 0,
+    "penalty": 0.021935347467660904,
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "encoding": "simplex",
+    "batch": 256,
+    "steps": [
+      1500,
+      3000,
+      6000
+    ],
+    "rho": 0.03,
+    "prox_interval": 32,
+    "final_losses": [
+      0.372242271900177,
+      0.008906111121177673,
+      0.001776034478098154
+    ],
+    "torch": "2.5.1+cu121"
+  },
+  "fit_seconds": 76.28100000001723,
+  "numpy": "1.24.4",
+  "sklearn": "1.3.2",
+  "rf_seconds": 1.5939999999827705
+}

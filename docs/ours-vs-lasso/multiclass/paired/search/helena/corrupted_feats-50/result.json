@@ -1,0 +1,12 @@
+{
+  "dataset": "helena",
+  "case": "corrupted_feats-50",
+  "winners": {
+    "full": 2,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.36457055214723927,
+    "flow": 0.3820552147239264
+  }
+}

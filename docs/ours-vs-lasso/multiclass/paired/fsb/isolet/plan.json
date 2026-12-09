@@ -1,0 +1,19 @@
+{
+  "dataset": "isolet",
+  "factors": [
+    1.0,
+    0.25,
+    4.0
+  ],
+  "seed": 51966,
+  "tr_y": "7fcc76291f109ed2e1f2059c1edb20b168ea848caae85b94d7a5637f886e49e7",
+  "val_trees": 128,
+  "trees": 500,
+  "k": 308,
+  "selector_seed": 0,
+  "steps": [
+    1500,
+    3000,
+    6000
+  ]
+}

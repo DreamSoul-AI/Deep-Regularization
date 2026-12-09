@@ -1,0 +1,19 @@
+{
+  "dataset": "fashion",
+  "factors": [
+    1.0,
+    0.25,
+    4.0
+  ],
+  "seed": 51966,
+  "tr_y": "e3245b63f7c40d1c8b652835f19744d970c1613b40ddac6bcfc87b9c46e16a0b",
+  "val_trees": 128,
+  "trees": 500,
+  "k": 392,
+  "selector_seed": 0,
+  "steps": [
+    1500,
+    3000,
+    6000
+  ]
+}

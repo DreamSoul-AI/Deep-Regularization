@@ -46,6 +46,8 @@ DOROTHEA 的 CAE、FSNet、mRMR、DeepPINK 没有原始成绩。按原参数展�
 
 ## 多分类原表
 
+[多分类 Flow 的分数与完整排名](../multiclass/table2.md)已单列。下表保留加入 Flow 之前的基线名次，四项固定划分重新排名时以补充表为准。
+
 | 方法 | fashion | isolet | mice | har | mnist | coil20 |
 |---|---:|---:|---:|---:|---:|---:|
 | Deconvolution | 0.96233 (3) | 0.98874 (6) | 0.99931 | 0.98379 (8) | — | 0.99878 |

@@ -1,0 +1,12 @@
+{
+  "dataset": "helena",
+  "case": "secondorder_feats-75",
+  "winners": {
+    "full": 2,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.38604294478527607,
+    "flow": 0.378680981595092
+  }
+}

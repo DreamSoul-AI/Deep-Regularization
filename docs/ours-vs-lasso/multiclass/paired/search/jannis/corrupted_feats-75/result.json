@@ -1,0 +1,12 @@
+{
+  "dataset": "jannis",
+  "case": "corrupted_feats-75",
+  "winners": {
+    "full": 4,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.6787484325550845,
+    "flow": 0.7139189108497044
+  }
+}

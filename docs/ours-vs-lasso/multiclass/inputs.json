@@ -1,0 +1,156 @@
+{
+  "aloi": {
+    "package": "RTDL 2021",
+    "files": {
+      "N_train.npy": "da04bbe868411f989b6e053b56f3cdadc265b53bf96819fb43e6f00dee6a0fc5",
+      "N_val.npy": "944a0dd362861e0da3453065fa3e1670955381eb3992488ad2a342e63d6327de",
+      "N_test.npy": "ddc4d41e75b56f78510ee423b19ae588305dbeb950fc557b44d09af54c8bcc36",
+      "y_train.npy": "c3406eb84cf4bd3fdda4829763be5f286bcf22bd046c5376c6de92a5d648906f",
+      "y_val.npy": "402956422efd0489ed157eddffcfe5d5569ec054201bd44b502010ba50c88df4",
+      "y_test.npy": "bfe34ddabf49efb54bafe656a98464cea7a30d68f37fad5f0489a5e22c659d6b",
+      "info.json": "12c37b4b0322b23256eaa1d5d0c1880a68cc8571fe8e79b6738d04f82700482f"
+    },
+    "raw": "98bc9bd18c2c2ccc51e4b9ca37e2116dbe4c316bfe5225a5b9ae5948f75d3d43",
+    "labels": "947f64ef1609079d85badac19260963921f1a2225180ca3befd8063e14170919",
+    "inputs": {
+      "random_feats-50": "09f9766155b3457fb7bc46265526cbf29eb9bbb1620ce48e5d3c09a426df13f3",
+      "random_feats-75": "7b93a7632e636e8a02a6ed12bcc14dc54113b380536f20f7269d8e01e06431f2",
+      "corrupted_feats-50": "f39dcd7485ac6b49e26ff7a0dd2db4b61c83a6bb8b3d41ca935e43d3718f6c21",
+      "corrupted_feats-75": "8fde6857d3797e85d290975f7976cdec07461573287e921842ea82bd4df940ae",
+      "secondorder_feats-50": "452f2bf4757a492084d6ce8903073f35bf6511eb3a00bb4ff0ee898036cdac5f",
+      "secondorder_feats-75": "1cbca1f32a3380ce09d766280b833851ec4a988891417512edab26684e338071"
+    }
+  },
+  "covtype": {
+    "package": "RTDL 2022",
+    "files": {
+      "X_num_train.npy": "137456393b265b75b459bcf8caf7317247856e1a03de820f5816ea6556cb28b4",
+      "X_num_val.npy": "85b982df28ac8ad85aa3449b4f28d1d722c74cfae78abf841241dff10674cb9e",
+      "X_num_test.npy": "ce9444391503d856c5c8d6a11979a699b32e9d647b8a71a6968587d86661d880",
+      "y_train.npy": "f1e30de27ce6dfcfccf299b128d9238861bad04376c856540b9fe698aeaa9185",
+      "y_val.npy": "67c8bca606faa8758c2981798c97acf27033fc941de384b9fd875aaaf35d9c2c",
+      "y_test.npy": "e842ea51a78064ca11237c995a201cfbd30e310dc8a7ea1850b945b5f2d3ac86",
+      "info.json": "d2b5178a15aa6587e5e397eeb45872a50d5b1f93de67edd79959afaf1842bec2"
+    },
+    "raw": "1e837a3549da9bc8b4fcd10586ef260b415ff10bd7a177b544edb019e14d2ae3",
+    "labels": "2b3b7727fd295bf10e245ccde9a9f9f43c4239df11ab5f0d4bc25924873277cb",
+    "inputs": {
+      "random_feats-50": "69cec7113e14776c3b3a6bc09e50182c1c198190ce6e59d46e6c72b51d515558",
+      "random_feats-75": "973f1d5f186caa214bf436589a86d4a82155b372ef17f0cdf0de429446759edb",
+      "corrupted_feats-50": "a088e12955ef2e54ef6f948190fa92e455e481b263fa300827d01bafc7f8af5f",
+      "corrupted_feats-75": "607cc1cb6e018c761263e142954c0a18e978917221764668bd47dc55cfbc84fc",
+      "secondorder_feats-50": "c5a691dd04e43faac1efb8bf6b090cf3fc7062ab0f78a3bab666c30b66d5dd2e",
+      "secondorder_feats-75": "4859b06c7516d4deef7628b95038bb3da3b223ec8199522084612416009f7e27"
+    }
+  },
+  "eye": {
+    "package": "RTDL 2022",
+    "files": {
+      "X_num_train.npy": "dfba500ea33b7c9645c8d34b172d07d04eb861cd33dcb3b8e987255ee9de2e9d",
+      "X_num_val.npy": "26ca99860daab74408bb5e52247130e5f4f67c53dc5a56571284b7b449fd12c2",
+      "X_num_test.npy": "46a9e34bd340e4e5294e37c6ce47ebaf03eb76f75cfc0876b8564c9fc162548e",
+      "y_train.npy": "c50775d0a6da242770b2d6165b14e365e957f8262d733473a5e27b289ffabb9f",
+      "y_val.npy": "7f267cefba3ff4372f65e91abf95fe78884f8dd548b8898602fd00cd2b454b4b",
+      "y_test.npy": "454750ae68871a44ab1d5daa40173435e5b1802187c9f936f65fa2c15c9b128b",
+      "info.json": "07e3a5e80f61d58871dacf348ee4e7a28825af4c84a0516cc116160cd6a763c0"
+    },
+    "raw": "1d26b540a65552beac71fcb52c663bafe187939776222be2115b4777000b6211",
+    "labels": "0446da1d03686fbf29aad57732dec5d726207f632979a75050f1d2fec8bb735e",
+    "inputs": {
+      "random_feats-50": "9faa3a8675a24927619d75d34640bf3175107587a5c33b3bf2362814ce87d308",
+      "random_feats-75": "4d1ef4c60ecb0006621ac12b2c93bfed95787ca692f63204eb331f955bbaaebf",
+      "corrupted_feats-50": "37917fc0194a17c8fb6b3b169744d4b6e2faa57e71b7c9b938ff0898cb33c5af",
+      "corrupted_feats-75": "a4bf89269c93f8a2c5d42797480aacbec6fd3b52c5f5ffc0cc7341eba3e20441",
+      "secondorder_feats-50": "c254837b178985a7af9f726e2e105d678d3df97e9c2b91917eb88b1bdf3c2c50",
+      "secondorder_feats-75": "2e2f636014ca08a40e2662a425270b1a92fbb79d4ca88cd43b0ff0626b778140"
+    }
+  },
+  "gesture": {
+    "package": "RTDL 2022",
+    "files": {
+      "X_num_train.npy": "30c78efadfeee457f143bef2c1d6a0ff57a66d59c8187bebd92c83e6fc95acd5",
+      "X_num_val.npy": "679184c38a6a5fe047cf87f98a6fe34dbddc9c4e17d68c42bdd01f561f08f978",
+      "X_num_test.npy": "bdb50c041bc2342f75721371c2d1f66986a84a955094b9d560afa9bdc9523231",
+      "y_train.npy": "e3bd64727d2152fde6a2e82c624062c6ea00447a366377a88171eba7759391ba",
+      "y_val.npy": "e1f122ea5416c4ff1bd6a2c7d25e5bf194310339e9a2120873386563bf94142c",
+      "y_test.npy": "7add100899ea7f88edc27927b9bcf3ccf2d78b02a724fb4162cc930040de4cf8",
+      "info.json": "01e52cc6e6667dd051a724d7edaf44b81009f368ac0758488e48d861fede0828"
+    },
+    "raw": "319cf5f78e12c694ac145d71310e75007fa064e201f8defe0222a5ebbc17ecfc",
+    "labels": "81791773b03f7664834bb816218865ff11e43f882b65530a6fbbab2729e8c52b",
+    "inputs": {
+      "random_feats-50": "d97abf59fc52e71625feb34537cea036f7143495fbfff1c3d8bc5365af9a07f7",
+      "random_feats-75": "ee4e377e1e906d90b82d36473da8b66578dbc7fc882cd9c1457b7539ca40cf0a",
+      "corrupted_feats-50": "fc25d384e37c729565d4f4365bcd1b4869aed50a41e03d4c0e7a75ada3c9b3e5",
+      "corrupted_feats-75": "a010d9ce86875bd362b40a342ab9d1a4109501037cfd11863e5e97c03dba806d",
+      "secondorder_feats-50": "8e335b888e292a6aa922eba2d782065044299ea505dc4ce14d82fa3be449ca22",
+      "secondorder_feats-75": "35533a8835dfd1d6b593886713d9f18a7390cbbf444b7dfdf46c084b02b4363e"
+    }
+  },
+  "helena": {
+    "package": "RTDL 2021",
+    "files": {
+      "N_train.npy": "70122f58c9a3d981cb4e15c34a7f6aef351c7e7511dd56973c22eed0dd446abd",
+      "N_val.npy": "9e1b2ae8f051e96ada5bd3987cbbc42e44e399aadf0bd55da7a0fc30d5b9628b",
+      "N_test.npy": "44686793c5ee7bc55779823a4bb43709867f955bca1b1952f601529005702fb8",
+      "y_train.npy": "538571ebb9f6ca15e7eb726186dbd0d0c5e05f7831bb3bba262569733535429f",
+      "y_val.npy": "fd5a9e2ea543ed8c733e4115ea8a7a4bc65b4d3aa3eb5ad5dce27f953a18070f",
+      "y_test.npy": "e60c157211c56d1a46b64419f879493e442b015714ec8be3432955cbb050c6d1",
+      "info.json": "b46ac9fc2271ef1530a9c481ad2fb1bb241ecb10c29bdbf73c8aa827da3a35fc"
+    },
+    "raw": "aeb199c737c707414340e25d3b5646f3239dce66ef0880a82809647062227a96",
+    "labels": "67cf29323f9c9c50bc66fa4b776626c9697907e9d020b12987de8e3e17f1c0f4",
+    "inputs": {
+      "random_feats-50": "191059dc714dcbc98d8955a77ccc8c1cc08760acbb34725d7aaf3df8c5568621",
+      "random_feats-75": "e2c7b405fee41701b9943efce9818e8b4861082dda14950630e60c4c8429f37a",
+      "corrupted_feats-50": "9ac48057a4be2e1b76bdd238b465615c78590747bb2eba93f20f7b0ff426a6e4",
+      "corrupted_feats-75": "f0f772ee218521085cbd24da4d8259816558c8d3dce0867618bd7aa5471efaed",
+      "secondorder_feats-50": "0d05b7ee21ce261ef33ca6f49efe021c15287af38d29eebf8a39e1e97eaaff4d",
+      "secondorder_feats-75": "61359f228db2e1be22c9c9bc28c9b26f62cc3595321c5aa0216e514e2e4f5ce1"
+    }
+  },
+  "jannis": {
+    "package": "RTDL 2021",
+    "files": {
+      "N_train.npy": "128a72c8cfc152795b20c33f0eb6bd933f878307fc8047cbedc71fe2c380d530",
+      "N_val.npy": "c3ff8aed5267e834fae4d97d82076e04bf7936777e6a85ae34e975b8e98934d2",
+      "N_test.npy": "81b711f720db1c450720549cc45f271a6002b9056eabc60dc73ca196cafa6f00",
+      "y_train.npy": "cdbef5409b48de77bb07502a6f0dd7a10d5bc2c31263414314376d052ec7163e",
+      "y_val.npy": "a3f512342687e06a06084a31118d707919afadcd248e7316b5d88debe71fd372",
+      "y_test.npy": "e785c15cab50a9f5f6232eaadb70748f2f67fdd4e8de563b963111fa7b1890a3",
+      "info.json": "058dd1eb537b4ddb4c0f2f35f09f264a659fd8b3e7d6cdd6ed670c520c917888"
+    },
+    "raw": "a3ef6af1c964db3cee0bca3941e554fd239fcc6813daf1654219e9bfbfe23b94",
+    "labels": "0ef9ab3c34710562818a18d09ff573b108e1e0c0d156f3965d0a7b779969480c",
+    "inputs": {
+      "random_feats-50": "356017ab1dc0ddeb0bb0f2aff52bfe68b584ec81c2d4b7de137f3c88d97196ec",
+      "random_feats-75": "3f69a474f52d4f2ac75fcf8b6c1f6e31fce155d8755dc32b094af3ae05924609",
+      "corrupted_feats-50": "1e0a5b0702ca79d64e27016a0c667fea16fd352c82a61889d6776df41bf26151",
+      "corrupted_feats-75": "5ea64890dfd7a41f9c20b4efa749e744b0ac93b65149d9d879cee657ad19ab81",
+      "secondorder_feats-50": "0ab07d4c949eccdc33a8ec075c6e88eb2033fbecff6213564fecb6b2679b1395",
+      "secondorder_feats-75": "5515af8cd5806d5d13656eb74b196d0a4caaa723174111cbdbd84aca159168f2"
+    }
+  },
+  "otto": {
+    "package": "RTDL 2022",
+    "files": {
+      "X_num_train.npy": "7c1f90c294f93bf20576e02d54af298262b85f10e8cec5b422916d3bd9ce93e1",
+      "X_num_val.npy": "34dbe2da1cf1d3393168bb8abc751666214da2612c9baa5badbe4076aa792699",
+      "X_num_test.npy": "4b1bcc4effc0ba6876eb67da1e94ef8d001ef42a035517786596b74b57e4f6cf",
+      "y_train.npy": "f367f710d1a0a896324f75c8b9f03240d415e4778e15950595ad1c4feefc43d8",
+      "y_val.npy": "f57fdc420d8083ee9ea36d1d0861c43e1800c1a62a357089a56074122d494f6f",
+      "y_test.npy": "e63aac8d1ab9681579b90124cdaa4d28daab13b0490651915a958fa6ca65ca8b",
+      "info.json": "541ad7420d1d1e30d91f810bf8a0b7c4e88649c80f451d2306dee89250f1810b"
+    },
+    "raw": "6a1cea835f0d2075f5459a143a93a208e8077a17b21727b78b8b61ee492314b5",
+    "labels": "b0c420d623400a9517822e52893b35895db3a6fd2fddfcf04dffe1d26c7566d6",
+    "inputs": {
+      "random_feats-50": "977fafa6113fe961879a3a53de0db5079de7bdaefa01fafa8dbcade772dd98a5",
+      "random_feats-75": "12e46aff93bdaa1ade781928df51283433485c87c81c9e328e65318563b4a5c3",
+      "corrupted_feats-50": "d04f5c08db41aaf9e08364f9faabb5d57187991d19b4489b181457e23ebdb0b4",
+      "corrupted_feats-75": "7154ea3d84d94ff6dba11686fa799227cca4798992afbe895bafad3961486edc",
+      "secondorder_feats-50": "ec5a8e0e16e2c28695d6a511000b0bbb191a92bd2b13aa3a35db3100628ebb85",
+      "secondorder_feats-75": "57907569219b2e515274d65e94dc91941dfe94e1f78dae0022ac07f4a7245488"
+    }
+  }
+}

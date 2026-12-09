@@ -1,0 +1,12 @@
+{
+  "dataset": "covtype",
+  "case": "secondorder_feats-50",
+  "winners": {
+    "full": 4,
+    "flow": 4
+  },
+  "accuracy": {
+    "full": 0.9463611094377942,
+    "flow": 0.9459996729860675
+  }
+}
