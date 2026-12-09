@@ -200,6 +200,53 @@ def panel(rows,lookup,table,pct,kind,alternatives=None,rank=False):
     return tbl(['方法']+[label for _,label in DS.values()],values)
 
 
+def rank_report(mlp, ranks, papers, lookup):
+    scores = defaultdict(dict)
+    for row in mlp:
+        case = scores[row['dataset'], row['table'], row['pct']]
+        case['Flow'] = row['flow']
+        case[row['method'].removesuffix(' + MLP')] = row['source_value']
+    common = set.intersection(*(set(case) for case in scores.values()))
+    assert len(scores) == 42 and len(common) == 10
+    summed_ranks = {
+        method: sum(reference_rank(case[method], [case[m] for m in common])
+                    for case in scores.values())
+        for method in common
+    }
+    totals = {m: sum(Decimal(str(case[m])) for case in scores.values()) for m in common}
+    leaders = sorted(common, key=lambda m: (summed_ranks[m], m))
+    overall = [[m, 1 + sum(v < summed_ranks[m] for v in summed_ranks.values()),
+                1 + sum(v > totals[m] for v in totals.values())] for m in leaders]
+
+    conditions = [(t, p) for t in (1, 2, 3) for p in (50, 75)]
+    positions = {(r['dataset'], r['table'], r['pct']): r['rank'] for r in ranks}
+    by_dataset = [[label, *[positions[ds, t, p] for t, p in conditions]]
+                  for ds, (_, label) in DS.items()]
+    icml = []
+    for ds, (code, label) in DS.items():
+        row = [label]
+        for pct in (50, 75):
+            others = [r['values'][code] for r in papers if r['table'] == 7 and r['pct'] == pct]
+            assert len(others) == (21 if pct == 50 else 10)
+            row.append(reference_rank(lookup[ds, 1, pct]['flow_tuned'], others))
+        icml.append(row)
+    return [
+        '# 表 3 · 七个多分类数据集的名次', '',
+        '## 与 NeurIPS 2023 的 MLP 方法比较', '',
+        '总榜取七个数据集、六种扩列条件均有成绩的十个方法。第一列名次先在每组内排名，再按 42 组的平均名次排序。第二列按 42 组的平均测试准确率排序。组内准确率取原表精度（三位小数），同分并列。', '',
+        *tbl(['方法', '按平均名次排名', '按平均准确率排名'], overall), '',
+        '各条件使用该条件所有已报告的 MLP 方法。50% 有 11 个方法（含 AM 和 Flow），75% 有 10 个。', '',
+        *tbl(['数据集', '高斯 50%', '高斯 75%', '加噪副本 50%', '加噪副本 75%',
+              '二阶乘积 50%', '二阶乘积 75%'], by_dataset), '',
+        'Flow 每组用验证集从五个 MLP 配置中选优，测试使用一个种子。原论文使用 100 次超参数搜索和十次初始化。'
+        f'[NeurIPS 原表 1–3]({NP}#page=7) · [逐项成绩](neurips.md) · [本地结果](../mlp_summary.json)', '',
+        '## 与 LassoFlexNet 论文表 7 的所有方法比较', '',
+        '原表 7 明确使用独立高斯扩列。每组将 Flow 插入原表的全部预测器，50% 共 22 个，含 FT-Transformer，75% 共 11 个。'
+        '表 8 的表题与表注对输入类型的描述冲突，只对设置可核实的表 7 列名次。', '',
+        *tbl(['数据集', '高斯 50%（22 个方法）', '高斯 75%（11 个方法）'], icml), '',
+        f'[LassoFlexNet 原表 7]({LF}#page=19) · [原表逐项核对](icml.md) · [Higgs 98k 二分类名次](../../../binary-main/table3.md)']
+
+
 def render():
     rows,lookup=inputs()
     extra=read(DEST/'xgboost.json')
@@ -232,7 +279,7 @@ def render():
                            f"{100*mean(r['best'] for r in cells):.2f}%"]+
                           [f"{r['rank']}/{r['n']}" for r in cells])
     overview=['# 表 3 · Flow 与已发表选列方法的直接比较','',
-              '[返回表 3](../table3.md) · [NeurIPS 原表逐项得分](neurips.md) · [LassoFlexNet 论文表 7、8](icml.md) · [汇总与逐组名次](summary.json)','',
+              '[只看名次](RANKS.md) · [返回表 3](../table3.md) · [NeurIPS 原表逐项得分](neurips.md) · [LassoFlexNet 论文表 7、8](icml.md) · [汇总与逐组名次](summary.json)','',
               '七个多分类数据集、六种输入共 42 组。主比较固定下游预测器为 MLP，采用 Flow 在每组用五个候选按验证集选出的测试结果。每一行均只在双方有结果的条件上等权平均。','',
               *summarytable(summary,[m+' + MLP' for m in M]),'',
               f"在覆盖全部 42 组的原表方法中，{leader} 的均值最高，为 {100*complete[leader]['paper']:.2f}%。AM 只覆盖 21 组。"
@@ -254,6 +301,7 @@ def render():
               '- 用两份定稿 PDF 的列名、表号、扩列比例和方法行核对已有转录，149 行 × 12 个数据集的 1,788 个数值全部一致。附录端到端 XGBoost 的六行另从表 13–15 核对。原文的整体名次覆盖分类和回归共十二项，没有移用到七项多分类结果。',
               '- [生成与核验程序](../../../../../experiments/ours_vs_lasso/paper_table3.py)。在仓库根目录运行 `python experiments/ours_vs_lasso/paper_table3.py` 可从已核对的数值重建本页。可另传 `--pdfs <NeurIPS定稿PDF> <ICML定稿PDF>` 重新检查原文的页和数值。']
     write(DEST/'README.md',overview)
+    write(DEST/'RANKS.md', rank_report(mlp, ranks, rows, lookup))
     orig=['# NeurIPS 2023 已报告的成绩与本地 Flow','',
           '[返回方法汇总与排名](README.md)。本页用 0 到 1 表示多分类测试准确率。原文成绩显示三位小数，Flow 显示五位。只把同一预测器的原表 MLP 行用于 Flow 的参考名次。FT 表示 FT-Transformer。','']
     for t in (1,2,3):

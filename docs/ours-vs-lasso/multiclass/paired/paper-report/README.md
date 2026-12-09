@@ -1,6 +1,6 @@
 # 表 3 · Flow 与已发表选列方法的直接比较
 
-[返回表 3](../table3.md) · [NeurIPS 原表逐项得分](neurips.md) · [LassoFlexNet 论文表 7、8](icml.md) · [汇总与逐组名次](summary.json)
+[只看名次](RANKS.md) · [返回表 3](../table3.md) · [NeurIPS 原表逐项得分](neurips.md) · [LassoFlexNet 论文表 7、8](icml.md) · [汇总与逐组名次](summary.json)
 
 七个多分类数据集、六种输入共 42 组。主比较固定下游预测器为 MLP，采用 Flow 在每组用五个候选按验证集选出的测试结果。每一行均只在双方有结果的条件上等权平均。
 
