@@ -26,11 +26,13 @@ from baseline_suite import metrics
 def fit_flex(x,y,*,config,device='cpu',seed=1,pretrain_epochs=200,path_epochs=100,
              patience=20,batch_size=512,path_size=12,lambda_start=1e-7,
              lambda_multiplier=1e4,path_power=.5,lr=.001,weight_decay=1e-5,
-             ema_decay=.99,mode='sequential_feasible'):
+             ema_decay=.99,mode='sequential_feasible',validation_batch_size=None):
     if not set(np.unique(y)).issubset({0,1}):
         raise ValueError('This numerical reimplementation supports binary labels only')
     if min(pretrain_epochs,path_epochs,patience,path_size,batch_size)<1 or batch_size<2:
         raise ValueError('Positive training/path lengths and batch size >=2 are required')
+    if validation_batch_size is not None and validation_batch_size < 1:
+        raise ValueError('validation_batch_size must be positive')
     np.random.seed(seed)
     torch.manual_seed(seed)
     fit,valid=train_test_split(np.arange(len(x)),test_size=.2,random_state=seed,stratify=y)
@@ -75,7 +77,13 @@ def fit_flex(x,y,*,config,device='cpu',seed=1,pretrain_epochs=200,path_epochs=10
                         raise RuntimeError(f'Hierarchy violated after sequential prox: {violation}')
             model.eval()
             with torch.no_grad():
-                val=float(criterion(model(tx[valid]),ty[valid]))
+                if validation_batch_size is None:
+                    prediction=model(tx[valid])
+                else:
+                    # Evaluation-mode batch normalization uses fixed training statistics.
+                    parts=np.array_split(valid, int(np.ceil(len(valid)/validation_batch_size)))
+                    prediction=torch.cat([model(tx[part]) for part in parts])
+                val=float(criterion(prediction,ty[valid]))
             if val<best-1e-8:
                 best,best_state,stale=val,snapshot(),0
             else:
