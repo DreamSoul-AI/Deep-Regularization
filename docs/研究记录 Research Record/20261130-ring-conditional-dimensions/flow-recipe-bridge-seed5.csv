@@ -1,0 +1,37 @@
+context,task,seed,fold,arm,warmup_ranks,final_ranks,hits,truth_in_z,active_z,first_both_top_two,first_zero_in_z
+compact,xor,5,0,raw_baseline,"[65, 5]","[2, 1]",2,2,2,477,"[None, None]"
+compact,xor,5,0,no_feature_dropout,"[314, 47]","[349, 90]",0,0,6,,"[520, 601]"
+compact,xor,5,0,wide_mish,"[48, 79]","[2, 1]",2,2,36,491,"[None, None]"
+compact,xor,5,0,wide_four_silu,"[45, 16]","[2, 1]",2,2,15,476,"[None, None]"
+compact,xor,5,0,adamw_cosine,"[14, 35]","[6, 2]",1,2,512,,"[None, None]"
+compact,xor,5,0,sample_with_replacement,"[2, 1]","[2, 1]",2,2,8,41,"[None, None]"
+compact,xor,5,0,old_admm_strength,"[2, 1]","[1, 2]",2,2,2,277,"[None, None]"
+compact,xor,5,0,admm_every_32_steps,"[12, 27]","[1, 2]",2,2,496,493,"[None, None]"
+compact,xor,5,0,raw_input_scale,"[258, 2]","[2, 1]",2,2,3,480,"[None, None]"
+compact,xor,5,0,original_feature_order,"[34, 46]","[1, 2]",2,2,2,538,"[None, None]"
+compact,xor,5,0,shared_nonlinear_input,"[58, 71]","[2, 1]",2,2,4,441,"[None, None]"
+compact,xor,5,0,basis32,"[82, 101]","[275, 272]",0,0,13,,"[542, 538]"
+compact,xor,5,0,basis32_no_feature_dropout,"[468, 118]","[322, 503]",0,0,21,,"[502, 528]"
+wide,xor,5,0,basis32_baseline,"[378, 272]","[440, 330]",0,0,131,,
+wide,xor,5,0,basis32_add_dropout,"[33, 1]","[2, 1]",2,1,290,,
+wide,xor,5,0,linear_spatial,"[153, 133]","[115, 335]",0,0,40,,
+wide,xor,5,0,linear_spatial_add_dropout,"[2, 1]","[2, 1]",2,1,125,,
+wide,xor,5,0,basis32_warmup_dropout,"[33, 1]","[2, 1]",2,2,15,,
+compact,ring,5,0,raw_baseline,"[410, 31]","[101, 254]",0,0,1,,"[552, 565]"
+compact,ring,5,0,no_feature_dropout,"[476, 431]","[199, 318]",0,0,11,,"[497, 497]"
+compact,ring,5,0,wide_mish,"[72, 279]","[1, 294]",1,1,50,,"[None, 642]"
+compact,ring,5,0,wide_four_silu,"[462, 512]","[146, 76]",0,0,4,,"[592, 539]"
+compact,ring,5,0,adamw_cosine,"[120, 233]","[54, 247]",0,2,512,,"[None, None]"
+compact,ring,5,0,sample_with_replacement,"[43, 23]","[1, 144]",1,1,3,,"[None, 521]"
+compact,ring,5,0,old_admm_strength,"[41, 178]","[75, 427]",0,0,0,,"[442, 421]"
+compact,ring,5,0,admm_every_32_steps,"[358, 260]","[158, 284]",0,2,509,,"[None, None]"
+compact,ring,5,0,raw_input_scale,"[450, 349]","[213, 472]",0,0,2,,"[579, 526]"
+compact,ring,5,0,original_feature_order,"[85, 48]","[5, 64]",0,0,2,,"[602, 693]"
+compact,ring,5,0,shared_nonlinear_input,"[4, 7]","[1, 104]",1,1,2,,"[None, 607]"
+compact,ring,5,0,basis32,"[196, 94]","[1, 3]",1,2,11,603,"[None, None]"
+compact,ring,5,0,basis32_no_feature_dropout,"[69, 25]","[1, 2]",2,2,18,621,"[None, None]"
+wide,ring,5,0,basis32_baseline,"[1, 2]","[1, 2]",2,2,167,,
+wide,ring,5,0,basis32_add_dropout,"[1, 2]","[1, 2]",2,2,391,,
+wide,ring,5,0,linear_spatial,"[176, 120]","[228, 506]",0,0,70,,
+wide,ring,5,0,linear_spatial_add_dropout,"[3, 406]","[1, 229]",1,1,170,,
+wide,ring,5,0,basis32_warmup_dropout,"[1, 2]","[1, 2]",2,2,96,,

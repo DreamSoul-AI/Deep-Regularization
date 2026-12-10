@@ -1,0 +1,45 @@
+{
+  "data_seed": 3,
+  "fold": 0,
+  "heldout_rows": 167,
+  "noise_seed": 81,
+  "paths_per_row": 24,
+  "target": "single angular path velocity on the two true X columns; Y given to every model",
+  "results": {
+    "zero_velocity": {
+      "mse": 1.6655129194259644,
+      "conditional_mse": [
+        1.6648036241531372,
+        1.6661971807479858
+      ]
+    },
+    "2": {
+      "mse": 1.2960258722305298,
+      "conditional_mse": [
+        1.3534678220748901,
+        1.2406110763549805
+      ]
+    },
+    "8": {
+      "mse": 1.4541230201721191,
+      "conditional_mse": [
+        1.4994333982467651,
+        1.4104115962982178
+      ]
+    },
+    "32": {
+      "mse": 1.9782651662826538,
+      "conditional_mse": [
+        2.0723719596862793,
+        1.887479543685913
+      ]
+    },
+    "128": {
+      "mse": 1.7439411878585815,
+      "conditional_mse": [
+        1.766465663909912,
+        1.7222115993499756
+      ]
+    }
+  }
+}

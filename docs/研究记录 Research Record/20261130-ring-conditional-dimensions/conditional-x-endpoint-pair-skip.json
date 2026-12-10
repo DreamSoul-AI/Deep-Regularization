@@ -1,0 +1,132 @@
+{
+  "reference_commit": "91ee5f6967262bbef4792aee9154a8564c2ba209",
+  "torch": "2.11.0+cu130",
+  "device": "cpu",
+  "threads": 1,
+  "input_columns": [
+    0,
+    1
+  ],
+  "output_columns": [
+    0,
+    1
+  ],
+  "prediction_target": "clean original X",
+  "condition": "given Y",
+  "path": "linear",
+  "training_target": "conditional mean endpoint of original training rows",
+  "endpoint_skip": "Gaussian posterior mean",
+  "loss_weight": "1 / (1.2 - t)^2",
+  "optimizer": "AdamW",
+  "batch_size": 256,
+  "optimizer_steps": 9000,
+  "sampling_steps": 128,
+  "runs": [
+    {
+      "task": "ring",
+      "seed": 4,
+      "fold": 0,
+      "training_rows": 705,
+      "validation_rows": 128,
+      "test_rows": 167,
+      "training_trace": [
+        {
+          "step": 1500,
+          "validation_endpoint_mse": 0.20701877772808075
+        },
+        {
+          "step": 3000,
+          "validation_endpoint_mse": 0.20681680738925934
+        },
+        {
+          "step": 4500,
+          "validation_endpoint_mse": 0.2067524641752243
+        },
+        {
+          "step": 6000,
+          "validation_endpoint_mse": 0.20669813454151154
+        },
+        {
+          "step": 7500,
+          "validation_endpoint_mse": 0.20679478347301483
+        },
+        {
+          "step": 9000,
+          "validation_endpoint_mse": 0.20682735741138458
+        }
+      ],
+      "test_endpoint_mse": 0.21052692830562592,
+      "generated_by_condition": {
+        "0": {
+          "sample_count": 2048,
+          "real_test_count": 89,
+          "label_agreement": 0.96923828125,
+          "in_bounds": 0.97314453125,
+          "label_agreement_and_in_bounds": 0.9423828125,
+          "sliced_wasserstein_1": 0.07220294651356142
+        },
+        "1": {
+          "sample_count": 2048,
+          "real_test_count": 78,
+          "label_agreement": 0.95556640625,
+          "in_bounds": 1.0,
+          "label_agreement_and_in_bounds": 0.95556640625,
+          "sliced_wasserstein_1": 0.04141611217804017
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 4,
+      "fold": 0,
+      "training_rows": 705,
+      "validation_rows": 128,
+      "test_rows": 167,
+      "training_trace": [
+        {
+          "step": 1500,
+          "validation_endpoint_mse": 0.1939491629600525
+        },
+        {
+          "step": 3000,
+          "validation_endpoint_mse": 0.19326703250408173
+        },
+        {
+          "step": 4500,
+          "validation_endpoint_mse": 0.19342084228992462
+        },
+        {
+          "step": 6000,
+          "validation_endpoint_mse": 0.19344717264175415
+        },
+        {
+          "step": 7500,
+          "validation_endpoint_mse": 0.19333814084529877
+        },
+        {
+          "step": 9000,
+          "validation_endpoint_mse": 0.19329439103603363
+        }
+      ],
+      "test_endpoint_mse": 0.19827485084533691,
+      "generated_by_condition": {
+        "0": {
+          "sample_count": 2048,
+          "real_test_count": 88,
+          "label_agreement": 0.97021484375,
+          "in_bounds": 0.97802734375,
+          "label_agreement_and_in_bounds": 0.9482421875,
+          "sliced_wasserstein_1": 0.05323256323620283
+        },
+        "1": {
+          "sample_count": 2048,
+          "real_test_count": 79,
+          "label_agreement": 0.9638671875,
+          "in_bounds": 0.97509765625,
+          "label_agreement_and_in_bounds": 0.939453125,
+          "sliced_wasserstein_1": 0.05543591608009124
+        }
+      }
+    }
+  ]
+}

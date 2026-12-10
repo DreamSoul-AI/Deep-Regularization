@@ -102,6 +102,9 @@ The original research workspace keeps retained research under `research/legacy-m
 
 用户确认候选一暂缓，要求对比不乘与乘第一层列范数的 gate 排名，并启动候选三、四。已在固定原模型上完成两档训练强度的多种子配对读出，另外检验了有效幅度一致性坐标。候选三完成 128／512 维初测和 512 维五种子续训。候选四完成相同骨干的组 L1 与组 L1/L2 短程 ADMM 初测，层级副本和导出权重可行，原始训练参数仍有一致性残差。后续需先与原生 LassoNet 对齐 L1 路径。见 [候选二至四对照](docs/ranking-dashboard/candidate-followups/README.md)。实验仍限特征排名。
 - 2026年11月30日适用增量：[Workspace a399b6a](https://github.com/DreamSoul-AI/workspace/tree/a399b6a1a042b2fdce26e1af98ccaa6c4b5f429d)。采用按项目及个人入口查询模糊词库、明确纠正后合并去重及保留来源记录的条款；共用规范沿已有入口读取，保留项目专有约定、原整版基线、个人配置和业务代码，不分发个人词条。
+- 2026年12月3日适用增量：[Workspace 34604a9](https://github.com/DreamSoul-AI/workspace/tree/34604a98e4a17a4781ed70f4d051176bdc9efb0f)。采用目标模式、Python 环境核对、项目／仓库／个人词库查找与纠正写回规则，以及现有空白个人模板或示例的对话输入语言字段。共用文档与调研规范沿 Workspace 正式入口读取，保留项目专有约定及原整版采用基线。
+
+- 2026年12月9日适用增量：采用 [Workspace 主动文档整理规则](https://github.com/DreamSoul-AI/workspace/blob/a4d06de9580ee3a7378373855d63b886ab8f6ffb/templates/software-engineering/AGENTS.template.md)。按独立主题、文档职责和当前／历史状态整理，保留项目专有约定及原整版采用基线。
 
 ## Ours vs Lasso 同步与稳定性对照，2026年11月30日
 
