@@ -1,0 +1,27 @@
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Method & ARC & MAD & DEX & DOR & GIS & HAR & ISO & Fash. & MNIST & \shortstack{Mean\\score} & \shortstack{Mean\\rank}\\
+\midrule
+\multicolumn{12}{l}{\itshape Filter methods}\\
+Mutual information & 87.622 & 83.216 & \underline{98.108} & 83.632 & 99.470 & 98.219 & 98.695 & 95.976 & 99.693 & 93.848 & 12.67\\
+mRMR & 87.334 & 64.309 & --- & --- & 99.476 & 98.109 & 97.483 & 95.821 & 99.433 & --- & ---\\
+Relief & 88.360 & 94.282 & 97.243 & 82.908 & \textbf{99.528} & 98.444 & 98.884 & 95.822 & 99.681 & 95.017 & 9.78\\
+\midrule
+\multicolumn{12}{l}{\itshape Tree-based methods}\\
+Random forest & \textbf{89.937} & \textbf{96.503} & 97.494 & 83.961 & 99.493 & 98.552 & \textbf{98.954} & 95.982 & 99.695 & \textbf{95.619} & \textbf{6.22}\\
+TreeSHAP & \underline{89.329} & \underline{96.455} & 97.801 & 21.864 & 99.466 & 82.231 & 98.891 & --- & --- & --- & ---\\
+\midrule
+\multicolumn{12}{l}{\itshape Neural attribution methods}\\
+Input $\times$ gradient & 88.758 & 65.347 & \textbf{98.135} & 84.005 & 99.485 & 98.418 & 98.862 & 96.184 & 99.693 & 92.099 & 8.22\\
+\midrule
+\multicolumn{12}{l}{\itshape Embedded neural selectors}\\
+CancelOut (sigmoid) & 87.658 & 69.662 & 97.706 & \textbf{84.288} & 99.490 & 98.265 & 98.923 & \textbf{96.253} & 99.695 & 92.438 & 8.56\\
+LassoNet & 87.883 & 95.031 & 97.706 & 83.557 & 99.515 & \underline{98.606} & 98.928 & \underline{96.194} & \textbf{99.701} & 95.236 & \textbf{6.22}\\
+Local LassoFlexNet & 87.703 & 89.876 & 97.261 & 82.313 & \underline{99.518} & --- & --- & --- & --- & --- & ---\\
+\midrule
+\textbf{Flow (Ours)} & 87.755 & 96.342 & 97.465 & \underline{84.198} & 99.505 & \textbf{98.617} & \underline{98.948} & 96.188 & \underline{99.696} & \underline{95.413} & \underline{6.56}\\
+\bottomrule
+\end{tabular}
+\end{center}

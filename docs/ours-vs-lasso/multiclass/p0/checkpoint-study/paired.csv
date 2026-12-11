@@ -1,0 +1,12 @@
+dataset,preprocessing,first,second,gained,lost,delta_pp,p_exact
+eye,original,drop_off_admm_off/terminal,drop_off_admm_on/terminal,204,174,1.3711151736745886,0.13569870531824318
+eye,original,drop_off_admm_off/terminal,drop_on_admm_off/terminal,229,198,1.416819012797075,0.1464695221774029
+eye,original,drop_off_admm_off/terminal,drop_on_admm_on/terminal,274,219,2.513711151736746,0.014930260250881556
+eye,original,drop_off_admm_on/terminal,drop_off_admm_on/minimum,447,288,7.26691042047532,4.913613258123314e-09
+eye,original,drop_off_admm_on/terminal,drop_on_admm_off/terminal,257,256,0.04570383912248629,1.0
+eye,original,drop_off_admm_on/terminal,drop_on_admm_on/terminal,268,243,1.1425959780621573,0.28836322672610404
+eye,original,drop_on_admm_off/terminal,drop_on_admm_on/terminal,224,200,1.0968921389396709,0.2639804269101722
+gesture,original,drop_off_admm_on/terminal,drop_off_admm_on/minimum,197,158,1.9746835443037976,0.043561311164143836
+gesture,standard,drop_off_admm_on/terminal,drop_off_admm_on/minimum,355,184,8.658227848101266,1.5332925468407716e-13
+helena,original,drop_off_admm_on/terminal,drop_off_admm_on/minimum,0,0,0.0,1.0
+jannis,original,drop_off_admm_on/terminal,drop_off_admm_on/minimum,0,0,0.0,1.0

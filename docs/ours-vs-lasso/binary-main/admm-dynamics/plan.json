@@ -1,0 +1,68 @@
+{
+  "revision": "2c376cbf3d009ca5c660ea90db4f50028864bde6",
+  "model_seed": 0,
+  "real": [
+    "madelon",
+    "gisette",
+    "arcene",
+    "dexter",
+    "dorothea",
+    "dorothea-full"
+  ],
+  "split": 51966,
+  "factors": [
+    1.0,
+    0.25
+  ],
+  "trees": 500,
+  "forest_seeds": [
+    51966,
+    51967,
+    51968
+  ],
+  "tasks": [
+    "xor",
+    "ring",
+    "ring+xor",
+    "ring+xor+sum"
+  ],
+  "dimensions": [
+    512,
+    2048
+  ],
+  "synthetic_seeds": [
+    31415,
+    92653
+  ],
+  "synthetic_fold": 0,
+  "checks": [
+    256,
+    512,
+    768,
+    1024,
+    1536,
+    2048,
+    3072,
+    4096,
+    4992,
+    6000
+  ],
+  "steps": 6000,
+  "rho": 0.03,
+  "frequency": 32,
+  "lag": 256,
+  "first_stop": 1024,
+  "persistent_checks": 3,
+  "rank_threshold": 0.9,
+  "relative_threshold": 0.1,
+  "min_zero_updates": 3,
+  "rules": [
+    "rank",
+    "residual",
+    "joint"
+  ],
+  "fallback": 6000,
+  "batch_real": 64,
+  "batch_dorothea": 16,
+  "batch_synthetic": 256
+}

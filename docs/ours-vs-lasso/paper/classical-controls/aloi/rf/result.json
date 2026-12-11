@@ -1,0 +1,13 @@
+{
+  "dataset": "aloi",
+  "method": "rf",
+  "k": 128,
+  "d": 256,
+  "train_hash": "09f9766155b3457fb7bc46265526cbf29eb9bbb1620ce48e5d3c09a426df13f3",
+  "config": 4,
+  "seed": 1,
+  "selector_seed": 0,
+  "correct": 20192,
+  "n": 21600,
+  "val_acc": 0.9369753086419753
+}

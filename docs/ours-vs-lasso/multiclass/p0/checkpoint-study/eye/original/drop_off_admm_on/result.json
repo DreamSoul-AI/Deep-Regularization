@@ -1,0 +1,24 @@
+[
+  {
+    "which": "terminal",
+    "step": 9000,
+    "original": 13,
+    "loss": 0.7099205681930439,
+    "mlp_val": 0.5405240706886045,
+    "mlp_epoch": 21,
+    "correct": 1170,
+    "n": 2188,
+    "accuracy": 0.5347349177330896
+  },
+  {
+    "which": "minimum",
+    "step": 2500,
+    "original": 25,
+    "loss": 0.37027038908963666,
+    "mlp_val": 0.6008531383302864,
+    "mlp_epoch": 59,
+    "correct": 1329,
+    "n": 2188,
+    "accuracy": 0.6074040219378428
+  }
+]

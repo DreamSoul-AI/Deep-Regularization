@@ -1,0 +1,145 @@
+{
+  "dataset": "eye",
+  "arm": "flex",
+  "train_hash": "9faa3a8675a24927619d75d34640bf3175107587a5c33b3bf2362814ce87d308",
+  "k": 26,
+  "mlp_config": 2,
+  "mlp_seed": 1,
+  "selected": [
+    0,
+    4,
+    6,
+    10,
+    11,
+    12,
+    13,
+    17,
+    19,
+    20,
+    22,
+    23,
+    24,
+    25,
+    27,
+    28,
+    29,
+    32,
+    35,
+    37,
+    38,
+    40,
+    41,
+    42,
+    46,
+    50
+  ],
+  "noise": 12,
+  "validation_ce": 0.8849545327139511,
+  "penalty": 1e-07,
+  "history": [
+    {
+      "penalty": 0.0,
+      "updates": 702,
+      "best_update": 442,
+      "val_ce": 0.886067954742785,
+      "hierarchy_violation": 0.10778430849313736
+    },
+    {
+      "penalty": 1e-07,
+      "updates": 250,
+      "best_update": 26,
+      "val_ce": 0.8849545327139511,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.00030151135965333047,
+      "updates": 250,
+      "best_update": 13,
+      "val_ce": 0.8942829529589665,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.000426401442305253,
+      "updates": 250,
+      "best_update": 65,
+      "val_ce": 0.8909296178730576,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0005222329748301997,
+      "updates": 250,
+      "best_update": 26,
+      "val_ce": 0.8995623637960133,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0006030226944319757,
+      "updates": 250,
+      "best_update": 39,
+      "val_ce": 0.9018794030114545,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0006741998665084412,
+      "updates": 250,
+      "best_update": 13,
+      "val_ce": 0.9023771826484304,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0007385489489532837,
+      "updates": 250,
+      "best_update": 26,
+      "val_ce": 0.9021416803019429,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0007977240374966772,
+      "updates": 250,
+      "best_update": 13,
+      "val_ce": 0.904783979993561,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0008528028670214471,
+      "updates": 250,
+      "best_update": 26,
+      "val_ce": 0.9045505419073855,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0009045340347383287,
+      "updates": 250,
+      "best_update": 52,
+      "val_ce": 0.9093607147607332,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0009534625897223236,
+      "updates": 250,
+      "best_update": 78,
+      "val_ce": 0.9035173982182049,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.001,
+      "updates": 250,
+      "best_update": 39,
+      "val_ce": 0.9165953892458509,
+      "hierarchy_violation": 0.0
+    }
+  ],
+  "architecture": {
+    "bins": 8,
+    "pfe_width": 8,
+    "pfe_layers": 2,
+    "embedding": 8,
+    "mixer_hidden": 64,
+    "mixer_blocks": 2,
+    "dropout": 0.1,
+    "tau": 0.1,
+    "hierarchy": 10.0
+  },
+  "seed": 1,
+  "batch": 512
+}

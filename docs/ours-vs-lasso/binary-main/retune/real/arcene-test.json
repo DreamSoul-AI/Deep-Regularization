@@ -1,0 +1,41 @@
+{
+  "name": "arcene",
+  "winner": "c0.5_s3072",
+  "scores": {
+    "original": [
+      0.8775503635406494,
+      0.8739273548126221,
+      0.8728078007698059
+    ],
+    "retuned": [
+      0.8758921027183533,
+      0.8658672571182251,
+      0.8742622137069702
+    ]
+  },
+  "previous": {
+    "method": "Flow",
+    "dataset": "arcene",
+    "score": 0.8775503635406494,
+    "source": "local",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 13,
+    "n": 23
+  },
+  "rank": 18,
+  "best": {
+    "method": "rf",
+    "dataset": "arcene",
+    "score": 0.8993717432022095,
+    "source": "upstream",
+    "split": "a9496e8977cf265f44fdb1b33c744ed6c803ae783dcc74cb4b586e8abbd6b853",
+    "rank": 1,
+    "n": 23
+  },
+  "k": 7000,
+  "seeds": [
+    51966,
+    51967,
+    51968
+  ]
+}

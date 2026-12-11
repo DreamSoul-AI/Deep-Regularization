@@ -1,0 +1,42 @@
+\begin{center}\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+ & \multicolumn{5}{c}{Ring+XOR (\(k=4\))} & \multicolumn{5}{c}{Ring+XOR+Sum (\(k=6\))} & \multicolumn{1}{c}{}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+Method & 128 & 256 & 512 & 1,024 & 2,048 & 128 & 256 & 512 & 1,024 & 2,048 & Overall\\
+\midrule
+\multicolumn{12}{l}{\itshape Filter methods}\\
+Mutual information & 29.2 & 16.7 & 4.2 & 8.3 & 16.7 & 22.2 & 13.9 & 8.3 & 0.0 & 2.8 & 31.11\\
+mRMR & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 33.3 & 33.3 & 33.3 & 33.3 & 33.3 & 8.33\\
+Relief & 33.3 & 16.7 & 20.8 & 0.0 & 0.0 & 30.6 & 36.1 & 5.6 & 22.2 & 5.6 & 20.21\\
+\midrule
+\multicolumn{12}{l}{\itshape Tree-based methods}\\
+Random forest & \underline{87.5} & \underline{91.7} & \underline{75.0} & \underline{58.3} & \textbf{58.3} & \textbf{86.1} & \underline{72.2} & \textbf{75.0} & \underline{55.6} & \underline{50.0} & \underline{60.90}\\
+TreeSHAP & 66.7 & 70.8 & 45.8 & \underline{58.3} & \underline{50.0} & \underline{77.8} & 61.1 & \underline{69.4} & \underline{55.6} & 44.4 & 54.58\\
+\midrule
+\multicolumn{12}{l}{\itshape Neural attribution methods}\\
+Deconvolution & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 36.1 & 33.3 & 5.6 & 36.1 & 33.3 & 7.64\\
+DeepLift & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 36.1 & 33.3 & 5.6 & 36.1 & 33.3 & 7.64\\
+Feature ablation & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 33.3 & 30.6 & 2.8 & 36.1 & 33.3 & 7.22\\
+Feature permutation & 0.0 & 0.0 & 4.2 & 0.0 & 0.0 & 36.1 & 30.6 & 0.0 & 36.1 & 33.3 & 7.43\\
+Guided backprop. & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 36.1 & 33.3 & 5.6 & 36.1 & 33.3 & 7.64\\
+Integrated gradients & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 30.6 & 27.8 & 2.8 & 36.1 & 33.3 & 6.53\\
+Input $\times$ gradient & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 33.3 & 30.6 & 2.8 & 36.1 & 33.3 & 7.22\\
+Saliency & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 36.1 & 33.3 & 5.6 & 36.1 & 33.3 & 7.64\\
+Shapley sampling & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 30.6 & 30.6 & 5.6 & 36.1 & 33.3 & 7.22\\
+SmoothGrad & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 36.1 & 33.3 & 5.6 & 36.1 & 33.3 & 7.64\\
+\midrule
+\multicolumn{12}{l}{\itshape Embedded neural selectors}\\
+Concrete AE & 0.0 & 0.0 & 4.2 & 0.0 & 0.0 & 11.1 & 16.7 & 11.1 & 16.7 & 16.7 & 3.82\\
+CancelOut (sigmoid) & 8.3 & 4.2 & 4.2 & 0.0 & 0.0 & 16.7 & 5.6 & 8.3 & 27.8 & 33.3 & 5.83\\
+CancelOut (softmax) & 8.3 & 0.0 & 0.0 & 0.0 & 0.0 & 8.3 & 11.1 & 8.3 & 5.6 & 5.6 & 3.61\\
+DeepPINK & 4.2 & 8.3 & 0.0 & 0.0 & 0.0 & 5.6 & 8.3 & 2.8 & 0.0 & 5.6 & 1.74\\
+FsNet & 4.2 & 0.0 & 0.0 & 0.0 & 0.0 & 2.8 & 5.6 & 2.8 & 0.0 & 0.0 & 0.76\\
+LassoNet & 50.0 & 50.0 & 16.7 & 8.3 & 0.0 & 66.7 & 61.1 & 36.1 & 33.3 & 33.3 & 31.94\\
+Local LassoFlexNet & 16.7 & 25.0 & 12.5 & 8.3 & 0.0 & 41.7 & 36.1 & 30.6 & 22.2 & 11.1 & 18.96\\
+\midrule
+\textbf{Flow (Ours)} & \textbf{100.0} & \textbf{100.0} & \textbf{83.3} & \textbf{62.5} & 37.5 & 72.2 & \textbf{80.6} & 63.9 & \textbf{72.2} & \textbf{69.4} & \textbf{80.83}\\
+\bottomrule
+\end{tabular}
+\end{center}

@@ -1,0 +1,107 @@
+{
+  "grid": [
+    [
+      0.25,
+      6000
+    ],
+    [
+      0.5,
+      6000
+    ],
+    [
+      1.0,
+      6000
+    ],
+    [
+      2.0,
+      6000
+    ],
+    [
+      4.0,
+      6000
+    ],
+    [
+      0.25,
+      256
+    ],
+    [
+      0.25,
+      1024
+    ],
+    [
+      0.25,
+      2048
+    ],
+    [
+      0.25,
+      4096
+    ],
+    [
+      0.125,
+      256
+    ],
+    [
+      0.125,
+      1024
+    ],
+    [
+      0.125,
+      2048
+    ],
+    [
+      0.125,
+      4096
+    ],
+    [
+      0.125,
+      6000
+    ]
+  ],
+  "original": {
+    "number": 94,
+    "params": {
+      "penalty_multiplier": 0.25,
+      "n_layers_downstream": 3,
+      "d_first_downstream": 65,
+      "d_middle_downstream": 136,
+      "d_last_downstream": 365,
+      "d_embedding_downstream": 392,
+      "dropout_downstream": 0.25482850286840075,
+      "optional_dropout_downstream": true,
+      "lr_downstream": 0.0020238538306220234,
+      "weight_decay_downstream": 3.116432222325145e-06,
+      "optional_weight_decay_downstream": true
+    },
+    "factor": 0.25,
+    "model": {
+      "d_embedding": 392,
+      "d_layers": [
+        65,
+        136,
+        365
+      ],
+      "dropout": 0.25482850286840075
+    },
+    "train": {
+      "lr": 0.0020238538306220234,
+      "weight_decay": 3.116432222325145e-06
+    }
+  },
+  "validation_seed": 1,
+  "eval_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rule": "highest validation AUROC, then grid order",
+  "input": "933769b9df65925a6653bc506a64d6833f3dfaf1b2b890879967eee5db961985",
+  "original_ledger": "b087f75ede994052be0e2afcbd72d78bec5c78000be2cd18048c9f71d0e0ddf0",
+  "flow_revision": "2c376cbf3d009ca5c660ea90db4f50028864bde6"
+}

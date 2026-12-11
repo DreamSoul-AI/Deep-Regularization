@@ -1,0 +1,30 @@
+{
+  "terminal": {
+    "selected_original": 8,
+    "correct": 895,
+    "n": 1975,
+    "mlp_val": 0.44699527346387574,
+    "test_accuracy": 0.4531645569620253
+  },
+  "minimum": {
+    "selected_original": 21,
+    "correct": 915,
+    "n": 1975,
+    "mlp_val": 0.4726536124240378,
+    "test_accuracy": 0.46329113924050636
+  },
+  "post_admm": {
+    "selected_original": 11,
+    "correct": 905,
+    "n": 1975,
+    "mlp_val": 0.46320054017555706,
+    "test_accuracy": 0.4582278481012658
+  },
+  "original_columns": {
+    "selected_original": 32,
+    "correct": 1059,
+    "n": 1975,
+    "mlp_val": 0.5476029709655638,
+    "test_accuracy": 0.5362025316455696
+  }
+}

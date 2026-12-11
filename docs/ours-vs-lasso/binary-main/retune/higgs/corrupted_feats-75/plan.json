@@ -1,0 +1,105 @@
+{
+  "grid": [
+    [
+      0.5,
+      6000
+    ],
+    [
+      0.25,
+      6000
+    ],
+    [
+      1.0,
+      6000
+    ],
+    [
+      2.0,
+      6000
+    ],
+    [
+      4.0,
+      6000
+    ],
+    [
+      0.5,
+      256
+    ],
+    [
+      0.5,
+      1024
+    ],
+    [
+      0.5,
+      2048
+    ],
+    [
+      0.5,
+      4096
+    ],
+    [
+      0.125,
+      256
+    ],
+    [
+      0.125,
+      1024
+    ],
+    [
+      0.125,
+      2048
+    ],
+    [
+      0.125,
+      4096
+    ],
+    [
+      0.125,
+      6000
+    ]
+  ],
+  "original": {
+    "number": 53,
+    "params": {
+      "penalty_multiplier": 0.5,
+      "n_layers_downstream": 2,
+      "d_first_downstream": 103,
+      "d_last_downstream": 472,
+      "d_embedding_downstream": 64,
+      "dropout_downstream": 0.1908119057250564,
+      "optional_dropout_downstream": true,
+      "lr_downstream": 0.0021519756369670034,
+      "weight_decay_downstream": 1.8228331959950572e-05,
+      "optional_weight_decay_downstream": false
+    },
+    "factor": 0.5,
+    "model": {
+      "d_embedding": 64,
+      "d_layers": [
+        103,
+        472
+      ],
+      "dropout": 0.1908119057250564
+    },
+    "train": {
+      "lr": 0.0021519756369670034,
+      "weight_decay": 0.0
+    }
+  },
+  "validation_seed": 1,
+  "eval_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rule": "highest validation AUROC, then grid order",
+  "input": "3da2329f1d8c7d3827c326ebb8837bbf59f9df0230d182f97563374bc25ac643",
+  "original_ledger": "abc65e917c799ac53d62f19c3d3509c11b700750fa4996aca49fd74e0aaaafa2",
+  "flow_revision": "2c376cbf3d009ca5c660ea90db4f50028864bde6"
+}

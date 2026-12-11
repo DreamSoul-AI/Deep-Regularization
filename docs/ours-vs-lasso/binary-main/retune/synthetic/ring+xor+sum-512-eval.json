@@ -1,0 +1,119 @@
+{
+  "choice": "c2_s6000",
+  "folds": [
+    {
+      "task": "ring+xor+sum",
+      "d": 512,
+      "fold": 0,
+      "sha": "bd54a6669bdbf9b472b9eda8627f7f55c63c89c87d8a575e06bd67a5f76207ef",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.5,
+      "average_precision": 0.463758497421472,
+      "auroc": 0.7753623188405797,
+      "top_k": [
+        459,
+        187,
+        505,
+        79,
+        126,
+        259
+      ]
+    },
+    {
+      "task": "ring+xor+sum",
+      "d": 512,
+      "fold": 1,
+      "sha": "2f148350a5ca73fb15ec86084f34d424ccf82e4736c6f27ed2165f67bf4f9b16",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.6666666666666666,
+      "average_precision": 0.6722658294086865,
+      "auroc": 0.773056653491436,
+      "top_k": [
+        261,
+        353,
+        331,
+        60,
+        344,
+        399
+      ]
+    },
+    {
+      "task": "ring+xor+sum",
+      "d": 512,
+      "fold": 2,
+      "sha": "edc24e2bc149f9bf6f8661c9d6d672e89eff8a1cd8c2c2f5822ef799ff6f7367",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.6666666666666666,
+      "average_precision": 0.7398424543946932,
+      "auroc": 0.9113965744400527,
+      "top_k": [
+        224,
+        127,
+        357,
+        308,
+        45,
+        270
+      ]
+    },
+    {
+      "task": "ring+xor+sum",
+      "d": 512,
+      "fold": 3,
+      "sha": "0cc49adac99cb06ec172b298829e06ec9935bdae9cf0eef352d54d6925599e99",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.8333333333333334,
+      "average_precision": 0.8440860215053764,
+      "auroc": 0.9713438735177866,
+      "top_k": [
+        69,
+        276,
+        330,
+        160,
+        452,
+        454
+      ]
+    },
+    {
+      "task": "ring+xor+sum",
+      "d": 512,
+      "fold": 4,
+      "sha": "b02bcd6753ad53e309ad2dfc368a2eadc739ae67ad0a3c80f85c49d3cfa3b468",
+      "data_seed": 0,
+      "n": 834,
+      "recall_at_k": 0.6666666666666666,
+      "average_precision": 0.8269230769230769,
+      "auroc": 0.9960474308300395,
+      "top_k": [
+        450,
+        189,
+        142,
+        187,
+        203,
+        106
+      ]
+    },
+    {
+      "task": "ring+xor+sum",
+      "d": 512,
+      "fold": 5,
+      "sha": "ae59d157dd826ccb6a58d32aae6d7a5c0d1c351c561a5979ad65d5865e76418f",
+      "data_seed": 0,
+      "n": 834,
+      "recall_at_k": 0.6666666666666666,
+      "average_precision": 0.7297138047138046,
+      "auroc": 0.9927536231884058,
+      "top_k": [
+        68,
+        307,
+        392,
+        342,
+        171,
+        332
+      ]
+    }
+  ]
+}

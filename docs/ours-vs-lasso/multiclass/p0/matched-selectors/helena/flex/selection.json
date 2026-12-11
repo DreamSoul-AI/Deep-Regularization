@@ -1,0 +1,146 @@
+{
+  "dataset": "helena",
+  "arm": "flex",
+  "train_hash": "191059dc714dcbc98d8955a77ccc8c1cc08760acbb34725d7aaf3df8c5568621",
+  "k": 27,
+  "mlp_config": 4,
+  "mlp_seed": 1,
+  "selected": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "noise": 0,
+  "validation_ce": 2.814644348206939,
+  "penalty": 0.0009045340347383287,
+  "history": [
+    {
+      "penalty": 0.0,
+      "updates": 1500,
+      "best_update": 1500,
+      "val_ce": 2.8531355734983106,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 1e-07,
+      "updates": 250,
+      "best_update": 164,
+      "val_ce": 2.8424849761775666,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.00030151135965333047,
+      "updates": 250,
+      "best_update": 246,
+      "val_ce": 2.842311348944354,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.000426401442305253,
+      "updates": 250,
+      "best_update": 164,
+      "val_ce": 2.8364868273276738,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0005222329748301997,
+      "updates": 250,
+      "best_update": 250,
+      "val_ce": 2.8302954472890907,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0006030226944319757,
+      "updates": 250,
+      "best_update": 164,
+      "val_ce": 2.8307216184027113,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0006741998665084412,
+      "updates": 250,
+      "best_update": 250,
+      "val_ce": 2.828363668991744,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0007385489489532837,
+      "updates": 250,
+      "best_update": 246,
+      "val_ce": 2.8210755315051244,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0007977240374966772,
+      "updates": 250,
+      "best_update": 246,
+      "val_ce": 2.815153874746373,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0008528028670214471,
+      "updates": 250,
+      "best_update": 246,
+      "val_ce": 2.8182034888394285,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0009045340347383287,
+      "updates": 250,
+      "best_update": 82,
+      "val_ce": 2.814644348206939,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0009534625897223236,
+      "updates": 250,
+      "best_update": 250,
+      "val_ce": 2.815663426249061,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.001,
+      "updates": 250,
+      "best_update": 164,
+      "val_ce": 2.816308885508032,
+      "hierarchy_violation": 0.0
+    }
+  ],
+  "architecture": {
+    "bins": 8,
+    "pfe_width": 8,
+    "pfe_layers": 2,
+    "embedding": 8,
+    "mixer_hidden": 64,
+    "mixer_blocks": 2,
+    "dropout": 0.1,
+    "tau": 0.1,
+    "hierarchy": 10.0
+  },
+  "seed": 1,
+  "batch": 512
+}

@@ -1,0 +1,151 @@
+{
+  "dataset": "gesture",
+  "arm": "flex",
+  "train_hash": "d97abf59fc52e71625feb34537cea036f7143495fbfff1c3d8bc5365af9a07f7",
+  "k": 32,
+  "mlp_config": 1,
+  "mlp_seed": 1,
+  "selected": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    15,
+    16,
+    18,
+    19,
+    24,
+    25,
+    27,
+    28,
+    29,
+    32,
+    33,
+    39,
+    47,
+    48,
+    49,
+    57,
+    59,
+    60,
+    62,
+    63
+  ],
+  "noise": 11,
+  "validation_ce": 1.1450403433728267,
+  "penalty": 0.00030151135965333047,
+  "history": [
+    {
+      "penalty": 0.0,
+      "updates": 612,
+      "best_update": 372,
+      "val_ce": 1.140600932119345,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 1e-07,
+      "updates": 250,
+      "best_update": 36,
+      "val_ce": 1.1461383167913362,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.00030151135965333047,
+      "updates": 250,
+      "best_update": 72,
+      "val_ce": 1.1450403433728267,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.000426401442305253,
+      "updates": 250,
+      "best_update": 24,
+      "val_ce": 1.1481134078536461,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0005222329748301997,
+      "updates": 250,
+      "best_update": 72,
+      "val_ce": 1.1538922131504263,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0006030226944319757,
+      "updates": 250,
+      "best_update": 12,
+      "val_ce": 1.161924662258398,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0006741998665084412,
+      "updates": 250,
+      "best_update": 72,
+      "val_ce": 1.1566115951795661,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0007385489489532837,
+      "updates": 250,
+      "best_update": 36,
+      "val_ce": 1.1599261627094235,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0007977240374966772,
+      "updates": 250,
+      "best_update": 24,
+      "val_ce": 1.1642164272846682,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0008528028670214471,
+      "updates": 250,
+      "best_update": 120,
+      "val_ce": 1.1657190625527516,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0009045340347383287,
+      "updates": 250,
+      "best_update": 48,
+      "val_ce": 1.16524693645552,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.0009534625897223236,
+      "updates": 250,
+      "best_update": 36,
+      "val_ce": 1.1780883047244262,
+      "hierarchy_violation": 0.0
+    },
+    {
+      "penalty": 0.001,
+      "updates": 250,
+      "best_update": 12,
+      "val_ce": 1.1849049549502026,
+      "hierarchy_violation": 0.0
+    }
+  ],
+  "architecture": {
+    "bins": 8,
+    "pfe_width": 8,
+    "pfe_layers": 2,
+    "embedding": 8,
+    "mixer_hidden": 64,
+    "mixer_blocks": 2,
+    "dropout": 0.1,
+    "tau": 0.1,
+    "hierarchy": 10.0
+  },
+  "seed": 1,
+  "batch": 512
+}

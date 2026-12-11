@@ -1,0 +1,41 @@
+{
+  "name": "madelon",
+  "winner": "c0.25_s3072",
+  "scores": {
+    "original": [
+      0.9634152054786682,
+      0.9640963077545166,
+      0.9655126929283142
+    ],
+    "retuned": [
+      0.9573423862457275,
+      0.9586566686630249,
+      0.9593838453292847
+    ]
+  },
+  "previous": {
+    "method": "Flow",
+    "dataset": "madelon",
+    "score": 0.9634152054786682,
+    "source": "local",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 3,
+    "n": 23
+  },
+  "rank": 3,
+  "best": {
+    "method": "rf",
+    "dataset": "madelon",
+    "score": 0.9650349617004395,
+    "source": "upstream",
+    "split": "e95845e2fe3a7afba37e2c67e2728b1d45f574a5659993950d970d18b7118eb0",
+    "rank": 1,
+    "n": 23
+  },
+  "k": 20,
+  "seeds": [
+    51966,
+    51967,
+    51968
+  ]
+}

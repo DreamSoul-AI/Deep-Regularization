@@ -1,0 +1,13 @@
+{
+  "dataset": "covtype",
+  "method": "rf",
+  "k": 54,
+  "d": 108,
+  "train_hash": "69cec7113e14776c3b3a6bc09e50182c1c198190ce6e59d46e6c72b51d515558",
+  "config": 4,
+  "seed": 1,
+  "selector_seed": 0,
+  "correct": 107820,
+  "n": 116203,
+  "val_acc": 0.928814026069396
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "gesture",
+  "method": "rf",
+  "k": 32,
+  "d": 64,
+  "train_hash": "d97abf59fc52e71625feb34537cea036f7143495fbfff1c3d8bc5365af9a07f7",
+  "config": 1,
+  "seed": 1,
+  "selector_seed": 0,
+  "correct": 1059,
+  "n": 1975,
+  "val_acc": 0.5476029709655638
+}

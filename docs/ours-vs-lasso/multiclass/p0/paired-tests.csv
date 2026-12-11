@@ -1,0 +1,5 @@
+dataset,first,second,n,gain,loss,p_exact
+gesture,original,standard,1975,225,216,0.7032844242669074
+gesture,original,no_jitter,1975,285,202,0.00019608933771830751
+gesture,standard,no_jitter,1975,256,182,0.0004730672175939218
+eye,denoise,direct_ce,2188,264,247,0.47910648418975876

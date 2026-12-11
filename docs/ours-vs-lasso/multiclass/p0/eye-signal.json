@@ -1,0 +1,9 @@
+{
+  "rf_val_accuracy": 0.5947592931139549,
+  "majority_val_accuracy": 0.38939670932358317,
+  "n_train": 7107,
+  "n_val": 1641,
+  "k": 26,
+  "repeats": 8,
+  "forest_seed": 0
+}

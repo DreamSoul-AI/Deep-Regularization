@@ -2,19 +2,46 @@
 
 ## 一、研究目标与实验分工
 
-2026 年 12 月 8 日范围更新。当前论文聚焦 Flow + gate + ADMM 的选列能力。两套基准组织为[三张主表](ours-vs-lasso/binary-main/README.md)，本轮固定数值二分类实现，多分类与回归只保留已有对照。去噪、gate 和 ADMM 各自的贡献放在机制消融中。后文保留早期候选与历史记录。
+2026 年 12 月 9 日范围更新。当前论文聚焦 Flow + gate + ADMM 的选列能力。两套基准组织为[三张主表](ours-vs-lasso/binary-main/README.md)，另列[多分类结果](ours-vs-lasso/multiclass/README.md)。回归只保留已有对照。本轮暂缓去噪、gate 和 ADMM 的组件消融。后文保留早期候选与历史记录。
 
 ### 两套基准与三张主表
+
+多分类结果分两种口径报告。表 2 的四个固定划分任务可以和原有随机森林预测直接排名。表 3 的七个多分类任务分别报告同配置的全列对照和双方各 5 个配置的验证集选优结果。文献分数只作参照。
+
+[2,048 维 XOR](ours-vs-lasso/binary-main/table1.md)的原六折只找齐一次，[另外三批数据的配对消融](ours-vs-lasso/xor-label-objective/README.md)中直接预测与去噪均只找齐 1/18 折。两轮训练样本数不同，分别报告。将高维 XOR 作为方法局限与稳健性检查，避免把它作为去噪优势的主要证据。
+
+建议统一使用 1,500 步 X 预训练、3,000 步 Y 预热和 6,000 步 ADMM，正则强度由内部验证选择。[五个数据集的训练轨迹](ours-vs-lasso/binary-main/admm-dynamics/README.md#五个数据集上的训练动态)说明延长训练减少了个别条件下的大幅掉分，尚不能证明 6,000 步对每项都最优。早停仅存为内部诊断。若论文讨论训练动态，采用跨数据集的配对分析，区分选列稳定性、真特征恢复和下游预测成绩。
+
+[15 项定向补跑](ours-vs-lasso/binary-main/retune/README.md)在四项合成条件上都提高了平均恢复率，五项原划分任务中只有一项提高了官方种子分数。Higgs 主要收益来自二阶乘积输入。由于复查对象根据首次排名选出，论文应将结果作为探索性补充。若要更新正式主表，应事先固定各基准的选参规则与预算，并用独立评估验证。
 
 [表 2 的补充验证](ours-vs-lasso/binary-main/wide-refine/README.md)显示，ARCENE 的名次对随机森林种子和列序敏感，DEXTER 的留出分数没有随内部验证分数改善。后续判断稳定性时需分开报告选择器重训与下游评估波动。此次五个种子仅覆盖下游评估。
 
 | 主表 | 回答的问题 | 建议覆盖范围 | 已有结果与缺口 |
 |---|---|---|---|
 | 1　Feature-Selection-Benchmark 合成任务 | 非线性信号淹没在大量无关列中时，能否找齐真实列 | XOR、Ring、Ring+XOR、Ring+XOR+Sum，各取 128、256、512、1024、2048 维 | [统一六折结果](ours-vs-lasso/binary-main/table1.md)使用完整外层训练折，开发与评测分开。每格只有一个生成种子，泛化到更多实例仍需验证 |
-| 2　Feature-Selection-Benchmark 原数据分类 | 选出的列交给随机森林后，能否保留预测信息 | 跟踪[原表 11 项](https://github.com/AntoinePassemiers/Feature-Selection-Benchmark/blob/8bebfde4cf51554393cda904e088e3f64ad3e350/make-real-benchmark-table.py)，9 项核实原划分后排名、2 项单列 | [全量结果](ours-vs-lasso/binary-main/table2.md)包括 5 项二分类的 Flow 与本地 LassoFlexNet。6 项多分类只列基线，Mice Protein 与 COIL-20 不排跨划分名次 |
-| 3　LassoFlexNet §7.1 沿用的 NeurIPS 2023 | 给真实表格添加额外特征后，选列能否改善预测 | 12 个数据集 × 3 种新增特征 × 2 档比例，MLP 共 72 种输入条件 | [Higgs 98k](ours-vs-lasso/binary-main/table3.md)完成 6 种输入的等预算搜索及固定 MLP 对照。其他 11 项只列[原论文基线](ours-vs-lasso/binary-main/published.md) |
+| 2　Feature-Selection-Benchmark 原数据分类 | 选出的列交给随机森林后，能否保留预测信息 | 跟踪[原表 11 项](https://github.com/AntoinePassemiers/Feature-Selection-Benchmark/blob/8bebfde4cf51554393cda904e088e3f64ad3e350/make-real-benchmark-table.py)，9 项核实原划分后排名、2 项单列 | [5 项二分类](ours-vs-lasso/binary-main/table2.md)包括 Flow 与本地 LassoFlexNet。[6 项多分类](ours-vs-lasso/multiclass/table2.md)补充 Flow，Mice Protein 与 COIL-20 仅列原表口径参考名次 |
+| 3　LassoFlexNet §7.1 沿用的 NeurIPS 2023 | 给真实表格添加额外特征后，选列能否改善预测 | 12 个数据集 × 3 种新增特征 × 2 档比例，MLP 共 72 种输入条件 | [Higgs 98k](ours-vs-lasso/binary-main/table3.md)完成 6 种输入的等预算搜索及固定 MLP 对照。[7 项多分类](ours-vs-lasso/multiclass/paired/table3.md)完成 42 组全列配对，双方各试 5 个配置后 Flow 赢 31 组。4 项回归只列[原论文基线](ours-vs-lasso/binary-main/published.md) |
 
 两份清单[按名称、来源和任务核对](ours-vs-lasso/LASSOFLEXNET.md)没有交集，合计 23 个不同的表内任务。MADELON 按原仓库列入第二张表，数据本身为人工构造。Higgs 的六组输入只算一个数据集。每张表单独汇总，保留各项名次、与最强可比基线的差距、共同覆盖数及失败项。
+
+### 多分类迁移
+
+[多分类实现](../experiments/ours_vs_lasso/multiclass_flow.py)把 K 类标签编码为 K−1 维的等距向量，中心为零，各类别向量的平均坐标平方为 1。二分类精确回到 −1 和 +1。对于同一样本，各坐标共享时间 t，使用独立高斯噪声。沿用[条件去噪网络](ours-vs-lasso/flow-dimension-dag/source/numerical/conditional_flow.py)的均方误差，扩展标签输入、预训练时的零占位、噪声和输出头。所有类别共用每列一个 gate、一套 ADMM 变量和一份全局排名。缩短训练的[兼容检查](../experiments/ours_vs_lasso/check_multiclass.py)在 CPU 和 GPU 上各自复现了冻结二分类实现的列分数及 ADMM 状态。
+
+2026 年 12 月 8 日核对了本地原始留出标签与[已归档的基线](ours-vs-lasso/binary-main/table2.json)。下列 79 组预测的标签顺序和类别数均与各自原划分相符。ISOLET 的两个本地数据文件仍有 Unix compress 压缩头，读取前需解压。按[原评估程序](https://github.com/AntoinePassemiers/Feature-Selection-Benchmark/blob/8bebfde4cf51554393cda904e088e3f64ad3e350/real-data-benchmark.py)取半数列并使用原有舍入方式，后接 500 棵树的随机森林，以宏平均一对其余 AUROC 和逐类平均 AP 的几何平均计分。
+
+| 数据集 | 类别数 | 训练行 / 留出行 | 选列数 / 总列数 | 标签一致的基线 |
+|---|---:|---:|---:|---:|
+| HAR | 6 | 7,352 / 2,947 | 280 / 561 | 21 |
+| ISOLET | 26 | 6,238 / 1,559 | 308 / 617 | 20 |
+| Fashion-MNIST | 10 | 60,000 / 10,000 | 392 / 784 | 20 |
+| MNIST | 10 | 60,000 / 10,000 | 392 / 784 | 18 |
+
+HAR 的完整流程检查通过后，沿用该次结果，未重新筛选随机种子。[首轮](ours-vs-lasso/multiclass/table2.md)中 HAR 为 1/22。只在原训练行中[选择正则强度](ours-vs-lasso/multiclass/paired/table2.md)后，ISOLET、Fashion-MNIST、MNIST 分别为 2/21、12/21、4/19。由于调参对象按首轮成绩选出，保留首轮和补充结果。Mice Protein 与 COIL-20 的[公开预测对应不同留出样本](ours-vs-lasso/multiclass/paired/splits.md)，原表口径参考名次单列。
+
+### 代表性消融的预算
+
+主表覆盖与组件消融分开安排。先复用[三批 XOR 数据的直接预测与标签去噪对照](ours-vs-lasso/xor-label-objective/README.md)，保留 1,024 维去噪效果较差的结果。若需要多分类机制证据，预先指定 HAR，复用同配置的完整模型，每个选择器种子只增加三次训练。三组分别为直接预测标签向量、保留可训练 gate 并关闭 ADMM、固定 gate 为 1 并关闭 ADMM。最后两组的比较衡量无 ADMM 时学习 gate 的增量，固定 gate 时按首层列组范数排序。各组使用相同训练行和更新步数，不分别搜索超参数。单种子结果用于初步诊断，不能据此推断组件在所有数据集上都有收益。
 
 ### 实验分工
 

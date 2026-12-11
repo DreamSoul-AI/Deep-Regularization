@@ -1,5 +1,13 @@
 # Deep Regularization 实验看板
 
+2026 年 12 月 9 日补充。[多分类配对与验证选优](ours-vs-lasso/multiclass/paired/README.md)在同一默认 MLP 下赢 25/42 组，平均高于本地全列 0.57 个百分点。双方各试 5 个配置后赢 31/42 组，平均高 1.68 个百分点。七个数据集的均值都提高，尚无单组超过文献最佳 MLP。表 2 的 ISOLET、MNIST、Fashion-MNIST 分别升到第 2、4、12。
+
+2026 年 12 月 9 日。[多分类完整方法](ours-vs-lasso/multiclass/README.md)已覆盖两套基准的 13 个数据集。HAR 以 0.00011 的优势排第 1/22。七个扩列任务的 42 组中，13 组高于论文全列 MLP，平均低 2.19 个百分点。本轮只跑固定配置，未做组件消融，文献结果只作参照。
+
+2026 年 12 月 8 日傍晚。[52 条 ADMM 训练轨迹](ours-vs-lasso/binary-main/admm-dynamics/README.md)中，只有 DOROTHEA 全量训练的两条轨迹出现辅助变量 Z 持续清零后恢复。联合早停在 32 条合成轨迹上保持了终点恢复率，按内部验证选出的五个原划分配置均未提前停止。
+
+2026 年 12 月 8 日下午。[15 项定向补跑](ours-vs-lasso/binary-main/retune/README.md)共 8 项提高、2 项持平、5 项下降。2,048 维 Ring 追平第一，Higgs 乘积 50% 超过原文该列最高 MLP 均值。原划分任务中 DOROTHEA 下降最明显。三张原表和上一轮专项结果均保留。
+
 2026 年 12 月 8 日补充。[ARCENE 和 DEXTER 调参与诊断](ours-vs-lasso/binary-main/wide-refine/README.md)保持 Flow + gate + ADMM 不变。原随机森林种子下，ARCENE 从第 13 升至第 3，DEXTER 仍为第 17。五个评估种子下两者的平均改善都不到 0.001，原表与补充结果分别列出。
 
 2026 年 12 月 8 日更新。[三张主表与运行记录](ours-vs-lasso/binary-main/README.md)固定 Flow + gate + ADMM 二分类方法，分别报告[合成恢复](ours-vs-lasso/binary-main/table1.md)、[原划分随机森林](ours-vs-lasso/binary-main/table2.md)和[Higgs 扩列预测](ours-vs-lasso/binary-main/table3.md)。多分类与回归保留外部结果。[配对重采样](ours-vs-lasso/binary-main/uncertainty.md)说明原数据表的小幅分差有多稳定。下方保留此前结果。

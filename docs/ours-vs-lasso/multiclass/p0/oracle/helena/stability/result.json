@@ -1,0 +1,65 @@
+{
+  "results": {
+    "seed_0": {
+      "noise": 2,
+      "missing_original": [
+        13,
+        24
+      ],
+      "accuracy": 0.37837423312883434,
+      "only_this_correct": 0,
+      "only_seed_0_correct": 0,
+      "p_vs_seed_0": 1.0
+    },
+    "seed_1": {
+      "noise": 3,
+      "missing_original": [
+        13,
+        16,
+        24
+      ],
+      "accuracy": 0.37346625766871167,
+      "only_this_correct": 607,
+      "only_seed_0_correct": 671,
+      "p_vs_seed_0": 0.07798098549829775
+    },
+    "seed_2": {
+      "noise": 4,
+      "missing_original": [
+        0,
+        10,
+        16,
+        24
+      ],
+      "accuracy": 0.37446319018404906,
+      "only_this_correct": 668,
+      "only_seed_0_correct": 719,
+      "p_vs_seed_0": 0.17939546484571808
+    },
+    "consensus": {
+      "noise": 2,
+      "missing_original": [
+        13,
+        24
+      ],
+      "accuracy": 0.3816717791411043,
+      "only_this_correct": 570,
+      "only_seed_0_correct": 527,
+      "p_vs_seed_0": 0.20474920223553256
+    }
+  },
+  "overlap": {
+    "seed_0_seed_1": {
+      "shared": 24,
+      "jaccard": 0.8
+    },
+    "seed_0_seed_2": {
+      "shared": 22,
+      "jaccard": 0.6875
+    },
+    "seed_1_seed_2": {
+      "shared": 22,
+      "jaccard": 0.6875
+    }
+  }
+}

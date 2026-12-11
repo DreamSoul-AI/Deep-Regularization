@@ -1,0 +1,114 @@
+{
+  "dataset": "gisette",
+  "k": 3500,
+  "factors": [
+    1.0,
+    0.25,
+    0.0625
+  ],
+  "steps": [
+    256,
+    1024,
+    2048,
+    3072
+  ],
+  "grid": [
+    {
+      "factor": 1.0,
+      "steps": 6000,
+      "key": "c1_s6000",
+      "cached": true
+    },
+    {
+      "factor": 0.25,
+      "steps": 6000,
+      "key": "c0.25_s6000",
+      "cached": true
+    },
+    {
+      "factor": 1.0,
+      "steps": 256,
+      "key": "c1_s256",
+      "cached": false
+    },
+    {
+      "factor": 1.0,
+      "steps": 1024,
+      "key": "c1_s1024",
+      "cached": false
+    },
+    {
+      "factor": 1.0,
+      "steps": 2048,
+      "key": "c1_s2048",
+      "cached": false
+    },
+    {
+      "factor": 1.0,
+      "steps": 3072,
+      "key": "c1_s3072",
+      "cached": false
+    },
+    {
+      "factor": 0.25,
+      "steps": 256,
+      "key": "c0.25_s256",
+      "cached": false
+    },
+    {
+      "factor": 0.25,
+      "steps": 1024,
+      "key": "c0.25_s1024",
+      "cached": false
+    },
+    {
+      "factor": 0.25,
+      "steps": 2048,
+      "key": "c0.25_s2048",
+      "cached": false
+    },
+    {
+      "factor": 0.25,
+      "steps": 3072,
+      "key": "c0.25_s3072",
+      "cached": false
+    },
+    {
+      "factor": 0.0625,
+      "steps": 256,
+      "key": "c0.0625_s256",
+      "cached": false
+    },
+    {
+      "factor": 0.0625,
+      "steps": 1024,
+      "key": "c0.0625_s1024",
+      "cached": false
+    },
+    {
+      "factor": 0.0625,
+      "steps": 2048,
+      "key": "c0.0625_s2048",
+      "cached": false
+    },
+    {
+      "factor": 0.0625,
+      "steps": 3072,
+      "key": "c0.0625_s3072",
+      "cached": false
+    }
+  ],
+  "batch": 64,
+  "folds": 1,
+  "split": 51966,
+  "rf_seeds": [
+    51966,
+    51967,
+    51968
+  ],
+  "model_seed": 0,
+  "trees": 500,
+  "revision": "2c376cbf3d009ca5c660ea90db4f50028864bde6",
+  "tie": "first in grid",
+  "rule": "mean validation score"
+}

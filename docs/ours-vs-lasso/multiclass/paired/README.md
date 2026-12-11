@@ -2,6 +2,12 @@
 
 2026 年 12 月 9 日 · [表 2 全部排名](table2.md) · [表 3 全部 42 组](table3.md) · [原论文划分核查](splits.md) · [运行与复核](RUN.md) · [首轮结果](../README.md)
 
+[Gesture 与 Eye Movements 的后续诊断](../p0/README.md)核对了选择器输入尺度、同一 MLP 下的选列结果，以及条件去噪和直接交叉熵的训练轨迹。
+
+[七项固定列数主对照](../p0/matched-selectors/README.md)单列 50% 独立高斯噪声条件，沿用相同 MLP 比较新 Flow、本地多分类 LassoFlexNet 和全部原始列。
+
+[表 3 的 Auto ADMM 调参结果](../p0/auto-admm/README.md)在这七项上固定下游 MLP 与列数，比较原方案、终点遮挡误差选档和 MLP 验证准确率选档。
+
 在七个扩列数据集上，双方各试五个配置并按验证集选优后，Flow 选列的测试准确率为 **69.14%**，使用全部列为 **67.46%**。Flow 在 42 组中赢了 31 组，七个数据集各自的六组平均值都提高。收益主要来自独立噪声和加噪副本。与已发表的最强 MLP 相比，当前还有平均 2.92 个百分点的差距。
 
 ## 表 2 · Feature-Selection-Benchmark

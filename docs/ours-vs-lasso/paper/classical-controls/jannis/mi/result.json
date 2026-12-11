@@ -1,0 +1,13 @@
+{
+  "dataset": "jannis",
+  "method": "mi",
+  "k": 54,
+  "d": 108,
+  "train_hash": "356017ab1dc0ddeb0bb0f2aff52bfe68b584ec81c2d4b7de137f3c88d97196ec",
+  "config": 4,
+  "seed": 1,
+  "selector_seed": 0,
+  "correct": 11834,
+  "n": 16747,
+  "val_acc": 0.7106687898089172
+}

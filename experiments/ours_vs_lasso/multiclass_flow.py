@@ -77,7 +77,8 @@ def pretrain(model, x, batch, steps):
     return float(loss.detach())
 
 
-def segment(model, spatial, y, opt, rng, steps, batch, masks=None, penalty=None, graph=False):
+def segment(model, spatial, y, opt, rng, steps, batch, masks=None, penalty=None, graph=False,
+            *, objective=None, observe=None, observe_every=250):
     # Bound the noise cache for ALOI (1,000 classes). Keep CPU draws in the original order.
     z, dual = model.gate.detach().clone(), torch.zeros_like(model.gate)
     capture = torch.cuda.CUDAGraph() if graph else None
@@ -98,8 +99,11 @@ def segment(model, spatial, y, opt, rng, steps, batch, masks=None, penalty=None,
             basis = flow.basis32(space, t)
         if mask is not None:
             basis = basis * mask[:, None]
-        pred = model.predict_from_basis(basis, noisy, t)
-        loss = (pred - clean).square().mean()
+        if objective is None:
+            pred = model.predict_from_basis(basis, noisy, t)
+            loss = (pred - clean).square().mean()
+        else:
+            loss = objective(model, basis, t, clean)
         if penalty is not None:
             loss = loss + .5 * flow.RHO * (model.gate - z + dual).square().sum()
         opt.zero_grad(set_to_none=True)
@@ -135,6 +139,8 @@ def segment(model, spatial, y, opt, rng, steps, batch, masks=None, penalty=None,
                 capture.replay()
             if penalty is not None and ((step + 1) % flow.PROX_INTERVAL == 0 or step + 1 == steps):
                 flow.update_ratio_admm(model, z, dual, penalty)
+            if observe is not None and ((step + 1) % observe_every == 0 or step + 1 == steps):
+                observe(step + 1)
     if not torch.isfinite(loss):
         raise FloatingPointError('Non-finite Y loss')
     return z, dual, float(loss.detach())

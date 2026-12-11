@@ -1,0 +1,41 @@
+{
+  "name": "gisette",
+  "winner": "c0.25_s256",
+  "scores": {
+    "original": [
+      0.9950488209724426,
+      0.9950072765350342,
+      0.995295524597168
+    ],
+    "retuned": [
+      0.9952096939086914,
+      0.9949061870574951,
+      0.9950512051582336
+    ]
+  },
+  "previous": {
+    "method": "Flow",
+    "dataset": "gisette",
+    "score": 0.9950488209724426,
+    "source": "local",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 5,
+    "n": 23
+  },
+  "rank": 3,
+  "best": {
+    "method": "FeatureAblation",
+    "dataset": "gisette",
+    "score": 0.9953681826591492,
+    "source": "upstream",
+    "split": "2202affbcaff7150782e4deddcc603098226090aaf6756f8afa1d051df01dfa7",
+    "rank": 1,
+    "n": 23
+  },
+  "k": 3500,
+  "seeds": [
+    51966,
+    51967,
+    51968
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "dataset": "gesture",
+    "arm": "full",
+    "readout": "validation",
+    "step": 2750,
+    "k": 32,
+    "n_noise": 0,
+    "correct": 1059,
+    "n": 1975,
+    "accuracy": 0.5362025316455696
+  },
+  {
+    "dataset": "gesture",
+    "arm": "full",
+    "readout": "matched_step",
+    "step": 2750,
+    "k": 32,
+    "n_noise": 0,
+    "correct": 1059,
+    "n": 1975,
+    "accuracy": 0.5362025316455696
+  },
+  {
+    "dataset": "gesture",
+    "arm": "no_pretraining",
+    "readout": "validation",
+    "step": 2500,
+    "k": 32,
+    "n_noise": 0,
+    "correct": 1059,
+    "n": 1975,
+    "accuracy": 0.5362025316455696
+  },
+  {
+    "dataset": "gesture",
+    "arm": "no_pretraining",
+    "readout": "matched_step",
+    "step": 2750,
+    "k": 32,
+    "n_noise": 0,
+    "correct": 1059,
+    "n": 1975,
+    "accuracy": 0.5362025316455696
+  },
+  {
+    "dataset": "gesture",
+    "arm": "fixed_gate",
+    "readout": "validation",
+    "step": 2750,
+    "k": 32,
+    "n_noise": 0,
+    "correct": 1059,
+    "n": 1975,
+    "accuracy": 0.5362025316455696
+  },
+  {
+    "dataset": "gesture",
+    "arm": "fixed_gate",
+    "readout": "matched_step",
+    "step": 2750,
+    "k": 32,
+    "n_noise": 0,
+    "correct": 1059,
+    "n": 1975,
+    "accuracy": 0.5362025316455696
+  }
+]

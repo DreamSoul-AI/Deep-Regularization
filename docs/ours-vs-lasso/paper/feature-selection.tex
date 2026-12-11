@@ -1,0 +1,379 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\graphicspath{{assets/}{docs/ours-vs-lasso/paper/assets/}}
+\newcommand{\paperinput}[1]{\IfFileExists{assets/#1.tex}{\input{assets/#1.tex}}{\input{docs/ours-vs-lasso/paper/assets/#1.tex}}}
+\usepackage[letterpaper,margin=0.88in]{geometry}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\ifdefined\pdfgentounicode\input{glyphtounicode}\pdfgentounicode=1\fi
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt plus 1pt minus 1pt}
+\renewcommand{\arraystretch}{1.15}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tabtitle}[2]{\refstepcounter{table}\label{#1}\textbf{Table \thetable. #2}\par}
+\newcommand{\papertitle}{Feature selection with pretrained representations\\and shared input gates}
+\hypersetup{pdftitle={Feature selection with pretrained representations and shared input gates},pdfauthor={}}
+\begin{document}
+{\LARGE\bfseries\raggedright\papertitle\par}
+\section{Method}
+In a balanced XOR, neither input predicts the label alone, yet removing either destroys the signal. A selector must learn such interactions while returning individual columns that a different classifier can use. We learn a representation of each input, mix those representations in a shared network and read out one score per column. The label objective can be direct prediction or conditional denoising. We use denoising, denoted by \emph{Flow}, across benchmarks because it trains the same selector at multiple noise levels. Section~\ref{sec:components} compares the two objectives.
+
+\subsection{Feature representation and shared gate}
+The value of a feature can depend on its range and on the amount of noise in the label. A single linear coefficient on the raw input cannot express either dependence in the first layer. We therefore expand feature \(x_j\) in a basis \(a\) of scalar responses and a basis \(b\) of responses to noise level \(t\). One gate \(g_j\) controls the entire block. If \(W_j\) denotes its first-layer weight matrix, then
+\begin{align}
+ \phi_j(x_j,t) &= a(x_j)\otimes b(t), \nonumber\\
+ \text{first-layer contribution of column }j &= g_j W_j\phi_j(x_j,t).
+ \label{eq:block}
+\end{align}
+Different columns interact in the nonlinear hidden layers. Setting a gate to zero removes all channels associated with its original column.
+
+The same network can assign different magnitudes to a gate. Multiplying \(g_j\) by a nonzero constant and dividing \(W_j\) by that constant preserves their product. We score this product directly,
+\begin{equation}
+ s_j=\lVert g_jW_j\rVert_F=|g_j|\,\lVert W_j\rVert_F . \label{eq:score}
+\end{equation}
+In a fixed basis, the score is invariant to this exchange of scale and bounds the block response per unit of basis norm. The \(k\) largest scores identify the original columns to return. Related approaches learn relaxed inclusion variables~\cite{yamada} or penalize tied feature embeddings~\cite{lui}.
+
+\subsection{Training objectives}
+\paragraph{Input reconstruction.}
+Before learning the gates, we train the backbone to reconstruct the training inputs from noisy versions. All gates equal one. Given a uniformly sampled time and independent standard Gaussian noise, the pretraining input and target are
+\[
+ x_t=(1-t)\epsilon_x+t x,\qquad \text{target}=x .
+\]
+We transfer the hidden layers, replace the reconstruction head with a label head and begin supervised training on the clean features.
+
+\paragraph{A symmetric target for classification.}
+To denoise a categorical label in Euclidean space, represent the \(K\) classes by centered simplex vertices. With class vectors \(v_a\) as rows of \(V\),
+\begin{align*}
+ VV^\top &= K I_K-\mathbf1\mathbf1^\top,\\
+ \|v_a-v_b\|_2^2 &= (K-1)+(K-1)-2(-1)=2K \qquad(a\ne b).
+\end{align*}
+Every class substitution has the same squared distance. For two classes the codes are \(-1\) and \(+1\).
+
+\paragraph{From a path velocity to the clean label.}
+Draw independent Gaussian label noise \(\epsilon\) and interpolate towards \(v_y\). Along the straight path~\cite{lipman},
+\begin{align*}
+ y_t &= (1-t)\epsilon+t v_y, &
+ u_t &= v_y-\epsilon,\\
+ v_y-y_t &= (1-t)u_t, &
+ \hat u_t &= (D_{\theta,g}-y_t)/(1-t), \quad t<1 .
+\end{align*}
+Here \(D_{\theta,g}\) predicts the clean label from \(x,y_t,t\). Subtracting the velocities gives
+\begin{align}
+ (1-t)^2\|\hat u_t-u_t\|_2^2 &= \|D_{\theta,g}-v_y\|_2^2, \nonumber\\
+ \mathcal L_{\rm end} &= \frac{1}{K-1}\,\E\|D_{\theta,g}-v_y\|_2^2 . \label{eq:velocity}
+\end{align}
+Endpoint regression thus fits a time-weighted velocity error without dividing the training residual by \(1-t\).
+
+\paragraph{Scaling the denoising problem.}
+Under a reference distribution with equally frequent classes, the centered class code has identity covariance. At fixed \(t\), independence of the code and the added noise gives
+\begin{align*}
+ \sigma_t^2 &= t^2+(1-t)^2,\\
+ \operatorname{Cov}(y_t) &= \sigma_t^2 I, &
+ \operatorname{Cov}(v_y,y_t)&=tI .
+\end{align*}
+The least-squares linear prediction from \(y_t\) alone is \(t y_t/\sigma_t^2\). Its residual has coordinate variance \((1-t)^2/\sigma_t^2\). We use these quantities as a skip connection and a residual scale for the network,
+\begin{equation}
+ D_{\theta,g}=\frac{t}{\sigma_t^2}y_t+
+ \frac{1-t}{\sigma_t}f_\theta\!\left((g_j\phi_j)_j,e(t),y_t/\sigma_t\right).
+ \label{eq:end}
+\end{equation}
+Here \(e(t)\) embeds time. At \(t=0\) the label input carries no class information and the optimal squared-loss prediction depends on \(x\). At \(t=1\) the residual vanishes and the skip returns \(y_1\). We keep the same scales for imbalanced datasets.
+
+\paragraph{Direct supervision.}
+The alternative objective uses the same feature blocks, time input and gate score. We set the noisy-label input to zero and use the raw network output \(q\) to predict the binary code by squared error, or fit multiclass logits \(Vq\) by cross-entropy.
+
+\subsection{ADMM-style sparse optimization}
+A supervised loss trains all columns jointly. To suppress an entire column during sparse training, we couple its gate \(g_j\) to a sparse copy \(z_j\). Write \(A_j=\|W_j\|_F\) for its current block scale. The constrained template and scaled augmented Lagrangian are
+\begin{align}
+ &\min_{\theta,g,z}\ \mathcal L_{\rm sup}(\theta,g)+\Omega(z;A)
+      \quad\text{subject to }g=z, \nonumber\\
+ \mathcal L_\rho &= \mathcal L_{\rm sup}+\Omega(z;A)
+   +\tfrac{\rho}{2}\|g-z+u\|_2^2-\tfrac{\rho}{2}\|u\|_2^2 . \label{eq:aug}
+\end{align}
+The scaled dual \(u\) accumulates disagreement between \(g\) and \(z\). We implement the following three updates, using the current block scales in the sparse-copy step.
+
+\emph{Network and gate.} Holding the auxiliary state fixed, take one minibatch optimizer step on
+\begin{equation}
+ (\theta,g)\text{-step objective} =
+ \widehat{\mathcal L}_{\rm sup}(\theta,g)+\tfrac{\rho}{2}\|g-z+u\|_2^2 . \label{eq:network}
+\end{equation}
+\emph{Sparse copy.} Let \(w=g+u\). The threshold \(q_j\) is inversely proportional to the effective block scale before numerical safeguards. The weighted soft threshold and subsequent common rescaling are
+\begin{align}
+ h_j &= \operatorname{sign}(w_j)\big(|w_j|-q_j/\rho\big)_+,\qquad q_j\approx C/A_j,
+          \label{eq:shrink}\\
+ z &= \tau h,\qquad \tau^3-\tau=b(h),\qquad \tau\ge1 . \label{eq:cubic}
+\end{align}
+In the unclipped limit, a block survives when \(A_j|w_j|>C/\rho\). The threshold therefore accounts for how much weight a gate controls. The positive factor \(\tau\) preserves the surviving coordinates and adjusts their magnitudes. Its coefficient uses the radial factor from the gradient of the Hoyer ratio~\cite{hoyer}. Appendix~\ref{app:update} gives the exact numerical rule and the limits of its proximal interpretation.
+
+\emph{Dual.} At each sparse-copy update, carry the remaining disagreement into the next interval,
+\begin{equation}
+ u\leftarrow u+g-z . \label{eq:dual}
+\end{equation}
+We use the trained gates for ranking. A validation-selected checkpoint can therefore return a subset learned before the first sparse update.
+
+\begin{center}
+\fbox{\begin{minipage}{.94\linewidth}\small
+\textbf{Algorithm 1}\quad Feature selection with pretrained representations and shared gates\\[-2pt]
+\rule{\linewidth}{.4pt}\\
+\textit{Input.} Training rows, feature budget \(k\), label objective and readout rule.\\
+1.\quad Fix \(g=\mathbf1\). Reconstruct \(x\) from \(x_t\) and attach a new label head to the pretrained backbone.\\
+2.\quad Learn \((\theta,g)\) on clean features with block dropout and the chosen label loss.\\
+3.\quad Disable dropout. Set \(z=g\) and \(u=0\).\\
+4.\quad \textbf{For each} sparse-training minibatch, update \((\theta,g)\) using Eq.~\ref{eq:network}.\\
+\hspace*{2.2em}\textbf{At an auxiliary update}, threshold and rescale \(z\), then update \(u\) (Eqs.~\ref{eq:shrink}--\ref{eq:dual}).\\
+5.\quad Retain the protocol's candidate rankings during supervised training. Return the top \(k\) from the final or validation-selected checkpoint using Eq.~\ref{eq:score}.
+\end{minipage}}
+\end{center}
+\section{Experimental setup}
+\subsection{Benchmarks and datasets}
+We evaluate three settings with different sources of ground truth. In the synthetic generators of Passemiers et al.~\cite{passemiers}, the signal columns are known by construction. Their real-data benchmark instead measures whether selected columns support prediction under a fixed budget. The augmented-feature benchmark of Cherepanova et al.~\cite{cherepanova}, also used by LassoFlexNet~\cite{lui}, adds known artificial columns to real data. Higgs 98k is the binary dataset labeled HI in Table~7 of Lui et al.
+
+\begin{center}\small
+\textbf{Dataset overview.} Dimensions count all columns presented to a selector.\\[3pt]
+\begin{tabular}{llrrl}
+\toprule
+Setting & Task & Datasets or generators & Input dimension & Budget \(k\)\\
+\midrule
+Known support & Binary interaction & 4 generators & 128--2,048 & 2, 4 or 6\\
+RF transfer & Binary or multiclass & 11 datasets & 77--100,000 & 20--50,000\\
+\midrule
+Added features & Multiclass & 7 datasets & 52--256 & 26--128\\
+               & Binary (Higgs) & 1 dataset & 56 or 112 & 28\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each synthetic task has 1,000 observations at each of five dimensions. XOR and Ring have two true columns, Ring+XOR has four, and Ring+XOR+Sum has six. The seven multiclass augmentation tasks each add one independent Gaussian column per original column. For Higgs we vary the added fraction (50\% or 75\%) and the construction (independent noise, noisy copies or pairwise products).
+
+\subsection{Baselines}
+Filter methods include mutual information (MI), mRMR and Relief. Tree-based rankings use random-forest importance or TreeSHAP. Neural attribution methods score inputs of a fitted network, for example by input times gradient or feature ablation. Embedded selectors learn their ranking during training and include CancelOut, LassoNet and local LassoFlexNet. The synthetic comparison includes 23 methods. On the RF transfer tasks we use the available archived predictions plus local fits. On the seven augmented multiclass datasets we fit MI, random forest and local LassoFlexNet as selectors and pass their columns to the same MLP as Flow. The all-column MLP and the original-column oracle provide references.
+
+\subsection{Evaluation protocol and metrics}
+\emph{Known support.} Each selector sees the same six training folds and column permutations. We report recall at \(k\), the fraction of true columns in the returned \(k\), and exact recovery, the number of folds containing the entire support. Overlapping training folds quantify variation within one generated instance.
+
+\emph{Transfer to a random forest.} Each subset goes to a 500-tree random forest with seed 51966. We score the geometric mean of AUROC and average precision, macro-averaging each metric for multiclass labels. Nine datasets have comparable fixed splits. Mice Protein and COIL-20 have differing archived test samples and are reported separately.
+
+\emph{Added features.} Within each multiclass dataset we fix the budget, downstream MLP configuration, data splits, column ordering and seed. We measure test accuracy. The oracle supplies all original columns to that MLP, so it is an empirical reference for this predictor. For binary Higgs the primary metric is test AUROC. The main Flow and all-column pipelines each receive 100 validation trials per augmentation and ten complete refits. We report the separate fixed-configuration Higgs controls within their own budget group.
+
+\subsection{Implementation and validation details}
+The feature block has eight input responses and four time responses. The backbone has four width-128 SiLU layers and a 16-dimensional time embedding. With batch size 256 by default, AdamW uses 1,500 reconstruction steps (cosine learning rate \(10^{-3}\) to \(3\times10^{-5}\)), then 3,000 supervised warm-up and 6,000 sparse steps at \(10^{-3}\). During warm-up, a single mask per minibatch drops each feature block with probability \(1/2\) and doubles retained blocks. We use \(\rho=0.03\) and update the auxiliary state every 32 steps and at the final step. Appendix~\ref{app:update} specifies the bases and numerical bounds.
+
+Synthetic inputs are mapped to \([-1,1]\), and the regularization strength is chosen on a separate development instance and shared across dimensions. RF-transfer tasks use training-set standardization and the final checkpoint. On augmented multiclass tasks, Flow adds training-set standardization to the benchmark preprocessing. The downstream configuration and seed 1 are shared by all methods within each task. The classical selectors have no validation search. MI uses empirical class--feature mutual information with up to 16 training quantile bins (exact levels for columns with at most 16 distinct values). The forest uses mean impurity decrease from 100 trees, the square root of the feature count per split and seed 0. Both rank on training rows and use a seeded tie order.
+
+Earlier observations on the RF and multiclass augmentation splits informed the additional search designs. Within each search, fitting uses training rows and validation scores lock the configuration and subset before updated test predictions are scored. Neither test labels nor artificial-column identities enter those choices. Appendix~\ref{app:protocol} gives the checkpoint rules, search budgets and exceptions to the default batch size.
+\newpage
+\section{Results}
+\subsection{Recovery across interaction types}
+\tabtitle{tab:recovery}{Recovery of the true features by 23 selectors across five input dimensions.}
+\textit{A. Two-feature interactions.} Each cell gives mean recall at \(k\) (\%) on the same six folds. Within each task the column headings give the total input dimension. In Tables 1 and 2, bold and underline mark the two highest distinct scores before rounding.
+\paperinput{recovery-0}
+
+Through 512 dimensions Flow recovered both features in every fold on both tasks. At 1,024 dimensions it recovered 75.0\% of the XOR features, while every other selector scored zero. Ring showed a different pattern. The random forest and mutual information recovered both features in every fold at every dimension, including at 2,048 dimensions where Flow's recall fell to 83.3\%.
+
+\newpage
+\textbf{Table~\ref{tab:recovery} (continued). Recovery of the true features by 23 selectors.}\par
+\textit{B. Combined interactions.} Cells give mean recall at \(k\) (\%) over six folds. Overall gives equal weight to all four tasks and all five input dimensions across panels A and B.
+\paperinput{recovery-1}
+
+Across all 20 conditions, Flow had the highest overall mean recall (80.83\%), followed by the random forest (60.90\%). Flow led outright in ten conditions and tied for first in six. It had the highest four-task mean through 1,024 dimensions. At 2,048 dimensions the forest edged ahead, averaging 52.08\% to Flow's 51.74\%. Figure~\ref{fig:curves} traces the four tasks separately. Appendix~\ref{app:summaries} gives means by dimension for representative methods.
+
+\newpage
+\refstepcounter{figure}\label{fig:curves}
+\begin{center}
+\includegraphics[width=.94\linewidth]{curve-legend.pdf}\\[2pt]
+\begin{tabular}{@{}c@{\hspace{5pt}}c@{}}
+\textbf{(a) XOR} & \textbf{(b) Ring}\\
+\includegraphics[width=.48\linewidth]{curve-0.pdf}&\includegraphics[width=.48\linewidth]{curve-1.pdf}\\[3pt]
+\textbf{(c) Ring+XOR} &\textbf{(d) Ring+XOR+Sum}\\
+\includegraphics[width=.48\linewidth]{curve-2.pdf}&\includegraphics[width=.48\linewidth]{curve-3.pdf}
+\end{tabular}
+\end{center}
+\textbf{Figure \thefigure. Recovery of the true features as dimension increases.}
+Each point averages recall over the same six folds. Shading shows one sample standard deviation divided by \(\sqrt6\), clipped to the metric range. It describes variation across overlapping folds of one generated instance. Lines pass through the evaluated dimensions. Symbols are offset slightly to the left or right so coinciding results remain visible. Table~\ref{tab:recovery} gives the values for all 23 selectors.
+
+At 2,048 dimensions Flow recovered the XOR pair in one of six folds (16.67\% recall) and the Ring pair in four (83.33\% recall). On the six-feature Ring+XOR+Sum task it retained 69.44\% recall at the same dimension.
+\newpage
+\subsection{Transfer to a random forest}
+\tabtitle{tab:rf}{Predictive value of selected columns on nine fixed test splits.}
+The score is \(100\sqrt{\mathrm{AUROC}\cdot\mathrm{AP}}\). For each dataset we rank the 19--23 selectors with comparable results. Ties receive one plus the number of strictly higher scores. A dash denotes an unavailable comparison. The last two columns average score and rank across all nine datasets for complete rows. Lower mean rank is better.
+\begingroup\renewcommand{\arraystretch}{1.00}\paperinput{rf-all}\endgroup
+\textit{Feature budgets in column order.} ARCENE 7,000, MADELON 20, DEXTER 10,000, DOROTHEA 50,000, GISETTE 3,500, HAR 280, ISOLET 308, Fashion-MNIST 392 and MNIST 392.
+
+Flow's mean rank was 6.56. Random forest and LassoNet tied at 6.22, the best average among the 16 methods with scores on all nine datasets. Flow placed in the top three on four tasks (MADELON, DOROTHEA, HAR and ISOLET) and exceeded local LassoFlexNet on four of the five binary datasets.
+
+Rank alone obscures the size of a loss. On Fashion-MNIST, the gap between twelfth-ranked Flow and the leader was 0.00065 on the original \(0\)--\(1\) scale. On ARCENE, thirteenth-ranked Flow trailed the leader by 0.02182. DEXTER ranked seventeenth. Of 20,000 training columns, 12,249 were constant zero. The required 10,000-column subset must therefore contain at least 2,249 constant columns. Appendix~\ref{app:summaries} reports Mice Protein and COIL-20 separately because the archived methods used different test samples.
+
+\subsection{Selection under added noise}
+Across seven multiclass datasets, Flow achieved the highest mean accuracy with the shared local MLP (70.46\%), followed by mutual information (69.77\%). On Higgs, Deep Lasso led with the fixed MLP (0.8123 AUROC), ahead of fifth-ranked Flow (0.8084). When both pipelines received 100 validation trials, Flow exceeded the all-column MLP in all 60 paired refits (0.8144 versus 0.7976). Tables~\ref{tab:noise}A and \ref{tab:higgsnoise}B give the respective comparisons.
+
+\newpage
+\refstepcounter{table}\label{tab:noise}
+\textbf{Table \thetable{}A. Selected features on seven multiclass datasets.}\par
+Test accuracy (\%) after adding one Gaussian noise column per original column. Mean weights datasets equally. In each column and source group, \textbf{bold} marks the highest displayed score and \underline{underlining} the next distinct score. Ties share marks. The oracle is a reference. Local selectors retain half the columns and share one MLP configuration per dataset.
+\begin{center}
+\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.04}
+\setlength{\aboverulesep}{2pt}\setlength{\belowrulesep}{2pt}
+\paperinput{multi}
+\end{center}
+Flow ranks first by mean accuracy when added to the ten MLP results of Lui et al. and twelfth when added to all 21 published predictors. Cherepanova et al. report 71.70\% for random forest with an MLP. Appendix~\ref{app:ranks} gives the ranks for each dataset.
+
+\newpage
+\phantomsection\label{tab:higgsnoise}
+\textbf{Table \thetable{}B. Selected features on binary Higgs 98k.}\par
+Local rows report test AUROC. Published rows reproduce the authors' scores. Percentages give the fraction of added columns. Mean requires scores on all six noise conditions. In each column and source or budget group, \textbf{bold} marks the highest displayed score and \underline{underlining} the next distinct score. Ties share marks. Local selectors retain 28 columns.
+\begin{center}
+\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.94}
+\setlength{\aboverulesep}{1.4pt}\setlength{\belowrulesep}{1.4pt}
+\paperinput{higgs}
+\end{center}
+{\small Dashes mark unavailable comparisons. Both papers label classification scores as accuracy, while the NeurIPS binary evaluator returns AUROC. Lui et al.'s Table 7 gives the Gaussian scores. Their Table 8 names noisy copies in the title and products in the note, so its scores appear in the last two columns and do not enter the mean.\par}
+\newpage
+\subsection{Ablation and component analysis}\label{sec:components}
+We ask which parts of the ranking procedure matter when the data, column budget and downstream fit are held fixed. Panels A and B vary one component of the denoising selector on the same 512-dimensional XOR instance. Panel C changes only the label objective. Its synthetic results use three additional instances, so comparisons are paired within each panel.
+
+\tabtitle{tab:components}{Effects of pretraining, the feature gate, sparse updates and the label objective.}
+\smallskip
+\begin{center}\small
+\textit{A. Component removal before sparse updates.}\\[2pt]
+\begin{tabular}{lrrrrrr}
+\toprule
+ &\multicolumn{2}{c}{512-d XOR}&\multicolumn{2}{c}{Eye Movements}&\multicolumn{2}{c}{Gesture}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Selector & Recall (\%) & Exact & Acc. (\%) & Noise / 26 & Acc. (\%) & Noise / 32\\
+\midrule
+No input pretraining & 0.00 & 0/6 & 55.53 & 6 & 53.62 & 0\\
+Gate fixed at one & \underline{8.33} & 0/6 & \underline{59.41} & \textbf{0} & 53.62 & 0\\
+\midrule
+\textbf{Flow (Ours)} & \textbf{33.33} & 0/6 & \textbf{60.19} & \underline{1} & 53.62 & 0\\
+\bottomrule
+\end{tabular}
+
+\textit{B. Recovery on the same XOR folds after 9,000 supervised steps.}\\[2pt]
+\begin{tabular}{lllrr}
+\toprule
+Initialization & Gate & Sparse updates & Recall (\%) & Exact\\
+\midrule
+Random & Learned & ADMM & \textbf{100.00} & \textbf{6/6}\\
+Pretrained & Fixed at one & Off & 8.33 & \underline{0/6}\\
+Pretrained & Learned & Off & \underline{33.33} & \underline{0/6}\\
+\midrule
+Pretrained \textbf{(Flow, Ours)} & Learned & ADMM & \textbf{100.00} & \textbf{6/6}\\
+\bottomrule
+\end{tabular}
+
+\textit{C. Paired label objectives with the same gates and training schedule.}\\[2pt]
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+ &\multicolumn{3}{c}{XOR recall (\%)}
+ &\multicolumn{4}{c}{MLP accuracy (\%)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-8}
+Objective & 512 & 1,024 & 2,048 & Eye & Gesture & Helena & Jannis\\
+\midrule
+Direct supervision & 100 & \textbf{47.22} & 5.56 & \underline{59.41} & 53.62 & \textbf{38.58} & \textbf{71.36}\\
+\midrule
+\textbf{Flow (Ours)} & 100 & \underline{27.78} & 5.56 & \textbf{60.19} & 53.62 & \underline{37.84} & \underline{71.10}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Panel A reads XOR at step 3,000. Each real-data arm selects the earliest minimum validation loss among 13 warm-up checkpoints. Noise counts selected artificial columns (lower is better). Panel C pairs 18 XOR folds per dimension and gives both real-data objectives 37 checkpoints and one fixed regularization strength per dataset.
+
+\paragraph{Pretraining and gate learning.}
+Adding input pretraining raised Eye accuracy by 4.66 percentage points (102 more correct predictions out of 2,188, paired exact McNemar \(p=3.3\times10^{-5}\)). The fixed gate recovered all 26 original Eye columns and scored 59.41\%, compared with 60.19\% for the learned gate (\(p=0.41\)). On Gesture all three variants returned identical columns and predictions. Fixing all readouts to the full model's chosen step preserved both findings.
+
+\paragraph{Sparse updates.}
+On XOR, pretraining brought one signal into the top two in four folds by step 3,000. By step 9,000, ADMM training recovered both signals on every fold with either initialization. Without ADMM, learning the gate raised recall from 8.33\% to 33.33\%, yet neither variant found a pair. These folds come from one simulated instance and one selector initialization.
+
+\paragraph{Label objective.}
+At 1,024 dimensions direct regression recovered the pair in 7/18 folds and denoising in 5/18. They tied at 512 and 2,048 dimensions. The four multiclass gaps were below one percentage point and changed direction across datasets. Only Flow underwent the broader seven-task search in Table~\ref{tab:noise}A. Appendix~\ref{app:protocol} gives the separate Eye dropout-by-ADMM comparison.
+\newpage
+\appendix
+\section{Model selection and interpretation of the splits}\label{app:protocol}
+\paragraph{Fixed-duration fits (Tables~\ref{tab:recovery}, \ref{tab:rf} and \ref{tab:higgsnoise}B).}
+For the synthetic experiment we compare \(C\) multipliers \(1,0.25,2\) on an independent development instance (data seed 1729, first fold). The base strengths are 0.02044 on Ring and 0.02194 elsewhere. Only Ring+XOR selects the 0.25 multiplier. Each result in Table~\ref{tab:recovery} uses the same evaluation data seed (0) and includes every fold. The independent XOR objective comparison uses data seeds 612041--612043 with 128 outer-training rows reserved in each fold, leaving 705 or 706 rows for fitting. Its recovery levels are compared within paired arms.
+
+On the binary RF tasks we use a stratified 75/25 split of the benchmark training set to compare the base strength with its 0.25 multiple, adding a 2 multiple on MADELON. DOROTHEA uses the base strength and batch size 16 to fit its 100,000 input columns on all 800 training examples. ISOLET, Fashion-MNIST and MNIST use a stratified 80/20 split and a 128-tree validation forest to compare the base strength with its 0.25 and 4 multiples. HAR retains the base setting. After selection we refit on the full training set. On Higgs, the benchmark provides 63,732 training, 14,708 validation and 19,610 test rows. The search for the selected-column pipeline varies \(C\) and MLP hyperparameters jointly. The all-column search varies MLP hyperparameters. The ten evaluation seeds are 0--9.
+\paragraph{Validation-selected subsets (Table~\ref{tab:noise}A).}
+For each dataset, four ADMM paths start from the same warm-up weights, optimizer state and batch stream. Let \(m=\operatorname{median}_j s_j\) at the end of warm-up. The four local strengths are \(\{1,8,32,128\}\rho m/128\). Each path supplies the earliest of 37 checkpoints minimizing validation endpoint loss, evaluated every 250 supervised steps from 0 to 9,000. We also include the incumbent subset and one terminal candidate. For the latter we compare paths with partially nonzero \(z\), mask features outside its support, and choose the lowest validation endpoint loss for \(t\leq0.5\). The winning terminal path still returns \(k\) columns by Eq.~\ref{eq:score}. We train the fixed MLP on each distinct subset and choose the highest validation accuracy, retaining the incumbent in a tie. The MLP configuration came from five candidates on a prior Flow validation run. All downstream fits, including the all-column control, use this same configuration and MLP seed 1. For the all-column control, four archived predictions used the locked configuration. On Gesture, Helena and Otto we refitted that configuration and reproduced its archived validation predictions before evaluating the test rows.
+
+The local multiclass LassoFlexNet uses the norm of a centered vector of class-specific skip coefficients per feature. It selects its checkpoint and regularization level by validation cross-entropy, using at most 1,500 dense updates and 12 levels of at most 250 updates each. Its selector seed is 1 and Flow's is 0. Thus the downstream fits are paired, while the selectors have different search budgets.
+\paragraph{Scope of the validation evidence.}
+The three multiclass RF searches and the multiclass search design for Table~\ref{tab:noise}A followed earlier inspection of these splits. Within the latter search, validation alone locked each configuration and subset before test scoring. The change from 70.04\% to 70.46\% on these development benchmarks awaits confirmation on unseen splits.
+
+A follow-up on four synthetic conditions raised 2,048-dimensional Ring recall from 83.33\% to 100\%. A shorter DOROTHEA schedule improved internal validation but lowered the RF test score from 0.84198 to 0.80676. Two ARCENE search grids yielded ranks 3 and 18. Under a separate five-configuration search over 42 multiclass augmentation conditions, fixed-duration Flow exceeded all-column MLP accuracy in 31 (means 69.14\% and 67.46\%). On Higgs, a Flow-only search attained 0.8205 AUROC for 50\% pairwise products. The fixed-configuration block in Table~\ref{tab:higgsnoise}B uses the six-condition local comparison, with identical test rows and downstream seeds 0--2. An earlier four-condition evaluation also favored Flow over local LassoFlexNet in each condition. Its predictions were stored separately. The matched 100-trial block covers all six conditions.
+\paragraph{Checkpoint and dropout sensitivity.}
+The selected Eye and Gesture checkpoints preceded sparse training (steps 2,500 and 2,750). In an Eye endpoint comparison, turning dropout off after warm-up gave 13 noise columns both with and without ADMM (53.47\% and 52.10\% accuracy). With dropout active the counts were six and eight (54.62\% and 53.52\%). This factorial control covers one dataset.
+\newpage
+\section{Comparison with published predictors}\label{app:ranks}
+The entries below insert the multiclass test scores from Table~\ref{tab:noise}A into Table~7 of Lui et al.~\cite{lui} for the same 50\% independent Gaussian condition. The full comparison includes ten published MLP methods, ten feature-tokenizer transformer methods and the authors' end-to-end LassoFlexNet. For each dataset, we round Flow to the publication's precision (three decimals on the 0--1 accuracy scale). Rank equals one plus the number of strictly higher scores. An equals sign marks a tie.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Dataset & All predictors (of 22) & MLP methods (of 11)\\
+\midrule
+Eye Movements & 12 & 1\\
+Gesture & 4 & 1\\
+Helena & \(=10\) & \(=1\)\\
+Jannis & 20 & 9\\
+Otto & 19 & 8\\
+ALOI & \(=16\) & \(=7\)\\
+Covertype & 22 & 11\\
+\bottomrule
+\end{tabular}
+\end{center}
+On Gesture, identifying every original column yields 53.62\% for the local MLP and the published end-to-end LassoFlexNet reaches 60.9\%. On Covertype, Flow exceeds the local LassoFlexNet and all-column MLP scores and ranks last against the published predictors. These comparisons jointly vary the selector, prediction model and tuning budget.
+Across the seven multiclass tasks, Flow ranked first when added to the ten MLP rows of Lui et al. and twelfth when added to all 21 published predictors. End-to-end LassoFlexNet averaged 74.30\%. Among the MLPs reported by Cherepanova et al., random forest plus MLP reached 71.70\%. On Higgs, the fixed-MLP comparison favored Flow over local LassoFlexNet in five of six conditions and 16 of 18 paired fits. The largest gain after matched tuning over the all-column MLP was 0.0345 AUROC at 75\% Gaussian augmentation.
+\section{Radial scaling in the sparse auxiliary update}\label{app:update}
+For nonzero \(h\), the derivative of \(R(h)=\lVert h\rVert_1/\lVert h\rVert_2\) on active coordinates is
+\[
+ \nabla R(h)=\frac{\operatorname{sign}(h)}{\lVert h\rVert_2}
+       -h\,\frac{\lVert h\rVert_1}{\lVert h\rVert_2^3}.
+\]
+The sign term acts coordinatewise. The second term is parallel to \(h\) and points inward in the gradient, suggesting an outward magnitude correction after thresholding. Equations~\ref{eq:shrink}--\ref{eq:cubic} implement these operations in sequence with block-dependent thresholds. To characterize the scalar correction precisely, hold the thresholded \(h\) and its coefficient \(b\) fixed. The implemented root is the minimizer on \([1,\infty)\) of
+\[
+ P_b(\tau)=\tfrac14(\tau^2-1)^2-b\tau.
+\]
+Indeed \(P_b'(\tau)=\tau^3-\tau-b\) and \(P_b''(\tau)=3\tau^2-1>0\) on this interval. For \(b=0\) the minimum is at one. Otherwise there is exactly one root above one. This scalar characterization explains the radial numerical step; the use of \(R\) motivates its coefficient. It does not identify the full threshold-and-rescale map as the exact proximal operator of \(R\). The \href{https://github.com/diaoenmao/Deep-Regularization/blob/2c376cbf3d009ca5c660ea90db4f50028864bde6/docs/ours-vs-lasso/flow-dimension-dag/source/numerical/conditional_flow.py#L72-L89}{reference implementation} specifies the safeguards.
+
+\paragraph{Basis functions and numerical safeguards.}
+The eight scalar responses are the raw input and seven functions \(\exp[-(x-c)^2/0.65]\) with centers \(-2.5,-1.5,-0.65,0,0.65,1.5,2.5\). The four time responses are \(\exp[-(t-q)^2/0.10]\) centered at \(0,1/3,2/3,1\). For Eqs.~\ref{eq:shrink}--\ref{eq:cubic} the implementation uses
+\begin{align*}
+ q_j&=\operatorname{clip}\big(C/(A_j+10^{-8}),\,10^{-8},\,0.5\big),\\
+ b(h)&=\frac{C}{\rho}\frac{\|h\|_1}{\max\{(\|h\|_2+10^{-8})^3,10^{-10}\}} .
+\end{align*}
+When thresholding removes the entire vector, \(b=0\), \(\tau=1\) and \(z=0\).
+
+\newpage
+\section{Benchmark summaries and local holdouts}\label{app:summaries}
+\paragraph{Mean recovery by input dimension.}
+For each dimension, the table averages the four task-specific recalls in Table~\ref{tab:recovery} with equal weight. The last column averages all 20 conditions. Bold and underline denote the two highest distinct scores among the ten displayed methods.
+\paperinput{synthetic}
+\paragraph{Composition of the selected columns.}
+On the seven multiclass tasks in Table~\ref{tab:noise}A, Flow chose 1, 0, 0, 21, 3, 3 and 6 artificial features from budgets of 26, 32, 27, 54, 93, 128 and 54, respectively, in table order. On Gesture and Helena it matched the original-column oracle. On Jannis it replaced 21 originals with noise and scored 71.41\%, compared with the oracle's 71.08\%. Against local LassoFlexNet, Flow won four datasets, tied one and lost two. Against mutual information it won three and tied two, trailing on Otto and Covertype.
+
+\paragraph{Datasets with varying archived splits.}
+The original benchmark used random 70/30 holdouts for Mice Protein and COIL-20. Archived label sequences include three distinct sequences for Mice Protein and four for COIL-20. The following scores describe the local seeded splits only.
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+ & Mice Protein & COIL-20\\
+\midrule
+Feature budget & 38 & 8,192\\
+\midrule
+\textbf{Flow (Ours)}, score on the \(0\)--\(1\) scale & 0.99990 & 1.00000\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begingroup\small
+\begin{thebibliography}{6}\setlength{\itemsep}{0pt}
+\bibitem{yamada} Y. Yamada et al. \href{https://proceedings.mlr.press/v119/yamada20a.html}{Feature Selection using Stochastic Gates}. ICML, 2020.
+\bibitem{lui} Y. C. Lui et al. \href{https://proceedings.mlr.press/v306/lui26a.html}{LassoFlexNet: a Flexible Neural Architecture for Tabular Data}. ICML, 2026.
+\bibitem{lipman} Y. Lipman et al. \href{https://openreview.net/forum?id=PqvMRDCJT9t}{Flow Matching for Generative Modeling}. ICLR, 2023.
+\bibitem{passemiers} A. Passemiers et al. \href{https://doi.org/10.1038/s41598-024-82583-5}{A quantitative benchmark of neural network feature selection methods for detecting nonlinear signals}. Scientific Reports, 14, 31180, 2024.
+\bibitem{cherepanova} V. Cherepanova et al. \href{https://proceedings.neurips.cc/paper_files/paper/2023/hash/82f39c7409155b74d15d73b048f06771-Abstract-Datasets_and_Benchmarks.html}{A Performance-Driven Benchmark for Feature Selection in Tabular Deep Learning}. NeurIPS, 2023.
+\bibitem{hoyer} P. O. Hoyer. \href{https://www.jmlr.org/papers/v5/hoyer04a.html}{Non-negative matrix factorization with sparseness constraints}. Journal of Machine Learning Research, 5, 1457--1469, 2004.
+\end{thebibliography}
+\endgroup
+\end{document}

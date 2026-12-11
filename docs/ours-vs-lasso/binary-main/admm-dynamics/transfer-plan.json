@@ -1,0 +1,28 @@
+{
+  "names": [
+    "madelon-full",
+    "gisette-full",
+    "arcene-full",
+    "dexter-full",
+    "dorothea-full"
+  ],
+  "criterion": "mean inner score at 6000 then first factor",
+  "ranking": "exploratory paired fixed RF, no test-based selection",
+  "seeds": [
+    51966,
+    51967,
+    51968
+  ],
+  "candidates": [
+    1.0,
+    0.25
+  ],
+  "assess": [
+    "1024",
+    "6000",
+    "rank",
+    "residual",
+    "joint"
+  ],
+  "rule_refit": "apply separately to each training path"
+}

@@ -1,0 +1,42 @@
+{
+  "targets": [
+    [
+      "ring",
+      2048
+    ],
+    [
+      "ring+xor",
+      2048
+    ],
+    [
+      "ring+xor+sum",
+      128
+    ],
+    [
+      "ring+xor+sum",
+      512
+    ]
+  ],
+  "development": [
+    1729,
+    2718
+  ],
+  "factors": [
+    1.0,
+    0.25,
+    0.0625,
+    2.0
+  ],
+  "steps": [
+    256,
+    1024,
+    2048,
+    4000,
+    6000
+  ],
+  "rule": "mean Recall@k, then mean AP, then shorter training, then grid order",
+  "revision": "2c376cbf3d009ca5c660ea90db4f50028864bde6",
+  "batch": 256,
+  "model_seed": 0,
+  "eval_seed": 0
+}

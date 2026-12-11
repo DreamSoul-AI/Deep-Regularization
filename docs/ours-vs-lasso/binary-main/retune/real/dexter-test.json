@@ -1,0 +1,41 @@
+{
+  "name": "dexter",
+  "winner": "c0.25_s2048",
+  "scores": {
+    "original": [
+      0.9746526479721069,
+      0.9744848012924194,
+      0.9743127226829529
+    ],
+    "retuned": [
+      0.9744343161582947,
+      0.9757104516029358,
+      0.9806756973266602
+    ]
+  },
+  "previous": {
+    "method": "Flow",
+    "dataset": "dexter",
+    "score": 0.9746526479721069,
+    "source": "local",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 17,
+    "n": 22
+  },
+  "rank": 17,
+  "best": {
+    "method": "InputXGradient",
+    "dataset": "dexter",
+    "score": 0.9813520312309265,
+    "source": "upstream",
+    "split": "857b19f4043dc24c7d344d60f323b5fbbc68ed2a7ce0c9fd44d2489c15c1bc0b",
+    "rank": 1,
+    "n": 22
+  },
+  "k": 10000,
+  "seeds": [
+    51966,
+    51967,
+    51968
+  ]
+}

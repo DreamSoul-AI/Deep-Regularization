@@ -1,0 +1,13 @@
+{
+  "dataset": "helena",
+  "method": "mi",
+  "k": 27,
+  "d": 54,
+  "train_hash": "191059dc714dcbc98d8955a77ccc8c1cc08760acbb34725d7aaf3df8c5568621",
+  "config": 4,
+  "seed": 1,
+  "selector_seed": 0,
+  "correct": 5031,
+  "n": 13040,
+  "val_acc": 0.3913087934560327
+}

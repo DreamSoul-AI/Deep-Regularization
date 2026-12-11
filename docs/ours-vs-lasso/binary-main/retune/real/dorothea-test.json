@@ -1,0 +1,41 @@
+{
+  "name": "dorothea",
+  "winner": "c1_s1024",
+  "scores": {
+    "original": [
+      0.8419837951660156,
+      0.8347892165184021,
+      0.8310711979866028
+    ],
+    "retuned": [
+      0.8067610263824463,
+      0.7885511517524719,
+      0.7875596880912781
+    ]
+  },
+  "previous": {
+    "method": "Flow",
+    "dataset": "dorothea",
+    "score": 0.8419837951660156,
+    "source": "local",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 2,
+    "n": 19
+  },
+  "rank": 18,
+  "best": {
+    "method": "canceloutsigmoid",
+    "dataset": "dorothea",
+    "score": 0.8428831100463867,
+    "source": "upstream",
+    "split": "ebdf9cb405d753168a91d33b1070110b0007cb5e2f042180dc2b2e3f460e87e3",
+    "rank": 1,
+    "n": 19
+  },
+  "k": 50000,
+  "seeds": [
+    51966,
+    51967,
+    51968
+  ]
+}

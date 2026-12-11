@@ -1,0 +1,162 @@
+{
+  "dataset": "dexter",
+  "k": 10000,
+  "factors": [
+    0.0625,
+    0.5
+  ],
+  "steps": [
+    512,
+    1024,
+    1536,
+    2048,
+    3072
+  ],
+  "grid": [
+    {
+      "factor": 1.0,
+      "steps": 256,
+      "key": "c1_s256",
+      "cached": true
+    },
+    {
+      "factor": 1.0,
+      "steps": 1024,
+      "key": "c1_s1024",
+      "cached": true
+    },
+    {
+      "factor": 1.0,
+      "steps": 2048,
+      "key": "c1_s2048",
+      "cached": true
+    },
+    {
+      "factor": 1.0,
+      "steps": 6000,
+      "key": "c1_s6000",
+      "cached": true
+    },
+    {
+      "factor": 0.25,
+      "steps": 256,
+      "key": "c0.25_s256",
+      "cached": true
+    },
+    {
+      "factor": 0.25,
+      "steps": 1024,
+      "key": "c0.25_s1024",
+      "cached": true
+    },
+    {
+      "factor": 0.25,
+      "steps": 2048,
+      "key": "c0.25_s2048",
+      "cached": true
+    },
+    {
+      "factor": 0.25,
+      "steps": 6000,
+      "key": "c0.25_s6000",
+      "cached": true
+    },
+    {
+      "factor": 0.015625,
+      "steps": 256,
+      "key": "c0.015625_s256",
+      "cached": true
+    },
+    {
+      "factor": 0.015625,
+      "steps": 1024,
+      "key": "c0.015625_s1024",
+      "cached": true
+    },
+    {
+      "factor": 0.015625,
+      "steps": 2048,
+      "key": "c0.015625_s2048",
+      "cached": true
+    },
+    {
+      "factor": 0.015625,
+      "steps": 6000,
+      "key": "c0.015625_s6000",
+      "cached": true
+    },
+    {
+      "factor": 0.0625,
+      "steps": 512,
+      "key": "c0.0625_s512",
+      "cached": false
+    },
+    {
+      "factor": 0.0625,
+      "steps": 1024,
+      "key": "c0.0625_s1024",
+      "cached": false
+    },
+    {
+      "factor": 0.0625,
+      "steps": 1536,
+      "key": "c0.0625_s1536",
+      "cached": false
+    },
+    {
+      "factor": 0.0625,
+      "steps": 2048,
+      "key": "c0.0625_s2048",
+      "cached": false
+    },
+    {
+      "factor": 0.0625,
+      "steps": 3072,
+      "key": "c0.0625_s3072",
+      "cached": false
+    },
+    {
+      "factor": 0.5,
+      "steps": 512,
+      "key": "c0.5_s512",
+      "cached": false
+    },
+    {
+      "factor": 0.5,
+      "steps": 1024,
+      "key": "c0.5_s1024",
+      "cached": false
+    },
+    {
+      "factor": 0.5,
+      "steps": 1536,
+      "key": "c0.5_s1536",
+      "cached": false
+    },
+    {
+      "factor": 0.5,
+      "steps": 2048,
+      "key": "c0.5_s2048",
+      "cached": false
+    },
+    {
+      "factor": 0.5,
+      "steps": 3072,
+      "key": "c0.5_s3072",
+      "cached": false
+    }
+  ],
+  "batch": 64,
+  "folds": 3,
+  "split": 314159,
+  "rf_seeds": [
+    51966,
+    51967,
+    51968
+  ],
+  "model_seed": 0,
+  "trees": 500,
+  "revision": "2c376cbf3d009ca5c660ea90db4f50028864bde6",
+  "tie": "first in grid",
+  "rule": "mean validation score"
+}

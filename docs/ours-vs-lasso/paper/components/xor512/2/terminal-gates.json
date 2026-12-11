@@ -1,0 +1,31 @@
+{
+  "fold": 2,
+  "case": "1e9321e283de4d770e11490f7a431853aa6dff0aa37f8ea9969208996013e2b5",
+  "support": [
+    110,
+    399
+  ],
+  "readouts": {
+    "full": {
+      "top": [
+        399,
+        139
+      ],
+      "hits": 1
+    },
+    "fixed_gate": {
+      "top": [
+        414,
+        399
+      ],
+      "hits": 1
+    }
+  },
+  "archived_full_terminal": {
+    "hits": 2,
+    "top": [
+      399,
+      110
+    ]
+  }
+}

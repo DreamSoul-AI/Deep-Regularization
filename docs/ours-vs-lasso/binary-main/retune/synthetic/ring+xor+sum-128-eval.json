@@ -1,0 +1,119 @@
+{
+  "choice": "c2_s6000",
+  "folds": [
+    {
+      "task": "ring+xor+sum",
+      "d": 128,
+      "fold": 0,
+      "sha": "3eaec6369ad8d8a0c043b36d51932bd3b9b250a3562916d548abece5788e73e5",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.8333333333333334,
+      "average_precision": 0.9305555555555556,
+      "auroc": 0.9959016393442622,
+      "top_k": [
+        55,
+        32,
+        41,
+        48,
+        117,
+        70
+      ]
+    },
+    {
+      "task": "ring+xor+sum",
+      "d": 128,
+      "fold": 1,
+      "sha": "c602f982d90aa1e5e410a48abf6d34054d34721e454fb95e05bd755f40657a3f",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 1.0,
+      "average_precision": 1.0,
+      "auroc": 1.0,
+      "top_k": [
+        44,
+        61,
+        83,
+        67,
+        4,
+        127
+      ]
+    },
+    {
+      "task": "ring+xor+sum",
+      "d": 128,
+      "fold": 2,
+      "sha": "6e6d75a9d9c6a7ca14009ed968844d91f4d69dd402cf177bedcba2a350e0a12b",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.8333333333333334,
+      "average_precision": 0.9333333333333333,
+      "auroc": 0.994535519125683,
+      "top_k": [
+        9,
+        64,
+        96,
+        27,
+        100,
+        101
+      ]
+    },
+    {
+      "task": "ring+xor+sum",
+      "d": 128,
+      "fold": 3,
+      "sha": "d57def2f3b9ee25670f80a56019658d25f58b568ee7f138a1b4bff944016a484",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.8333333333333334,
+      "average_precision": 0.8491452991452992,
+      "auroc": 0.9877049180327869,
+      "top_k": [
+        34,
+        70,
+        100,
+        80,
+        15,
+        63
+      ]
+    },
+    {
+      "task": "ring+xor+sum",
+      "d": 128,
+      "fold": 4,
+      "sha": "e26a635b87622dd923f23ec215222dd17f8ffc9ad1b80400653897da5ea95161",
+      "data_seed": 0,
+      "n": 834,
+      "recall_at_k": 0.5,
+      "average_precision": 0.7094047619047619,
+      "auroc": 0.8633879781420765,
+      "top_k": [
+        111,
+        67,
+        121,
+        65,
+        44,
+        76
+      ]
+    },
+    {
+      "task": "ring+xor+sum",
+      "d": 128,
+      "fold": 5,
+      "sha": "ba3e82deee0dd469cea0e1af4e3c7faba53631557d49570a15b23a1a076c3463",
+      "data_seed": 0,
+      "n": 834,
+      "recall_at_k": 0.8333333333333334,
+      "average_precision": 0.807936507936508,
+      "auroc": 0.9672131147540983,
+      "top_k": [
+        72,
+        82,
+        99,
+        60,
+        77,
+        51
+      ]
+    }
+  ]
+}

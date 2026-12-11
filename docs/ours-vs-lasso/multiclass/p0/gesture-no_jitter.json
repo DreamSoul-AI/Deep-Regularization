@@ -1,0 +1,16 @@
+{
+  "dataset": "gesture",
+  "arm": "no_jitter",
+  "train_hash": "d97abf59fc52e71625feb34537cea036f7143495fbfff1c3d8bc5365af9a07f7",
+  "evaluation_config": 1,
+  "C": 0.021935347467660904,
+  "selector_seed": 0,
+  "downstream_seed": 1,
+  "k": 32,
+  "selected_original": 25,
+  "val_accuracy": 0.4800810263335584,
+  "best_epoch": 48,
+  "test_accuracy": 0.48658227848101265,
+  "test_correct": 961,
+  "test_n": 1975
+}

@@ -1,0 +1,267 @@
+{
+  "xor512": {
+    "primary_full": {
+      "hits": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recall": 0.3333333333333333,
+      "exact": 0,
+      "folds": 6
+    },
+    "primary_no_pretraining": {
+      "hits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recall": 0.0,
+      "exact": 0,
+      "folds": 6
+    },
+    "primary_fixed_gate": {
+      "hits": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "recall": 0.08333333333333333,
+      "exact": 0,
+      "folds": 6
+    },
+    "primary_no_pretraining_terminal": {
+      "hits": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "recall": 1.0,
+      "exact": 6,
+      "folds": 6
+    },
+    "terminal_no_admm_full": {
+      "hits": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recall": 0.3333333333333333,
+      "exact": 0,
+      "folds": 6
+    },
+    "terminal_no_admm_fixed_gate": {
+      "hits": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "recall": 0.08333333333333333,
+      "exact": 0,
+      "folds": 6
+    },
+    "archived_full_terminal": {
+      "hits": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "recall": 1.0,
+      "exact": 6,
+      "folds": 6
+    }
+  },
+  "eye": [
+    {
+      "dataset": "eye",
+      "arm": "full",
+      "readout": "validation",
+      "step": 2500,
+      "k": 26,
+      "n_noise": 1,
+      "correct": 1317,
+      "n": 2188,
+      "accuracy": 0.6019195612431444,
+      "full_only_correct": 0,
+      "arm_only_correct": 0,
+      "paired_p": 1.0
+    },
+    {
+      "dataset": "eye",
+      "arm": "full",
+      "readout": "matched_step",
+      "step": 2500,
+      "k": 26,
+      "n_noise": 1,
+      "correct": 1317,
+      "n": 2188,
+      "accuracy": 0.6019195612431444,
+      "full_only_correct": 0,
+      "arm_only_correct": 0,
+      "paired_p": 1.0
+    },
+    {
+      "dataset": "eye",
+      "arm": "no_pretraining",
+      "readout": "validation",
+      "step": 2500,
+      "k": 26,
+      "n_noise": 6,
+      "correct": 1215,
+      "n": 2188,
+      "accuracy": 0.5553016453382084,
+      "full_only_correct": 348,
+      "arm_only_correct": 246,
+      "paired_p": 3.273098663934275e-05
+    },
+    {
+      "dataset": "eye",
+      "arm": "no_pretraining",
+      "readout": "matched_step",
+      "step": 2500,
+      "k": 26,
+      "n_noise": 6,
+      "correct": 1215,
+      "n": 2188,
+      "accuracy": 0.5553016453382084,
+      "full_only_correct": 348,
+      "arm_only_correct": 246,
+      "paired_p": 3.273098663934275e-05
+    },
+    {
+      "dataset": "eye",
+      "arm": "fixed_gate",
+      "readout": "validation",
+      "step": 2500,
+      "k": 26,
+      "n_noise": 0,
+      "correct": 1300,
+      "n": 2188,
+      "accuracy": 0.5941499085923218,
+      "full_only_correct": 196,
+      "arm_only_correct": 179,
+      "paired_p": 0.4087034166583017
+    },
+    {
+      "dataset": "eye",
+      "arm": "fixed_gate",
+      "readout": "matched_step",
+      "step": 2500,
+      "k": 26,
+      "n_noise": 0,
+      "correct": 1300,
+      "n": 2188,
+      "accuracy": 0.5941499085923218,
+      "full_only_correct": 196,
+      "arm_only_correct": 179,
+      "paired_p": 0.4087034166583017
+    }
+  ],
+  "gesture": [
+    {
+      "dataset": "gesture",
+      "arm": "full",
+      "readout": "validation",
+      "step": 2750,
+      "k": 32,
+      "n_noise": 0,
+      "correct": 1059,
+      "n": 1975,
+      "accuracy": 0.5362025316455696,
+      "full_only_correct": 0,
+      "arm_only_correct": 0,
+      "paired_p": 1.0
+    },
+    {
+      "dataset": "gesture",
+      "arm": "full",
+      "readout": "matched_step",
+      "step": 2750,
+      "k": 32,
+      "n_noise": 0,
+      "correct": 1059,
+      "n": 1975,
+      "accuracy": 0.5362025316455696,
+      "full_only_correct": 0,
+      "arm_only_correct": 0,
+      "paired_p": 1.0
+    },
+    {
+      "dataset": "gesture",
+      "arm": "no_pretraining",
+      "readout": "validation",
+      "step": 2500,
+      "k": 32,
+      "n_noise": 0,
+      "correct": 1059,
+      "n": 1975,
+      "accuracy": 0.5362025316455696,
+      "full_only_correct": 0,
+      "arm_only_correct": 0,
+      "paired_p": 1.0
+    },
+    {
+      "dataset": "gesture",
+      "arm": "no_pretraining",
+      "readout": "matched_step",
+      "step": 2750,
+      "k": 32,
+      "n_noise": 0,
+      "correct": 1059,
+      "n": 1975,
+      "accuracy": 0.5362025316455696,
+      "full_only_correct": 0,
+      "arm_only_correct": 0,
+      "paired_p": 1.0
+    },
+    {
+      "dataset": "gesture",
+      "arm": "fixed_gate",
+      "readout": "validation",
+      "step": 2750,
+      "k": 32,
+      "n_noise": 0,
+      "correct": 1059,
+      "n": 1975,
+      "accuracy": 0.5362025316455696,
+      "full_only_correct": 0,
+      "arm_only_correct": 0,
+      "paired_p": 1.0
+    },
+    {
+      "dataset": "gesture",
+      "arm": "fixed_gate",
+      "readout": "matched_step",
+      "step": 2750,
+      "k": 32,
+      "n_noise": 0,
+      "correct": 1059,
+      "n": 1975,
+      "accuracy": 0.5362025316455696,
+      "full_only_correct": 0,
+      "arm_only_correct": 0,
+      "paired_p": 1.0
+    }
+  ]
+}

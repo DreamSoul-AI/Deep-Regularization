@@ -1,0 +1,13 @@
+{
+  "dataset": "otto",
+  "method": "rf",
+  "k": 93,
+  "d": 186,
+  "train_hash": "977fafa6113fe961879a3a53de0db5079de7bdaefa01fafa8dbcade772dd98a5",
+  "config": 4,
+  "seed": 1,
+  "selector_seed": 0,
+  "correct": 9264,
+  "n": 12376,
+  "val_acc": 0.7497306614953674
+}

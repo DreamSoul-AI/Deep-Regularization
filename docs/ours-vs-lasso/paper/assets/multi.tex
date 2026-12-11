@@ -1,0 +1,48 @@
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l*{8}{r}@{}}
+\toprule
+Method & Eye & Gesture & Helena & Jannis & Otto & ALOI & Covtype & Mean\\
+\midrule
+\multicolumn{9}{l}{\itshape Lui et al.~\cite{lui} (ICML 2026), published MLP, FT-Transformer and end-to-end results}\\
+No FS + MLP & 53.8 & 46.6 & 36.6 & 70.3 & 77.3 & 94.1 & 96.1 & 67.83\\
+Univariate + MLP & 57.5 & 51.5 & 37.9 & 71.5 & 80.8 & 96.0 & \textbf{97.0} & 70.31\\
+Lasso + MLP & 54.7 & 45.8 & 37.8 & 71.5 & 80.5 & 94.9 & \underline{96.9} & 68.87\\
+1L Lasso + MLP & 56.4 & 47.3 & 38.0 & 71.5 & 79.6 & 95.2 & \underline{96.9} & 69.27\\
+AGL + MLP & 57.8 & 49.5 & 38.6 & 71.8 & 79.1 & 95.8 & \underline{96.9} & 69.93\\
+LassoNet + MLP & 49.5 & 38.3 & 38.6 & 70.5 & 78.3 & 95.4 & \underline{96.9} & 66.79\\
+AM + MLP & 55.4 & 49.8 & 38.2 & 72.2 & 80.1 & 95.3 & 96.8 & 69.69\\
+RF + MLP & 55.4 & 49.8 & 38.2 & 72.2 & 80.1 & 95.5 & \underline{96.9} & 69.73\\
+XGBoost + MLP & 59.0 & 50.2 & 38.5 & 72.0 & 80.0 & 95.6 & \underline{96.9} & 70.31\\
+Deep Lasso + MLP & 57.3 & 48.5 & 38.3 & 72.0 & 80.2 & 95.9 & 96.8 & 69.86\\
+No FS + FT & 67.3 & 50.0 & 38.4 & 73.0 & 81.3 & 95.9 & 96.6 & 71.79\\
+Univariate + FT & 70.0 & 51.9 & 38.9 & 73.3 & \underline{81.9} & \textbf{96.3} & \textbf{97.0} & 72.76\\
+Lasso + FT & 70.3 & 50.4 & 39.2 & 72.8 & \textbf{82.0} & 95.2 & \underline{96.9} & 72.40\\
+1L Lasso + FT & \underline{72.2} & 48.9 & 38.9 & 73.2 & \underline{81.9} & \textbf{96.3} & \underline{96.9} & 72.61\\
+AGL + FT & 70.1 & 48.0 & 38.6 & 73.3 & 81.4 & 89.9 & \underline{96.9} & 71.17\\
+LassoNet + FT & 69.0 & 48.1 & 39.2 & 73.3 & 80.8 & \textbf{96.3} & \textbf{97.0} & 71.96\\
+AM + FT & 70.3 & 50.4 & 39.2 & \underline{73.5} & \textbf{82.0} & \underline{96.2} & \underline{96.9} & 72.64\\
+RF + FT & 71.5 & \underline{59.1} & 39.5 & \textbf{73.7} & \textbf{82.0} & \underline{96.2} & \textbf{97.0} & \underline{74.14}\\
+XGBoost + FT & \textbf{72.5} & 57.2 & \textbf{40.0} & 73.4 & \textbf{82.0} & \textbf{96.3} & \textbf{97.0} & 74.06\\
+Deep Lasso + FT & 70.3 & 50.4 & 39.2 & 73.3 & 81.7 & \underline{96.2} & \underline{96.9} & 72.57\\
+LassoFlexNet & 72.0 & \textbf{60.9} & \underline{39.6} & 73.0 & 81.5 & \underline{96.2} & \underline{96.9} & \textbf{74.30}\\
+\midrule
+\multicolumn{9}{l}{\itshape Cherepanova et al.~\cite{cherepanova} (NeurIPS 2023), published MLP results}\\
+No FS + MLP & 53.8 & 46.6 & 36.6 & 70.3 & 77.3 & 94.1 & 96.1 & 67.83\\
+Univariate + MLP & 57.5 & \underline{51.5} & 37.9 & 71.5 & \textbf{80.8} & \textbf{96.0} & \textbf{97.0} & 70.31\\
+Lasso + MLP & 54.7 & 45.8 & 38.0 & 71.5 & 80.5 & 94.9 & \underline{96.9} & 68.90\\
+1L Lasso + MLP & 56.4 & 47.4 & 37.5 & 71.5 & 79.6 & 95.2 & \underline{96.9} & 69.21\\
+AGL + MLP & 57.8 & 47.3 & \textbf{38.6} & 71.8 & 79.9 & 95.8 & \underline{96.9} & 69.73\\
+LassoNet + MLP & 55.2 & 49.5 & \underline{38.5} & 71.5 & 78.3 & 95.4 & \underline{96.9} & 69.33\\
+AM + MLP & 55.4 & 49.8 & 38.2 & \textbf{72.2} & 80.1 & 95.3 & 96.8 & 69.69\\
+RF + MLP & \underline{58.9} & \textbf{59.4} & \textbf{38.6} & \underline{72.0} & \underline{80.6} & 95.5 & \underline{96.9} & \textbf{71.70}\\
+XGBoost + MLP & \textbf{59.0} & 50.2 & \underline{38.5} & \underline{72.0} & 80.5 & 95.6 & \underline{96.9} & \underline{70.39}\\
+Deep Lasso + MLP & 57.3 & 48.5 & 38.3 & \underline{72.0} & 80.2 & \underline{95.9} & 96.8 & 69.86\\
+\midrule
+\multicolumn{9}{l}{\itshape Local shared MLP, seed 1}\\
+Original only (oracle) & 59.41 & 53.62 & 38.58 & 71.08 & 79.63 & 95.30 & 94.65 & 70.32\\
+All columns & 52.15 & 43.65 & \underline{35.03} & 68.54 & 76.24 & 92.38 & 93.24 & 65.89\\
+Mutual information & \underline{56.76} & \textbf{53.62} & \textbf{38.58} & 70.66 & \textbf{79.63} & \underline{94.41} & \textbf{94.72} & \underline{69.77}\\
+Random forest & 50.91 & \textbf{53.62} & \textbf{38.58} & \textbf{71.43} & 74.85 & 93.48 & 92.79 & 67.95\\
+Local LassoFlexNet & 50.82 & \underline{47.65} & \textbf{38.58} & \underline{71.42} & \underline{79.57} & 94.32 & 94.58 & 68.13\\
+\textbf{Flow (Ours)} & \textbf{60.19} & \textbf{53.62} & \textbf{38.58} & 71.41 & 79.49 & \textbf{95.26} & \underline{94.68} & \textbf{70.46}\\
+\bottomrule
+\end{tabular*}

@@ -1,0 +1,45 @@
+{
+  "fold": 1,
+  "case": "d84ab81627b35936fd8f845542f47416180561f1d9bb222046a0b5f3542d62ad",
+  "support": [
+    209,
+    245
+  ],
+  "readouts": {
+    "full": {
+      "top": [
+        303,
+        198
+      ],
+      "hits": 0
+    },
+    "no_pretraining": {
+      "top": [
+        128,
+        395
+      ],
+      "hits": 0
+    },
+    "no_pretraining_terminal": {
+      "top": [
+        209,
+        245
+      ],
+      "hits": 2
+    },
+    "fixed_gate": {
+      "top": [
+        128,
+        198
+      ],
+      "hits": 0
+    }
+  },
+  "archived_full_terminal": {
+    "hits": 2,
+    "top": [
+      209,
+      245
+    ]
+  }
+}

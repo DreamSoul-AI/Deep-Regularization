@@ -1,0 +1,13 @@
+{
+  "dataset": "eye",
+  "method": "rf",
+  "k": 26,
+  "d": 52,
+  "train_hash": "9faa3a8675a24927619d75d34640bf3175107587a5c33b3bf2362814ce87d308",
+  "config": 2,
+  "seed": 1,
+  "selector_seed": 0,
+  "correct": 1114,
+  "n": 2188,
+  "val_acc": 0.5167580743449116
+}

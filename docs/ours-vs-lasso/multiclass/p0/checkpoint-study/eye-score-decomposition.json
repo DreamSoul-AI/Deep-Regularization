@@ -1,0 +1,32 @@
+{
+  "both_early": 1,
+  "terminal_gate_early_norm": 11,
+  "early_gate_terminal_norm": 7,
+  "both_terminal": 13,
+  "changes": {
+    "all_original": {
+      "n": 26,
+      "median_gate_ratio": 0.5564354062080383,
+      "median_norm_ratio": 1.484926700592041,
+      "median_score_ratio": 0.8269248604774475
+    },
+    "all_noise": {
+      "n": 26,
+      "median_gate_ratio": 0.5446603298187256,
+      "median_norm_ratio": 1.948258638381958,
+      "median_score_ratio": 1.0529077053070068
+    },
+    "outgoing_original": {
+      "n": 12,
+      "median_gate_ratio": 0.36282598972320557,
+      "median_norm_ratio": 1.5506807565689087,
+      "median_score_ratio": 0.5657248497009277
+    },
+    "incoming_noise": {
+      "n": 12,
+      "median_gate_ratio": 0.5890004634857178,
+      "median_norm_ratio": 1.9398092031478882,
+      "median_score_ratio": 1.162416934967041
+    }
+  }
+}

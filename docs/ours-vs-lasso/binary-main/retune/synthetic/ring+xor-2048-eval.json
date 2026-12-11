@@ -1,0 +1,107 @@
+{
+  "choice": "c1_s6000",
+  "folds": [
+    {
+      "task": "ring+xor",
+      "d": 2048,
+      "fold": 0,
+      "sha": "58264dbdb20e0de8655fbf12f25012aacfc7518cb05fce1d862a1e0c3466ded5",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.0,
+      "average_precision": 0.1881142506142506,
+      "auroc": 0.7992906066536204,
+      "top_k": [
+        333,
+        1228,
+        1856,
+        425
+      ]
+    },
+    {
+      "task": "ring+xor",
+      "d": 2048,
+      "fold": 1,
+      "sha": "2b96ec3a6bb26dff74d76ecafd107f72aa0d5aa800787d48c52f1a32d52a653f",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.75,
+      "average_precision": 0.8875,
+      "auroc": 0.9997553816046967,
+      "top_k": [
+        878,
+        1359,
+        1585,
+        79
+      ]
+    },
+    {
+      "task": "ring+xor",
+      "d": 2048,
+      "fold": 2,
+      "sha": "0cfa4c8997f271fda8d0ea9f50d870aaec5d1dbd79c6b51dcfe9dfa07f22618a",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.5,
+      "average_precision": 0.2955118436811176,
+      "auroc": 0.7407045009784736,
+      "top_k": [
+        1776,
+        863,
+        19,
+        300
+      ]
+    },
+    {
+      "task": "ring+xor",
+      "d": 2048,
+      "fold": 3,
+      "sha": "48c658e36452e4c7b69bb9b674153d8a6ab7a1e98e656852b959043e8d392afd",
+      "data_seed": 0,
+      "n": 833,
+      "recall_at_k": 0.5,
+      "average_precision": 0.4538617886178862,
+      "auroc": 0.9899706457925636,
+      "top_k": [
+        1147,
+        1374,
+        735,
+        1564
+      ]
+    },
+    {
+      "task": "ring+xor",
+      "d": 2048,
+      "fold": 4,
+      "sha": "6e916d6ec9fb580a4de5406418d91000e097b9f04da58a1d959ea21bcf79748e",
+      "data_seed": 0,
+      "n": 834,
+      "recall_at_k": 0.5,
+      "average_precision": 0.5246541184041184,
+      "auroc": 0.8550636007827789,
+      "top_k": [
+        1757,
+        1315,
+        1979,
+        883
+      ]
+    },
+    {
+      "task": "ring+xor",
+      "d": 2048,
+      "fold": 5,
+      "sha": "ec0084360be586d379f65cd4c43424b9d1f19a535ba8116cfc48e07619352a05",
+      "data_seed": 0,
+      "n": 834,
+      "recall_at_k": 0.75,
+      "average_precision": 0.7507183908045977,
+      "auroc": 0.8302348336594911,
+      "top_k": [
+        191,
+        1125,
+        938,
+        604
+      ]
+    }
+  ]
+}

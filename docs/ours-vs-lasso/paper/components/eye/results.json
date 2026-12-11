@@ -1,0 +1,68 @@
+[
+  {
+    "dataset": "eye",
+    "arm": "full",
+    "readout": "validation",
+    "step": 2500,
+    "k": 26,
+    "n_noise": 1,
+    "correct": 1317,
+    "n": 2188,
+    "accuracy": 0.6019195612431444
+  },
+  {
+    "dataset": "eye",
+    "arm": "full",
+    "readout": "matched_step",
+    "step": 2500,
+    "k": 26,
+    "n_noise": 1,
+    "correct": 1317,
+    "n": 2188,
+    "accuracy": 0.6019195612431444
+  },
+  {
+    "dataset": "eye",
+    "arm": "no_pretraining",
+    "readout": "validation",
+    "step": 2500,
+    "k": 26,
+    "n_noise": 6,
+    "correct": 1215,
+    "n": 2188,
+    "accuracy": 0.5553016453382084
+  },
+  {
+    "dataset": "eye",
+    "arm": "no_pretraining",
+    "readout": "matched_step",
+    "step": 2500,
+    "k": 26,
+    "n_noise": 6,
+    "correct": 1215,
+    "n": 2188,
+    "accuracy": 0.5553016453382084
+  },
+  {
+    "dataset": "eye",
+    "arm": "fixed_gate",
+    "readout": "validation",
+    "step": 2500,
+    "k": 26,
+    "n_noise": 0,
+    "correct": 1300,
+    "n": 2188,
+    "accuracy": 0.5941499085923218
+  },
+  {
+    "dataset": "eye",
+    "arm": "fixed_gate",
+    "readout": "matched_step",
+    "step": 2500,
+    "k": 26,
+    "n_noise": 0,
+    "correct": 1300,
+    "n": 2188,
+    "accuracy": 0.5941499085923218
+  }
+]

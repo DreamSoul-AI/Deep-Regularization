@@ -1,0 +1,16 @@
+{
+  "dataset": "eye",
+  "arm": "direct_ce",
+  "train_hash": "9faa3a8675a24927619d75d34640bf3175107587a5c33b3bf2362814ce87d308",
+  "evaluation_config": 2,
+  "C": 0.021935347467660904,
+  "selector_seed": 0,
+  "downstream_seed": 1,
+  "k": 26,
+  "selected_original": 15,
+  "val_accuracy": 0.5368677635588056,
+  "best_epoch": 26,
+  "test_accuracy": 0.5425045703839122,
+  "test_correct": 1187,
+  "test_n": 2188
+}
