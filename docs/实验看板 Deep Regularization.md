@@ -1,6 +1,10 @@
 # Deep Regularization 实验看板
 
-更新时间：2026-12-03（北京时间）。这是当前唯一汇总入口；旧日期记录只作方法与证据追溯。
+**单独替换 LayerScale**　AdaLN 下从 G 的 24/24 降到 R 的 22/24，AdaRMSNorm 下从 N 的 22/24 升到 Q 的 24/24。保留 G、Q，另留无残差 A 作对照。[配对结果、漏选名次与结构图](<研究记录 Research Record/2026-12-13 G 用时间残差门替换 LayerScale.md>)
+
+**G 的单层残差对照**　原 G 与采用 AdaRMSNorm、直接时间残差门且去掉独立 LayerScale 的 Q 均为 24/24。G 只换 AdaRMSNorm 为 22/24，只加时间门为 23/24，两者一起改并保留 LayerScale 为 23/24。Q 在 1024 维 Ring 和 XOR 上均更早持续命中。[完整训练清单、配对结果及结构](<研究记录 Research Record/2026-12-13 G 单层残差的归一化与时间门.md>)
+
+2026-12-13 更新（北京时间）。历史结果按各自的实验配方保留。
 
 512维全量任务：**38/38条方法线完成**，已核验912/912个逐折结果。范围为 XOR、Ring、Ring+XOR、Ring+XOR+Sum，各1000样本、普通六折，只做ranking，不调参或下游重训。全量指本轮声明的方法清单，不扩到原CLI的attr-t、10模型bootstrap attr-b、普通NN预测或DAG2000维。
 

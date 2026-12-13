@@ -70,10 +70,11 @@ class ConditionalLabelEndpoint(nn.Module):
         expanded = self.endpoint[0].weight[:, :self.dimension * 32]
         return expanded.reshape(-1, self.dimension, 32).norm(dim=(0, 2))
 
-    def predict_from_basis(self, basis, y_t, time):
+    def predict_from_basis(self, basis, y_t, time, *, gate=None):
         noise_weight = 1 - time
         scale = (time.square() + noise_weight.square()).sqrt()
-        x_condition = (basis * self.gate[:, None]).flatten(1)
+        gate = self.gate if gate is None else gate
+        x_condition = (basis * gate[:, None]).flatten(1)
         correction = self.endpoint(torch.cat((x_condition, self.time(time), y_t / scale), dim=1))
         return time * y_t / scale.square() + noise_weight * correction / scale
 
@@ -150,7 +151,8 @@ def fit_label_segment_cuda(model, x, y, optimizer, scheduler, rng, steps, c=0, *
                            supervised=False, observe=None, observed_steps=(), raw_features=False,
                            linear_spatial=False, soft_threshold_after=0, initial_aux=None,
                            feature_dropout=0., dropout_rng=None, admm_update_ready=None,
-                           observe_updates=False, gate_trace=None):
+                           observe_updates=False, gate_trace=None,
+                           gate_noise=None, relative_gate_noise=False):
     model.train()
     if initial_aux is None:
         z = model.gate.detach().clone()
@@ -164,6 +166,10 @@ def fit_label_segment_cuda(model, x, y, optimizer, scheduler, rng, steps, c=0, *
         feature_keep = (torch.rand(steps, x.shape[1], generator=dropout_rng) > feature_dropout).to(
             x.device, dtype=x.dtype)
         feature_keep.div_(1 - feature_dropout + 1e-8)
+    if gate_noise is not None and (
+        gate_noise.shape != (steps, x.shape[1]) or gate_noise.device != x.device or gate_noise.dtype != x.dtype
+    ):
+        raise ValueError("Gate noise must match the step count, feature count, dtype and device")
     if supervised:
         # Share the sampled row sequence with the corresponding diffusion run.
         times.zero_()
@@ -191,7 +197,13 @@ def fit_label_segment_cuda(model, x, y, optimizer, scheduler, rng, steps, c=0, *
         if feature_dropout:
             mask = feature_keep.index_select(0, index)
             basis = basis * (mask if raw_features else mask.unsqueeze(-1))
-        loss = (model.predict_from_basis(basis, yt, t)-target).square().mean()
+        if gate_noise is None:
+            prediction = model.predict_from_basis(basis, yt, t)
+        else:
+            noise = gate_noise.index_select(0, index).squeeze(0)
+            offset = model.gate * noise if relative_gate_noise else noise
+            prediction = model.predict_from_basis(basis, yt, t, gate=model.gate + offset)
+        loss = (prediction-target).square().mean()
         if c:
             loss = loss + .5 * RHO * (model.gate-z+dual).square().sum()
         optimizer.zero_grad(set_to_none=True)

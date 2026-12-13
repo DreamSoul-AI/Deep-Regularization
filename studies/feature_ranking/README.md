@@ -10,6 +10,8 @@ python -m studies.feature_ranking.verify_baseline_evidence docs/ranking-dashboar
 
 | 要做什么 | 阅读位置 |
 | --- | --- |
+| 保留 G 的 AdaLN，仅将 LayerScale 换成时间残差门 | [直接时间门 R 与复跑](<../../docs/研究记录 Research Record/2026-12-13 G 用时间残差门替换 LayerScale.md#复跑>) |
+| 固定单层 G，比较 AdaLN、AdaRMSNorm 和时间残差门 | [G 单层残差配对与复跑](<../../docs/研究记录 Research Record/2026-12-13 G 单层残差的归一化与时间门.md#复跑>) |
 | 核对 128 维 baseline 的依赖、数据和命令 | [128 维 baseline 记录](<../../docs/研究记录 Research Record/20261128-baselines-128/README.md>) |
 | 核对或刷新 512 维对照 | [512 维证据说明](../../docs/ranking-dashboard/512/README.md) |
 | 查看候选二到四的复跑参数 | [候选方案配对排名](../../docs/ranking-dashboard/candidate-followups/README.md) |
