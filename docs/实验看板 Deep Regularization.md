@@ -1,5 +1,7 @@
 # Deep Regularization 实验看板
 
+**12 月 14 日阶段回顾**　2048 维当前共同对照为 Ring 6/6、XOR 4/6。[阶段回顾、相关提交和实验入口](<研究记录 Research Record/2026-12-14 Deep Regularization 阶段回顾.md>) · [同模型的权重范数与实际响应排序](<研究记录 Research Record/2026-12-14 2048维权重范数与实际响应排名.md>)
+
 **单独替换 LayerScale**　AdaLN 下从 G 的 24/24 降到 R 的 22/24，AdaRMSNorm 下从 N 的 22/24 升到 Q 的 24/24。保留 G、Q，另留无残差 A 作对照。[配对结果、漏选名次与结构图](<研究记录 Research Record/2026-12-13 G 用时间残差门替换 LayerScale.md>)
 
 **G 的单层残差对照**　原 G 与采用 AdaRMSNorm、直接时间残差门且去掉独立 LayerScale 的 Q 均为 24/24。G 只换 AdaRMSNorm 为 22/24，只加时间门为 23/24，两者一起改并保留 LayerScale 为 23/24。Q 在 1024 维 Ring 和 XOR 上均更早持续命中。[完整训练清单、配对结果及结构](<研究记录 Research Record/2026-12-13 G 单层残差的归一化与时间门.md>)

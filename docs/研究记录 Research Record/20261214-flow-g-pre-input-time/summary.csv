@@ -1,0 +1,13 @@
+dim,task,arm,n,hits,gain,loss
+1024,ring,G-pre-adaln,6,4,0,0
+1024,ring,G-pre-direct8,6,5,1,0
+1024,ring,G-pre-time-mlp,6,4,0,0
+1024,xor,G-pre-adaln,6,6,0,0
+1024,xor,G-pre-direct8,6,0,0,6
+1024,xor,G-pre-time-mlp,6,6,0,0
+2048,ring,G-pre-adaln,6,6,0,0
+2048,ring,G-pre-direct8,6,2,0,4
+2048,ring,G-pre-time-mlp,6,4,0,2
+2048,xor,G-pre-adaln,6,4,0,0
+2048,xor,G-pre-direct8,6,0,0,4
+2048,xor,G-pre-time-mlp,6,2,1,3

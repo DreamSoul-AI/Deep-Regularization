@@ -1,0 +1,5 @@
+dim,task,n,base,local,gain,loss,base_median_worse,local_median_worse
+1024,ring,6,6,5,0,1,2.0,2.0
+1024,xor,6,6,5,0,1,2.0,2.0
+2048,ring,6,6,4,0,2,2.0,2.0
+2048,xor,6,0,1,1,0,1485.0,1512.5

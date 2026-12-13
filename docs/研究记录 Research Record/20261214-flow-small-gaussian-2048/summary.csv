@@ -1,0 +1,9 @@
+task,arm,n,hits,gate_hits,median_worse_rank,median_dev,median_first_z,median_final_z
+ring,G-pre-adaln,6,6,,2.0,0.2999149262905121,330.0,51.0
+ring,G-pre-direct8,6,2,,4.0,1.135965347290039,116.0,138.0
+ring,gaussian3-projected,6,0,0,848.0,1.3676909804344177,0.0,48.5
+ring,gaussian3-direct,6,0,0,743.5,1.37709379196167,0.5,77.0
+xor,G-pre-adaln,6,4,,2.0,0.14927908033132553,2.0,19.5
+xor,G-pre-direct8,6,0,,1542.0,1.1974894404411316,7.0,128.0
+xor,gaussian3-projected,6,0,0,1021.5,1.2752869129180908,1.0,57.5
+xor,gaussian3-direct,6,0,0,1650.0,1.3234070539474487,0.5,87.0
