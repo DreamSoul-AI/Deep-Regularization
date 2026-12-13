@@ -6,3 +6,11 @@ data
 /USER.md
 /.shared/
 /.tmp/
+
+# Workspace local configuration and system metadata.
+USER.md
+.tmp/
+.local/
+.shared
+Thumbs.db
+desktop.ini
