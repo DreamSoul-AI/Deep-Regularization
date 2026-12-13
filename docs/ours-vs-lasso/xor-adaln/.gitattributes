@@ -1,0 +1,6 @@
+# Keep evidence checksums stable across Windows and Linux.
+run/** -text
+*.csv -text
+verification.json -text
+*.png binary
+*.pdf binary

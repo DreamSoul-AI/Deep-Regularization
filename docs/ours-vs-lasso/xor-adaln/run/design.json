@@ -1,0 +1,81 @@
+{
+  "seeds": [
+    121451,
+    121452,
+    121453,
+    121454,
+    121455,
+    121456
+  ],
+  "arms": [
+    "mlp_1500_fixed",
+    "mlp_1500_cosine",
+    "mlp_3000_fixed",
+    "mlp_3000_cosine",
+    "adaln_1500_fixed",
+    "adaln_1500_cosine",
+    "adaln_3000_fixed",
+    "adaln_3000_cosine"
+  ],
+  "d": 1024,
+  "k": 2,
+  "samples": {
+    "121451": {
+      "train": "20145392835c3c328d3ee6582a53e75cbcb30580e6f7606ee1fa5d624782eebd",
+      "perm": "4c03669c017ca9f651a3cb2c8233e6ed28a3d54a11e405ee8900a79e471cf843"
+    },
+    "121452": {
+      "train": "2f4bd80c5c1618945733e990ef5c3c3593ac9e4c00e21e3610f910575e9d0c77",
+      "perm": "bfc538de582ab959074f145d0dacaf37363526638e55a1ff2c2f06c94db956c2"
+    },
+    "121453": {
+      "train": "fb103daee7a19eeab9278e41978eb413b82fb0e36a89f89ba375c528e10f1ab3",
+      "perm": "bd421158c78050e2dbfce13f6cfe4b9d7e55ba34951347deae556e41f5146003"
+    },
+    "121454": {
+      "train": "3d0d022fc00988648106ade385f3002c666f1b3d4893dad1c4c5c65d5ad6669f",
+      "perm": "893d4a0bb7fc419bd904d7fd3ca363506fe95406747a275414b83bdb26d95709"
+    },
+    "121455": {
+      "train": "05c50240d1e7920908ea7b456f76f1077e1c1645220f726df07791f36c0e062d",
+      "perm": "70fd0f0665e90fc771ef2d457750ad2b19727c2317d60cb08ecbdd996facc3e7"
+    },
+    "121456": {
+      "train": "4c57e648b366d625d2958eb7b99088f1f981c1e44161321c4caac1806535240e",
+      "perm": "1a64f8350811e99b2fe70ca93a713aa718ed5bf2865433a725c3801c25b8f7bc"
+    }
+  },
+  "draws": "801b6b919b82d77654064791e0bf54fdeeb7914acf5833bd201af86cb6e33004",
+  "masks": {
+    "1500_fixed": "028ed2487ffa3f07b94a8e7597dc46ee331d79c47d9fef1772fdfb438bc2463a",
+    "1500_cosine": "593f2969e861bd02cec9af2c6664b132f0fd1de8041493d3735abd3a2be2ace0",
+    "3000_fixed": "b4fddb8607408b9dc319ce6584b035a365ccea2da686507ef75badbb0a3f812f",
+    "3000_cosine": "15494f043f6e2b7409f403e4caf8d74e5d44f1f7eba25114853f477265cbf9fd"
+  },
+  "init": {
+    "mlp": {
+      "hash": "af975c1a66801164892a210abf22dffb69c9b5fccb1fea5b6245f8d024a09e6b",
+      "parameters": 4247297
+    },
+    "adaln": {
+      "hash": "6d8b314fd3b3010024123c4caf811894a51e65b6b944a3ae6fd883be8e0e69e7",
+      "parameters": 621473
+    }
+  },
+  "x": 1500,
+  "sparse": 6000,
+  "batch": 256,
+  "c": 0.021935347467660904,
+  "rho": 0.03,
+  "reference": "434a278698ab73973c3acc0992b5e2064d8a78ef",
+  "files": {
+    "experiments/ours_vs_lasso/xor_adaln.py": "b0001a630929242b56489d5ac18a2a693d0000cad18728b57f36ef205314f632",
+    "experiments/ours_vs_lasso/conditional_flow.py": "d9d5949f0f29b9370f434501c79695a8872ad0f4ea25c84e234bd4dde3fb53d0",
+    "tests/ours_vs_lasso/test_xor_adaln.py": "b71057e985b3a0a0f79cad7ae7586bb7899e30525163807f8aa327df2cfccd88",
+    "docs/ours-vs-lasso/xor-adaln/PROTOCOL.md": "3ec57477bc787667812ac41eb526419217a707a785c7a1983e5bd37a177495c2"
+  },
+  "gpu": "NVIDIA GeForce RTX 3060 Ti",
+  "torch": "2.5.1+cu121",
+  "numpy": "2.2.6",
+  "seconds": 2400
+}

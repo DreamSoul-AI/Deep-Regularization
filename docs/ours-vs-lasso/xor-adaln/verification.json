@@ -1,0 +1,10 @@
+{
+  "endpoints": 48,
+  "summary": {
+    "paired.csv": "c425bb4871e9bc7a09a15d8841d5ec727fd5c763f6cde2b01287c67bf453e5e0",
+    "summary.csv": "f8656a3ebfc09e7ad1a4d94ca1d813a9a969992ec99745cc5018ee7d3fc7d021",
+    "contrasts.csv": "5aded76d8c8358807810832916962071ace213ecb6e2443f099a2dd0a1decc05"
+  },
+  "design": "da346359e2b43b2c34faad1c80efc9d75d7247d0cd377c59f95c8614a185b194",
+  "status": "5bba3087af5dd58925dae3578bacae79f9fc40aeb46ade79c79dc1b59de1b10e"
+}
