@@ -24,3 +24,10 @@ The original research workspace keeps retained research under `research/legacy-m
 ## Workspace 采用记录
 
 - 来源 [Workspace 098bd2e](https://github.com/DreamSoul-AI/workspace/tree/098bd2eccf23eb1e6d77a3eec6db51e6bc387daf)。采用范围为Learnings 命名与分发、文档规范配置、长作业检查点与恢复、调研、研究计划与研究结论归档。项目专用流程见本文件。
+
+
+## 本轮文档布局
+
+通用调研、文献调研按各自职责在 `docs/` 下维护，同课题的大纲与正文就近保存；导航见 [研发文档](docs/README.md)。已有设计、两类计划与记录沿现行位置分别维护，不为分类建立空目录。 `docs/research/` 是保留的研究证据包，`docs/ranking-dashboard/`（当前分支存在时）是排名结果与附件，不按调研目录改名。
+
+- 目录职责局部采用 [Workspace 0f8d1f9](https://github.com/DreamSoul-AI/workspace/blob/0f8d1f9f5664ea817099ba5e52cd1e671f61475d/templates/software-engineering/AGENTS.template.md)：移除强制 Search 总目录约定，按实际材料维护入口、目录和引用；保留原整版基线及项目专有约定。
