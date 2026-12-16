@@ -23,7 +23,7 @@ See [repository conventions](REPO.md) and the [engineering document index](docs/
 ## Deep Regularization 研究计划
 
 - [研究计划与实验协议](<docs/研究计划 Research Plan Deep Regularization.md>)
-- [输入门控、LassoNet 与 ADMM 方法推导](<docs/调研 Search/通用调研 General Search/通用调研 General Search Deep Regularization 输入门控与 LassoNet.md>)
-- [四候选文献、baseline 与 benchmark 对照](<docs/调研 Search/文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)
+- [输入门控、LassoNet 与 ADMM 方法推导](<docs/通用调研 General Search/通用调研 General Search Deep Regularization 输入门控与 LassoNet.md>)
+- [四候选文献、baseline 与 benchmark 对照](<docs/文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)
 
 当前计划包含四个候选，以及 feature ranking、LassoFlexNet 协议下游效果两块正式实验。排名进展包括原训练与基线复现、候选一初测、候选二的有效幅度对照、候选三的逐样本 gate，以及候选四的 ADMM-LassoNet 初测。当前覆盖与设置见实验看板。

@@ -8,7 +8,7 @@ Research evidence and reproducibility notes. Consult the retained research index
 | --- | --- |
 | 项目说明与使用 | [README.md](../README.md) |
 | 仓库专用工作约定 | [REPO.md](../REPO.md) |
-| 调研与证据 | [调研与证据](<调研 Search/README.md>) |
+| 调研与证据 | [调研与证据](<调研与证据.md>) |
 | 开发与验证 | [开发与验证](<开发 Development/README.md>) |
 
 现行设计与计划从对应入口维护。历史开发、运行证据和研究素材按原有记录定位，保留实际日期、版本及证据来源。
@@ -16,8 +16,8 @@ Research evidence and reproducibility notes. Consult the retained research index
 ## Deep Regularization 研究计划
 
 - [研究计划与实验协议](<研究计划 Research Plan Deep Regularization.md>)
-- [输入门控、LassoNet 与 ADMM 方法推导](<调研 Search/通用调研 General Search/通用调研 General Search Deep Regularization 输入门控与 LassoNet.md>)
-- [四候选文献、baseline 与 benchmark 对照](<调研 Search/文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)
+- [输入门控、LassoNet 与 ADMM 方法推导](<通用调研 General Search/通用调研 General Search Deep Regularization 输入门控与 LassoNet.md>)
+- [四候选文献、baseline 与 benchmark 对照](<文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)
 
 当前计划包含四个候选，以及 feature ranking、LassoFlexNet 协议下游效果两块正式实验。11月27日至28日完成候选一初测和配对基线。11月29日暂缓候选一，并启动候选二至四的排名验证。
 
