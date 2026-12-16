@@ -105,3 +105,10 @@ The original research workspace keeps retained research under `research/legacy-m
 - 2026年12月3日适用增量：[Workspace 34604a9](https://github.com/DreamSoul-AI/workspace/tree/34604a98e4a17a4781ed70f4d051176bdc9efb0f)。采用目标模式、Python 环境核对、项目／仓库／个人词库查找与纠正写回规则，以及现有空白个人模板或示例的对话输入语言字段。共用文档与调研规范沿 Workspace 正式入口读取，保留项目专有约定及原整版采用基线。
 
 - 2026年12月9日适用增量：采用 [Workspace 主动文档整理规则](https://github.com/DreamSoul-AI/workspace/blob/a4d06de9580ee3a7378373855d63b886ab8f6ffb/templates/software-engineering/AGENTS.template.md)。按独立主题、文档职责和当前／历史状态整理，保留项目专有约定及原整版采用基线。
+
+
+## 本轮文档布局
+
+通用调研、文献调研按各自职责在 `docs/` 下维护，同课题的大纲与正文就近保存；导航见 [研发文档](docs/README.md)。已有设计、两类计划与记录沿现行位置分别维护，不为分类建立空目录。 `docs/research/` 是保留的研究证据包，`docs/ranking-dashboard/`（当前分支存在时）是排名结果与附件，不按调研目录改名。
+
+- 目录职责局部采用 [Workspace 0f8d1f9](https://github.com/DreamSoul-AI/workspace/blob/0f8d1f9f5664ea817099ba5e52cd1e671f61475d/templates/software-engineering/AGENTS.template.md)：移除强制 Search 总目录约定，按实际材料维护入口、目录和引用；保留原整版基线及项目专有约定。

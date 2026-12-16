@@ -171,7 +171,7 @@ TabReD 采用 [官方预处理版本和划分](https://github.com/yandex-researc
 
 本表是应覆盖的比较矩阵，不代表每个方法已具备所有任务接口。缺少回归、多分类、knockoff或未见样本规则时，记录不适用或待适配格，不以零分冒充运行结果，也不静默删除难以运行的方法。Sequential Attention 的既有记录尚未定位到闭合调用，作为待核条目，不标作当前已可运行基线。
 
-核心参考包括 [LassoNet](https://jmlr.org/papers/v22/20-848.html)、[LassoFlexNet](https://proceedings.mlr.press/v306/lui26a.html)、[Localized Lasso](https://proceedings.mlr.press/v54/yamada17a.html)、[STG](https://proceedings.mlr.press/v119/yamada20a.html)、[Group Fisher](https://proceedings.mlr.press/v139/liu21ab.html)、[Taylor pruning](https://openaccess.thecvf.com/content_CVPR_2019/html/Molchanov_Importance_Estimation_for_Neural_Network_Pruning_CVPR_2019_paper.html)。11篇新增PDF已正式入库并同步飞书，INVASE、Reweighted ADMM未取得PDF，不计作已入库。相关工作与阅读深度见 [四候选相近文献](<调研 Search/文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)。
+核心参考包括 [LassoNet](https://jmlr.org/papers/v22/20-848.html)、[LassoFlexNet](https://proceedings.mlr.press/v306/lui26a.html)、[Localized Lasso](https://proceedings.mlr.press/v54/yamada17a.html)、[STG](https://proceedings.mlr.press/v119/yamada20a.html)、[Group Fisher](https://proceedings.mlr.press/v139/liu21ab.html)、[Taylor pruning](https://openaccess.thecvf.com/content_CVPR_2019/html/Molchanov_Importance_Estimation_for_Neural_Network_Pruning_CVPR_2019_paper.html)。11篇新增PDF已正式入库并同步飞书，INVASE、Reweighted ADMM未取得PDF，不计作已入库。相关工作与阅读深度见 [四候选相近文献](<文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)。
 
 ## 六、正则参数与选模规则
 
@@ -232,7 +232,7 @@ A与B都固定数据身份、划分、随机性和任务定义。报告原始分
 - Localized Lasso的任务适配和全局读出，STG/E2E-FS入口、DeepPINK输入依赖，候选三全局状态及批量缩放
 - LassoFlexNet当前实现缺失、印刷算法2与hierarchy的待核一致性、TabZilla表格任务清单差异。保留方法必比身份，但代码未取得前记为待复现，不伪造结果
 
-这些待核项决定能否开跑对应实验，不影响将两块研究问题、数据与选模协议作为计划发布。公开方法的完整版本、论文阅读范围、算法2的字面反例、旧代码清单及数据下载入口保留在 [Deep Regularization 四个候选相近文献](<调研 Search/文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)。
+这些待核项决定能否开跑对应实验，不影响将两块研究问题、数据与选模协议作为计划发布。公开方法的完整版本、论文阅读范围、算法2的字面反例、旧代码清单及数据下载入口保留在 [Deep Regularization 四个候选相近文献](<文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)。
 
 主要执行依据：[本项目固定benchmark入口](https://github.com/DreamSoul-AI/Deep-Regularization/blob/555ba11e8872bd6618cd721bd3b08f7128db9e6b/Feature-Selection-Benchmark/main-benchmark.py)、[既有研究证据](https://github.com/DreamSoul-AI/Deep-Regularization/tree/e0626201327410f20037940658fec0ad60549273/docs/research/20260920-xor-ring-thread)、[十二真实数据集原论文](https://papers.neurips.cc/paper_files/paper/2023/file/82f39c7409155b74d15d73b048f06771-Paper-Datasets_and_Benchmarks.pdf)、[其数据与完整管线代码](https://github.com/vcherepanova/tabular-feature-selection)、[LassoFlexNet官方论文](https://proceedings.mlr.press/v306/lui26a.html)、[LassoFlexNet官方仓库](https://github.com/BorealisAI/lassoflexnet)。
 

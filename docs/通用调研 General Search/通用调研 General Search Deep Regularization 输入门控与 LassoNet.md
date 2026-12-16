@@ -2,7 +2,7 @@
 
 ## 一、问题与已有依据
 
-当前实验执行口径以 [Deep Regularization 研究计划](<../../研究计划 Research Plan Deep Regularization.md>) 为准；[飞书计划](<../../研究计划 Research Plan Deep Regularization.md>) 已同步。本稿保留方法推导与源码依据。
+当前实验执行口径以 [Deep Regularization 研究计划](<../研究计划 Research Plan Deep Regularization.md>) 为准；[飞书计划](<../研究计划 Research Plan Deep Regularization.md>) 已同步。本稿保留方法推导与源码依据。
 
 Deep Regularization 当前需要解释输入门控稀疏化与 LassoNet 的机制差异，尤其是控制参数、第一层权重和约束更新之间的关系。本稿整理数学结构、源码差异与四个候选方案，作为继续研究的工作稿。四个候选及 ADMM 更新从第六章进入。
 
@@ -377,7 +377,7 @@ $$Z^{k+1}\in\arg\min_Z\left\{\lambda R_{\mathrm{PQI}}(Z)+\frac\rho2\|Z-V\|_F^2\r
 
 7. 将 LassoFlexNet（ICML 2026）与 Localized Lasso（AISTATS 2017）列为正式 baseline，分别对照整体与局部特征选择。实现状态、整体聚合规则和旧网络评价口径见 [基线清单](<../文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md#十正式基线与评价口径>)
 
-8. 实验分成两块正式评价：A 沿用有真实支持的原 benchmark 评价 feature ranking；B 按 LassoFlexNet 的十二真实数据集协议评价同预算下的下游效果。TabZilla 与 TabReD 留作扩展。数据集、baseline、正则参数选择与实施依赖统一见 [Deep Regularization 研究计划](<../../研究计划 Research Plan Deep Regularization.md>)。
+8. 实验分成两块正式评价：A 沿用有真实支持的原 benchmark 评价 feature ranking；B 按 LassoFlexNet 的十二真实数据集协议评价同预算下的下游效果。TabZilla 与 TabReD 留作扩展。数据集、baseline、正则参数选择与实施依赖统一见 [Deep Regularization 研究计划](<../研究计划 Research Plan Deep Regularization.md>)。
 
 以上为研究候选整理，不代表已授权恢复暂停实验或已完成性能验证。第四个候选单独采用 LassoNet 结构，不作为前三个 gate 候选的额外结构要求。
 

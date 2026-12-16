@@ -1,6 +1,6 @@
 # 文献调研 Literature Search Deep Regularization
 
-本报告保留定向文献与源码核对依据。最新研究执行口径以 [研究计划](<../../研究计划 Research Plan Deep Regularization.md>) 为准，A 的特征排名与 B 的下游预测均为正式实验。
+本报告保留定向文献与源码核对依据。最新研究执行口径以 [研究计划](<../研究计划 Research Plan Deep Regularization.md>) 为准，A 的特征排名与 B 的下游预测均为正式实验。
 
 ## 一、结论与四个候选的对应关系
 
