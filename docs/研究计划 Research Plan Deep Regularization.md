@@ -17,9 +17,9 @@
 
 ### 2026-12-01 收尾与后续入口
 
-当前保留只扩散标签 \(Y\) 的条件模型。干净 \(X\) 逐列做基函数编码，最终使用连续 \(A_j|g_j|\) 按原始列排名。这轮 512 维的种子 4、5、6 各跑第 0 折。Ring 在固定 gate、可学习 gate、可学习 gate 加 Auto ADMM 三组都恢复两列真值。XOR 在三组均未命中前二。把 510 列噪声固定屏蔽后，保留原 512 维结构的 XOR 端点测试 MSE 从 1.7487 降到 0.0298，对照表明该结构能在获得真值输入时学会 XOR。 [本轮排名](<研究记录 Research Record/2026-11-30 Ring 条件生成维数对照.md#只扩散-y-的传统-gate-排名>) · [XOR 两列对照](<研究记录 Research Record/2026-11-30 Ring 条件生成维数对照.md#xor-只给两列真值的模型容量对照>)
+当前保留只扩散标签 \(Y\) 的条件模型。干净 \(X\) 逐列做基函数编码，最终使用连续 \(A_j|g_j|\) 按原始列排名。这轮 512 维的种子 4、5、6 各跑第 0 折。Ring 在固定 gate、可学习 gate、可学习 gate 加 Auto ADMM 三组都恢复两列真值。XOR 在三组均未命中前二。把 510 列噪声固定屏蔽后，保留原 512 维结构的 XOR 端点测试 MSE 从 1.7487 降到 0.0298，对照表明该结构能在获得真值输入时学会 XOR。 [本轮排名](<记录 Records/研究记录 Research Record/2026-11-30 Ring 条件生成维数对照.md#只扩散-y-的传统-gate-排名>) · [XOR 两列对照](<记录 Records/研究记录 Research Record/2026-11-30 Ring 条件生成维数对照.md#xor-只给两列真值的模型容量对照>)
 
-旧报告中称为线性输入的监督对照使用原始列、输入 gate 和非线性 MLP。512 维 XOR 在种子 6–10 的 30 个确认折上按 \(A_j|g_j|\) 排名得到 100% Recall@2，Ring 为 43.33%。证据摘自 2026-11-29 的 Auto Poly 直接排名补跑，只保留原始列组的确认折。 [旧原始列监督训练的逐折确认结果](<研究记录 Research Record/20261130-ring-conditional-dimensions/historical-supervised-raw512-confirmation.csv>)
+旧报告中称为线性输入的监督对照使用原始列、输入 gate 和非线性 MLP。512 维 XOR 在种子 6–10 的 30 个确认折上按 \(A_j|g_j|\) 排名得到 100% Recall@2，Ring 为 43.33%。证据摘自 2026-11-29 的 Auto Poly 直接排名补跑，只保留原始列组的确认折。 [旧原始列监督训练的逐折确认结果](<记录 Records/研究记录 Research Record/20261130-ring-conditional-dimensions/historical-supervised-raw512-confirmation.csv>)
 
 次日拟先在同一 512 维 XOR 训练划分上试一档更宽的 MLP，固定输入基函数、\(Y\) 扩散目标、训练预算和 Auto 规则。沿用 128 宽的运行作参照，对比训练和留出 \(Y\) loss，并以 \(A_j|g_j|\) 的前二命中作为主读出。
 
@@ -171,7 +171,7 @@ TabReD 采用 [官方预处理版本和划分](https://github.com/yandex-researc
 
 本表是应覆盖的比较矩阵，不代表每个方法已具备所有任务接口。缺少回归、多分类、knockoff或未见样本规则时，记录不适用或待适配格，不以零分冒充运行结果，也不静默删除难以运行的方法。Sequential Attention 的既有记录尚未定位到闭合调用，作为待核条目，不标作当前已可运行基线。
 
-核心参考包括 [LassoNet](https://jmlr.org/papers/v22/20-848.html)、[LassoFlexNet](https://proceedings.mlr.press/v306/lui26a.html)、[Localized Lasso](https://proceedings.mlr.press/v54/yamada17a.html)、[STG](https://proceedings.mlr.press/v119/yamada20a.html)、[Group Fisher](https://proceedings.mlr.press/v139/liu21ab.html)、[Taylor pruning](https://openaccess.thecvf.com/content_CVPR_2019/html/Molchanov_Importance_Estimation_for_Neural_Network_Pruning_CVPR_2019_paper.html)。11篇新增PDF已正式入库并同步飞书，INVASE、Reweighted ADMM未取得PDF，不计作已入库。相关工作与阅读深度见 [四候选相近文献](<文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)。
+核心参考包括 [LassoNet](https://jmlr.org/papers/v22/20-848.html)、[LassoFlexNet](https://proceedings.mlr.press/v306/lui26a.html)、[Localized Lasso](https://proceedings.mlr.press/v54/yamada17a.html)、[STG](https://proceedings.mlr.press/v119/yamada20a.html)、[Group Fisher](https://proceedings.mlr.press/v139/liu21ab.html)、[Taylor pruning](https://openaccess.thecvf.com/content_CVPR_2019/html/Molchanov_Importance_Estimation_for_Neural_Network_Pruning_CVPR_2019_paper.html)。11篇新增PDF已正式入库并同步飞书，INVASE、Reweighted ADMM未取得PDF，不计作已入库。相关工作与阅读深度见 [四候选相近文献](<文献调研 Literature Search Deep Regularization.md>)。
 
 ## 六、正则参数与选模规则
 
@@ -232,17 +232,17 @@ A与B都固定数据身份、划分、随机性和任务定义。报告原始分
 - Localized Lasso的任务适配和全局读出，STG/E2E-FS入口、DeepPINK输入依赖，候选三全局状态及批量缩放
 - LassoFlexNet当前实现缺失、印刷算法2与hierarchy的待核一致性、TabZilla表格任务清单差异。保留方法必比身份，但代码未取得前记为待复现，不伪造结果
 
-这些待核项决定能否开跑对应实验，不影响将两块研究问题、数据与选模协议作为计划发布。公开方法的完整版本、论文阅读范围、算法2的字面反例、旧代码清单及数据下载入口保留在 [Deep Regularization 四个候选相近文献](<文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)。
+这些待核项决定能否开跑对应实验，不影响将两块研究问题、数据与选模协议作为计划发布。公开方法的完整版本、论文阅读范围、算法2的字面反例、旧代码清单及数据下载入口保留在 [Deep Regularization 四个候选相近文献](<文献调研 Literature Search Deep Regularization.md>)。
 
 主要执行依据：[本项目固定benchmark入口](https://github.com/DreamSoul-AI/Deep-Regularization/blob/555ba11e8872bd6618cd721bd3b08f7128db9e6b/Feature-Selection-Benchmark/main-benchmark.py)、[既有研究证据](https://github.com/DreamSoul-AI/Deep-Regularization/tree/e0626201327410f20037940658fec0ad60549273/docs/research/20260920-xor-ring-thread)、[十二真实数据集原论文](https://papers.neurips.cc/paper_files/paper/2023/file/82f39c7409155b74d15d73b048f06771-Paper-Datasets_and_Benchmarks.pdf)、[其数据与完整管线代码](https://github.com/vcherepanova/tabular-feature-selection)、[LassoFlexNet官方论文](https://proceedings.mlr.press/v306/lui26a.html)、[LassoFlexNet官方仓库](https://github.com/BorealisAI/lassoflexnet)。
 
 
 ## 沟通与同步入口
 
-用户进一步确认保持方法、只做512维 ranking 对照后，已按10月报告恢复独立有效 gate 参照，复用保留的 canonical prox；与同数据上不改方法的现有一阶＋Fisher、LassoNet 比较，见 [有效 gate 的512维 Ranking 对照](<研究记录 Research Record/2026年11月28日 有效 gate 的512维 Ranking 对照.md>)。结果为有效 gate 的 XOR0%、Ring100%；并非历史驱动的逐位复现，也没有将外部 score 插入 canonical 目标。
+用户进一步确认保持方法、只做512维 ranking 对照后，已按10月报告恢复独立有效 gate 参照，复用保留的 canonical prox；与同数据上不改方法的现有一阶＋Fisher、LassoNet 比较，见 [有效 gate 的512维 Ranking 对照](<记录 Records/研究记录 Research Record/2026年11月28日 有效 gate 的512维 Ranking 对照.md>)。结果为有效 gate 的 XOR0%、Ring100%；并非历史驱动的逐位复现，也没有将外部 score 插入 canonical 目标。
 
-后续实施更新见 [Baseline 修复与512维复核](<研究记录 Research Record/2026年11月28日 Baseline 修复与512维复核.md>)：mRMR 已修复并跑通；LassoFlexNet 完成本地数值二分类的文本可行变体，保留印刷算法2诊断，官方精确实现仍未取得；128维现为36条完整方法线，512维仅 XOR/Ring 的7条方法线。新512维采用公开 raw-gate 500/120轮，不能替代飞书10月有效 gate GRN-FS 或11月 A—L。现有报告和数学定义可支持有明确命名的后续重建，但本轮未实现 canonical 有效 gate 参照。
+后续实施更新见 [Baseline 修复与512维复核](<记录 Records/研究记录 Research Record/2026年11月28日 Baseline 修复与512维复核.md>)：mRMR 已修复并跑通；LassoFlexNet 完成本地数值二分类的文本可行变体，保留印刷算法2诊断，官方精确实现仍未取得；128维现为36条完整方法线，512维仅 XOR/Ring 的7条方法线。新512维采用公开 raw-gate 500/120轮，不能替代飞书10月有效 gate GRN-FS 或11月 A—L。现有报告和数学定义可支持有明确命名的后续重建，但本轮未实现 canonical 有效 gate 参照。
 
-11月28日的 [Ranking Baseline 全量对照](<研究记录 Research Record/2026年11月28日 Ranking Baseline 全量对照.md>) 记录本轮实际设置、完整结果入口、Localized Lasso 的适配与数值核验，以及 LassoFlexNet 论文追加的比较清单。它是A部分128维、四任务六折的固定设置运行，不替代B部分12数据集的调参与下游协议。Localized Lasso 的任务适配及 STG/E2E-FS 等接口已在该范围内落实；LassoFlexNet 官方实现和 mRMR 编译依赖的限制仍须保留。
+11月28日的 [Ranking Baseline 全量对照](<记录 Records/研究记录 Research Record/2026年11月28日 Ranking Baseline 全量对照.md>) 记录本轮实际设置、完整结果入口、Localized Lasso 的适配与数值核验，以及 LassoFlexNet 论文追加的比较清单。它是A部分128维、四任务六折的固定设置运行，不替代B部分12数据集的调参与下游协议。Localized Lasso 的任务适配及 STG/E2E-FS 等接口已在该范围内落实；LassoFlexNet 官方实现和 mRMR 编译依赖的限制仍须保留。
 
 [AI 沟通流程](https://dreamsoul.feishu.cn/docx/BXz0dmV0QoNkjyxcO6Ec6ijencm) 保留讨论和决定的演进。完整沟通原件、用户配置、工具回执及论文 PDF 不随此文档提交。

@@ -154,7 +154,7 @@ def main():
     root = Path(__file__).resolve().parents[1]
     dashboard = root / "docs/ranking-dashboard"
     original_cases = {128: load(dashboard / "score-readout/128/cases.json"), 512: load(dashboard / "512/cases.json")}
-    baselines = {128: load(root / "docs/研究记录 Research Record/20261128-baseline-repairs/128/summary.json"),
+    baselines = {128: load(root / "docs/记录 Records/研究记录 Research Record/20261128-baseline-repairs/128/summary.json"),
                  512: load(dashboard / "512/summary.json")}
     gate_rows, lasso_rows, start_rows, scout_rows = [], [], [], []
     for dim, directory in zip(DIMENSIONS, (args.cases_128, args.cases_512)):

@@ -20,7 +20,7 @@ Research evidence and reproducibility notes. Consult the retained research index
 
 
 
-The user requested summarizing this research thread into main. The bounded integration contains documentation and evidence snapshots, not a replacement of main's model implementation. Start with [the thread summary](docs/research/20260920-xor-ring-thread/README.md), [meeting report](docs/research/20260920-xor-ring-thread/MEETING_REPORT.md), and [provenance](docs/research/20260920-xor-ring-thread/PROVENANCE.md).
+The user requested summarizing this research thread into main. The bounded integration contains documentation and evidence snapshots, not a replacement of main's model implementation. Start with [the thread summary](<docs/记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/README.md>), [meeting report](<docs/记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/MEETING_REPORT.md>), and [provenance](<docs/记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/PROVENANCE.md>).
 
 
 
@@ -64,23 +64,23 @@ The original research workspace keeps retained research under `research/legacy-m
 
 ## 候选一代码与排名初测，2026年11月27日
 
-本次用户明确授权建立独立分支、修复代码并测试候选一，只做 feature ranking。新增[运行入口](experiments/ranking_taylor_fisher.py)及[实现与结果记录](<docs/研究记录 Research Record/2026年11月27日 候选一 Ranking 初测.md>)。已完成128维 XOR/Ring 的配对初测；这项授权不扩展为候选二至四、下游重训、完整参数搜索或默认版本提升，原历史证据不改写。
+本次用户明确授权建立独立分支、修复代码并测试候选一，只做 feature ranking。新增[运行入口](experiments/ranking_taylor_fisher.py)及[实现与结果记录](<docs/记录 Records/研究记录 Research Record/2026年11月27日 候选一 Ranking 初测.md>)。已完成128维 XOR/Ring 的配对初测；这项授权不扩展为候选二至四、下游重训、完整参数搜索或默认版本提升，原历史证据不改写。
 
 ## 原方案复现与候选一排名对照，2026年11月28日
 
-用户随后要求先复现原方案，再比较一阶及一阶加二阶。已完成固定公开版本的128维四任务、6折、500/120轮排名复现，并逐参数核验24个原训练结果；[本轮记录](<docs/研究记录 Research Record/2026年11月28日 原方案复现与候选一 Ranking 对照.md>)保留总表、实施差异和证据。范围仍限ranking，不改变下游、其他候选或默认提升的执行边界。
+用户随后要求先复现原方案，再比较一阶及一阶加二阶。已完成固定公开版本的128维四任务、6折、500/120轮排名复现，并逐参数核验24个原训练结果；[本轮记录](<docs/记录 Records/研究记录 Research Record/2026年11月28日 原方案复现与候选一 Ranking 对照.md>)保留总表、实施差异和证据。范围仍限ranking，不改变下游、其他候选或默认提升的执行边界。
 
 ## Ranking baseline 扩展授权，2026年11月28日
 
-用户进一步要求跑齐原有 baseline、Localized Lasso，以及 LassoFlexNet 论文中应补的特征筛选比较对象。执行限定为上述同一批四任务、128维、六折的 ranking 比较，使用固定参数并登记原版/迁移设置、失败和缺失实现。可按实际空闲情况使用CPU或GPU；不干预其他任务，不启动下游重训练、其他候选或自动调参搜索。实现、全表与复跑入口见 [Ranking Baseline 全量对照](<docs/研究记录 Research Record/2026年11月28日 Ranking Baseline 全量对照.md>)。LassoFlexNet 缺少官方代码时保留待复现，不用猜写结果补行。
+用户进一步要求跑齐原有 baseline、Localized Lasso，以及 LassoFlexNet 论文中应补的特征筛选比较对象。执行限定为上述同一批四任务、128维、六折的 ranking 比较，使用固定参数并登记原版/迁移设置、失败和缺失实现。可按实际空闲情况使用CPU或GPU；不干预其他任务，不启动下游重训练、其他候选或自动调参搜索。实现、全表与复跑入口见 [Ranking Baseline 全量对照](<docs/记录 Records/研究记录 Research Record/2026年11月28日 Ranking Baseline 全量对照.md>)。LassoFlexNet 缺少官方代码时保留待复现，不用猜写结果补行。
 
 ## Baseline 修复与高维复核新增授权，2026年11月28日
 
-用户随后要求修复 mRMR 编译依赖、自行实现 LassoFlexNet，并核对会议所述512维失败及飞书项目文件夹。已完成 mRMR 原生构建与两个包装接口修复、数值二分类 LassoFlexNet 本地可行变体，以及公开 raw-gate 512维 XOR/Ring 对照；[记录与证据](<docs/研究记录 Research Record/2026年11月28日 Baseline 修复与512维复核.md>)区分官方代码、本地文本变体和历史版本。128维补齐为36方法、864条记录。飞书数学定义/10月报告使用有效 gate、canonical prox 等不同协议；11月 A—L 源码未找到，本次公开快照不替代其精确复现。范围仍为ranking，不包含下游、候选二至四、无界搜索或默认提升。
+用户随后要求修复 mRMR 编译依赖、自行实现 LassoFlexNet，并核对会议所述512维失败及飞书项目文件夹。已完成 mRMR 原生构建与两个包装接口修复、数值二分类 LassoFlexNet 本地可行变体，以及公开 raw-gate 512维 XOR/Ring 对照；[记录与证据](<docs/记录 Records/研究记录 Research Record/2026年11月28日 Baseline 修复与512维复核.md>)区分官方代码、本地文本变体和历史版本。128维补齐为36方法、864条记录。飞书数学定义/10月报告使用有效 gate、canonical prox 等不同协议；11月 A—L 源码未找到，本次公开快照不替代其精确复现。范围仍为ranking，不包含下游、候选二至四、无界搜索或默认提升。
 
 ## 有效 gate 512维参照新增授权，2026年11月28日
 
-用户要求按10月9日报告和数学定义恢复有效 gate 参照，再与 LassoNet 和现有一阶加二阶方案比较；随后明确“保持方法，只做512维对照”。新增独立参照入口，复用仓内保留的 canonical 数值求解器，不改既有方法或调参。完成512维 XOR/Ring 六折，现有两个方法复用同数据已验证分数，结果见 [有效 gate 的512维 Ranking 对照](<docs/研究记录 Research Record/2026年11月28日 有效 gate 的512维 Ranking 对照.md>)。这是按报告恢复，未取得10月原驱动，不能称为历史逐位复现；执行范围仍不包含下游或额外算法改动。
+用户要求按10月9日报告和数学定义恢复有效 gate 参照，再与 LassoNet 和现有一阶加二阶方案比较；随后明确“保持方法，只做512维对照”。新增独立参照入口，复用仓内保留的 canonical 数值求解器，不改既有方法或调参。完成512维 XOR/Ring 六折，现有两个方法复用同数据已验证分数，结果见 [有效 gate 的512维 Ranking 对照](<docs/记录 Records/研究记录 Research Record/2026年11月28日 有效 gate 的512维 Ranking 对照.md>)。这是按报告恢复，未取得10月原驱动，不能称为历史逐位复现；执行范围仍不包含下游或额外算法改动。
 
 ## 当前统一看板与512维全量授权，2026年11月28日
 
@@ -112,3 +112,8 @@ The original research workspace keeps retained research under `research/legacy-m
 通用调研、文献调研按各自职责在 `docs/` 下维护，同课题的大纲与正文就近保存；导航见 [研发文档](docs/README.md)。已有设计、两类计划与记录沿现行位置分别维护，不为分类建立空目录。 `docs/research/` 是保留的研究证据包，`docs/ranking-dashboard/`（当前分支存在时）是排名结果与附件，不按调研目录改名。
 
 - 目录职责局部采用 [Workspace 0f8d1f9](https://github.com/DreamSoul-AI/workspace/blob/0f8d1f9f5664ea817099ba5e52cd1e671f61475d/templates/software-engineering/AGENTS.template.md)：移除强制 Search 总目录约定，按实际材料维护入口、目录和引用；保留原整版基线及项目专有约定。
+
+
+## 当前 docs 文档布局
+
+当前生效的设计、计划、使用指南及各课题调研平铺在 `docs/` 根目录，由 [文档导航](docs/README.md) 提供入口。按日流水归入 `docs/记录 Records/` 下的开发、运行和研究记录目录。新增正文按主题分篇，不再建立计划、设计、开发或调研分类壳子。此约定承接 [Workspace 方案 A](https://github.com/DreamSoul-AI/workspace/blob/3031d8b68fbd3e173282ecd8120d8f0be782a486/templates/software-engineering/AGENTS.template.md)，文档角色和既有历史事实按原文保留。

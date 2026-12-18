@@ -319,4 +319,4 @@ Attention Maps的512维物理batch512曾占用约26GB内存，已保留停止记
 
 [当前分数读出证据](ranking-dashboard/score-readout/README.md)、[512维旧读出与外部baseline](ranking-dashboard/512/summary.json)、[数据身份](ranking-dashboard/512/cases.json)。刷新看板用 `python experiments/update_ranking_dashboard.py`。
 
-128维原始汇总见 [既有证据](<研究记录 Research Record/20261128-baseline-repairs/128/table.md>)，不与512维成绩合并。方法推导与旧运行细节从 [研究计划](<研究计划 Research Plan Deep Regularization.md>) 查阅。
+128维原始汇总见 [既有证据](<记录 Records/研究记录 Research Record/20261128-baseline-repairs/128/table.md>)，不与512维成绩合并。方法推导与旧运行细节从 [研究计划](<研究计划 Research Plan Deep Regularization.md>) 查阅。

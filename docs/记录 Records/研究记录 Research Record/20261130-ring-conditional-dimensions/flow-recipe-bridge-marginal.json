@@ -1,0 +1,134 @@
+{
+  "diagnostic": "train-only marginal correlation, max over seven Gaussian channels",
+  "knots": [
+    -2.5,
+    -1.5,
+    -0.65,
+    0.0,
+    0.65,
+    1.5,
+    2.5
+  ],
+  "rows": [
+    {
+      "task": "xor",
+      "seed": 4,
+      "fold": 0,
+      "train_rows": 705,
+      "data_sha256": "94496e005ff70ad838fa07e5dbf00d240a313248bed26a521e42e92746c0a052",
+      "gaussian_marginal_truth_ranks": [
+        365,
+        392
+      ],
+      "gaussian_truth_scores": [
+        0.03454691563028857,
+        0.031908389335932805
+      ],
+      "gaussian_top_noise_score": 0.1264108427968847,
+      "raw_marginal_truth_ranks": [
+        282,
+        437
+      ]
+    },
+    {
+      "task": "xor",
+      "seed": 5,
+      "fold": 0,
+      "train_rows": 705,
+      "data_sha256": "26480e351f3edd10c040b4a3c06107cf13df50ea3ea339d7a8fa0d1914fe6501",
+      "gaussian_marginal_truth_ranks": [
+        250,
+        134
+      ],
+      "gaussian_truth_scores": [
+        0.048335439614737186,
+        0.06638927328133033
+      ],
+      "gaussian_top_noise_score": 0.1278525206335389,
+      "raw_marginal_truth_ranks": [
+        281,
+        409
+      ]
+    },
+    {
+      "task": "xor",
+      "seed": 6,
+      "fold": 0,
+      "train_rows": 705,
+      "data_sha256": "e015c97c3c82da76f8647a0ada665c90206d13750d8fbfb58603573f6d688115",
+      "gaussian_marginal_truth_ranks": [
+        396,
+        219
+      ],
+      "gaussian_truth_scores": [
+        0.033652737001982326,
+        0.05167141692343839
+      ],
+      "gaussian_top_noise_score": 0.13609038503056847,
+      "raw_marginal_truth_ranks": [
+        311,
+        335
+      ]
+    },
+    {
+      "task": "ring",
+      "seed": 4,
+      "fold": 0,
+      "train_rows": 705,
+      "data_sha256": "efbc09bf99f946733625902ee6ff1a003a937c5d5550edb8e5cdccb95f9c4500",
+      "gaussian_marginal_truth_ranks": [
+        2,
+        1
+      ],
+      "gaussian_truth_scores": [
+        0.1915658727595949,
+        0.23018078772736764
+      ],
+      "gaussian_top_noise_score": 0.12886512121023744,
+      "raw_marginal_truth_ranks": [
+        159,
+        95
+      ]
+    },
+    {
+      "task": "ring",
+      "seed": 5,
+      "fold": 0,
+      "train_rows": 705,
+      "data_sha256": "cb785dda35b9b5e6de8cd803268a131620987e8869c5d9e89be03afeb7f8c52a",
+      "gaussian_marginal_truth_ranks": [
+        1,
+        2
+      ],
+      "gaussian_truth_scores": [
+        0.19187928214455885,
+        0.18872040236380777
+      ],
+      "gaussian_top_noise_score": 0.1882340543813071,
+      "raw_marginal_truth_ranks": [
+        283,
+        169
+      ]
+    },
+    {
+      "task": "ring",
+      "seed": 6,
+      "fold": 0,
+      "train_rows": 705,
+      "data_sha256": "750caf48056b28cfd2b272ebe34c742f0a962d1a601422e2906a392c9807df1e",
+      "gaussian_marginal_truth_ranks": [
+        1,
+        2
+      ],
+      "gaussian_truth_scores": [
+        0.2280044230270887,
+        0.2158016654929922
+      ],
+      "gaussian_top_noise_score": 0.12756221901807976,
+      "raw_marginal_truth_ranks": [
+        431,
+        67
+      ]
+    }
+  ]
+}
