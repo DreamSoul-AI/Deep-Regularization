@@ -1,0 +1,43 @@
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llcrrrrrr@{}}
+\toprule
+Family & Method & Target & 128 & 256 & 512 & 1,024 & 2,048 & Overall\\
+\midrule
+\textit{Filter} & Mutual information & $Y$ & 37.85 & 32.64 & 28.12 & 27.08 & 29.86 & 31.11\\
+ & mRMR & $Y$ & 8.33 & 8.33 & 8.33 & 8.33 & 8.33 & 8.33\\
+ & Relief & $Y$ & 40.97 & 29.86 & 21.18 & 5.56 & 3.47 & 20.21\\
+\addlinespace[2pt]
+\textit{Tree} & Random forest & $Y$ & \underline{68.40} & \underline{68.06} & \underline{62.50} & \underline{53.47} & \textbf{52.08} & \underline{60.90}\\
+ & TreeSHAP & $Y$ & 61.11 & 57.99 & 53.82 & \underline{53.47} & 46.53 & 54.58\\
+\addlinespace[2pt]
+\textit{Attribution} & Deconvolution & $Y$ & 11.11 & 8.33 & 1.39 & 9.03 & 8.33 & 7.64\\
+ & DeepLift & $Y$ & 11.11 & 8.33 & 1.39 & 9.03 & 8.33 & 7.64\\
+ & Guided backprop. & $Y$ & 11.11 & 8.33 & 1.39 & 9.03 & 8.33 & 7.64\\
+ & Integrated gradients & $Y$ & 7.64 & 6.94 & 0.69 & 9.03 & 8.33 & 6.53\\
+ & Input $\times$ gradient & $Y$ & 10.42 & 7.64 & 0.69 & 9.03 & 8.33 & 7.22\\
+ & Saliency & $Y$ & 11.11 & 8.33 & 1.39 & 9.03 & 8.33 & 7.64\\
+ & SmoothGrad & $Y$ & 11.11 & 8.33 & 1.39 & 9.03 & 8.33 & 7.64\\
+ & Feature ablation & $Y$ & 10.42 & 7.64 & 0.69 & 9.03 & 8.33 & 7.22\\
+ & Feature permutation & $Y$ & 11.11 & 7.64 & 1.04 & 9.03 & 8.33 & 7.43\\
+ & Shapley sampling & $Y$ & 7.64 & 7.64 & 3.47 & 9.03 & 8.33 & 7.22\\
+\addlinespace[2pt]
+\textit{Knockoff} & DeepPINK & $Y$ & 2.43 & 4.17 & 0.69 & 0.00 & 1.39 & 1.74\\
+\addlinespace[2pt]
+\textit{Sparse skip} & LassoNet & $Y$ & 54.17 & 52.78 & 34.03 & 10.42 & 8.33 & 31.94\\
+ & Local LassoFlexNet & $Y$ & 29.17 & 29.86 & 17.01 & 11.81 & 6.94 & 18.96\\
+\addlinespace[2pt]
+\textit{Input layer} & CancelOut (sigmoid) & $Y$ & 8.33 & 2.43 & 3.12 & 6.94 & 8.33 & 5.83\\
+ & CancelOut (softmax) & $Y$ & 10.42 & 2.78 & 2.08 & 1.39 & 1.39 & 3.61\\
+ & MarkerMap supervised & $Y$ & 44.10 & 24.65 & 4.17 & 7.64 & 7.64 & 17.64\\
+ & Concrete AE (labels) & $Y$ & 2.78 & 4.17 & 3.82 & 4.17 & 4.17 & 3.82\\
+ & FsNet & $X,Y$ & 1.74 & 1.39 & 0.69 & 0.00 & 0.00 & 0.76\\
+ & Linear CAE (reconstr.) & $X$ & 0.69 & 0.00 & 1.39 & 0.00 & 0.00 & 0.42\\
+\midrule
+\textit{Generative} & MarkerMap joint & $X,Y$ & 5.21 & 5.90 & 0.69 & 0.69 & 16/24 & 112/120\\
+ & MarkerMap reconstr. & $X$ & 9.03 & 6.94 & 1.39 & 1.04 & 20/24 & 116/120\\
+ & GlobalGate & $X$ & 0.69 & 0.00 & 1.39 & 0.00 & 0.00 & 0.42\\
+ & ConcreteVAE & $X$ & 22/24 & 5/24 & 0/24 & 0/24 & 0/24 & 27/120\\
+ & CGDFS & $M,Y$ & 0.69 & \textemdash{} & \textemdash{} & \textemdash{} & \textemdash{} & 24/120\\
+\addlinespace[2pt]
+ & \textbf{Flow (ours)} & $X\to Y$ & \textbf{93.06} & \textbf{95.14} & \textbf{86.81} & \textbf{77.43} & \underline{51.74} & \textbf{80.83}\\
+\bottomrule
+\end{tabular*}

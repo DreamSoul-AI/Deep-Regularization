@@ -2,7 +2,11 @@
 
 [1,024 维 XOR 的 AdaLN 与预热对照](xor-adaln/README.md)比较两种网络、两种预热长度和两种整列 dropout 调度。6 组新数据上，固定 50% dropout 的 AdaLN 两种预热长度均找回 6/12 列，完整恢复 3/6 组。
 
-[英文论文稿（PDF）](paper/feature-selection.pdf)与[LaTeX 源稿](paper/feature-selection.tex)介绍输入预训练、逐列共享门控及两种监督目标。主文表 1 分两页列出 23 个选择器在[四个合成任务、五档维度](binary-main/table1.md)上的完整恢复率，表 2 汇总九个固定划分数据集的[二分类 RF](binary-main/table2.md)和[多分类 RF](multiclass/paired/table2.md)全量结果。[表 3A（七个多分类数据集）](paper/feature-selection.pdf#page=9)汇总[本地同 MLP 对照](multiclass/p0/auto-admm/README.md)和[两篇论文的基线](multiclass/paired/paper-report/README.md)，含 LassoFlexNet 表 7 的全部 21 个方案。[表 3B（Higgs 98k）](paper/feature-selection.pdf#page=10)汇总文献报告值、[本地固定 MLP 对照](binary-main/table3.md)和[等预算搜索](neurips23-higgs/TUNED.md)。附录 A 说明选参协议和划分的使用，附录 B 给出与 LassoFlexNet 论文表 7 的参考名次，附录 C 解释门控稀疏更新的径向缩放，附录 D 给出代表方法按维度的平均恢复率，以及 Mice Protein 和 COIL-20 在本地划分上的评估结果。[四任务维度折线图](paper/figure1-recovery.pdf)由[逐折记录](binary-main/folds.json)绘制。[含噪全列](paper/all-columns/results.csv)、[互信息与随机森林选列](paper/classical-controls/README.md)以及两个神经选择器都使用各数据集锁定的同一 MLP。[图表复算](../../experiments/ours_vs_lasso/paper_exhibits.py)、[经典选择器](../../experiments/ours_vs_lasso/paper_classical_controls.py)和[全列对照](../../experiments/ours_vs_lasso/paper_all_columns.py)提供复现入口。表 4 给出[输入预训练与共享门控的配对消融](paper/components/README.md)。其他组件分析见[XOR 直接预测对照](xor-label-objective/README.md)、[多分类直接预测对照](multiclass/p0/matched-selectors/README.md)和[Eye Movements 训练调度对照](multiclass/p0/checkpoint-study/README.md)。
+[Feature Selection by Conditional Flow Matching](paper/feature-selection.pdf) · [ICML 版源码](paper/icml2027/main.tex) · [Overleaf 导入包](paper/feature-selection-icml2027-overleaf.zip) · [单栏版](paper/feature-selection-abc.pdf) · [单栏源码包](paper/feature-selection-abc-overleaf.zip)
+
+12 月 18 日稿件的表 1 按真特征 Recall@K 比较 30 种选择器。表 2、3A 和 3B 的[补测明细](paper/baseline-coverage.csv)包含 169 个方法与条件组合，其中 76 项有核验得分（新增 68 项，沿用 8 项），61 项待测，27 项中断，4 项超出内存预算，1 项无效。缺失项不计为零。真实数据和增噪数据的下游得分仅用于诊断。
+
+[前版论文及复现入口](https://github.com/DreamSoul-AI/Deep-Regularization/blob/c34d538866c81d4e77e66f805026974c8ae05585/docs/ours-vs-lasso/README.md)
 
 [多分类配对与调参](multiclass/paired/README.md)包括[固定划分的最新名次](multiclass/paired/table2.md)、[两项文献参考名次](multiclass/paired/splits.md)和 [42 组扩列配对](multiclass/paired/table3.md)。另附[首轮多分类结果](multiclass/README.md)。
 

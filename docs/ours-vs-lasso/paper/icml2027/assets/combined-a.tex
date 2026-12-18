@@ -1,0 +1,45 @@
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llcrrrrrrrrrr@{}}
+\toprule
+\multicolumn{3}{@{}l}{\textbf{A}} & \multicolumn{5}{c}{XOR ($k=2$)} & \multicolumn{5}{c}{Ring ($k=2$)}\\
+\cmidrule(lr){4-8}\cmidrule(lr){9-13}
+Family & Method & Target & 128 & 256 & 512 & 1,024 & 2,048 & 128 & 256 & 512 & 1,024 & 2,048\\
+\midrule
+\textit{Filter} & Mutual information & $Y$ & 0.0 & 0.0 & 0.0 & \underline{0.0} & 0.0 & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0}\\
+ & mRMR & $Y$ & 0.0 & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & Relief & $Y$ & \textbf{100.0} & \underline{58.3} & 50.0 & \underline{0.0} & \underline{8.3} & 0.0 & 8.3 & 8.3 & 0.0 & 0.0\\
+\addlinespace[2pt]
+\textit{Tree} & Random forest & $Y$ & 0.0 & 8.3 & 0.0 & \underline{0.0} & 0.0 & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0}\\
+ & TreeSHAP & $Y$ & 0.0 & 0.0 & 0.0 & \underline{0.0} & 0.0 & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \underline{91.7}\\
+\addlinespace[2pt]
+\textit{Attribution} & Deconvolution & $Y$ & \underline{8.3} & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & DeepLift & $Y$ & \underline{8.3} & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & Guided backprop. & $Y$ & \underline{8.3} & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & Integrated gradients & $Y$ & 0.0 & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & Input $\times$ gradient & $Y$ & \underline{8.3} & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & Saliency & $Y$ & \underline{8.3} & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & SmoothGrad & $Y$ & \underline{8.3} & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & Feature ablation & $Y$ & \underline{8.3} & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & Feature permutation & $Y$ & \underline{8.3} & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & Shapley sampling & $Y$ & 0.0 & 0.0 & 8.3 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+\addlinespace[2pt]
+\textit{Knockoff} & DeepPINK & $Y$ & 0.0 & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+\addlinespace[2pt]
+\textit{Sparse skip} & LassoNet & $Y$ & \textbf{100.0} & \textbf{100.0} & \underline{83.3} & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & Local LassoFlexNet & $Y$ & 0.0 & 0.0 & 0.0 & \underline{0.0} & 0.0 & \underline{58.3} & \underline{58.3} & \underline{25.0} & \underline{16.7} & 16.7\\
+\addlinespace[2pt]
+\textit{Input layer} & CancelOut (sigmoid) & $Y$ & \underline{8.3} & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & CancelOut (softmax) & $Y$ & \underline{8.3} & 0.0 & 0.0 & \underline{0.0} & 0.0 & 16.7 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & MarkerMap supervised & $Y$ & \textbf{100.0} & 50.0 & 0.0 & \underline{0.0} & 0.0 & 8.3 & 8.3 & 0.0 & 0.0 & 0.0\\
+ & Concrete AE (labels) & $Y$ & 0.0 & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & FsNet & $X,Y$ & 0.0 & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & Linear CAE (reconstr.) & $X$ & 0.0 & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+\midrule
+\textit{Generative} & MarkerMap joint & $X,Y$ & 0.0 & 8.3 & 0.0 & \underline{0.0} & 0.0\,{\scriptsize(1/6)} & 0.0 & 8.3 & 0.0 & 0.0 & 0.0\,{\scriptsize(3/6)}\\
+ & MarkerMap reconstr. & $X$ & \underline{8.3} & 8.3 & 0.0 & \underline{0.0} & 0.0\,{\scriptsize(4/6)} & 8.3 & 8.3 & 0.0 & 0.0 & 0.0\,{\scriptsize(4/6)}\\
+ & GlobalGate & $X$ & 0.0 & 0.0 & 0.0 & \underline{0.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+ & ConcreteVAE & $X$ & 0.0 & 0/6 & 0/6 & 0/6 & 0/6 & 0.0 & 0/6 & 0/6 & 0/6 & 0/6\\
+ & CGDFS & $M,Y$ & 0.0 & \textemdash{} & \textemdash{} & \textemdash{} & \textemdash{} & 0.0 & \textemdash{} & \textemdash{} & \textemdash{} & \textemdash{}\\
+\addlinespace[2pt]
+ & \textbf{Flow (ours)} & $X\to Y$ & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{75.0} & \textbf{16.7} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & 83.3\\
+\bottomrule
+\end{tabular*}
