@@ -1,4 +1,5 @@
 """Build manuscript tables and vector panels from the frozen benchmark records."""
+import argparse
 import csv
 import json
 from pathlib import Path
@@ -95,7 +96,7 @@ def table(stem, header, rows, *, digits, groups=None, headings=None, within_grou
     save(stem, lines+[r'\bottomrule',r'\end{tabular}',r'\end{center}'])
 
 
-def synthetic():
+def synthetic(*, write_tables=True):
     values = {}
     for r in read('binary-main/folds.json'):
         case = r['method'], r['task'], r['d']
@@ -109,6 +110,8 @@ def synthetic():
     means = {k:np.mean(list(f.values())) for k,f in values.items()}
     for r in read('binary-main/table1.json')['points']:
         assert np.isclose(means[r['method'],r['task'],r['dimension']],100*r['mean'])
+    if not write_tables:
+        return values
     groups = {m:i for i,g in enumerate(GROUPS) for m in g}
     by_dim = {m:[np.mean([means[m,t,d] for t in TASKS]) for d in DIMS] for m in REP}
     table('synthetic', [str(d) for d in DIMS]+['Mean'],
@@ -140,10 +143,16 @@ def plot(folds):
               ('lassonet','LassoNet','#945086','D',':',.7,False),
               ('mi','Mutual information','#356ca7','v',(0,(4,1,1,1)),2.0,True),
               ('flex','Local LassoFlexNet','#606060','x',(0,(3,3)),3.4,True)]
+    highlighted = {method for method, *_ in styles}
+    other_methods = [method for method in METHODS if method not in highlighted]
+    background = dict(color='#999999', lw=.85, ls=(0, (3, 2.4)))
     handles = []
     for i,task in enumerate(TASKS):
         fig,ax=plt.subplots(figsize=(3.2,1.97))
         fig.subplots_adjust(left=.20,right=.96,top=.95,bottom=.26)
+        for method in other_methods:
+            means = [np.mean(list(folds[method, task, d].values())) for d in DIMS]
+            ax.plot(DIMS, means, zorder=2, **background)
         for m,label,color,marker,line,shift,filled in styles:
             x=np.array([[folds[m,task,d][f] for f in range(6)] for d in DIMS])
             mu=x.mean(axis=1)
@@ -167,8 +176,10 @@ def plot(folds):
         ax.grid(axis='y',lw=.5,color='.84')
         fig.savefig(ART/f'curve-{i}.pdf')
         plt.close(fig)
-    leg=plt.figure(figsize=(6.25,.48))
-    leg.legend(handles=handles,loc='center',ncol=3,frameon=False,columnspacing=1.6,handlelength=2.5)
+    leg=plt.figure(figsize=(6.25,.78))
+    leg.legend(handles=handles,loc='center',bbox_to_anchor=(.5,.66),ncol=3,frameon=False,columnspacing=1.6,handlelength=2.5)
+    other_handle = Line2D([], [], label=f'Other baselines ({len(other_methods)})', **background)
+    leg.legend(handles=[other_handle], loc='center', bbox_to_anchor=(.5,.18), frameon=False, handlelength=2.5)
     leg.savefig(ART/'curve-legend.pdf')
     plt.close(leg)
 
@@ -350,7 +361,11 @@ def augmented_tables():
 
 
 if __name__=='__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--figure-only', action='store_true', help='Generate only the Figure 1 panels and legend.')
+    args = parser.parse_args()
     ART.mkdir(exist_ok=True)
-    plot(synthetic())
-    forests()
-    augmented_tables()
+    plot(synthetic(write_tables=not args.figure_only))
+    if not args.figure_only:
+        forests()
+        augmented_tables()
