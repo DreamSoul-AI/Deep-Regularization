@@ -116,7 +116,7 @@ def prepare_cases(directory):
     from sklearn.model_selection import KFold
     from src.feature_selection_data import generate_dataset
     expected = json.loads((ROOT / "docs/ranking-dashboard/512/cases.json").read_text(encoding="utf-8"))
-    source_manifest = json.loads((ROOT / "docs/研究记录 Research Record/20261128-baseline-repairs/512/raw-snapshot-manifest.json").read_text(encoding="utf-8"))
+    source_manifest = json.loads((ROOT / "docs/记录 Records/研究记录 Research Record/20261128-baseline-repairs/512/raw-snapshot-manifest.json").read_text(encoding="utf-8"))
     generator = "src/feature_selection_data.py"
     actual_source = hashlib.sha256((ROOT / generator).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
     if actual_source != source_manifest["files"][generator]:
@@ -161,8 +161,8 @@ def run(output):
     torch.use_deterministic_algorithms(True)
     sources = ["src/effective_gate.py", "src/feature_selection_data.py",
                "experiments/ours_vs_lasso/effective_gate_warmup.py",
-               "docs/research/20260920-xor-ring-thread/sources/2f836a8e083b6831da0a.py",
-               "docs/research/20260920-xor-ring-thread/sources/6ed77fc604592abeabf3.py"]
+               "docs/记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/2f836a8e083b6831da0a.py",
+               "docs/记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/6ed77fc604592abeabf3.py"]
     config = replace(EffectiveGateConfig(), epochs=240)
     manifest = dict(scope="XOR512 six regenerated seed-0 folds, one fixed model seed, 12 new fits; ranking only",
                     run_id=output.name, pid=os.getpid(), started_at=datetime.now(timezone.utc).isoformat(),

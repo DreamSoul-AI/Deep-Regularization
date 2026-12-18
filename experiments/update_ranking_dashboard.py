@@ -37,7 +37,7 @@ def main():
     p.add_argument('--output',type=Path,default=Path('docs/ranking-dashboard/512'))
     p.add_argument('--dashboard',type=Path,default=Path('docs/实验看板 Deep Regularization.md'))
     args=p.parse_args()
-    previous=json.loads(Path('docs/研究记录 Research Record/20261128-baseline-repairs/128/summary.json').read_text())
+    previous=json.loads(Path('docs/记录 Records/研究记录 Research Record/20261128-baseline-repairs/128/summary.json').read_text())
     planned=[name.replace('ours_','raw_snapshot_') for name in previous]
     planned+=['effective_gate_oct9_reference','public_512_defaults_rho200']
     cases={}

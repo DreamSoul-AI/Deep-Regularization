@@ -9,31 +9,71 @@ Research evidence and reproducibility notes. Consult the retained research index
 | 项目说明与使用 | [README.md](../README.md) |
 | 仓库专用工作约定 | [REPO.md](../REPO.md) |
 | 调研与证据 | [调研与证据](<调研与证据.md>) |
-| 开发与验证 | [开发与验证](<开发 Development/README.md>) |
+| 开发与验证 | [开发与验证](<开发 Development README.md>) |
 
 现行设计与计划从对应入口维护。历史开发、运行证据和研究素材按原有记录定位，保留实际日期、版本及证据来源。
 
 ## Deep Regularization 研究计划
 
 - [研究计划与实验协议](<研究计划 Research Plan Deep Regularization.md>)
-- [输入门控、LassoNet 与 ADMM 方法推导](<通用调研 General Search/通用调研 General Search Deep Regularization 输入门控与 LassoNet.md>)
-- [四候选文献、baseline 与 benchmark 对照](<文献调研 Literature Search/文献调研 Literature Search Deep Regularization.md>)
+- [输入门控、LassoNet 与 ADMM 方法推导](<通用调研 General Search Deep Regularization 输入门控与 LassoNet.md>)
+- [四候选文献、baseline 与 benchmark 对照](<文献调研 Literature Search Deep Regularization.md>)
 
 当前计划包含四个候选，以及 feature ranking、LassoFlexNet 协议下游效果两块正式实验。11月27日至28日完成候选一初测和配对基线。11月29日暂缓候选一，并启动候选二至四的排名验证。
 
-- [候选一 ranking 初测与实现记录](<研究记录 Research Record/2026年11月27日 候选一 Ranking 初测.md>)
-- [原方案500轮复现与四任务ranking总表](<研究记录 Research Record/2026年11月28日 原方案复现与候选一 Ranking 对照.md>)
-- [全部 ranking baseline、论文新增方法与运行限制](<研究记录 Research Record/2026年11月28日 Ranking Baseline 全量对照.md>)
-- [mRMR 修复、LassoFlexNet 本地实现与512维版本复核](<研究记录 Research Record/2026年11月28日 Baseline 修复与512维复核.md>)
-- [保持方法的有效 gate 512维 ranking 对照](<研究记录 Research Record/2026年11月28日 有效 gate 的512维 Ranking 对照.md>)
+- [候选一 ranking 初测与实现记录](<记录 Records/研究记录 Research Record/2026年11月27日 候选一 Ranking 初测.md>)
+- [原方案500轮复现与四任务ranking总表](<记录 Records/研究记录 Research Record/2026年11月28日 原方案复现与候选一 Ranking 对照.md>)
+- [全部 ranking baseline、论文新增方法与运行限制](<记录 Records/研究记录 Research Record/2026年11月28日 Ranking Baseline 全量对照.md>)
+- [mRMR 修复、LassoFlexNet 本地实现与512维版本复核](<记录 Records/研究记录 Research Record/2026年11月28日 Baseline 修复与512维复核.md>)
+- [保持方法的有效 gate 512维 ranking 对照](<记录 Records/研究记录 Research Record/2026年11月28日 有效 gate 的512维 Ranking 对照.md>)
 - [候选二至四配对排名与复跑入口](ranking-dashboard/candidate-followups/README.md)
-- [只扩散 Y 的条件生成、特征排名与 XOR 两列对照](<研究记录 Research Record/2026-11-30 Ring 条件生成维数对照.md>)
+- [只扩散 Y 的条件生成、特征排名与 XOR 两列对照](<记录 Records/研究记录 Research Record/2026-11-30 Ring 条件生成维数对照.md>)
 
 此前已完成 mRMR、本地 LassoFlexNet 数值二分类实现，以及512维 XOR/Ring 的固定设置比较。随后按报告恢复有效 gate 参照，并扩展到512维四任务全部既定方法。最新覆盖与结果见当前看板。10月原驱动及11月 A—L 源码仍未取得，下游实验尚未执行。
 
 ## 条件生成研究分篇
 
-- [2026-11-30 Ring 条件生成与维数对照](<研究记录 Research Record/2026-11-30 Ring 条件生成与维数对照.md>)
-- [2026-12-01 Ring 与 XOR 条件生成及 gate 对照](<研究记录 Research Record/2026-12-01 Ring 与 XOR 条件生成及 gate 对照.md>)
-- [2026-12-02 XOR 监督对照与 ADMM 排名轨迹](<研究记录 Research Record/2026-12-02 XOR 监督对照与 ADMM 排名轨迹.md>)
-- [2026-12-02 512维延迟软阈值与排名稳定性](<研究记录 Research Record/2026-12-02 512维延迟软阈值与排名稳定性.md>)
+- [2026-11-30 Ring 条件生成与维数对照](<记录 Records/研究记录 Research Record/2026-11-30 Ring 条件生成与维数对照.md>)
+- [2026-12-01 Ring 与 XOR 条件生成及 gate 对照](<记录 Records/研究记录 Research Record/2026-12-01 Ring 与 XOR 条件生成及 gate 对照.md>)
+- [2026-12-02 XOR 监督对照与 ADMM 排名轨迹](<记录 Records/研究记录 Research Record/2026-12-02 XOR 监督对照与 ADMM 排名轨迹.md>)
+- [2026-12-02 512维延迟软阈值与排名稳定性](<记录 Records/研究记录 Research Record/2026-12-02 512维延迟软阈值与排名稳定性.md>)
+
+
+## 当前文档与记录入口
+
+当前设计、计划、使用说明及各课题调研在本目录直接维护。按日记录归入 `记录 Records/`，分别沿开发、运行和研究记录定位。
+
+- [03cb8bf8d7043c540d6d](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/03cb8bf8d7043c540d6d.md>)
+- [09c329eb4dc449a35176](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/09c329eb4dc449a35176.md>)
+- [10d49f5d71b3e6f2281c](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/10d49f5d71b3e6f2281c.md>)
+- [228d406e90e0d931243b](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/228d406e90e0d931243b.md>)
+- [274ba2e5d2d07b856d30](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/274ba2e5d2d07b856d30.md>)
+- [2cfae8757e5b18e8b7cd](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/2cfae8757e5b18e8b7cd.md>)
+- [2e4b576d50e1a744fe70](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/2e4b576d50e1a744fe70.md>)
+- [3c9948a442aa23198d42](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/3c9948a442aa23198d42.md>)
+- [52997bc150d9ef5bb3fc](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/52997bc150d9ef5bb3fc.md>)
+- [52ad9334837743892872](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/52ad9334837743892872.md>)
+- [6579b792f9b5e37c885e](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/6579b792f9b5e37c885e.md>)
+- [7f6cf24a96adecb4dabf](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/7f6cf24a96adecb4dabf.md>)
+- [93a13b8e92afeffeff2f](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/93a13b8e92afeffeff2f.md>)
+- [a0aff02bd37153fe4ade](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/a0aff02bd37153fe4ade.md>)
+- [a4fa4fc9f6a7b5ef6371](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/a4fa4fc9f6a7b5ef6371.md>)
+- [abeb9636b67c61339f19](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/abeb9636b67c61339f19.md>)
+- [b217c867e11cbf8a28c9](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/b217c867e11cbf8a28c9.md>)
+- [baseline_128_table](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/baseline_128_table.md>)
+- [c48e64e51045964a3c30](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/c48e64e51045964a3c30.md>)
+- [d0abd25c8e1af38a09e0](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/d0abd25c8e1af38a09e0.md>)
+- [d85a623707eb7755fb7f](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/d85a623707eb7755fb7f.md>)
+- [da99f5730f69fcfd4891](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/da99f5730f69fcfd4891.md>)
+- [MEETING_REPORT](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/MEETING_REPORT.md>)
+- [PROVENANCE](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/PROVENANCE.md>)
+- [research 20260920-xor-ring-thread README](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/README.md>)
+- [TECHNICAL_APPENDIX](<记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/TECHNICAL_APPENDIX.md>)
+- [实验看板 Deep Regularization](<实验看板 Deep Regularization.md>)
+- [开发 Development README](<开发 Development README.md>)
+- [文献调研 Literature Search Deep Regularization](<文献调研 Literature Search Deep Regularization.md>)
+- [研究计划 Research Plan Deep Regularization](<研究计划 Research Plan Deep Regularization.md>)
+- [调研与证据](<调研与证据.md>)
+- [通用调研 General Search Deep Regularization 输入门控与 LassoNet](<通用调研 General Search Deep Regularization 输入门控与 LassoNet.md>)
+- [运行记录 Run Record](<记录 Records/运行记录 Run Record/>)
+- [研究记录 Research Record](<记录 Records/研究记录 Research Record/>)

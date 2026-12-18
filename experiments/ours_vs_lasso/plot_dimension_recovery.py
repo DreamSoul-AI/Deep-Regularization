@@ -13,7 +13,7 @@ else:
 
 ROOT = Path(__file__).resolve().parents[2]
 DOC = ROOT / 'docs/ours-vs-lasso/current-dropout'
-HIST = ROOT / 'docs/research/20260920-xor-ring-thread/sources/fefedf0d9c39bbd7f591.json'
+HIST = ROOT / 'docs/记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/fefedf0d9c39bbd7f591.json'
 REV = '555ba11e8872bd6618cd721bd3b08f7128db9e6b'
 DIMS = [128, 256, 512, 1024, 2048]
 STYLES = {

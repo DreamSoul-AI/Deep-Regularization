@@ -13,7 +13,7 @@
 
 平方版直排在六折中三折找回两个、三折找回一个真实特征。乘 A 后六折都找齐两个。此处 A 使用线性与平方两组对应权重共同的列范数。旧板上的 Random Forest 使用原始 512 列，本批为 100.00%。这套有效 Gate 的线性控制沿用了 10 月参照训练，原先的 adaptive thresholding 线是另外一套协议。
 
-Ring 的标签由两列到中心的平方距离是否落在一段区间决定。本次从保存的两列原始数据重算，完整吻合标签。六个训练折分别计算每列与标签的绝对 Pearson 相关，两个真特征用原始项时排在第 315–496 名，平方后每折都排前二。这个诊断与模型排名分开计算。历史 Legacy-poly2 还包含两两交叉项，只用其已有的 128 维结果作历史参照。 [数据生成器](../../../src/feature_selection_data.py#L31) · [历史版本核对](../../research/20260920-xor-ring-thread/MEETING_REPORT.md)
+Ring 的标签由两列到中心的平方距离是否落在一段区间决定。本次从保存的两列原始数据重算，完整吻合标签。六个训练折分别计算每列与标签的绝对 Pearson 相关，两个真特征用原始项时排在第 315–496 名，平方后每折都排前二。这个诊断与模型排名分开计算。历史 Legacy-poly2 还包含两两交叉项，只用其已有的 128 维结果作历史参照。 [数据生成器](../../../src/feature_selection_data.py#L31) · [历史版本核对](<../../记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/MEETING_REPORT.md>)
 
 ## LassoNet 配对协议
 
@@ -39,7 +39,7 @@ Ring 的标签由两列到中心的平方距离是否落在一段区间决定。
 
 XOR 另补了六折纯原始输入的对照，使用相同的有效 Gate 训练配置和初始化。用 A × Gate 排，原始、加平方、加平方和交叉三组都是 0/12。直接按 Gate 排，原始输入是 2/12，另两组都是 0/12。[原始输入逐折记录](gate-extension-summary.json)
 
-历史完整展开的 128 维配置给每个项独立 gate。主读出将线性和平方分数全给对应原始列，交叉各分一半。在该批保存模型上，平分求和、整项求和、取最大和 L2 在 XOR 上均为 100.00%，Ring 均为 83.33%。仅把同列线性和平方 gate 的幅度相乘时，两项分别为 0.00% 和 50.00%。[历史聚合实现](../../research/20260920-xor-ring-thread/sources/2c88066e61d0af3aec2a.py#L169) · [历史逐折结果](../../research/20260920-xor-ring-thread/sources/f33197d3350fcb1cdcdb.json)
+历史完整展开的 128 维配置给每个项独立 gate。主读出将线性和平方分数全给对应原始列，交叉各分一半。在该批保存模型上，平分求和、整项求和、取最大和 L2 在 XOR 上均为 100.00%，Ring 均为 83.33%。仅把同列线性和平方 gate 的幅度相乘时，两项分别为 0.00% 和 50.00%。[历史聚合实现](<../../记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/2c88066e61d0af3aec2a.py#L169>) · [历史逐折结果](<../../记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/sources/f33197d3350fcb1cdcdb.json>)
 
 ## 核验与复跑
 

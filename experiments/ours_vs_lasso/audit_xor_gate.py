@@ -27,14 +27,14 @@ def audit():
 
     cases = read("docs/ranking-dashboard/512/cases.json")
     old_cases = read("docs/ranking-dashboard/fixed-threshold-512/readout/cases.json")
-    effective_cases = read("docs/研究记录 Research Record/20261128-effective-gate-512/cases.json")
+    effective_cases = read("docs/记录 Records/研究记录 Research Record/20261128-effective-gate-512/cases.json")
     old_rows = read("docs/ranking-dashboard/fixed-threshold-512/readout/verified_results.jsonl", True)
-    effective_rows = read("docs/研究记录 Research Record/20261128-effective-gate-512/verified_results.jsonl", True)
+    effective_rows = read("docs/记录 Records/研究记录 Research Record/20261128-effective-gate-512/verified_results.jsonl", True)
     candidate_rows = read("docs/ranking-dashboard/candidate-followups/verified_folds.jsonl", True)
     polynomial = read("docs/ranking-dashboard/ring-polynomial-512/gate-extension-summary.json")
-    old_manifest = read("docs/研究记录 Research Record/20261128-baseline-repairs/512/raw-snapshot-manifest.json")
-    effective_manifest = read("docs/研究记录 Research Record/20261128-effective-gate-512/manifest.json")
-    certification = read("docs/研究记录 Research Record/20261128-effective-gate-512/checkpoint-verification.json")
+    old_manifest = read("docs/记录 Records/研究记录 Research Record/20261128-baseline-repairs/512/raw-snapshot-manifest.json")
+    effective_manifest = read("docs/记录 Records/研究记录 Research Record/20261128-effective-gate-512/manifest.json")
+    certification = read("docs/记录 Records/研究记录 Research Record/20261128-effective-gate-512/checkpoint-verification.json")
     readout_manifest = read("docs/ranking-dashboard/score-readout/512/manifest.json")
 
     def one(rows, **where):
