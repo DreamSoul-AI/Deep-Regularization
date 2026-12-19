@@ -1,0 +1,13 @@
+task,stage,seed,both,discrete_only,continuous_only,neither
+ring,short,0,3,2,0,1
+ring,short,1,1,0,5,0
+ring,short,2,0,1,0,5
+ring,long,0,3,2,0,1
+ring,long,1,2,0,3,1
+ring,long,2,1,0,1,4
+xor,short,0,0,0,0,6
+xor,short,1,0,0,0,6
+xor,short,2,0,2,0,4
+xor,long,0,0,0,0,6
+xor,long,1,0,0,0,6
+xor,long,2,0,2,0,4

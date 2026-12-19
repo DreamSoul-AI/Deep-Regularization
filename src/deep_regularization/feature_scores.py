@@ -63,17 +63,32 @@ def score_from_moments(first, second, mode):
     raise ValueError(f"Unknown score mode: {mode}")
 
 
-def ranking_score(parameters, mode, first=None, second=None):
+def input_column_norms(parameters, basis="linear"):
+    """L2 norm of the first-layer coefficients incident to each original feature."""
+    weight = parameters["layers.1.weight"].detach()
+    if basis == "square":
+        return torch.cat((weight, parameters["square_weight"].detach()), dim=0).norm(dim=0)
+    if basis == "cross":
+        squared_weights = weight.square()
+        other_effective = squared_weights * parameters["gate"].detach().square()
+        other_energy = (other_effective.sum(dim=1, keepdim=True) - other_effective).clamp_min(0)
+        return (squared_weights * (1 + other_energy)).sum(dim=0).sqrt()
+    if basis != "linear":
+        raise ValueError(f"Unknown input basis: {basis}")
+    return weight.norm(dim=0)
+
+
+def ranking_score(parameters, mode, first=None, second=None, *, basis="linear"):
     """Evaluate the threshold score at the final model for feature ranking."""
     if mode == "column_norm":
-        return parameters["layers.1.weight"].detach().norm(dim=0) + 1e-8
+        return input_column_norms(parameters, basis) + 1e-8
     base_mode = mode.removeprefix("column_norm_")
     if base_mode in ("gate", "gate_only", "gate_adaptive"):
         score = parameters["gate"].detach().abs()
     else:
         score = score_from_moments(first, second, base_mode).detach().abs()
     if mode.startswith("column_norm_"):
-        score = score * parameters["layers.1.weight"].detach().norm(dim=0)
+        score = score * input_column_norms(parameters, basis)
     return score
 
 

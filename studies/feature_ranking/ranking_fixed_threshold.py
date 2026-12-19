@@ -12,20 +12,21 @@ import numpy as np
 from .baseline_suite import metrics
 from .ranking_score_ablation import TASKS
 from .ranking_threshold_ablation import SOFT_MODES
-from src.deep_regularization.feature_scores import ranking_score
-from src.deep_regularization.feature_selection import RankingConfig, fit_ranking
+from src.deep_regularization.feature_scores import input_column_norms, ranking_score
+from src.deep_regularization.feature_selection import SOFT_PENALTY_BOUNDS, RankingConfig, fit_ranking
 
 
 def save_readout(state, mode, case, apply_soft, *, divide_by_a=True):
-    score = ranking_score(state["model"], mode, state["first_moment"], state["second_moment"])
+    basis = state.get("basis", "linear")
+    score = ranking_score(state["model"], mode, state["first_moment"], state["second_moment"], basis=basis)
     if apply_soft:
         penalty = state["config"]["penalty"]
         if divide_by_a:
-            a = state["model"]["layers.1.weight"].norm(dim=0)
+            a = input_column_norms(state["model"], basis)
             penalty = penalty / (a + 1e-8)
         else:
             penalty = score.new_tensor(penalty)
-        threshold = penalty.clamp(1e-8, 0.5) / state["rho"]
+        threshold = penalty.clamp(*SOFT_PENALTY_BOUNDS) / state["rho"]
         score = (score - threshold).clamp_min(0)
     score = score.numpy()
     k = len(case["support"])

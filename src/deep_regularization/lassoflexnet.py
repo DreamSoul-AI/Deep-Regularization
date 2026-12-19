@@ -6,12 +6,13 @@ unreleased author code. ``paper_literal`` preserves printed Algorithm 2;
 The two maps differ: the printed map can violate the stated hierarchy.
 """
 from dataclasses import dataclass
+from math import sqrt
 
 import torch
 from torch import nn
 from torch.nn import functional as F
 import numpy as np
-from sklearn.tree import DecisionTreeClassifier
+from sklearn.tree import DecisionTreeClassifier, DecisionTreeRegressor
 
 IMPLEMENTATION_REVISION='figure8-feature-bottleneck-channel-residual-v2'
 
@@ -38,14 +39,15 @@ class PiecewiseLinearEncoding(nn.Module):
         self.register_buffer('valid', torch.as_tensor(valid, dtype=torch.bool))
 
     @classmethod
-    def fit(cls, x, y, bins=8, seed=1):
+    def fit(cls, x, y, bins=8, seed=1, *, regression=False):
         if bins < 2 or x.ndim != 2 or len(x) != len(y):
             raise ValueError('Require a training matrix, aligned labels and bins >= 2')
         d = x.shape[1]
         left, right = np.zeros((d,bins)), np.ones((d,bins))
         valid = np.zeros((d,bins), dtype=bool)
+        tree_type = DecisionTreeRegressor if regression else DecisionTreeClassifier
         for j in range(d):
-            tree = DecisionTreeClassifier(max_leaf_nodes=bins, random_state=seed)
+            tree = tree_type(max_leaf_nodes=bins, random_state=seed)
             tree.fit(x[:,j:j+1], y)
             thresholds = tree.tree_.threshold[tree.tree_.feature >= 0]
             edges = np.unique(np.r_[x[:,j].min(), thresholds, x[:,j].max()])
@@ -59,6 +61,22 @@ class PiecewiseLinearEncoding(nn.Module):
     def forward(self, x):
         encoded = ((x.unsqueeze(-1)-self.left)/(self.right-self.left).clamp_min(1e-12)).clamp(0,1)
         return encoded*self.valid
+
+    @property
+    def feature_shape(self):
+        return self.left.shape
+
+
+class LinearFeatureEncoding(nn.Module):
+    """One linear signal per feature at the same encoder width as PLE."""
+
+    def __init__(self, features, bins):
+        super().__init__()
+        self.feature_shape = (features, bins)
+        self.scale = 1 / sqrt(bins)
+
+    def forward(self, x):
+        return x.unsqueeze(-1).expand(-1, -1, self.feature_shape[1]) * self.scale
 
 
 class FeatureLinear(nn.Module):
@@ -106,19 +124,19 @@ class MixerBlock(nn.Module):
 
 
 class LassoFlexNet(nn.Module):
-    def __init__(self, encoder, config=FlexConfig()):
+    def __init__(self, encoder, config=FlexConfig(), *, outputs=1):
         super().__init__()
         self.encoder, self.config = encoder, config
-        d, bins = encoder.left.shape
+        d, bins = encoder.feature_shape
         self.pfe = nn.Sequential(FeatureLinear(d,bins,config.pfe_width),
             *[FeatureResidual(d,config.pfe_width,config.dropout) for _ in range(config.pfe_layers)],
             FeatureLinear(d,config.pfe_width,config.embedding))
         self.standardize = nn.BatchNorm1d(d*config.embedding,affine=False)
-        self.beta = nn.Parameter(torch.zeros(d))
+        self.beta = nn.Parameter(torch.zeros(d) if outputs == 1 else torch.zeros(d,outputs))
         self.blocks = nn.ModuleList([MixerBlock(d,config.embedding,config.mixer_hidden,
                                       config.dropout,first=i==0) for i in range(config.mixer_blocks)])
-        self.head = nn.Linear(config.embedding,1)
-        self.intercept = nn.Parameter(torch.zeros(()))
+        self.head = nn.Linear(config.embedding,outputs)
+        self.intercept = nn.Parameter(torch.zeros(()) if outputs == 1 else torch.zeros(outputs))
 
     @property
     def constrained_weight(self):
@@ -135,7 +153,11 @@ class LassoFlexNet(nn.Module):
         return skip+self.config.tau*self.head(z.mean(1)).squeeze(-1)
 
     def hierarchy_violation(self):
-        return (self.constrained_weight.abs().amax(0)-self.config.hierarchy*self.beta.abs()).clamp_min(0).amax()
+        return (self.constrained_weight.abs().amax(0)-self.config.hierarchy*beta_strength(self.beta)).clamp_min(0).amax()
+
+
+def beta_strength(beta):
+    return beta.abs() if beta.ndim == 1 else beta.norm(dim=1)
 
 
 def soft_threshold(value, threshold):
@@ -144,9 +166,13 @@ def soft_threshold(value, threshold):
 
 def sequential_prox(beta_ema, weight_ema, beta_threshold, weight_threshold, hierarchy):
     """Exact coordinatewise prox for the separate, bounded W problem in §5."""
-    beta = soft_threshold(beta_ema,beta_threshold)
+    if beta_ema.ndim == 1:
+        beta = soft_threshold(beta_ema,beta_threshold)
+    else:
+        shrink = (1-beta_threshold/beta_strength(beta_ema).clamp_min(1e-12)).clamp_min(0)
+        beta = beta_ema*shrink[:,None]
     weight = soft_threshold(weight_ema,weight_threshold)
-    cap = hierarchy*beta.abs()
+    cap = hierarchy*beta_strength(beta)
     return beta,weight.sign()*torch.minimum(weight.abs(),cap.unsqueeze(0))
 
 
@@ -181,6 +207,8 @@ class SequentialEMA:
     def __init__(self, model, decay=.99, mode='sequential_feasible'):
         if mode not in ('sequential_feasible','paper_literal'):
             raise ValueError(mode)
+        if mode == 'paper_literal' and model.beta.ndim != 1:
+            raise ValueError('Printed Algorithm 2 supports scalar outputs only')
         self.model,self.decay,self.mode = model,decay,mode
         self.beta = model.beta.detach().clone()
         self.weight = model.constrained_weight.detach().clone()
@@ -197,7 +225,7 @@ class SequentialEMA:
         beta,weight = self.model.beta,self.model.constrained_weight
         self.beta.lerp_(beta,1-self.decay)
         self.weight.lerp_(weight,1-self.decay)
-        threshold = penalty*self.adaptive_step(beta,optimizer)
+        threshold = penalty*self.beta_adaptive_step(optimizer)
         if self.mode == 'paper_literal':
             b,w = printed_algorithm2(beta,weight,self.beta,self.weight,threshold,self.model.config.hierarchy)
         else:
@@ -205,6 +233,10 @@ class SequentialEMA:
                                   penalty*self.adaptive_step(weight,optimizer),self.model.config.hierarchy)
         beta.copy_(b)
         weight.copy_(w)
+
+    def beta_adaptive_step(self, optimizer):
+        step = self.adaptive_step(self.model.beta, optimizer)
+        return step if step.ndim == 1 else step.mean(dim=1)
 
     def state_dict(self):
         return dict(beta=self.beta.clone(),weight=self.weight.clone())
