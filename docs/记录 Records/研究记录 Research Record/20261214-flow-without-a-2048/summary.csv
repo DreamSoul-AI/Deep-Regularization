@@ -1,0 +1,9 @@
+task,arm,readout,hits,n,median_worse_rank,median_first_active_z,median_last_active_z,median_dev
+ring,adaptive,effective,6,6,2.0,330.0,51.0,0.2999149262905121
+ring,adaptive,gate,6,6,2.0,330.0,51.0,0.2999149262905121
+ring,uniform,effective,3,6,2.5,2048.0,2.5,1.406749427318573
+ring,uniform,gate,0,6,172.0,2048.0,2.5,1.406749427318573
+xor,adaptive,effective,4,6,2.0,2.0,19.5,0.14927908033132553
+xor,adaptive,gate,4,6,2.0,2.0,19.5,0.14927908033132553
+xor,uniform,effective,1,6,570.5,2048.0,1.0,1.1748567819595337
+xor,uniform,gate,2,6,693.5,2048.0,1.0,1.1748567819595337

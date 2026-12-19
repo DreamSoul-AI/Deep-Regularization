@@ -1,0 +1,130 @@
+{
+  "rows": [
+    {
+      "task": "ring",
+      "arm": "direct_ce",
+      "folds": 6,
+      "warm_both": 6,
+      "C0_both": 6,
+      "ADMM_both": 2,
+      "replay_verified": 6,
+      "model_bitwise_equal": 6,
+      "no_admm_better": 4,
+      "admm_better": 0,
+      "policy_both": {
+        "original_auto": 2,
+        "add_C0": 6,
+        "add_warmup": 6,
+        "add_both": 6
+      },
+      "policy_eligible": 6,
+      "five_candidate_oracle_both": 6
+    },
+    {
+      "task": "ring",
+      "arm": "gaussian_endpoint_mse",
+      "folds": 6,
+      "warm_both": 6,
+      "C0_both": 6,
+      "ADMM_both": 3,
+      "replay_verified": 6,
+      "model_bitwise_equal": 6,
+      "no_admm_better": 3,
+      "admm_better": 0,
+      "policy_both": {
+        "original_auto": 3,
+        "add_C0": 3,
+        "add_warmup": 6,
+        "add_both": 6
+      },
+      "policy_eligible": 6,
+      "five_candidate_oracle_both": 6
+    },
+    {
+      "task": "ring",
+      "arm": "discrete_posterior_ce",
+      "folds": 6,
+      "warm_both": 6,
+      "C0_both": 6,
+      "ADMM_both": 5,
+      "replay_verified": 6,
+      "model_bitwise_equal": 6,
+      "no_admm_better": 1,
+      "admm_better": 0,
+      "policy_both": {
+        "original_auto": 5,
+        "add_C0": 6,
+        "add_warmup": 6,
+        "add_both": 6
+      },
+      "policy_eligible": 6,
+      "five_candidate_oracle_both": 6
+    },
+    {
+      "task": "xor",
+      "arm": "direct_ce",
+      "folds": 6,
+      "warm_both": 0,
+      "C0_both": 0,
+      "ADMM_both": 0,
+      "replay_verified": 6,
+      "model_bitwise_equal": 6,
+      "no_admm_better": 0,
+      "admm_better": 0,
+      "policy_both": {
+        "original_auto": 0,
+        "add_C0": 0,
+        "add_warmup": 0,
+        "add_both": 0
+      },
+      "policy_eligible": 6,
+      "five_candidate_oracle_both": 0
+    },
+    {
+      "task": "xor",
+      "arm": "gaussian_endpoint_mse",
+      "folds": 6,
+      "warm_both": 0,
+      "C0_both": 0,
+      "ADMM_both": 0,
+      "replay_verified": 6,
+      "model_bitwise_equal": 6,
+      "no_admm_better": 0,
+      "admm_better": 0,
+      "policy_both": {
+        "original_auto": 0,
+        "add_C0": 0,
+        "add_warmup": 0,
+        "add_both": 0
+      },
+      "policy_eligible": 6,
+      "five_candidate_oracle_both": 0
+    },
+    {
+      "task": "xor",
+      "arm": "discrete_posterior_ce",
+      "folds": 6,
+      "warm_both": 0,
+      "C0_both": 0,
+      "ADMM_both": 0,
+      "replay_verified": 6,
+      "model_bitwise_equal": 6,
+      "no_admm_better": 0,
+      "admm_better": 0,
+      "policy_both": {
+        "original_auto": 0,
+        "add_C0": 0,
+        "add_warmup": 0,
+        "add_both": 0
+      },
+      "policy_eligible": 6,
+      "five_candidate_oracle_both": 0
+    }
+  ],
+  "paired_cases": 36,
+  "historical_verified": 36,
+  "bitwise_replays": 36,
+  "exact_comparison_definition": "per-tensor maximum absolute numeric difference equals zero; not serialized-file byte equality",
+  "warm_max_abs": 0.0,
+  "model_max_abs": 0.0
+}

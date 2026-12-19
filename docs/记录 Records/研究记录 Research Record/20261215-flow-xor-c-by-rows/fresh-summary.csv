@@ -1,0 +1,3 @@
+n,selected_mult,folds,original_top2,selected_top2,gained,lost,original_learned,selected_learned,seed_deltas
+705,1.0,18,2,2,0,0,2,2,0 0 0 0 0 0
+2820,1.0,18,17,17,0,0,17,17,0 0 0 0 0 0

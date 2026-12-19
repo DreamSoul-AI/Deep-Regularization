@@ -1,0 +1,952 @@
+{
+  "status": "verified",
+  "groups": 108,
+  "paired_folds_per_task": 18,
+  "data_model_seed_blocks": 3,
+  "checkpoints_verified": 216,
+  "seed0_replay_max_abs": 0.0,
+  "data_cases_verified": 36,
+  "summary": [
+    {
+      "task": "ring",
+      "stage": "warm",
+      "steps": 0,
+      "arm": "direct_ce",
+      "both_top2": 14,
+      "folds": 18,
+      "seed0": 6,
+      "new_seeds_1_2": 8
+    },
+    {
+      "task": "ring",
+      "stage": "warm",
+      "steps": 0,
+      "arm": "gaussian_endpoint_mse",
+      "both_top2": 14,
+      "folds": 18,
+      "seed0": 6,
+      "new_seeds_1_2": 8
+    },
+    {
+      "task": "ring",
+      "stage": "warm",
+      "steps": 0,
+      "arm": "discrete_posterior_ce",
+      "both_top2": 15,
+      "folds": 18,
+      "seed0": 6,
+      "new_seeds_1_2": 9
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "steps": 6000,
+      "arm": "direct_ce",
+      "both_top2": 4,
+      "folds": 18,
+      "seed0": 2,
+      "new_seeds_1_2": 2
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "steps": 6000,
+      "arm": "gaussian_endpoint_mse",
+      "both_top2": 9,
+      "folds": 18,
+      "seed0": 3,
+      "new_seeds_1_2": 6
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "steps": 6000,
+      "arm": "discrete_posterior_ce",
+      "both_top2": 7,
+      "folds": 18,
+      "seed0": 5,
+      "new_seeds_1_2": 2
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "steps": 12000,
+      "arm": "direct_ce",
+      "both_top2": 5,
+      "folds": 18,
+      "seed0": 2,
+      "new_seeds_1_2": 3
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "steps": 12000,
+      "arm": "gaussian_endpoint_mse",
+      "both_top2": 10,
+      "folds": 18,
+      "seed0": 3,
+      "new_seeds_1_2": 7
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "steps": 12000,
+      "arm": "discrete_posterior_ce",
+      "both_top2": 8,
+      "folds": 18,
+      "seed0": 5,
+      "new_seeds_1_2": 3
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "steps": 0,
+      "arm": "direct_ce",
+      "both_top2": 0,
+      "folds": 18,
+      "seed0": 0,
+      "new_seeds_1_2": 0
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "steps": 0,
+      "arm": "gaussian_endpoint_mse",
+      "both_top2": 0,
+      "folds": 18,
+      "seed0": 0,
+      "new_seeds_1_2": 0
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "steps": 0,
+      "arm": "discrete_posterior_ce",
+      "both_top2": 0,
+      "folds": 18,
+      "seed0": 0,
+      "new_seeds_1_2": 0
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "steps": 6000,
+      "arm": "direct_ce",
+      "both_top2": 0,
+      "folds": 18,
+      "seed0": 0,
+      "new_seeds_1_2": 0
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "steps": 6000,
+      "arm": "gaussian_endpoint_mse",
+      "both_top2": 0,
+      "folds": 18,
+      "seed0": 0,
+      "new_seeds_1_2": 0
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "steps": 6000,
+      "arm": "discrete_posterior_ce",
+      "both_top2": 2,
+      "folds": 18,
+      "seed0": 0,
+      "new_seeds_1_2": 2
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "steps": 12000,
+      "arm": "direct_ce",
+      "both_top2": 1,
+      "folds": 18,
+      "seed0": 0,
+      "new_seeds_1_2": 1
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "steps": 12000,
+      "arm": "gaussian_endpoint_mse",
+      "both_top2": 0,
+      "folds": 18,
+      "seed0": 0,
+      "new_seeds_1_2": 0
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "steps": 12000,
+      "arm": "discrete_posterior_ce",
+      "both_top2": 2,
+      "folds": 18,
+      "seed0": 0,
+      "new_seeds_1_2": 2
+    }
+  ],
+  "per_seed": [
+    {
+      "task": "ring",
+      "stage": "warm",
+      "arm": "direct_ce",
+      "seed": 0,
+      "both_top2": 6,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "warm",
+      "arm": "direct_ce",
+      "seed": 1,
+      "both_top2": 6,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "warm",
+      "arm": "direct_ce",
+      "seed": 2,
+      "both_top2": 2,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "warm",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 0,
+      "both_top2": 6,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "warm",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 1,
+      "both_top2": 5,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "warm",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 2,
+      "both_top2": 3,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "warm",
+      "arm": "discrete_posterior_ce",
+      "seed": 0,
+      "both_top2": 6,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "warm",
+      "arm": "discrete_posterior_ce",
+      "seed": 1,
+      "both_top2": 6,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "warm",
+      "arm": "discrete_posterior_ce",
+      "seed": 2,
+      "both_top2": 3,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "arm": "direct_ce",
+      "seed": 0,
+      "both_top2": 2,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "arm": "direct_ce",
+      "seed": 1,
+      "both_top2": 2,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "arm": "direct_ce",
+      "seed": 2,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 0,
+      "both_top2": 3,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 1,
+      "both_top2": 6,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 2,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "arm": "discrete_posterior_ce",
+      "seed": 0,
+      "both_top2": 5,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "arm": "discrete_posterior_ce",
+      "seed": 1,
+      "both_top2": 1,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "arm": "discrete_posterior_ce",
+      "seed": 2,
+      "both_top2": 1,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "arm": "direct_ce",
+      "seed": 0,
+      "both_top2": 2,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "arm": "direct_ce",
+      "seed": 1,
+      "both_top2": 3,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "arm": "direct_ce",
+      "seed": 2,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 0,
+      "both_top2": 3,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 1,
+      "both_top2": 5,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 2,
+      "both_top2": 2,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "arm": "discrete_posterior_ce",
+      "seed": 0,
+      "both_top2": 5,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "arm": "discrete_posterior_ce",
+      "seed": 1,
+      "both_top2": 2,
+      "folds": 6
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "arm": "discrete_posterior_ce",
+      "seed": 2,
+      "both_top2": 1,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "arm": "direct_ce",
+      "seed": 0,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "arm": "direct_ce",
+      "seed": 1,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "arm": "direct_ce",
+      "seed": 2,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 0,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 1,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 2,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "arm": "discrete_posterior_ce",
+      "seed": 0,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "arm": "discrete_posterior_ce",
+      "seed": 1,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "warm",
+      "arm": "discrete_posterior_ce",
+      "seed": 2,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "arm": "direct_ce",
+      "seed": 0,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "arm": "direct_ce",
+      "seed": 1,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "arm": "direct_ce",
+      "seed": 2,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 0,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 1,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 2,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "arm": "discrete_posterior_ce",
+      "seed": 0,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "arm": "discrete_posterior_ce",
+      "seed": 1,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "arm": "discrete_posterior_ce",
+      "seed": 2,
+      "both_top2": 2,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "arm": "direct_ce",
+      "seed": 0,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "arm": "direct_ce",
+      "seed": 1,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "arm": "direct_ce",
+      "seed": 2,
+      "both_top2": 1,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 0,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 1,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 2,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "arm": "discrete_posterior_ce",
+      "seed": 0,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "arm": "discrete_posterior_ce",
+      "seed": 1,
+      "both_top2": 0,
+      "folds": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "arm": "discrete_posterior_ce",
+      "seed": 2,
+      "both_top2": 2,
+      "folds": 6
+    }
+  ],
+  "duration_changes": [
+    {
+      "task": "ring",
+      "arm": "direct_ce",
+      "seed": 0,
+      "gains": 0,
+      "losses": 0,
+      "kept": 2,
+      "misses": 4
+    },
+    {
+      "task": "ring",
+      "arm": "direct_ce",
+      "seed": 1,
+      "gains": 1,
+      "losses": 0,
+      "kept": 2,
+      "misses": 3
+    },
+    {
+      "task": "ring",
+      "arm": "direct_ce",
+      "seed": 2,
+      "gains": 0,
+      "losses": 0,
+      "kept": 0,
+      "misses": 6
+    },
+    {
+      "task": "ring",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 0,
+      "gains": 0,
+      "losses": 0,
+      "kept": 3,
+      "misses": 3
+    },
+    {
+      "task": "ring",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 1,
+      "gains": 0,
+      "losses": 1,
+      "kept": 5,
+      "misses": 0
+    },
+    {
+      "task": "ring",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 2,
+      "gains": 2,
+      "losses": 0,
+      "kept": 0,
+      "misses": 4
+    },
+    {
+      "task": "ring",
+      "arm": "discrete_posterior_ce",
+      "seed": 0,
+      "gains": 0,
+      "losses": 0,
+      "kept": 5,
+      "misses": 1
+    },
+    {
+      "task": "ring",
+      "arm": "discrete_posterior_ce",
+      "seed": 1,
+      "gains": 1,
+      "losses": 0,
+      "kept": 1,
+      "misses": 4
+    },
+    {
+      "task": "ring",
+      "arm": "discrete_posterior_ce",
+      "seed": 2,
+      "gains": 0,
+      "losses": 0,
+      "kept": 1,
+      "misses": 5
+    },
+    {
+      "task": "xor",
+      "arm": "direct_ce",
+      "seed": 0,
+      "gains": 0,
+      "losses": 0,
+      "kept": 0,
+      "misses": 6
+    },
+    {
+      "task": "xor",
+      "arm": "direct_ce",
+      "seed": 1,
+      "gains": 0,
+      "losses": 0,
+      "kept": 0,
+      "misses": 6
+    },
+    {
+      "task": "xor",
+      "arm": "direct_ce",
+      "seed": 2,
+      "gains": 1,
+      "losses": 0,
+      "kept": 0,
+      "misses": 5
+    },
+    {
+      "task": "xor",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 0,
+      "gains": 0,
+      "losses": 0,
+      "kept": 0,
+      "misses": 6
+    },
+    {
+      "task": "xor",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 1,
+      "gains": 0,
+      "losses": 0,
+      "kept": 0,
+      "misses": 6
+    },
+    {
+      "task": "xor",
+      "arm": "gaussian_endpoint_mse",
+      "seed": 2,
+      "gains": 0,
+      "losses": 0,
+      "kept": 0,
+      "misses": 6
+    },
+    {
+      "task": "xor",
+      "arm": "discrete_posterior_ce",
+      "seed": 0,
+      "gains": 0,
+      "losses": 0,
+      "kept": 0,
+      "misses": 6
+    },
+    {
+      "task": "xor",
+      "arm": "discrete_posterior_ce",
+      "seed": 1,
+      "gains": 0,
+      "losses": 0,
+      "kept": 0,
+      "misses": 6
+    },
+    {
+      "task": "xor",
+      "arm": "discrete_posterior_ce",
+      "seed": 2,
+      "gains": 0,
+      "losses": 0,
+      "kept": 2,
+      "misses": 4
+    }
+  ],
+  "discrete_continuous_pairs": [
+    {
+      "task": "ring",
+      "stage": "short",
+      "seed": 0,
+      "both": 3,
+      "discrete_only": 2,
+      "continuous_only": 0,
+      "neither": 1
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "seed": 1,
+      "both": 1,
+      "discrete_only": 0,
+      "continuous_only": 5,
+      "neither": 0
+    },
+    {
+      "task": "ring",
+      "stage": "short",
+      "seed": 2,
+      "both": 0,
+      "discrete_only": 1,
+      "continuous_only": 0,
+      "neither": 5
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "seed": 0,
+      "both": 3,
+      "discrete_only": 2,
+      "continuous_only": 0,
+      "neither": 1
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "seed": 1,
+      "both": 2,
+      "discrete_only": 0,
+      "continuous_only": 3,
+      "neither": 1
+    },
+    {
+      "task": "ring",
+      "stage": "long",
+      "seed": 2,
+      "both": 1,
+      "discrete_only": 0,
+      "continuous_only": 1,
+      "neither": 4
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "seed": 0,
+      "both": 0,
+      "discrete_only": 0,
+      "continuous_only": 0,
+      "neither": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "seed": 1,
+      "both": 0,
+      "discrete_only": 0,
+      "continuous_only": 0,
+      "neither": 6
+    },
+    {
+      "task": "xor",
+      "stage": "short",
+      "seed": 2,
+      "both": 0,
+      "discrete_only": 2,
+      "continuous_only": 0,
+      "neither": 4
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "seed": 0,
+      "both": 0,
+      "discrete_only": 0,
+      "continuous_only": 0,
+      "neither": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "seed": 1,
+      "both": 0,
+      "discrete_only": 0,
+      "continuous_only": 0,
+      "neither": 6
+    },
+    {
+      "task": "xor",
+      "stage": "long",
+      "seed": 2,
+      "both": 0,
+      "discrete_only": 2,
+      "continuous_only": 0,
+      "neither": 4
+    }
+  ],
+  "candidate_coverage": [
+    {
+      "task": "ring",
+      "arm": "direct_ce",
+      "folds": 18,
+      "any_positive_candidate_double": 6,
+      "actual_auto_double": 4
+    },
+    {
+      "task": "ring",
+      "arm": "gaussian_endpoint_mse",
+      "folds": 18,
+      "any_positive_candidate_double": 13,
+      "actual_auto_double": 9
+    },
+    {
+      "task": "ring",
+      "arm": "discrete_posterior_ce",
+      "folds": 18,
+      "any_positive_candidate_double": 9,
+      "actual_auto_double": 7
+    },
+    {
+      "task": "xor",
+      "arm": "direct_ce",
+      "folds": 18,
+      "any_positive_candidate_double": 0,
+      "actual_auto_double": 0
+    },
+    {
+      "task": "xor",
+      "arm": "gaussian_endpoint_mse",
+      "folds": 18,
+      "any_positive_candidate_double": 0,
+      "actual_auto_double": 0
+    },
+    {
+      "task": "xor",
+      "arm": "discrete_posterior_ce",
+      "folds": 18,
+      "any_positive_candidate_double": 2,
+      "actual_auto_double": 2
+    }
+  ],
+  "exit_receipt": {
+    "pid": 35836,
+    "job": "pid:35836@1797629898147",
+    "exit_code": 0,
+    "trajectory_rows": 108,
+    "worker_exited": true,
+    "elapsed_seconds": 3465.5228724,
+    "launcher_error": null
+  }
+}

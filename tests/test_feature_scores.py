@@ -3,8 +3,8 @@ import os
 from pathlib import Path
 import subprocess
 import torch
-from src.feature_selection import GatedMLP, RankingConfig, cubic_scale, fit_ranking
-from src.feature_scores import gate_score_moments, score_from_moments, classification_loss, importance_scaling, ranking_score
+from src.deep_regularization.feature_selection import GatedMLP, RankingConfig, cubic_scale, fit_ranking
+from src.deep_regularization.feature_scores import gate_score_moments, score_from_moments, classification_loss, importance_scaling, ranking_score
 
 
 class ScoreTests(unittest.TestCase):
@@ -52,7 +52,7 @@ class ScoreTests(unittest.TestCase):
         torch.testing.assert_close(gate["z"], weighted["z"], rtol=0, atol=0)
 
     def test_legacy_training_matches_fixed_original_parameters(self):
-        from experiments.legacy_ranking_reference import COMMIT, load_reference, train_reference
+        from studies.feature_ranking.legacy_ranking_reference import COMMIT, load_reference, train_reference
         root = Path(__file__).resolve().parents[1]
         available = subprocess.run(
             ["git", "-c", f"safe.directory={root.as_posix()}", "cat-file", "-e",

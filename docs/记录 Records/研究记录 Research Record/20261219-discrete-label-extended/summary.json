@@ -1,0 +1,356 @@
+{
+  "covertype": [
+    {
+      "condition": "covtype-random_feats-50",
+      "width": 108,
+      "budget": 54,
+      "all_columns": [
+        0.9116718173027039,
+        0.9129712581634521,
+        0.9115427136421204
+      ],
+      "values": {
+        "direct_ce": [
+          0.9274631142616272,
+          0.926180899143219,
+          0.9265337586402893
+        ],
+        "gaussian_endpoint_mse": [
+          0.925621509552002,
+          0.9240897297859192,
+          0.9256559610366821
+        ],
+        "discrete_posterior_ce": [
+          0.9280225038528442,
+          0.9261292815208435,
+          0.9258624911308289
+        ]
+      },
+      "discrete_minus_continuous_pp": [
+        0.24009943008422852,
+        0.20395517349243164,
+        0.02065300941467285
+      ],
+      "discrete_minus_ce_pp": [
+        0.0559389591217041,
+        -0.005161762237548828,
+        -0.06712675094604492
+      ],
+      "overlap_discrete_continuous": 46
+    },
+    {
+      "condition": "covtype-random_feats-75",
+      "width": 216,
+      "budget": 54,
+      "all_columns": [
+        0.883789598941803,
+        0.8839789032936096,
+        0.8872060179710388
+      ],
+      "values": {
+        "direct_ce": [
+          0.9233840703964233,
+          0.9215596914291382,
+          0.9233840703964233
+        ],
+        "gaussian_endpoint_mse": [
+          0.9274975657463074,
+          0.9248814582824707,
+          0.9266714453697205
+        ],
+        "discrete_posterior_ce": [
+          0.9263788461685181,
+          0.9241241812705994,
+          0.9279020428657532
+        ]
+      },
+      "discrete_minus_continuous_pp": [
+        -0.11187195777893066,
+        -0.07572770118713379,
+        0.12305974960327148
+      ],
+      "discrete_minus_ce_pp": [
+        0.29947757720947266,
+        0.25644898414611816,
+        0.4517972469329834
+      ],
+      "overlap_discrete_continuous": 41
+    },
+    {
+      "condition": "covtype-secondorder_feats-50",
+      "width": 108,
+      "budget": 54,
+      "all_columns": [
+        0.926559567451477,
+        0.927204966545105,
+        0.9261465072631836
+      ],
+      "values": {
+        "direct_ce": [
+          0.9281516075134277,
+          0.9271361231803894,
+          0.9267488718032837
+        ],
+        "gaussian_endpoint_mse": [
+          0.9267574548721313,
+          0.9247351288795471,
+          0.9267660975456238
+        ],
+        "discrete_posterior_ce": [
+          0.9285732507705688,
+          0.9275578260421753,
+          0.9272480010986328
+        ]
+      },
+      "discrete_minus_continuous_pp": [
+        0.18157958984375,
+        0.2822697162628174,
+        0.04819035530090332
+      ],
+      "discrete_minus_ce_pp": [
+        0.04216432571411133,
+        0.04217028617858887,
+        0.04991292953491211
+      ],
+      "overlap_discrete_continuous": 44
+    },
+    {
+      "condition": "covtype-secondorder_feats-75",
+      "width": 216,
+      "budget": 54,
+      "all_columns": [
+        0.9264907240867615,
+        0.9238229393959045,
+        0.9260862469673157
+      ],
+      "values": {
+        "direct_ce": [
+          0.927385687828064,
+          0.9254666566848755,
+          0.9275320172309875
+        ],
+        "gaussian_endpoint_mse": [
+          0.9251740574836731,
+          0.9259485602378845,
+          0.9266111850738525
+        ],
+        "discrete_posterior_ce": [
+          0.9292272925376892,
+          0.9260517954826355,
+          0.9274114966392517
+        ]
+      },
+      "discrete_minus_continuous_pp": [
+        0.40532350540161133,
+        0.010323524475097656,
+        0.08003115653991699
+      ],
+      "discrete_minus_ce_pp": [
+        0.18416047096252441,
+        0.05851387977600098,
+        -0.012052059173583984
+      ],
+      "overlap_discrete_continuous": 40
+    }
+  ],
+  "synthetic": [
+    {
+      "task": "ring",
+      "dimension": 512,
+      "arm": "direct_ce",
+      "both": 6,
+      "folds": 6,
+      "truth_recall": 1.0,
+      "any_candidate_both": 6,
+      "missed_by_selection": 0,
+      "warm_both": 6
+    },
+    {
+      "task": "ring",
+      "dimension": 512,
+      "arm": "gaussian_endpoint_mse",
+      "both": 6,
+      "folds": 6,
+      "truth_recall": 1.0,
+      "any_candidate_both": 6,
+      "missed_by_selection": 0,
+      "warm_both": 6
+    },
+    {
+      "task": "ring",
+      "dimension": 512,
+      "arm": "discrete_posterior_ce",
+      "both": 6,
+      "folds": 6,
+      "truth_recall": 1.0,
+      "any_candidate_both": 6,
+      "missed_by_selection": 0,
+      "warm_both": 6
+    },
+    {
+      "task": "ring",
+      "dimension": 1024,
+      "arm": "direct_ce",
+      "both": 6,
+      "folds": 6,
+      "truth_recall": 1.0,
+      "any_candidate_both": 6,
+      "missed_by_selection": 0,
+      "warm_both": 6
+    },
+    {
+      "task": "ring",
+      "dimension": 1024,
+      "arm": "gaussian_endpoint_mse",
+      "both": 6,
+      "folds": 6,
+      "truth_recall": 1.0,
+      "any_candidate_both": 6,
+      "missed_by_selection": 0,
+      "warm_both": 6
+    },
+    {
+      "task": "ring",
+      "dimension": 1024,
+      "arm": "discrete_posterior_ce",
+      "both": 6,
+      "folds": 6,
+      "truth_recall": 1.0,
+      "any_candidate_both": 6,
+      "missed_by_selection": 0,
+      "warm_both": 6
+    },
+    {
+      "task": "ring",
+      "dimension": 2048,
+      "arm": "direct_ce",
+      "both": 2,
+      "folds": 6,
+      "truth_recall": 0.6666666666666666,
+      "any_candidate_both": 3,
+      "missed_by_selection": 1,
+      "warm_both": 6
+    },
+    {
+      "task": "ring",
+      "dimension": 2048,
+      "arm": "gaussian_endpoint_mse",
+      "both": 3,
+      "folds": 6,
+      "truth_recall": 0.75,
+      "any_candidate_both": 6,
+      "missed_by_selection": 3,
+      "warm_both": 6
+    },
+    {
+      "task": "ring",
+      "dimension": 2048,
+      "arm": "discrete_posterior_ce",
+      "both": 5,
+      "folds": 6,
+      "truth_recall": 0.9166666666666666,
+      "any_candidate_both": 6,
+      "missed_by_selection": 1,
+      "warm_both": 6
+    },
+    {
+      "task": "xor",
+      "dimension": 512,
+      "arm": "direct_ce",
+      "both": 6,
+      "folds": 6,
+      "truth_recall": 1.0,
+      "any_candidate_both": 6,
+      "missed_by_selection": 0,
+      "warm_both": 0
+    },
+    {
+      "task": "xor",
+      "dimension": 512,
+      "arm": "gaussian_endpoint_mse",
+      "both": 6,
+      "folds": 6,
+      "truth_recall": 1.0,
+      "any_candidate_both": 6,
+      "missed_by_selection": 0,
+      "warm_both": 0
+    },
+    {
+      "task": "xor",
+      "dimension": 512,
+      "arm": "discrete_posterior_ce",
+      "both": 6,
+      "folds": 6,
+      "truth_recall": 1.0,
+      "any_candidate_both": 6,
+      "missed_by_selection": 0,
+      "warm_both": 0
+    },
+    {
+      "task": "xor",
+      "dimension": 1024,
+      "arm": "direct_ce",
+      "both": 3,
+      "folds": 6,
+      "truth_recall": 0.5833333333333334,
+      "any_candidate_both": 3,
+      "missed_by_selection": 0,
+      "warm_both": 0
+    },
+    {
+      "task": "xor",
+      "dimension": 1024,
+      "arm": "gaussian_endpoint_mse",
+      "both": 2,
+      "folds": 6,
+      "truth_recall": 0.4166666666666667,
+      "any_candidate_both": 2,
+      "missed_by_selection": 0,
+      "warm_both": 0
+    },
+    {
+      "task": "xor",
+      "dimension": 1024,
+      "arm": "discrete_posterior_ce",
+      "both": 2,
+      "folds": 6,
+      "truth_recall": 0.3333333333333333,
+      "any_candidate_both": 2,
+      "missed_by_selection": 0,
+      "warm_both": 0
+    },
+    {
+      "task": "xor",
+      "dimension": 2048,
+      "arm": "direct_ce",
+      "both": 0,
+      "folds": 6,
+      "truth_recall": 0.0,
+      "any_candidate_both": 0,
+      "missed_by_selection": 0,
+      "warm_both": 0
+    },
+    {
+      "task": "xor",
+      "dimension": 2048,
+      "arm": "gaussian_endpoint_mse",
+      "both": 0,
+      "folds": 6,
+      "truth_recall": 0.0,
+      "any_candidate_both": 0,
+      "missed_by_selection": 0,
+      "warm_both": 0
+    },
+    {
+      "task": "xor",
+      "dimension": 2048,
+      "arm": "discrete_posterior_ce",
+      "both": 0,
+      "folds": 6,
+      "truth_recall": 0.0,
+      "any_candidate_both": 0,
+      "missed_by_selection": 0,
+      "warm_both": 0
+    }
+  ]
+}

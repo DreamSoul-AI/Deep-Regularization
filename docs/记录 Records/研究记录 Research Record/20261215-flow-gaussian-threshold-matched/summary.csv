@@ -1,0 +1,10 @@
+cohort,arm,folds,top2,first_all_z_zero,learned_pair,versus_four_gain,versus_four_loss,recovered_seven_only,kept_four_only
+existing,seven,6,4,1,4,4,2,4,0
+existing,four,6,2,6,2,0,0,0,2
+existing,four-matched,6,2,0,2,1,1,1,1
+new,seven,6,0,0,1,0,2,0,0
+new,four,6,2,6,2,0,0,0,2
+new,four-matched,6,4,0,4,2,0,0,2
+all,seven,12,4,1,5,4,4,4,0
+all,four,12,4,12,4,0,0,0,4
+all,four-matched,12,6,0,6,3,1,1,3
