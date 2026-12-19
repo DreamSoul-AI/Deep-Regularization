@@ -1,0 +1,17 @@
+dim,task,arm,n,hit,median_worse_rank
+1024,ring,LayerNorm-static,6,4,2.0
+1024,ring,LayerNorm-time,6,4,2.0
+1024,ring,RMSNorm-static,6,6,2.0
+1024,ring,RMSNorm-time,6,6,2.0
+1024,xor,LayerNorm-static,6,6,2.0
+1024,xor,LayerNorm-time,6,6,2.0
+1024,xor,RMSNorm-static,6,6,2.0
+1024,xor,RMSNorm-time,6,6,2.0
+2048,ring,LayerNorm-static,6,6,2.0
+2048,ring,LayerNorm-time,6,5,2.0
+2048,ring,RMSNorm-static,6,4,2.0
+2048,ring,RMSNorm-time,6,5,2.0
+2048,xor,LayerNorm-static,6,4,2.0
+2048,xor,LayerNorm-time,6,0,1240.5
+2048,xor,RMSNorm-static,6,1,971.5
+2048,xor,RMSNorm-time,6,3,70.0

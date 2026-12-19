@@ -1,0 +1,6 @@
+dim,folds,small_hits,large_hits,gained,lost,learned_gained,learned_lost
+32,18,18,18,0,0,0,0
+128,18,18,18,0,0,0,0
+512,18,18,18,0,0,0,0
+1024,18,18,18,0,0,0,0
+2048,18,6,14,8,0,9,0

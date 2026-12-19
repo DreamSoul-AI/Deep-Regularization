@@ -4,6 +4,7 @@
 
 ## Research notes
 
+- [512 维 Ring 与 XOR 的 ADMM 学习率复核](<docs/记录 Records/研究记录 Research Record/2026-12-02 512维 Ring 与 XOR 的 ADMM 学习率复核.md>)
 - [XOR / Ring 研究线程总结（2026-09-20）](<docs/记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/README.md>)
 - [会议汇报：承接 09/06 讨论](<docs/记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/MEETING_REPORT.md>)
 - [128 维全部 baseline 对照](<docs/记录 Records/研究记录 Research Record/research/20260920-xor-ring-thread/baseline_128_table.md>)
@@ -16,9 +17,16 @@
 python docs/research/20260920-xor-ring-thread/verify_bundle.py
 ```
 
-## Repository maintenance
+## 目录与入口
 
-See [repository conventions](REPO.md) and the [engineering document index](docs/README.md) for maintenance.
+| 路径 | 内容 |
+| --- | --- |
+| [`src/deep_regularization/`](src/deep_regularization/) | 模型、训练、正则化和特征评分 |
+| [`studies/feature_ranking/`](studies/feature_ranking/README.md) | 排序实验、baseline、复算和核验命令 |
+| [`tests/`](tests/) | 运行 `python -m unittest discover -s tests` |
+| [`docs/`](docs/README.md) | 实验看板、研究计划和历史证据 |
+
+协作从 [AGENTS.md](AGENTS.md) 进入，项目专用规则和历史路径见 [REPO.md](REPO.md)。
 
 ## Deep Regularization 研究计划
 

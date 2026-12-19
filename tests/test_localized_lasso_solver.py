@@ -3,7 +3,7 @@ import torch
 import numpy as np
 from scipy.spatial.distance import cdist
 
-from experiments.localized_lasso_solver import fit_localized
+from studies.feature_ranking.localized_lasso_solver import fit_localized
 
 
 class LocalizedSolverTests(unittest.TestCase):

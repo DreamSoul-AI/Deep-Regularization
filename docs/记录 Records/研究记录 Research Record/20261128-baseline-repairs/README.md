@@ -9,6 +9,6 @@
 - `flex-v2-literal-verification.json` 是印刷算法2违反 hierarchy 的单折诊断，未混入主表。
 - `source-hashes.json` 为执行/汇总源码的换行归一化哈希。训练时原始哈希另在 manifest 保留。
 
-标准库指标核验入口：`python experiments/verify_baseline_evidence.py "docs/研究记录 Research Record/20261128-baseline-repairs/128"`；末尾改为512可核验另一表。
+标准库指标核验入口：`python -m studies.feature_ranking.verify_baseline_evidence "docs/研究记录 Research Record/20261128-baseline-repairs/128"`；末尾改为512可核验另一表。
 
 Checkpoint、数据、安装包、环境、原始飞书抓取及完整日志只留本机 `.tmp/baseline-repairs-20261128/`。本目录是可携带的排名及验证证据，不包含独立训练所需全部原件。

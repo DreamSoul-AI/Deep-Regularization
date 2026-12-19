@@ -1,0 +1,10 @@
+cohort,arm,folds,no_clear_signal,no_clear_signal_with_early_signal,no_clear_signal_with_early_top2,learned_missed,top2,top2_without_clear_probe,first_z_all_zero,zero_first_z_top2,zero_first_z_missed,positive_first_z_missed
+existing,seven,6,2,0,0,0,4,0,1,1,0,2
+existing,four,6,4,0,0,0,2,0,6,2,4,0
+existing,four-matched,6,4,0,0,0,2,0,0,0,0,4
+new,seven,6,5,0,0,1,0,0,0,0,0,6
+new,four,6,4,0,0,0,2,0,6,2,4,0
+new,four-matched,6,2,0,0,0,4,0,0,0,0,2
+all,seven,12,7,0,0,1,4,0,1,1,0,8
+all,four,12,8,0,0,0,4,0,12,4,8,0
+all,four-matched,12,6,0,0,0,6,0,0,0,0,6

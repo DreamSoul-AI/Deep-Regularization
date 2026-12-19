@@ -1,0 +1,9 @@
+task,baseline,variant,gains,losses,net
+ring,LayerNorm-static,no-norm-static,0,1,-1
+ring,RMSNorm-static,no-norm-static,2,1,1
+ring,LayerNorm-time,no-norm-time,1,1,0
+ring,RMSNorm-time,no-norm-time,0,0,0
+xor,LayerNorm-static,no-norm-static,0,4,-4
+xor,RMSNorm-static,no-norm-static,0,1,-1
+xor,LayerNorm-time,no-norm-time,0,0,0
+xor,RMSNorm-time,no-norm-time,0,3,-3

@@ -1,0 +1,11 @@
+recipe,task,folds,recall_at_2,both_ranked,both_in_z,both_ranked_and_in_z,exact_z,median_active_z
+wide_warmup_dropout,xor,18,0.8611111111111112,14,18,14,0,13.0
+wide_warmup_dropout,ring,18,1.0,18,18,18,0,36.5
+raw_delayed_threshold,xor,18,1.0,18,18,18,10,2.0
+raw_delayed_threshold,ring,18,0.3333333333333333,3,2,2,2,2.0
+resnet_warmup_dropout50,xor,18,0.75,12,15,12,0,12.0
+resnet_warmup_dropout50,ring,18,1.0,18,18,18,0,41.5
+constant_all,xor,18,0.4444444444444444,8,11,8,0,134.5
+constant_all,ring,18,0.9444444444444444,16,18,16,0,150.0
+resnet_extended,xor,18,0.4444444444444444,8,11,8,0,102.0
+resnet_extended,ring,18,1.0,18,18,18,0,121.0

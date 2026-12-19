@@ -1,0 +1,3 @@
+rows,folds,original_top2,double_top2,gained,lost,original_learned,double_learned,original_truth_flips,double_truth_flips,original_folds_with_flips,double_folds_with_flips,seed_hit_deltas
+705,18,5,1,0,4,7,1,373,36,10,2,0 -2 -1 0 0 -1
+2820,18,17,15,0,2,18,16,64,279,1,6,0 -1 0 0 -1 0

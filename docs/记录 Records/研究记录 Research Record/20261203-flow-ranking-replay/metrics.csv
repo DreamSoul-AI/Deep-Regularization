@@ -1,0 +1,9 @@
+recipe,task,folds,recall_at_2,both_ranked,both_in_z,both_ranked_and_in_z,exact_z,median_active_z
+original_cosine,xor,12,0.375,4,7,3,0,161.5
+original_cosine,ring,12,1.0,12,12,12,0,225.5
+constant_all,xor,12,0.5416666666666666,6,9,6,0,72.5
+constant_all,ring,12,1.0,12,12,12,0,154.0
+wide_warmup_dropout,xor,12,0.9166666666666666,10,12,10,0,14.0
+wide_warmup_dropout,ring,12,1.0,12,12,12,0,33.5
+raw_delayed_threshold,xor,12,0.9166666666666666,11,11,11,8,2.0
+raw_delayed_threshold,ring,12,0.125,0,0,0,0,1.0

@@ -1,9 +1,6 @@
-import sys
-from pathlib import Path
 import unittest
 import torch
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'experiments'))
-from baseline_neural import backward_attention_batch
+from studies.feature_ranking.baseline_neural import backward_attention_batch
 
 
 class BatchModel(torch.nn.Module):

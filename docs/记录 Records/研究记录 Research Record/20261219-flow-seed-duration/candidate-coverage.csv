@@ -1,0 +1,7 @@
+task,arm,folds,any_positive_candidate_double,actual_auto_double
+ring,direct_ce,18,6,4
+ring,gaussian_endpoint_mse,18,13,9
+ring,discrete_posterior_ce,18,9,7
+xor,direct_ce,18,0,0
+xor,gaussian_endpoint_mse,18,0,0
+xor,discrete_posterior_ce,18,2,2
