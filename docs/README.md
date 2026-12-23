@@ -1,5 +1,7 @@
 # 研发文档导航
 
+[2048维单轮合成扩样研究计划](<高维单轮合成扩样 研究计划.md>)已实现并GPU实跑，当前按要求暂停；[初步结果与图](<记录 Records/研究记录 Research Record/2026-12-24 2048维单轮合成扩样初步结果.md>)只覆盖Ring六个完整Fold及XOR一个完整Fold，不代表全部三seed。
+
 当前统一入口：[Deep Regularization 实验看板](<实验看板 Deep Regularization.md>)。512维全部方法、四任务逐格结果、完成状态、原commit审计和证据入口在此持续更新；日期记录保留为历史，不再承担当前总表。
 
 下一阶段方案：[数据seed×初始化seed完整交叉合同](<研究计划 Research Plan Deep Regularization 数据与初始化交叉配对.md>)。原seed值、2048上限和训练配方不变；配对清单已备、108条件复用、216条件拟新增，未启动训练。[实际准备与当前就绪状态](<记录 Records/研究记录 Research Record/2026-12-19 数据与初始化交叉配对阶段准备.md>)。
