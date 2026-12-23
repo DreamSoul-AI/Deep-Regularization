@@ -18,6 +18,7 @@
     "volume-effects.png": "1714e52b9438bf58ed3ca3182dba45c94ebc6b0e9a1a6ca49b6467327800c551",
     "volume-effects.svg": "4edc5878769abff786c38cc8acb013c2cf990dd75635d37bac7872bc0c6da630",
     "x-only-predictions.csv": "534fc8ffb60fe59d692a2d3ed67d85e94e1dd3ceea9f29d0a1eca66313fe5087",
-    "verify_partial.py": "43aa24644c4f798835d71f99a730545895322dac5825b151a2442af3f362a4a0"
+    "verify_partial.py": "43aa24644c4f798835d71f99a730545895322dac5825b151a2442af3f362a4a0",
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
   }
 }
