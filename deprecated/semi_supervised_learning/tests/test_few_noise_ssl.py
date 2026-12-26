@@ -5,9 +5,9 @@ import unittest
 import torch
 import numpy as np
 
-from studies.feature_ranking import few_noise_ssl as f
-from studies.feature_ranking import softmatch_two_columns as sm
-from studies.feature_ranking.prepare_few_noise_ssl import partition
+from deprecated.semi_supervised_learning import few_noise_ssl as f
+from deprecated.semi_supervised_learning import softmatch_two_columns as sm
+from deprecated.semi_supervised_learning.prepare_few_noise_ssl import partition
 
 
 class PairedFew(unittest.TestCase):

@@ -8,7 +8,7 @@ from types import SimpleNamespace
 from unittest.mock import patch
 import torch
 from torch import nn
-from src.deep_regularization.ssl_labels import flow_class_probabilities,confidence_targets,masked_pseudo_ce,strong_view
+from deprecated.semi_supervised_learning.ssl_labels import flow_class_probabilities,confidence_targets,masked_pseudo_ce,strong_view
 from src.deep_regularization.discrete_label_flow import generate_classes
 
 
@@ -63,7 +63,7 @@ class SSLVolumeContracts(unittest.TestCase):
         self.assertTrue(torch.equal(rng,torch.random.get_rng_state()))
 
     def test_nested_volume_shares_identical_prefix_and_separates_labels(self):
-        from studies.feature_ranking.ranking_ssl_volume_gpu import nested_aux
+        from deprecated.semi_supervised_learning.ranking_ssl_volume_gpu import nested_aux
         pool=dict(x=torch.arange(48.).reshape(16,3),condition_y=torch.zeros(16,dtype=torch.long),
                   flow_labels=torch.ones(16,dtype=torch.long),flow_mask=torch.arange(16)%2,
                   feature_std=torch.ones(3))
@@ -74,13 +74,13 @@ class SSLVolumeContracts(unittest.TestCase):
         with self.assertRaises(ValueError):nested_aux(pool,2,'flow_raw16')
 
     def test_global_admm_cadence_does_not_add_segment_end_updates(self):
-        from studies.feature_ranking.ranking_ssl_volume_gpu import prox_due
+        from deprecated.semi_supervised_learning.ranking_ssl_volume_gpu import prox_due
         counts=[sum(prox_due(k) for k in range(offset+1,offset+2001)) for offset in (0,2000,4000)]
         self.assertEqual(counts,[62,63,63]);self.assertFalse(prox_due(2000))
         self.assertTrue(prox_due(6000));self.assertEqual(sum(counts),188)
 
     def test_report_selects_inner_loss_despite_better_truth_candidate_and_marks_missing(self):
-        from studies.feature_ranking import report_ssl_volume_gpu as report
+        from deprecated.semi_supervised_learning import report_ssl_volume_gpu as report
         # A real serialization fixture, with two task-specific label files. No training/checkpoint substitute is claimed.
         import numpy as np
         with tempfile.TemporaryDirectory() as temporary:
@@ -117,7 +117,7 @@ class SSLVolumeContracts(unittest.TestCase):
             report.require_complete(dict(status='complete',candidates=864,selected_conditions=288,fully_paired_cases=36))
 
     def test_foreign_gpu_registration_rejects_without_cuda_or_physical_probe(self):
-        from studies.feature_ranking import ranking_ssl_volume_gpu as run
+        from deprecated.semi_supervised_learning import ranking_ssl_volume_gpu as run
         with tempfile.TemporaryDirectory() as directory:
             args=SimpleNamespace(output=Path(directory),wait_for_resource=False)
             with patch.object(run.old,'ledger',return_value={'active':[{'batch':'other-owner-task'}]}), \
@@ -127,7 +127,7 @@ class SSLVolumeContracts(unittest.TestCase):
             self.assertEqual(json.loads((args.output/'waiting.json').read_text())['active'],['other-owner-task'])
 
     def test_duplicate_own_registration_rejected_before_any_cuda_probe(self):
-        from studies.feature_ranking import ranking_ssl_volume_gpu as run
+        from deprecated.semi_supervised_learning import ranking_ssl_volume_gpu as run
         with tempfile.TemporaryDirectory() as directory:
             args=SimpleNamespace(output=Path(directory),wait_for_resource=False)
             with patch.object(run.old,'ledger',return_value={'active':[{'batch':run.BATCH}]}), \
@@ -136,7 +136,7 @@ class SSLVolumeContracts(unittest.TestCase):
             physical.assert_not_called()
 
     def test_auto_grid_is_a_readout_without_trainable_norm_graph(self):
-        from studies.feature_ranking.ranking_ssl_volume_gpu import core,penalty_grid
+        from deprecated.semi_supervised_learning.ranking_ssl_volume_gpu import core,penalty_grid
         model=core.ConditionalLabelEndpoint(2)
         self.assertTrue(model.column_norm().requires_grad)
         grid=penalty_grid(model)
@@ -144,7 +144,7 @@ class SSLVolumeContracts(unittest.TestCase):
         self.assertTrue(all(p.grad is None for p in model.parameters()))
 
     def test_reused_noise_buffer_preserves_seed_and_values(self):
-        from studies.feature_ranking.ranking_ssl_volume_gpu import fill_view_noise
+        from deprecated.semi_supervised_learning.ranking_ssl_volume_gpu import fill_view_noise
         storage=torch.empty(8,4,3);pointer=storage.data_ptr()
         for offset in (0,2000,4000):
             expected=torch.randn(storage.shape,generator=torch.Generator().manual_seed(8800+offset))

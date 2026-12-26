@@ -14,15 +14,15 @@ import torch  # Workstation native runtime order.
 import numpy as np
 from torch.nn import functional as F
 
-from . import admm_lr_flow_core as core
-from . import compare_discrete_label_gpu as shared
+from studies.feature_ranking import admm_lr_flow_core as core
+from studies.feature_ranking import compare_discrete_label_gpu as shared
 from . import ranking_xy_bootstrap_gpu as old
 from .bootstrap_xy_cpu import RetainedX
-from .check_flow_fisher_init import flow_penalties
-from .ranking_seed_sweep import generate_cases
-from .prepare_discrete_label_comparison import fingerprint
+from studies.feature_ranking.check_flow_fisher_init import flow_penalties
+from studies.feature_ranking.ranking_seed_sweep import generate_cases
+from studies.feature_ranking.prepare_discrete_label_comparison import fingerprint
 from src.deep_regularization.discrete_label_flow import CategoricalLabelEndpoint
-from src.deep_regularization.ssl_labels import flow_class_probabilities,confidence_targets,masked_pseudo_ce,strong_view
+from .ssl_labels import flow_class_probabilities,confidence_targets,masked_pseudo_ce,strong_view
 
 DIMENSION=2048
 BATCH='deep-ssl-volume-2048-20261224-v5'
@@ -30,7 +30,7 @@ OWNER=old.OWNER
 CONDITIONS=('flow_real','flow_replay','flow_raw4','flow_raw16','flow_ssl4','flow_ssl16','ce_real','ce_fix16')
 STEPS=6000
 VIEW_NOISE=None
-SOURCE_FILES=list(dict.fromkeys([Path(__file__),Path('src/deep_regularization/ssl_labels.py'),*old.SOURCE_FILES]))
+SOURCE_FILES=list(dict.fromkeys([Path(__file__),Path('deprecated/semi_supervised_learning/ssl_labels.py'),*old.SOURCE_FILES]))
 read,write,sha,save_state=old.read,old.write,old.file_hash,old.save_state
 
 

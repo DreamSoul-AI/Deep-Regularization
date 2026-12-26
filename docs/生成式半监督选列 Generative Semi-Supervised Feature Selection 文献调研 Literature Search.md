@@ -1,5 +1,7 @@
 # 生成式半监督选列：FixMatch分类与半监督回归
 
+> **废案**。本页保留当时的研究依据和方案。已停止推进，见[归档说明与最终结果](../deprecated/semi_supervised_learning/README.md)。
+
 2026年12月24日的聚焦调研，服务于[高维单轮扩样计划](<高维单轮合成扩样 研究计划.md>)。本次检索FixMatch、consistency/pseudo-label confidence、semi-supervised regression及uncertainty；阅读下列原文方法段与官方入口，没有复现论文成绩，也没有全面覆盖该领域或核实新颖性、引用量排名。当前项目没有额外真实无标签X，未标注池将由X生成器产生，属于需要额外验证的迁移条件。
 
 ## 分类为什么值得接FixMatch

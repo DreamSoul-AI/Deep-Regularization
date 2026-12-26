@@ -4,8 +4,8 @@ from unittest.mock import patch
 
 import torch
 from torch.nn import functional as F
-from studies.feature_ranking.softmatch_two_columns import SoftMatch, s
-from studies.feature_ranking.report_softmatch_two_columns import verify_weights
+from deprecated.semi_supervised_learning.softmatch_two_columns import SoftMatch, s
+from deprecated.semi_supervised_learning.report_softmatch_two_columns import verify_weights
 
 
 class SoftMatchWeights(unittest.TestCase):

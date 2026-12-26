@@ -7,8 +7,8 @@ import torch
 import numpy as np
 from torch.nn import functional as F
 
-from studies.feature_ranking import ssl_two_columns as study
-from studies.feature_ranking import report_ssl_two_columns as report
+from deprecated.semi_supervised_learning import ssl_two_columns as study
+from deprecated.semi_supervised_learning import report_ssl_two_columns as report
 
 
 class PairedObjectives(unittest.TestCase):

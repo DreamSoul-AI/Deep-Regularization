@@ -5,8 +5,8 @@ from unittest.mock import patch
 import torch
 from torch import nn
 
-from studies.feature_ranking import consistency_two_columns as cs
-from studies.feature_ranking import report_consistency_two_columns as report
+from deprecated.semi_supervised_learning import consistency_two_columns as cs
+from deprecated.semi_supervised_learning import report_consistency_two_columns as report
 
 
 class TwoColumnConsistency(unittest.TestCase):

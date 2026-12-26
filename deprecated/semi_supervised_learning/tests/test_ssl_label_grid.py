@@ -3,7 +3,7 @@ import unittest
 from unittest.mock import patch
 
 import torch
-from studies.feature_ranking import ssl_label_grid as grid
+from deprecated.semi_supervised_learning import ssl_label_grid as grid
 
 
 class FinalPairing(unittest.TestCase):

@@ -17,8 +17,8 @@ import numpy as np
 from torch import nn
 from torch.nn import functional as F
 
-from .admm_lr_flow_core import ConditionalLabelEndpoint, RHO, update_ratio_admm
-from .check_flow_fisher_init import flow_penalties
+from studies.feature_ranking.admm_lr_flow_core import ConditionalLabelEndpoint, RHO, update_ratio_admm
+from studies.feature_ranking.check_flow_fisher_init import flow_penalties
 from src.deep_regularization.discrete_label_flow import (
     CategoricalLabelEndpoint, categorical_objective, generate_classes,
 )

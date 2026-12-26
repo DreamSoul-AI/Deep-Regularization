@@ -47,4 +47,4 @@
 
 如改用其他算法，优先考虑 [VAT](https://arxiv.org/abs/1704.03976)。在相同真实 X 附近，寻找最能改变预测分布的微小扰动并限制该变化，全程无需把无标签点指定为某一类。若扰动跨过真实边界，也可能抹平该处差异。另一选择是 [Mean Teacher](https://arxiv.org/abs/1703.01780)，用模型权重的滑动平均产生概率分布做一致性训练。它适合检验短时预测波动，但可能保留系统误差。两者本次均未训练。
 
-[逐 Fold 指标及分段统计](20261226-ssl-two-columns/softmatch-phase.csv) · [运行与核验](<../运行记录 Run Record/2026-12-26 SoftMatch 两列分类运行.md>) · [训练代码](../../../studies/feature_ranking/softmatch_two_columns.py) · [复算与画图](../../../studies/feature_ranking/report_softmatch_two_columns.py)
+[逐 Fold 指标及分段统计](20261226-ssl-two-columns/softmatch-phase.csv) · [运行与核验](<../运行记录 Run Record/2026-12-26 SoftMatch 两列分类运行.md>) · [训练代码](../../../deprecated/semi_supervised_learning/softmatch_two_columns.py) · [复算与画图](../../../deprecated/semi_supervised_learning/report_softmatch_two_columns.py)

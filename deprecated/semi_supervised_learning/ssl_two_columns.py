@@ -10,11 +10,11 @@ from torch import nn
 from torch.nn import functional as F
 import numpy as np
 
-from src.deep_regularization.ssl_labels import confidence_targets, masked_pseudo_ce, strong_view
-from .admm_lr_flow_core import ConditionalLabelEndpoint
+from .ssl_labels import confidence_targets, masked_pseudo_ce, strong_view
+from studies.feature_ranking.admm_lr_flow_core import ConditionalLabelEndpoint
 from .bootstrap_xy_cpu import RetainedX
 from .diagnose_xy_bootstrap_pools import labels_from_coordinates
-from .prepare_discrete_label_comparison import fingerprint
+from studies.feature_ranking.prepare_discrete_label_comparison import fingerprint
 from .ranking_xy_bootstrap_gpu import graph_updates
 
 INDEX_SHA = '88959fe20d1ea8ea804f14510a71e391673ced38e0da0ef88e3ac7b2c92ab410'
@@ -266,11 +266,12 @@ def run(approved_root, name, inputs, job):
     if len(inputs) != 36:
         raise ValueError('Run the full paired contract only')
     dest.mkdir(exist_ok=False)
-    sources = [Path(__file__), ROOT / 'src/deep_regularization/ssl_labels.py',
+    sources = [Path(__file__), ROOT / 'deprecated/semi_supervised_learning/ssl_labels.py',
                ROOT / 'docs/两列分类与半监督诊断 研究计划.md']
     sources.extend(Path(__file__).with_name(f + '.py') for f in
-                   ('bootstrap_xy_cpu', 'admm_lr_flow_core', 'ranking_xy_bootstrap_gpu',
-                    'diagnose_xy_bootstrap_pools', 'prepare_discrete_label_comparison'))
+                   ('bootstrap_xy_cpu', 'ranking_xy_bootstrap_gpu', 'diagnose_xy_bootstrap_pools'))
+    sources.extend(ROOT / 'studies/feature_ranking' / (f + '.py') for f in
+                   ('admm_lr_flow_core', 'prepare_discrete_label_comparison'))
     hashes = {str(p.relative_to(ROOT)): sha(p) for p in sources}
     save_json(dest / 'protocol.json', dict(sources=hashes, cells_sha256=INDEX_SHA, job=job,
               arms=ARMS, comparisons=COMPARISONS, steps=STEPS, batch=BATCH, x_steps=X_STEPS,

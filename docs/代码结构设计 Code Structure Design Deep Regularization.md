@@ -1,14 +1,5 @@
 # 代码结构设计 Deep Regularization
 
-## 单轮扩样模块
-
-- [`ssl_labels.py`](../src/deep_regularization/ssl_labels.py)：仅X的类别边缘分布、置信目标、全batch masked CE与视图。
-- [`ranking_ssl_volume_gpu.py`](../studies/feature_ranking/ranking_ssl_volume_gpu.py)：原数据身份、共同预热、一次生成池、八组配对、Auto、GPU登记及候选保存。固定噪声缓冲区在完整尺寸核原随机值；默认不训练。
-- [`report_ssl_volume_gpu.py`](../studies/feature_ranking/report_ssl_volume_gpu.py)：权重/排名/选档复算、共同Fold曲线及缺格报告；完整验收要求864候选齐全。
-- `bootstrap_xy_cpu.py`、`ranking_xy_bootstrap_gpu.py`复用既有RetainedX、CUDA更新/保存/登记辅助；`diagnose_xy_bootstrap_pools.py`提供原benchmark标签公式，真值仅作事后诊断。
-- [`test_ssl_volume.py`](../tests/test_ssl_volume.py)：概率/采样、教师梯度、空接受、前缀、Z更新节奏、选档/缺格与资源阻断。
-
-
 2026年11月29日。按开发分支 `93c40dd1` 及本地 Auto Poly 改动核对。模型、实验编排和证据各有入口。训练流程与变量由 [代码架构设计](<代码架构设计 Code Architecture Design Deep Regularization.md>) 定义，研究问题由 [研究计划](<研究计划 Research Plan Deep Regularization.md>) 维护。
 
 ## 离散类别 Y 的生成候选

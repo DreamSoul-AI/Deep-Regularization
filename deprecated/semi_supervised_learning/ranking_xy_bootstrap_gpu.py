@@ -14,12 +14,12 @@ import torch  # Native runtime before numpy.
 import numpy as np
 from torch import nn
 
-from . import admm_lr_flow_core as core
-from . import compare_discrete_label_gpu as shared
+from studies.feature_ranking import admm_lr_flow_core as core
+from studies.feature_ranking import compare_discrete_label_gpu as shared
 from .bootstrap_xy_cpu import RetainedX
-from .check_flow_fisher_init import flow_penalties
-from .ranking_seed_sweep import generate_cases
-from .prepare_discrete_label_comparison import fingerprint
+from studies.feature_ranking.check_flow_fisher_init import flow_penalties
+from studies.feature_ranking.ranking_seed_sweep import generate_cases
+from studies.feature_ranking.prepare_discrete_label_comparison import fingerprint
 from src.deep_regularization.discrete_label_flow import CategoricalLabelEndpoint
 
 ARMS = ('original', 'real_control', 'bootstrap')
@@ -27,7 +27,7 @@ OWNER = 'deep-regularization-study'
 BATCH = 'deep-xy-ranking512-20261224-v7'
 STEPS, ROUNDS, X_STEPS, POOL = 6000, 3, 500, 512
 SOURCE_FILES = [Path(__file__), Path(core.__file__), Path(shared.__file__),
-                Path('studies/feature_ranking/bootstrap_xy_cpu.py'),
+                Path('deprecated/semi_supervised_learning/bootstrap_xy_cpu.py'),
                 Path('studies/feature_ranking/check_flow_fisher_init.py'),
                 Path('studies/feature_ranking/ranking_seed_sweep.py'),
                 Path('src/deep_regularization/feature_selection.py'),
