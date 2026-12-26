@@ -1,0 +1,3 @@
+* -text whitespace=cr-at-eol
+# The published hashes cover the original Matplotlib path formatting.
+*.svg whitespace=-blank-at-eol,cr-at-eol

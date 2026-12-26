@@ -1,6 +1,15 @@
 # 研发文档导航
 
-[2048维单轮合成扩样研究计划](<高维单轮合成扩样 研究计划.md>)已实现并GPU实跑，当前按要求暂停；[初步结果与图](<记录 Records/研究记录 Research Record/2026-12-24 2048维单轮合成扩样初步结果.md>)只覆盖Ring六个完整Fold及XOR一个完整Fold，不代表全部三seed。
+## 半监督分类与选列 · 2026 年 12 月 26 日收尾
+
+[少标签与维度全表](<记录 Records/研究记录 Research Record/2026-12-26 少标签与维度全表.md>) · [冻结方案](<两列分类与半监督诊断 研究计划.md>) · [本地复算说明](../studies/feature_ranking/README.md)
+
+Ring 和 XOR 各 48 组标签量与维度组合。相对普通监督，FixMatch 平均变化 −0.005 个百分点，SoftMatch 为 −0.287 个百分点。两者均为 0/96 组同时满足准确率提高至少 1 个百分点、三个 seed 均改善、负对数似然不升。
+
+- 分类对照依次见[两列与隐藏标签](<记录 Records/研究记录 Research Record/2026-12-26 两列分类与半监督诊断.md>)、[SoftMatch](<记录 Records/研究记录 Research Record/2026-12-26 SoftMatch 两列分类对照.md>)、[边界比较](<记录 Records/研究记录 Research Record/2026-12-26 两列半监督边界比较.md>)和[极少标签与无关列](<记录 Records/研究记录 Research Record/2026-12-26 极少标签与无关列对照.md>)。
+- 选列实验另见[512 维 XY 自举](<记录 Records/研究记录 Research Record/2026-12-24 512维XY自举排名实验.md>)和[2048 维扩样收尾](<记录 Records/研究记录 Research Record/2026-12-26 合成扩样收尾与两列验证方向.md>)。后者停在 460/864 个候选，只有 Ring 12 个、XOR 7 个 Fold 可做完整配对。
+
+## 其他研究入口
 
 当前统一入口：[Deep Regularization 实验看板](<实验看板 Deep Regularization.md>)。512维全部方法、四任务逐格结果、完成状态、原commit审计和证据入口在此持续更新；日期记录保留为历史，不再承担当前总表。
 

@@ -1,8 +1,25 @@
 # 特征排序实验
 
+## 半监督实验与轻量结果
+
+在仓库根目录运行以下命令。第一条只用 Python 3.11 及以上的标准库，校验高维收尾附件，从 5,184 条逐 Fold 记录复算相对普通监督的增益、三个 seed 的变化、负对数似然变化、边界命中差和停止判据。第二条需要项目测试环境。
+
+```powershell
+python -B -m studies.feature_ranking.verify_ssl_publication
+python -B -m unittest tests.test_ssl_two_columns tests.test_softmatch_two_columns tests.test_consistency_two_columns tests.test_few_noise_ssl tests.test_ssl_label_grid tests.test_ssl_volume
+```
+
+[结果与分组图](<../../docs/记录 Records/研究记录 Research Record/2026-12-26 少标签与维度全表.md>) · [实验目录](../../docs/README.md)
+
+- 两列分类从 [原始模型及训练](ssl_two_columns.py) 开始。对照包括[真实 X 隐藏标签复验](replay_ssl_two_columns.py)、[SoftMatch](softmatch_two_columns.py) 和[边界比较](consistency_two_columns.py)。
+- 少标签实验先[准备输入](prepare_few_noise_ssl.py)，再运行[极少标签对照](few_noise_ssl.py)。最后一轮[准备嵌套划分](prepare_ssl_label_grid.py)，由[全表实验](ssl_label_grid.py)补齐新组合，[汇总程序](report_ssl_label_grid.py)合并复用结果。
+- 运行记录中的 `.tmp` 命令保留当时的本机执行方式。GPU 登记包装、原始缓存、权重、样本池和逐样本预测留在本机。完整训练和原始数组复核需要匹配的数据指纹、运行环境及共享资源登记。新增大产物写入 `.shared/artifacts` 下独立目录。
+
+## 2048 维合成扩样
+
 2048维单轮合成扩样使用[`ranking_ssl_volume_gpu.py`](ranking_ssl_volume_gpu.py)，CPU语义检查用`python -m unittest tests.test_ssl_volume`。GPU执行需显式`--execute --workspace <已配置资源台账的工作区>`，并先准备原benchmark缓存；没有CUDA、登记或缓存时拒绝运行，不自动下载。默认只预检。完整报告由[`report_ssl_volume_gpu.py`](report_ssl_volume_gpu.py)复算，`--require-complete`要求864候选/288条件/36实例齐全。
 
-[研究合同](<../../docs/高维单轮合成扩样 研究计划.md>) · [当前暂停结果](<../../docs/记录 Records/研究记录 Research Record/2026-12-24 2048维单轮合成扩样初步结果.md>)。
+[研究合同](<../../docs/高维单轮合成扩样 研究计划.md>) · [初步结果](<../../docs/记录 Records/研究记录 Research Record/2026-12-24 2048维单轮合成扩样初步结果.md>) · [收尾结果](<../../docs/记录 Records/研究记录 Research Record/2026-12-26 合成扩样收尾与两列验证方向.md>)。
 
 数据seed×初始化seed的完整阶段清单准备使用 `python -I -B studies/feature_ranking/prepare_flow_crossed_initialization.py --output .tmp/新的准备目录`。此入口只用标准库读原数据合同／结果／检查点回执，写完整324条件清单和资源估算，不训练、不推断、不申请GPU。当前已补隔离训练／通用诊断／报告入口及Ring数据适配，无训练契约通过，真实GPU路径与Ring模型前向未执行。[完整合同](<../../docs/研究计划 Research Plan Deep Regularization 数据与初始化交叉配对.md>) · [准备与就绪状态](<../../docs/研究记录 Research Record/2026-12-19 数据与初始化交叉配对阶段准备.md>)。
 

@@ -1,0 +1,104 @@
+{
+  "status": "paused_by_user_scope_contraction",
+  "candidates": 460,
+  "selected_conditions": 153,
+  "paired_cases": 19,
+  "old_expected_candidates": 864,
+  "unrun_candidates": 404,
+  "automatic_resume": false,
+  "native_goal_status": "paused",
+  "worker_exit": 1,
+  "expected_stop": true,
+  "cpu_audit_exit": 0,
+  "gpu_lease": "closed",
+  "common_fold_counts": {
+    "ring": {
+      "flow_real": [
+        6,
+        12
+      ],
+      "flow_replay": [
+        5,
+        12
+      ],
+      "flow_raw4": [
+        2,
+        12
+      ],
+      "flow_raw16": [
+        1,
+        12
+      ],
+      "flow_ssl4": [
+        10,
+        12
+      ],
+      "flow_ssl16": [
+        9,
+        12
+      ],
+      "ce_real": [
+        4,
+        12
+      ],
+      "ce_fix16": [
+        5,
+        12
+      ]
+    },
+    "xor": {
+      "flow_real": [
+        0,
+        7
+      ],
+      "flow_replay": [
+        0,
+        7
+      ],
+      "flow_raw4": [
+        0,
+        7
+      ],
+      "flow_raw16": [
+        1,
+        7
+      ],
+      "flow_ssl4": [
+        0,
+        7
+      ],
+      "flow_ssl16": [
+        0,
+        7
+      ],
+      "ce_real": [
+        0,
+        7
+      ],
+      "ce_fix16": [
+        0,
+        7
+      ]
+    }
+  },
+  "pooled_label_diagnostic": [
+    {
+      "task": "ring",
+      "pools": 12,
+      "accepted_in_original_truth_coordinate_box": 24566,
+      "correct": 12567,
+      "pooled_correct_fraction": 0.5115606936416185,
+      "scope": "Only accepted generated rows whose two truth coordinates remain within original data support; post-hoc diagnostic, never used for training or C"
+    },
+    {
+      "task": "xor",
+      "pools": 7,
+      "accepted_in_original_truth_coordinate_box": 14569,
+      "correct": 7541,
+      "pooled_correct_fraction": 0.5176058754890521,
+      "scope": "Only accepted generated rows whose two truth coordinates remain within original data support; post-hoc diagnostic, never used for training or C"
+    }
+  ],
+  "next_candidate": "Two true features only, ordinary CE vs FixMatch; evaluate Y prediction, not Top-2; not launched",
+  "migration_owner": "Disk Cleanup original conversation; separate verified migration of three completed historical roots"
+}
