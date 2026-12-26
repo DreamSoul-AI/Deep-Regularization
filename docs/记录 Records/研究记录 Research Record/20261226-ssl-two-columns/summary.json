@@ -1,0 +1,212 @@
+{
+  "ring": {
+    "scores": {
+      "full": {
+        "accuracy": 0.9129572180939326,
+        "nll": 0.28323537869796345
+      },
+      "generated": {
+        "accuracy": 0.9126245500965939,
+        "nll": 0.28228289634901094
+      },
+      "corrected": {
+        "accuracy": 0.9126245500965939,
+        "nll": 0.28228289634901094
+      },
+      "few": {
+        "accuracy": 0.8416380091223176,
+        "nll": 0.40519063783479664
+      },
+      "hidden": {
+        "accuracy": 0.8413053411249789,
+        "nll": 0.40948451661821395
+      }
+    },
+    "pairs": {
+      "A": {
+        "base": "full",
+        "arm": "generated",
+        "delta_pp": -0.033266799733865864,
+        "delta_nll": -0.0009524823489525041,
+        "seed_pp": [
+          0.0,
+          -0.0998003992015976,
+          0.0
+        ],
+        "wtl": [
+          0,
+          17,
+          1
+        ],
+        "ceiling": false,
+        "advance": false
+      },
+      "B": {
+        "base": "few",
+        "arm": "hidden",
+        "delta_pp": -0.033266799733865864,
+        "delta_nll": 0.0042938787834172825,
+        "seed_pp": [
+          0.0998003992015976,
+          -0.2994011976047909,
+          0.09980039920159574
+        ],
+        "wtl": [
+          3,
+          11,
+          4
+        ],
+        "ceiling": false,
+        "advance": false
+      },
+      "C": {
+        "base": "generated",
+        "arm": "corrected",
+        "delta_pp": 0.0,
+        "delta_nll": 0.0,
+        "seed_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wtl": [
+          0,
+          18,
+          0
+        ],
+        "ceiling": false,
+        "advance": false
+      }
+    },
+    "diagnostics": {
+      "gen_pool": 50784,
+      "gen_outside": 1703,
+      "gen_draws": 2764800,
+      "gen_invalid_draws": 92479,
+      "gen_accepted": 33475,
+      "gen_accepted_distinct": 8082,
+      "gen_correct": 33475,
+      "gen_confidence_sum": 1744556.1741881967,
+      "gen_accepted_confidence_sum": 32834.730805039406,
+      "gen_strong_outside": 477,
+      "gen_strong_flips": 0,
+      "gen_condition_correct": 25116,
+      "real_pool": 11436,
+      "real_outside": 0,
+      "real_draws": 2764800,
+      "real_invalid_draws": 0,
+      "real_accepted": 198988,
+      "real_accepted_distinct": 4721,
+      "real_correct": 185164,
+      "real_confidence_sum": 1913543.6374447346,
+      "real_accepted_confidence_sum": 195801.3276256919,
+      "real_strong_outside": 5530,
+      "real_strong_flips": 1196
+    }
+  },
+  "xor": {
+    "scores": {
+      "full": {
+        "accuracy": 0.9879978997827638,
+        "nll": 0.035841070639872075
+      },
+      "generated": {
+        "accuracy": 0.9879978997827638,
+        "nll": 0.03515012737872147
+      },
+      "corrected": {
+        "accuracy": 0.9879978997827638,
+        "nll": 0.035162569000233956
+      },
+      "few": {
+        "accuracy": 0.9479935710907502,
+        "nll": 0.20000735445388917
+      },
+      "hidden": {
+        "accuracy": 0.9463282270799765,
+        "nll": 0.21453757641608107
+      }
+    },
+    "pairs": {
+      "A": {
+        "base": "full",
+        "arm": "generated",
+        "delta_pp": 0.0,
+        "delta_nll": -0.000690943261150606,
+        "seed_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wtl": [
+          0,
+          18,
+          0
+        ],
+        "ceiling": false,
+        "advance": false
+      },
+      "B": {
+        "base": "few",
+        "arm": "hidden",
+        "delta_pp": -0.1665344010773642,
+        "delta_nll": 0.014530221962191867,
+        "seed_pp": [
+          -0.2002020056272998,
+          -0.4990019960079861,
+          0.19960079840319334
+        ],
+        "wtl": [
+          2,
+          12,
+          4
+        ],
+        "ceiling": false,
+        "advance": false
+      },
+      "C": {
+        "base": "generated",
+        "arm": "corrected",
+        "delta_pp": 0.0,
+        "delta_nll": 1.2441621512486533e-05,
+        "seed_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wtl": [
+          0,
+          18,
+          0
+        ],
+        "ceiling": false,
+        "advance": false
+      }
+    },
+    "diagnostics": {
+      "gen_pool": 50784,
+      "gen_outside": 2822,
+      "gen_draws": 2764800,
+      "gen_invalid_draws": 152597,
+      "gen_accepted": 1889446,
+      "gen_accepted_distinct": 43508,
+      "gen_correct": 1889445,
+      "gen_confidence_sum": 2534350.6594197154,
+      "gen_accepted_confidence_sum": 1884003.8837711215,
+      "gen_strong_outside": 6582,
+      "gen_strong_flips": 20,
+      "gen_condition_correct": 40734,
+      "real_pool": 11436,
+      "real_outside": 0,
+      "real_draws": 2764800,
+      "real_invalid_draws": 0,
+      "real_accepted": 2050979,
+      "real_accepted_distinct": 10615,
+      "real_correct": 2017326,
+      "real_confidence_sum": 2554427.34092772,
+      "real_accepted_confidence_sum": 2044819.671782434,
+      "real_strong_outside": 23260,
+      "real_strong_flips": 7058
+    }
+  }
+}

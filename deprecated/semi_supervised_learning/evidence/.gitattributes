@@ -1,0 +1,3 @@
+# Preserve hashed Windows output and Matplotlib SVG whitespace verbatim.
+20261224-ssl-volume-partial/* whitespace=cr-at-eol
+20261224-ssl-volume-partial/*.svg whitespace=cr-at-eol,-blank-at-eol

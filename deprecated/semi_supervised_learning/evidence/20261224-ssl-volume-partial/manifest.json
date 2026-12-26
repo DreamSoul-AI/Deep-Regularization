@@ -1,0 +1,24 @@
+{
+  "status": "paused",
+  "candidates": 185,
+  "fully_paired_cases": 7,
+  "files": {
+    "c-selection.csv": "7c22644647670fca6f71ac4fd5c40983c42014fc00690db81c5dd8d4216f82dc",
+    "candidates.csv": "a5391d3a8f22911335df6abe7e2b32ac3068fb1105821a18f479cfe8229f9ba7",
+    "costs-and-effective-volume.csv": "ab784495b77dc034855cf894d39e3faedb6af72dcb843d8e90c44225eaede9b6",
+    "effective-volume.png": "89b302b72fe89c6a1f7562b4e664f567f001e724938393b8e5950ad3ccabe350",
+    "effective-volume.svg": "597d4dcc40881e2a0e4b75fd07b683fccd4781e58ce68be44d92c9a5e4734617",
+    "pool-quality.csv": "4818019b8429c4755d2d1318aa39821e2f49495b37b493ba1615bbe80cc4f51e",
+    "rank-trajectories.png": "731b705f8e7fcae5fc7e00b8e9421089aa79ef9569b518b898285b33cbea7b77",
+    "rank-trajectories.svg": "2c3c2bd999fe9780c32efbcf4af1ba406eb1d7cde9d0c6f92511f89dbf1b6625",
+    "rankings.csv": "8260e2db9d6017cf914fdb8b78adb60aa23293ab1658798f4a7f2509e668d0c0",
+    "real-inner-view-label-stability.csv": "b8d8192df476ed604bacc4976bb60b84b0e1f9c1a01c806a8426d925e24283f3",
+    "source-checks.csv": "3313570a68c5f318367b706d5e71057a93f6ae773aae0747c7533919a15b7af6",
+    "summary.json": "43c3c0fa389f58df4f2f524d1d17c4573626f4eacdf234ac8a09b2508109347e",
+    "volume-effects.png": "1714e52b9438bf58ed3ca3182dba45c94ebc6b0e9a1a6ca49b6467327800c551",
+    "volume-effects.svg": "4edc5878769abff786c38cc8acb013c2cf990dd75635d37bac7872bc0c6da630",
+    "x-only-predictions.csv": "534fc8ffb60fe59d692a2d3ed67d85e94e1dd3ceea9f29d0a1eca66313fe5087",
+    "verify_partial.py": "43aa24644c4f798835d71f99a730545895322dac5825b151a2442af3f362a4a0",
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+  }
+}

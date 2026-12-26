@@ -149,3 +149,7 @@ Research evidence and reproducibility notes. Consult the retained research index
 - [通用调研 General Search Deep Regularization 输入门控与 LassoNet](<通用调研 General Search Deep Regularization 输入门控与 LassoNet.md>)
 - [运行记录 Run Record](<记录 Records/运行记录 Run Record/>)
 - [研究记录 Research Record](<记录 Records/研究记录 Research Record/>)
+
+## 已停止的研究
+
+- [半监督学习（废案）](../deprecated/semi_supervised_learning/README.md)收录 XY 自举、高维扩样及少标签分类的代码、测试与[最终对照表](<记录 Records/研究记录 Research Record/2026-12-26 少标签与维度全表.md>)。仅作历史复核。
