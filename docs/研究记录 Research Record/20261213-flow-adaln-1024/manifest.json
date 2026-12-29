@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "previous": {
+      "control": {
+        "x_dimension": 1024,
+        "x_channels": [
+          8,
+          32
+        ],
+        "y_channels": 32,
+        "time_channels": 16,
+        "mlp": [
+          128,
+          128,
+          128,
+          128,
+          1
+        ],
+        "seeds": [
+          7,
+          8,
+          9
+        ],
+        "folds": [
+          0,
+          1
+        ],
+        "steps": [
+          1500,
+          3000,
+          6000
+        ],
+        "torch": "2.11.0+cu130",
+        "numpy": "2.3.5",
+        "gpu": "NVIDIA GeForce RTX 5090 D v2",
+        "sources": {
+          "compare_flow_local_time.py": "f6d3a32f9b8def930083b9bc185d45bdd7bedb9143fd921e896ac32fae58a74e",
+          "bridge_grouped_flow.py": "89306da57a8acd426c0b30fa505b29c0a9175445c0c7457fef699601bb8a08b0",
+          "compare_grouped_flow.py": "2155cf9a013368704af640dc3d5ea1d9019a2a42167b71c39aa99d8913dd0423",
+          "admm_lr_flow_core.py": "971e8cfb03b5b1a5284b79508a9d1ac37f2b21f9bbb50653e9f4b85913fb1354",
+          "check_flow_fisher_init.py": "2e862ba8d5b846250b83dc11ac2126ab8ec8ae9ad8cd9c2eb9b4c2790c23395b",
+          "check_adamw_admm_lr.py": "e3be7163f8ed0b7988ecf5f22cef65ac257e5dddab07d1a09209bcba8c5fe0c3",
+          "ranking_seed_sweep.py": "0e10f61e81788d19a4a2908d1a50019180f9edbd3cc172fc1955779dfd721d04"
+        }
+      },
+      "projection_width": 4,
+      "sources": {
+        "compare_flow_local_time.py": "f6d3a32f9b8def930083b9bc185d45bdd7bedb9143fd921e896ac32fae58a74e",
+        "bridge_grouped_flow.py": "89306da57a8acd426c0b30fa505b29c0a9175445c0c7457fef699601bb8a08b0",
+        "compare_grouped_flow.py": "b2139dc1bbd66f31e766a8e0646a6365d3fef1d6f06011b1d9178b0afc983596",
+        "admm_lr_flow_core.py": "971e8cfb03b5b1a5284b79508a9d1ac37f2b21f9bbb50653e9f4b85913fb1354",
+        "check_flow_fisher_init.py": "2e862ba8d5b846250b83dc11ac2126ab8ec8ae9ad8cd9c2eb9b4c2790c23395b",
+        "check_adamw_admm_lr.py": "e3be7163f8ed0b7988ecf5f22cef65ac257e5dddab07d1a09209bcba8c5fe0c3",
+        "ranking_seed_sweep.py": "0e10f61e81788d19a4a2908d1a50019180f9edbd3cc172fc1955779dfd721d04",
+        "compare_gaussian_flow_column_projection.py": "2fa81d62a8504ad6a60d9f62e59cf6498ed8baae0c051a3e6652e167a09dc8e4"
+      }
+    },
+    "experiment": "global_time_project4",
+    "sources": {
+      "compare_flow_local_time.py": "f6d3a32f9b8def930083b9bc185d45bdd7bedb9143fd921e896ac32fae58a74e",
+      "bridge_grouped_flow.py": "89306da57a8acd426c0b30fa505b29c0a9175445c0c7457fef699601bb8a08b0",
+      "compare_grouped_flow.py": "b2139dc1bbd66f31e766a8e0646a6365d3fef1d6f06011b1d9178b0afc983596",
+      "admm_lr_flow_core.py": "971e8cfb03b5b1a5284b79508a9d1ac37f2b21f9bbb50653e9f4b85913fb1354",
+      "check_flow_fisher_init.py": "2e862ba8d5b846250b83dc11ac2126ab8ec8ae9ad8cd9c2eb9b4c2790c23395b",
+      "check_adamw_admm_lr.py": "e3be7163f8ed0b7988ecf5f22cef65ac257e5dddab07d1a09209bcba8c5fe0c3",
+      "ranking_seed_sweep.py": "0e10f61e81788d19a4a2908d1a50019180f9edbd3cc172fc1955779dfd721d04",
+      "compare_gaussian_flow_column_projection.py": "2fa81d62a8504ad6a60d9f62e59cf6498ed8baae0c051a3e6652e167a09dc8e4",
+      "compare_gaussian_flow_projected_time.py": "34b23d60edb5dcc0373942c9e908b77118251106ebc17d82585b57d0223dda4f"
+    }
+  },
+  "arms": [
+    "hidden",
+    "joint",
+    "both",
+    "ln"
+  ],
+  "source_sha256": "e7b54d65243695a480a74e420287d3ab1e0d2ee49f34d589bbbfe60741be3e49"
+}

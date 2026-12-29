@@ -1,0 +1,27 @@
+{
+  "base": {
+    "stem": 4144,
+    "modulation_count": 0,
+    "non_x_channels": 32
+  },
+  "hidden": {
+    "stem": 4128,
+    "modulation_count": 3,
+    "non_x_channels": 32
+  },
+  "joint": {
+    "stem": 4100,
+    "modulation_count": 3,
+    "non_x_channels": 4
+  },
+  "both": {
+    "stem": 4144,
+    "modulation_count": 3,
+    "non_x_channels": 32
+  },
+  "ln": {
+    "stem": 4144,
+    "modulation_count": 0,
+    "non_x_channels": 32
+  }
+}

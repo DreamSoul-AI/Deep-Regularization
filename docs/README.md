@@ -22,7 +22,7 @@ Research evidence and reproducibility notes. Consult the retained research index
 | 查条件 Flow Matching 的输入、Y 与时间编码 | [条件输入与时间编码](<代码架构设计 Code Architecture Design Deep Regularization 条件输入与时间编码.md>) |
 | 查源码、实验入口和证据格式 | [代码结构设计](<代码结构设计 Code Structure Design Deep Regularization.md>) |
 | 特征排序命令 | [特征排序实验入口](../studies/feature_ranking/README.md) |
-| 调研与证据 | [调研与证据](<调研 Search/README.md>) |
+| 调研与证据 | [调研与证据](<调研与证据.md>) |
 | 开发与验证 | [开发与验证](<开发 Development README.md>) |
 
 现行设计与计划从对应入口维护。历史开发、运行证据和研究素材按原有记录定位，保留实际日期、版本及证据来源。
