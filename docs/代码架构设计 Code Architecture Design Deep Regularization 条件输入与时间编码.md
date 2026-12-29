@@ -86,7 +86,9 @@ X 预训练期间将标签的四个位置固定为零，输入 gate 固定为全
 
 在 4100 维联合输入上比较两种时间编码。沿用下文的逐列输入和评分，首层只做线性投影，时间由独立网络送到两个前馈残差块和输出头。这个对照只借用 H3 的条件调制与前馈残差设计，没有引入多模态注意力或预训练权重。
 
-![两种时间输入和 H3 风格门控残差](<记录 Records/研究记录 Research Record/20261213-flow-h3-1024/model.png>)
+以下 H3 与 AdaLN 图示、维数核验保留 2026 年 12 月 13 日原始产物，按各自任务目录引用；它们说明当时的对照，当前实现继续从对应源码入口查阅。
+
+![两种时间输入和 H3 风格门控残差](<研究记录 Research Record/20261213-flow-h3-1024/model.png>)
 
 ~~~mermaid
 flowchart TD
@@ -121,7 +123,7 @@ $$
 
 $r_\ell$ 是随样本和时间变化的残差系数，不进入 ADMM。原始特征选择仍由 1024 个共享于所有样本的 $g_j$ 和首层组合范数决定。输出端单独做一次按时间缩放、平移的 RMSNorm，再接当前训练阶段的预测头。X 预训练与 Y 阶段都采用这个骨干。
 
-[对照实现](<../studies/feature_ranking/compare_flow_h3.py>) · [前向维数核验](<记录 Records/研究记录 Research Record/20261213-flow-h3-1024/shape-check.json>) · [H3 残差块参考](https://github.com/huggingface/diffusers/blob/main/src/diffusers/models/transformers/transformer_minimax_h3.py#L302-L334) · [H3 时间网络参考](https://github.com/huggingface/diffusers/blob/main/src/diffusers/models/transformers/transformer_minimax_h3.py#L509-L513)
+[对照实现](<../studies/feature_ranking/compare_flow_h3.py>) · [前向维数核验](<研究记录 Research Record/20261213-flow-h3-1024/shape-check.json>) · [H3 残差块参考](https://github.com/huggingface/diffusers/blob/main/src/diffusers/models/transformers/transformer_minimax_h3.py#L302-L334) · [H3 时间网络参考](https://github.com/huggingface/diffusers/blob/main/src/diffusers/models/transformers/transformer_minimax_h3.py#L509-L513)
 
 ### 上一轮联合输入与 AdaLN
 
@@ -129,7 +131,7 @@ $r_\ell$ 是随样本和时间变化的残差系数，不进入 ADMM。原始特
 
 2026 年 12 月 13 日。下图展示 **4100 维联合输入对照**，不改变原模型默认值。1024 列 X 与带噪标签共 1025 列，每列有独立的投影矩阵，按顺序展平后才发生跨列混合。每个样本只有一个 $t$，对应的时间编码旁路送进隐藏层。
 
-![联合输入和中间层时间条件](<记录 Records/研究记录 Research Record/20261213-flow-adaln-1024/model.png>)
+![联合输入和中间层时间条件](<研究记录 Research Record/20261213-flow-adaln-1024/model.png>)
 
 ~~~mermaid
 flowchart TD
@@ -160,7 +162,7 @@ flowchart TD
 | 只在中间层注入 | 4096 | 32 | 0 | 4128 | AdaLN |
 | 联合输入，只在中间层注入 | 4096 | 4 | 0 | 4100 | AdaLN |
 
-最后两组里，代码把 16 维时间编码放在传给骨干的张量尾部，骨干先拆出它，再将其余部分送入首层。所有组都保留加噪、缩放和输出头对时间的依赖。联合输入使用与 X 相同的空间基和独立的标签投影。X 预训练把标签对应的 **投影输出** 全部置零，避免零值上的高斯响应产生虚假标签输入。[实现](<../studies/feature_ranking/compare_flow_adaln.py>) · [首层实测维数](<记录 Records/研究记录 Research Record/20261213-flow-adaln-1024/shape-check.json>)
+最后两组里，代码把 16 维时间编码放在传给骨干的张量尾部，骨干先拆出它，再将其余部分送入首层。所有组都保留加噪、缩放和输出头对时间的依赖。联合输入使用与 X 相同的空间基和独立的标签投影。X 预训练把标签对应的 **投影输出** 全部置零，避免零值上的高斯响应产生虚假标签输入。[实现](<../studies/feature_ranking/compare_flow_adaln.py>) · [首层实测维数](<研究记录 Research Record/20261213-flow-adaln-1024/shape-check.json>)
 
 ## 参照模型 · 4144 维入口
 

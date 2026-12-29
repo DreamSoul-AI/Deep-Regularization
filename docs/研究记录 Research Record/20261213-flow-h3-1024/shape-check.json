@@ -1,0 +1,110 @@
+{
+  "sinusoidal": {
+    "widths": {
+      "0": [
+        4100,
+        128
+      ],
+      "5.proj": [
+        32,
+        128
+      ],
+      "5.out": [
+        128,
+        64
+      ],
+      "1.modulation": [
+        64,
+        384
+      ],
+      "1.expand": [
+        128,
+        688
+      ],
+      "1.reduce": [
+        344,
+        128
+      ],
+      "2.modulation": [
+        64,
+        384
+      ],
+      "2.expand": [
+        128,
+        688
+      ],
+      "2.reduce": [
+        344,
+        128
+      ],
+      "4": [
+        64,
+        256
+      ],
+      "6": [
+        128,
+        1
+      ]
+    },
+    "total_params": 968097,
+    "used_params": 902497,
+    "inactive": [
+      "column_weight",
+      "column_bias"
+    ]
+  },
+  "scalar": {
+    "widths": {
+      "0": [
+        4100,
+        128
+      ],
+      "5.proj": [
+        1,
+        128
+      ],
+      "5.out": [
+        128,
+        64
+      ],
+      "1.modulation": [
+        64,
+        384
+      ],
+      "1.expand": [
+        128,
+        688
+      ],
+      "1.reduce": [
+        344,
+        128
+      ],
+      "2.modulation": [
+        64,
+        384
+      ],
+      "2.expand": [
+        128,
+        688
+      ],
+      "2.reduce": [
+        344,
+        128
+      ],
+      "4": [
+        64,
+        256
+      ],
+      "6": [
+        128,
+        1
+      ]
+    },
+    "total_params": 964129,
+    "used_params": 898529,
+    "inactive": [
+      "column_weight",
+      "column_bias"
+    ]
+  }
+}
