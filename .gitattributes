@@ -49,41 +49,41 @@
 "docs/记录 Records/研究记录 Research Record/20261130-ring-conditional-dimensions/xor512-width-and-direct-seed4.json" -text
 
 # Preserve exact bytes for pinned RTDL runtime sources and audited evidence.
-"src/deep_regularization/__init__.py" -text
-"src/deep_regularization/discrete_label_flow.py" -text
-"src/deep_regularization/feature_scores.py" -text
-"src/deep_regularization/feature_selection.py" -text
-"src/deep_regularization/feature_selection_data.py" -text
-"src/deep_regularization/lassoflexnet.py" -text
-"studies/feature_ranking/__init__.py" -text
-"studies/feature_ranking/ablate_conditional_flow.py" -text
-"studies/feature_ranking/admm_lr_flow_core.py" -text
-"studies/feature_ranking/baseline_suite.py" -text
-"studies/feature_ranking/check_adamw_admm_lr.py" -text
-"studies/feature_ranking/check_flow_fisher_init.py" -text
-"studies/feature_ranking/check_flow_x_pretraining.py" -text
-"studies/feature_ranking/compare_discrete_label_extended.py" -text
-"studies/feature_ranking/compare_discrete_label_gpu.py" -text
-"studies/feature_ranking/compare_downstream_matched_initialization.py" -text
-"studies/feature_ranking/compare_flow_backbones.py" -text
-"studies/feature_ranking/compare_flow_joint_warmup_fair.py" -text
-"studies/feature_ranking/compare_flow_postwarm_paired.py" -text
-"studies/feature_ranking/prepare_discrete_label_comparison.py" -text
-"studies/feature_ranking/ranking_fixed_threshold.py" -text
-"studies/feature_ranking/ranking_flow_seed_duration.py" -text
-"studies/feature_ranking/ranking_lassoflexnet.py" -text
-"studies/feature_ranking/ranking_score_ablation.py" -text
-"studies/feature_ranking/ranking_seed_sweep.py" -text
-"studies/feature_ranking/ranking_threshold_ablation.py" -text
-"studies/feature_ranking/replay_flow_rankings.py" -text
-"studies/feature_ranking/report_flow_ranking_replay.py" -text
-"studies/feature_ranking/report_rtdl_matched.py" -text
-"studies/feature_ranking/retrain_downstream_wide_matrix.py" -text
-"studies/feature_ranking/run_downstream_baselines.py" -text
-"studies/feature_ranking/run_downstream_expansion_matrix.py" -text
-"studies/feature_ranking/run_rtdl_matched.py" -text
-"tests/test_prepare_rtdl_inputs.py" -text
-"tests/test_rtdl_matched.py" -text
-"docs/记录 Records/研究记录 Research Record/20261226-label-duration/**" -text
-"docs/记录 Records/研究记录 Research Record/20261226-multiclass-benchmark/**" -text
-"docs/记录 Records/研究记录 Research Record/20261227-rtdl-matched/**" -text
+"src/deep_regularization/__init__.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"src/deep_regularization/discrete_label_flow.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"src/deep_regularization/feature_scores.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"src/deep_regularization/feature_selection.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"src/deep_regularization/feature_selection_data.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"src/deep_regularization/lassoflexnet.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/__init__.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/ablate_conditional_flow.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/admm_lr_flow_core.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/baseline_suite.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/check_adamw_admm_lr.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/check_flow_fisher_init.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/check_flow_x_pretraining.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/compare_discrete_label_extended.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/compare_discrete_label_gpu.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/compare_downstream_matched_initialization.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/compare_flow_backbones.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/compare_flow_joint_warmup_fair.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/compare_flow_postwarm_paired.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/prepare_discrete_label_comparison.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/ranking_fixed_threshold.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/ranking_flow_seed_duration.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/ranking_lassoflexnet.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/ranking_score_ablation.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/ranking_seed_sweep.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/ranking_threshold_ablation.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/replay_flow_rankings.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/report_flow_ranking_replay.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/report_rtdl_matched.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/retrain_downstream_wide_matrix.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/run_downstream_baselines.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/run_downstream_expansion_matrix.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"studies/feature_ranking/run_rtdl_matched.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"tests/test_prepare_rtdl_inputs.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"tests/test_rtdl_matched.py" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"docs/记录 Records/研究记录 Research Record/20261226-label-duration/**" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"docs/记录 Records/研究记录 Research Record/20261226-multiclass-benchmark/**" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"docs/记录 Records/研究记录 Research Record/20261227-rtdl-matched/**" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
