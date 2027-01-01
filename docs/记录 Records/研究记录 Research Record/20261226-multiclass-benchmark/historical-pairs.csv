@@ -1,0 +1,9 @@
+﻿head,comparator,n,tasks,flow_pct,comparator_pct,difference_pp,wins,ties,losses
+default,full,7,eye gesture helena jannis covtype otto aloi,67.74524883251742,65.70875788367742,2.0364909488399983,7,0,0
+default,direct_ce,4,eye gesture helena jannis,53.794911111621936,54.346468358096885,-0.5515572464749479,0,1,3
+default,flex,7,eye gesture helena jannis covtype otto aloi,67.74524883251742,66.70137310275638,1.0438757297610377,3,0,4
+default,oracle,7,eye gesture helena jannis covtype otto aloi,67.74524883251742,68.29088955299684,-0.545640720479425,0,1,6
+locked,full,4,eye jannis covtype aloi,79.94818738315787,76.57713622396284,3.3710511591950354,4,0,0
+locked,direct_ce,4,eye gesture helena jannis,55.68723349229098,55.74314903499086,-0.05591554269987675,1,1,2
+locked,flex,7,eye gesture helena jannis covtype otto aloi,70.0368832798579,68.13325588069395,1.9036273991639436,3,0,4
+locked,oracle,7,eye gesture helena jannis covtype otto aloi,70.0368832798579,70.32388477703837,-0.28700149718046625,3,1,3

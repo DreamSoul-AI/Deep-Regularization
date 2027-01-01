@@ -1,0 +1,182 @@
+{
+  "package": "RTDL 2022",
+  "source": "https://dl.dropboxusercontent.com/s/r0ef3ij3wl049gl/data.tar",
+  "rate_mib": 3.0,
+  "gzip_cap_mib": 1024,
+  "files": [
+    {
+      "path": "gesture/X_num_test.npy",
+      "status": "downloaded",
+      "sha256": "bdb50c041bc2342f75721371c2d1f66986a84a955094b9d560afa9bdc9523231",
+      "bytes": 252928
+    },
+    {
+      "path": "gesture/y_train.npy",
+      "status": "downloaded",
+      "sha256": "e3bd64727d2152fde6a2e82c624062c6ea00447a366377a88171eba7759391ba",
+      "bytes": 50672
+    },
+    {
+      "path": "gesture/X_num_val.npy",
+      "status": "downloaded",
+      "sha256": "679184c38a6a5fe047cf87f98a6fe34dbddc9c4e17d68c42bdd01f561f08f978",
+      "bytes": 202368
+    },
+    {
+      "path": "gesture/y_test.npy",
+      "status": "downloaded",
+      "sha256": "7add100899ea7f88edc27927b9bcf3ccf2d78b02a724fb4162cc930040de4cf8",
+      "bytes": 15928
+    },
+    {
+      "path": "gesture/info.json",
+      "status": "downloaded",
+      "sha256": "01e52cc6e6667dd051a724d7edaf44b81009f368ac0758488e48d861fede0828",
+      "bytes": 232
+    },
+    {
+      "path": "gesture/X_num_train.npy",
+      "status": "downloaded",
+      "sha256": "30c78efadfeee457f143bef2c1d6a0ff57a66d59c8187bebd92c83e6fc95acd5",
+      "bytes": 808832
+    },
+    {
+      "path": "gesture/y_val.npy",
+      "status": "downloaded",
+      "sha256": "e1f122ea5416c4ff1bd6a2c7d25e5bf194310339e9a2120873386563bf94142c",
+      "bytes": 12768
+    },
+    {
+      "path": "covtype/X_num_test.npy",
+      "status": "downloaded",
+      "sha256": "ce9444391503d856c5c8d6a11979a699b32e9d647b8a71a6968587d86661d880",
+      "bytes": 25099976
+    },
+    {
+      "path": "covtype/y_train.npy",
+      "status": "downloaded",
+      "sha256": "f1e30de27ce6dfcfccf299b128d9238861bad04376c856540b9fe698aeaa9185",
+      "bytes": 2974904
+    },
+    {
+      "path": "covtype/X_num_val.npy",
+      "status": "downloaded",
+      "sha256": "85b982df28ac8ad85aa3449b4f28d1d722c74cfae78abf841241dff10674cb9e",
+      "bytes": 20079920
+    },
+    {
+      "path": "covtype/y_test.npy",
+      "status": "downloaded",
+      "sha256": "e842ea51a78064ca11237c995a201cfbd30e310dc8a7ea1850b945b5f2d3ac86",
+      "bytes": 929752
+    },
+    {
+      "path": "covtype/info.json",
+      "status": "downloaded",
+      "sha256": "d2b5178a15aa6587e5e397eeb45872a50d5b1f93de67edd79959afaf1842bec2",
+      "bytes": 233
+    },
+    {
+      "path": "covtype/X_num_train.npy",
+      "status": "downloaded",
+      "sha256": "137456393b265b75b459bcf8caf7317247856e1a03de820f5816ea6556cb28b4",
+      "bytes": 80319080
+    },
+    {
+      "path": "covtype/y_val.npy",
+      "status": "downloaded",
+      "sha256": "67c8bca606faa8758c2981798c97acf27033fc941de384b9fd875aaaf35d9c2c",
+      "bytes": 743824
+    },
+    {
+      "path": "eye/X_num_test.npy",
+      "status": "downloaded",
+      "sha256": "46a9e34bd340e4e5294e37c6ce47ebaf03eb76f75cfc0876b8564c9fc162548e",
+      "bytes": 227680
+    },
+    {
+      "path": "eye/y_train.npy",
+      "status": "downloaded",
+      "sha256": "c50775d0a6da242770b2d6165b14e365e957f8262d733473a5e27b289ffabb9f",
+      "bytes": 56112
+    },
+    {
+      "path": "eye/X_num_val.npy",
+      "status": "downloaded",
+      "sha256": "26ca99860daab74408bb5e52247130e5f4f67c53dc5a56571284b7b449fd12c2",
+      "bytes": 182128
+    },
+    {
+      "path": "eye/y_test.npy",
+      "status": "downloaded",
+      "sha256": "454750ae68871a44ab1d5daa40173435e5b1802187c9f936f65fa2c15c9b128b",
+      "bytes": 17632
+    },
+    {
+      "path": "eye/info.json",
+      "status": "downloaded",
+      "sha256": "07e3a5e80f61d58871dacf348ee4e7a28825af4c84a0516cc116160cd6a763c0",
+      "bytes": 228
+    },
+    {
+      "path": "eye/X_num_train.npy",
+      "status": "downloaded",
+      "sha256": "dfba500ea33b7c9645c8d34b172d07d04eb861cd33dcb3b8e987255ee9de2e9d",
+      "bytes": 727920
+    },
+    {
+      "path": "eye/y_val.npy",
+      "status": "downloaded",
+      "sha256": "7f267cefba3ff4372f65e91abf95fe78884f8dd548b8898602fd00cd2b454b4b",
+      "bytes": 14128
+    },
+    {
+      "path": "otto/X_num_test.npy",
+      "status": "downloaded",
+      "sha256": "4b1bcc4effc0ba6876eb67da1e94ef8d001ef42a035517786596b74b57e4f6cf",
+      "bytes": 4604000
+    },
+    {
+      "path": "otto/y_train.npy",
+      "status": "downloaded",
+      "sha256": "f367f710d1a0a896324f75c8b9f03240d415e4778e15950595ad1c4feefc43d8",
+      "bytes": 316936
+    },
+    {
+      "path": "otto/X_num_val.npy",
+      "status": "downloaded",
+      "sha256": "34dbe2da1cf1d3393168bb8abc751666214da2612c9baa5badbe4076aa792699",
+      "bytes": 3683300
+    },
+    {
+      "path": "otto/y_test.npy",
+      "status": "downloaded",
+      "sha256": "e63aac8d1ab9681579b90124cdaa4d28daab13b0490651915a958fa6ca65ca8b",
+      "bytes": 99136
+    },
+    {
+      "path": "otto/info.json",
+      "status": "downloaded",
+      "sha256": "541ad7420d1d1e30d91f810bf8a0b7c4e88649c80f451d2306dee89250f1810b",
+      "bytes": 237
+    },
+    {
+      "path": "otto/X_num_train.npy",
+      "status": "downloaded",
+      "sha256": "7c1f90c294f93bf20576e02d54af298262b85f10e8cec5b422916d3bd9ce93e1",
+      "bytes": 14731700
+    },
+    {
+      "path": "otto/y_val.npy",
+      "status": "downloaded",
+      "sha256": "f57fdc420d8083ee9ea36d1d0861c43e1800c1a62a357089a56074122d494f6f",
+      "bytes": 79336
+    }
+  ],
+  "members_scanned": 165,
+  "status": "complete",
+  "missing": [],
+  "index_bytes": 6422528,
+  "http_calls": 126,
+  "archive_bytes": 3332188160
+}

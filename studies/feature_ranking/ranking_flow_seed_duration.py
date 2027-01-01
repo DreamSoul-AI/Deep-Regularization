@@ -40,7 +40,7 @@ def save_checkpoint(path,value):
 def continue_segment(model,arm,x,y,opt,initial_aux,*,offset=6000,steps=6000,seed=93,c,observe=None):
     """Carry optimizer/Z/u; continue independent random streams instead of resetting them."""
     start=time.perf_counter()
-    full=shared.draw_paths(y,offset+steps,x.shape[1],seed,0.)
+    full=shared.draw_paths(y,offset+steps,x.shape[1],seed,0.,classes=getattr(model,'classes',2))
     rows,times,target,epsilon,state,mask=[v[offset:].clone() for v in full]
     del full
     spatial=shared.spatial(x)
@@ -85,13 +85,13 @@ def continue_segment(model,arm,x,y,opt,initial_aux,*,offset=6000,steps=6000,seed
     return dict(steps=steps,offset=offset,seconds=time.perf_counter()-start,final_objective=value,trace=trace),z,u
 
 
-def cuda_contracts(output):
+def cuda_contracts(output, *, classes=2):
     """Compare continuation with eager tail updates and verify six random-stream prefixes."""
     torch.manual_seed(81)
     x=torch.randn(40,8,device='cuda')
-    y=(torch.arange(40,device='cuda')%2).long()
-    short=shared.draw_paths(y,6000,8,93,0.)
-    long=shared.draw_paths(y,12000,8,93,0.)
+    y=(torch.arange(40,device='cuda')%classes).long()
+    short=shared.draw_paths(y,6000,8,93,0.,classes=classes)
+    long=shared.draw_paths(y,12000,8,93,0.,classes=classes)
     prefix=[bool(torch.equal(a,b[:6000])) for a,b in zip(short,long)]
     if not all(prefix):
         raise AssertionError('6000/12000 random paths have a different prefix')
@@ -99,15 +99,15 @@ def cuda_contracts(output):
     checks=[]
     for arm in ARMS:
         torch.manual_seed(81)
-        base=shared.make_gaussian_model(8,2,hidden_width=16).cuda()
-        model=deepcopy(base) if arm==ARMS[1] else CategoricalLabelEndpoint(base,2).cuda()
+        base=shared.make_gaussian_model(8,classes,hidden_width=16).cuda()
+        model=deepcopy(base) if arm==ARMS[1] else CategoricalLabelEndpoint(base,classes).cuda()
         opt=core.cuda_optimizer(model.parameters())
         _,z,u=shared.train_segment(model,arm,x,y,opt,8,seed=93,c=.001)
         reference=deepcopy(model)
         ref_opt=core.cuda_optimizer(reference.parameters())
         ref_opt.load_state_dict(deepcopy(opt.state_dict()))
         rz,ru=z.clone(),u.clone()
-        paths=shared.draw_paths(y,16,8,93,0.)
+        paths=shared.draw_paths(y,16,8,93,0.,classes=classes)
         for step in range(8,16):
             rows,t,target,epsilon,state,mask=(v[step] for v in paths)
             basis_fn=reference.basis32 if arm==ARMS[1] else reference.backbone.basis32
@@ -126,7 +126,8 @@ def cuda_contracts(output):
         if step_values!={16.}:
             raise AssertionError('Optimizer moments or step counter reset')
         checks.append(dict(arm=arm,model_max_abs=delta,auxiliary_max_abs=aux,optimizer_steps=16))
-    shared.write_json(output/'cuda-continuation-contracts.json',dict(prefix_equal=prefix,checks=checks))
+    filename = 'cuda-continuation-contracts.json' if classes == 2 else f'cuda-continuation-k{classes}.json'
+    shared.write_json(output/filename,dict(prefix_equal=prefix,checks=checks))
 
 
 def cases(reference):

@@ -1,0 +1,135 @@
+dataset,method,part
+eye,all,downstream seed1
+eye,all,downstream seed2
+eye,all,downstream seed3
+eye,original,downstream seed1
+eye,original,downstream seed2
+eye,original,downstream seed3
+eye,direct_ce,downstream seed1
+eye,direct_ce,downstream seed2
+eye,direct_ce,downstream seed3
+eye,gaussian_endpoint_mse,downstream seed1
+eye,gaussian_endpoint_mse,downstream seed2
+eye,gaussian_endpoint_mse,downstream seed3
+eye,discrete_posterior_ce,downstream seed1
+eye,discrete_posterior_ce,downstream seed2
+eye,discrete_posterior_ce,downstream seed3
+eye,lassonet,selector
+eye,flex,selector
+eye,rf,selector
+eye,xgb,selector
+eye,univariate,selector
+eye,direct_ce-noadmm,downstream seed1
+eye,direct_ce-noadmm,downstream seed2
+eye,direct_ce-noadmm,downstream seed3
+eye,gaussian_endpoint_mse-noadmm,downstream seed1
+eye,gaussian_endpoint_mse-noadmm,downstream seed2
+eye,gaussian_endpoint_mse-noadmm,downstream seed3
+eye,discrete_posterior_ce-noadmm,downstream seed1
+eye,discrete_posterior_ce-noadmm,downstream seed2
+eye,discrete_posterior_ce-noadmm,downstream seed3
+eye,direct_ce-raw,downstream seed1
+eye,direct_ce-raw,downstream seed2
+eye,direct_ce-raw,downstream seed3
+eye,gaussian_endpoint_mse-raw,downstream seed1
+eye,gaussian_endpoint_mse-raw,downstream seed2
+eye,gaussian_endpoint_mse-raw,downstream seed3
+eye,discrete_posterior_ce-raw,downstream seed1
+eye,discrete_posterior_ce-raw,downstream seed2
+eye,discrete_posterior_ce-raw,downstream seed3
+gesture,all,selector
+gesture,original,selector
+gesture,direct_ce,selector
+gesture,gaussian_endpoint_mse,selector
+gesture,discrete_posterior_ce,selector
+gesture,lassonet,selector
+gesture,flex,selector
+gesture,rf,selector
+gesture,xgb,selector
+gesture,univariate,selector
+gesture,direct_ce-noadmm,selector
+gesture,gaussian_endpoint_mse-noadmm,selector
+gesture,discrete_posterior_ce-noadmm,selector
+gesture,direct_ce-raw,selector
+gesture,gaussian_endpoint_mse-raw,selector
+gesture,discrete_posterior_ce-raw,selector
+helena,all,selector
+helena,original,selector
+helena,direct_ce,selector
+helena,gaussian_endpoint_mse,selector
+helena,discrete_posterior_ce,selector
+helena,lassonet,selector
+helena,flex,selector
+helena,rf,selector
+helena,xgb,selector
+helena,univariate,selector
+helena,direct_ce-noadmm,selector
+helena,gaussian_endpoint_mse-noadmm,selector
+helena,discrete_posterior_ce-noadmm,selector
+helena,direct_ce-raw,selector
+helena,gaussian_endpoint_mse-raw,selector
+helena,discrete_posterior_ce-raw,selector
+jannis,all,selector
+jannis,original,selector
+jannis,direct_ce,selector
+jannis,gaussian_endpoint_mse,selector
+jannis,discrete_posterior_ce,selector
+jannis,lassonet,selector
+jannis,flex,selector
+jannis,rf,selector
+jannis,xgb,selector
+jannis,univariate,selector
+jannis,direct_ce-noadmm,selector
+jannis,gaussian_endpoint_mse-noadmm,selector
+jannis,discrete_posterior_ce-noadmm,selector
+jannis,direct_ce-raw,selector
+jannis,gaussian_endpoint_mse-raw,selector
+jannis,discrete_posterior_ce-raw,selector
+covtype,all,selector
+covtype,original,selector
+covtype,direct_ce,selector
+covtype,gaussian_endpoint_mse,selector
+covtype,discrete_posterior_ce,selector
+covtype,lassonet,selector
+covtype,flex,selector
+covtype,rf,selector
+covtype,xgb,selector
+covtype,univariate,selector
+covtype,direct_ce-noadmm,selector
+covtype,gaussian_endpoint_mse-noadmm,selector
+covtype,discrete_posterior_ce-noadmm,selector
+covtype,direct_ce-raw,selector
+covtype,gaussian_endpoint_mse-raw,selector
+covtype,discrete_posterior_ce-raw,selector
+otto,all,selector
+otto,original,selector
+otto,direct_ce,selector
+otto,gaussian_endpoint_mse,selector
+otto,discrete_posterior_ce,selector
+otto,lassonet,selector
+otto,flex,selector
+otto,rf,selector
+otto,xgb,selector
+otto,univariate,selector
+otto,direct_ce-noadmm,selector
+otto,gaussian_endpoint_mse-noadmm,selector
+otto,discrete_posterior_ce-noadmm,selector
+otto,direct_ce-raw,selector
+otto,gaussian_endpoint_mse-raw,selector
+otto,discrete_posterior_ce-raw,selector
+aloi,all,selector
+aloi,original,selector
+aloi,direct_ce,selector
+aloi,gaussian_endpoint_mse,selector
+aloi,discrete_posterior_ce,selector
+aloi,lassonet,selector
+aloi,flex,selector
+aloi,rf,selector
+aloi,xgb,selector
+aloi,univariate,selector
+aloi,direct_ce-noadmm,selector
+aloi,gaussian_endpoint_mse-noadmm,selector
+aloi,discrete_posterior_ce-noadmm,selector
+aloi,direct_ce-raw,selector
+aloi,gaussian_endpoint_mse-raw,selector
+aloi,discrete_posterior_ce-raw,selector

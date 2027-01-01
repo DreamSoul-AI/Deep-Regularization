@@ -1,5 +1,7 @@
 # 特征排序实验
 
+[七项RTDL统一训练和复算](<../../docs/记录 Records/研究记录 Research Record/2027-01-01 论文收束与下一步开发.md>)。源码、数据准备及暂停断点分别记录，尚未完成下游评价。
+
 数据seed×初始化seed的完整阶段清单准备使用 `python -I -B studies/feature_ranking/prepare_flow_crossed_initialization.py --output .tmp/新的准备目录`。此入口只用标准库读原数据合同／结果／检查点回执，写完整324条件清单和资源估算，不训练、不推断、不申请GPU。当前已补隔离训练／通用诊断／报告入口及Ring数据适配，无训练契约通过，真实GPU路径与Ring模型前向未执行。[完整合同](<../../docs/研究计划 Research Plan Deep Regularization 数据与初始化交叉配对.md>) · [准备与就绪状态](<../../docs/研究记录 Research Record/2026-12-19 数据与初始化交叉配对阶段准备.md>)。
 
 后续工程准备已另补`ranking_flow_crossed_initialization`、`diagnose_flow_crossed_initialization`与`report_flow_crossed_initialization`，三者默认只预检；完整命令和未验范围见上述准备记录。`check_flow_crossed_preparation`核36数据与三个默认入口，不运行模型前向或训练。实际GPU训练需显式`--execute`与属于当前PID的有效`--lease-receipt`，本轮未执行该路径。

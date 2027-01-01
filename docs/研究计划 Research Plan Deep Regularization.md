@@ -1,5 +1,8 @@
 # 研究计划 Research Plan Deep Regularization
 
+当前主线按[论文收束与下一步开发](<记录 Records/研究记录 Research Record/2027-01-01 论文收束与下一步开发.md>)接续。先固定共同下游比较生成目标与CE，再验证ADMM及输入映射的必要性。完整实测前不扩大生成式优势主张，旧理论继续暂停。
+
+
 工程实施与验收入口见 [开发计划 Development Plan Deep Regularization](<开发计划 Development Plan Deep Regularization.md>)。
 
 <a id="下一阶段数据与初始化独立交叉"></a>

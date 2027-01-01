@@ -1,0 +1,18 @@
+{
+  "complete": false,
+  "evaluated_rows": 0,
+  "expected_rows": 336,
+  "missing": 134,
+  "checkpoint_sha256": {
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\direct_ce-selected.pt": "3cde4450ec96ec704f31359fae63df4eaa268020e6499780e52ce665b3532f34",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\gaussian_endpoint_mse-selected.pt": "ffc6b625915b7a3a69e57409fea9a23e8c171cefe295ac403d94ea1f6cf369cc",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\discrete_posterior_ce-selected.pt": "31668a5ddb03023715bdbb678660d6662f69f0835f35c483447173c3c5f053f5",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\direct_ce-noadmm-selected.pt": "64792b8edba8576177ba6fd429a39d0e91c7c6bf81715940ffed843602f8d0f4",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\gaussian_endpoint_mse-noadmm-selected.pt": "43080be91ba4af84c0899ba5c6d067f5456ba52c8f49e592a8613ffce6822655",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\discrete_posterior_ce-noadmm-selected.pt": "44c1a9fae3cec4d3bef0c51ceb112e86dc97ed917e836cbe551fdee0bfb29873",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\direct_ce-raw-selected.pt": "3c45f2b44d4eacacba3d9113860aeced0c918b47065be863f71a1c5230ea49ff",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\gaussian_endpoint_mse-raw-selected.pt": "b1903a0d89830ee8bfa4439595c3f2c6b2da8d45a91747d0eeb5d915e6172b2d",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\discrete_posterior_ce-raw-selected.pt": "e51e182ca11cbf4e28e2155c3c214dcee52bd684991625af26f8ae22cd241154"
+  },
+  "source_protocol_sha256": "50c1f62bbd10c12b332f09131ad87cf839d2e0f85e34921b608296546c3bcbb7"
+}
