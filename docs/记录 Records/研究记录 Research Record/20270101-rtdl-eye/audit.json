@@ -1,0 +1,75 @@
+{
+  "dataset": "eye",
+  "complete": true,
+  "downstream_rows": 48,
+  "split": {
+    "dataset": "eye",
+    "task": "multiclass",
+    "original_width": 26,
+    "expanded_width": 52,
+    "classes": 3,
+    "normalization": "standard",
+    "split_sizes": {
+      "train": 7107,
+      "val": 1641,
+      "test": 2188
+    },
+    "source": "RTDL 2022",
+    "raw_checks": {
+      "source_files_expected": 7,
+      "files_missing": "",
+      "raw_status": "RTDL",
+      "x_match": true,
+      "y_match": true,
+      "split_match": true,
+      "expanded_match": true,
+      "local_source_match": null,
+      "label_mismatches": 0,
+      "class_counts_match": true
+    },
+    "raw_sha256": "1d26b540a65552beac71fcb52c663bafe187939776222be2115b4777000b6211",
+    "expanded_train_before_normalization": "9faa3a8675a24927619d75d34640bf3175107587a5c33b3bf2362814ce87d308",
+    "split_sha256": {
+      "train": "29e5060d5a475632e8f610f0c079e0023a4d676e6d84037edf2440e8820ecc3b",
+      "val": "fcf97afc9e1db6ef92a66268d5c0fa74ebcd89935438aab9ff906c7d4ffc4cce",
+      "test": "7f6dc48b5fa2f0840a502edf6dfafb1ae9030a74bb23503b9ad25a0b11bc5ac0"
+    },
+    "x_sha256": {
+      "train": "60b32d308a10b2edaf915ad520bf2a8bb4c48cf5dc6ae05f8b0072a5de757716",
+      "val": "f5e917d60c5735964934eb4a03e6e95464e94c7a6441cac7a97009bf284fca60",
+      "test": "8f7bb09e6f4428904eccdf463c8f4eb48c104d8c8c05b1829b686411bfcc33ae"
+    },
+    "y_sha256": {
+      "train": "829233a7ee6ccc583065502482843a4a7b374ddf633b6e1e516ad5b36c531ec1",
+      "val": "23c5eeca0f225feca05ddafce53d91d78470332396488d731e18774dd6f6fc80",
+      "test": "76c0e021dc66bf441b9d1c010f763ca9b8910f9170dd3436a87fa8f5d94f8100"
+    },
+    "preprocessing": "Pinned a02a7ee data_tools normalize, train-only means; quantile noise=1e-3",
+    "noise_seed": 0,
+    "split_seed": 0,
+    "selector_seed": 0
+  },
+  "independent_audit": "Recomputed Auto, checkpoint gate/A, A|g|, stable Top-k, matching init and random streams",
+  "model_hashes": {
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\direct_ce-selected.pt": "3cde4450ec96ec704f31359fae63df4eaa268020e6499780e52ce665b3532f34",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\gaussian_endpoint_mse-selected.pt": "ffc6b625915b7a3a69e57409fea9a23e8c171cefe295ac403d94ea1f6cf369cc",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\discrete_posterior_ce-selected.pt": "31668a5ddb03023715bdbb678660d6662f69f0835f35c483447173c3c5f053f5",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\direct_ce-noadmm-selected.pt": "64792b8edba8576177ba6fd429a39d0e91c7c6bf81715940ffed843602f8d0f4",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\gaussian_endpoint_mse-noadmm-selected.pt": "43080be91ba4af84c0899ba5c6d067f5456ba52c8f49e592a8613ffce6822655",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\discrete_posterior_ce-noadmm-selected.pt": "44c1a9fae3cec4d3bef0c51ceb112e86dc97ed917e836cbe551fdee0bfb29873",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\direct_ce-raw-selected.pt": "3c45f2b44d4eacacba3d9113860aeced0c918b47065be863f71a1c5230ea49ff",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\gaussian_endpoint_mse-raw-selected.pt": "b1903a0d89830ee8bfa4439595c3f2c6b2da8d45a91747d0eeb5d915e6172b2d",
+    ".shared\\artifacts\\rtdl-matched-20261227-v1\\eye\\discrete_posterior_ce-raw-selected.pt": "e51e182ca11cbf4e28e2155c3c214dcee52bd684991625af26f8ae22cd241154"
+  },
+  "scope": "One data split and selector initialization0, three downstream initializations; not three independent datasets",
+  "source_protocol_sha256": "50c1f62bbd10c12b332f09131ad87cf839d2e0f85e34921b608296546c3bcbb7",
+  "files": {
+    "ablations.png": "d038f4655eefe73b0e103c24b4014bf56419f1e08aeff6d8cbd52f4b0be99640",
+    "ablations.svg": "01f4ad7474599c84283050b4bffd56ae8adb74f0f1e481977d353978d1db8e5c",
+    "main.png": "4bdbcde4050808b72942754bae1e526765ee625620f0dcd4723d3026aaf67b3b",
+    "main.svg": "03f5ecd5f6325bf304e37b368ff49b411dbadcd4f16957a4ae0881e3611a0de5",
+    "means.csv": "73329c3876a55f40af1ea3ee9007571b8b92d9bf77e58d3bb04ece96887fc4d6",
+    "paired.csv": "6e254ebf953d9f86c2390b6b40449514d665d7d0972eda12098abc803870ef2b",
+    "selections.csv": "18dcb021bd07381aecb88869aac74cebfd59ee43088851484e6262855f8214b1"
+  }
+}

@@ -87,3 +87,7 @@
 "docs/记录 Records/研究记录 Research Record/20261226-label-duration/**" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 "docs/记录 Records/研究记录 Research Record/20261226-multiclass-benchmark/**" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 "docs/记录 Records/研究记录 Research Record/20261227-rtdl-matched/**" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"docs/记录 Records/研究记录 Research Record/20270101-rtdl-eye/**" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"docs/记录 Records/研究记录 Research Record/20270101-rtdl-complete/**" -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"docs/记录 Records/研究记录 Research Record/20270101-rtdl-eye/*.svg" -text whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+"docs/记录 Records/研究记录 Research Record/20270101-rtdl-complete/*.svg" -text whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
